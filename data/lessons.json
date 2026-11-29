@@ -506,6 +506,93 @@
     "dt-w20261119-thu-tue-l",
     "dt-w20261119-thu-wed-l"
    ]
+  },
+  {
+   "id": "hw-vananh-week-20261128-s",
+   "skill": "Speaking",
+   "session": 5,
+   "title": "Bài tập tuần · Speaking",
+   "topic": "📅 Tuần 30/11–4/12 · Midterm review",
+   "deadline": "2026-12-05",
+   "deadlineAt": "17:30",
+   "note": "T2: 2 câu Part 1 ôn Studies + Work & careers · T3: shadowing 2 bài mẫu 7.0 của đề midterm. Ôn flashcard <b>vamt</b> (Midterm review) mỗi ngày 3 phút.",
+   "lessons": [
+    "va-w20261128-mon",
+    "va-w20261128-tue"
+   ]
+  },
+  {
+   "id": "hw-vananh-week-20261128-l",
+   "skill": "Listening",
+   "session": 5,
+   "title": "Bài tập tuần · Listening",
+   "topic": "📅 Tuần 30/11–4/12 · Midterm review",
+   "deadline": "2026-12-05",
+   "deadlineAt": "17:30",
+   "note": "T4: Part 1 form (10 câu) · T5: Part 3 sentence completion + MC · T6: Part 2 matching. Ôn đủ các dạng đã học Buổi 1–4 + midterm.",
+   "lessons": [
+    "va-w20261128-wed",
+    "va-w20261128-thu",
+    "va-w20261128-fri"
+   ]
+  },
+  {
+   "id": "hw-dt-w20261126-duc-s",
+   "skill": "Speaking",
+   "session": 6,
+   "title": "Bài tập tuần · Speaking",
+   "topic": "📅 Tuần ôn midterm",
+   "deadline": "2026-12-03",
+   "deadlineAt": "15:30",
+   "note": "T2: 2 câu Part 1 ôn Free time, Travel, Food. Ôn flashcard dtmt mỗi ngày.",
+   "lessons": [
+    "dt-w20261126-duc-mon-s"
+   ]
+  },
+  {
+   "id": "hw-dt-w20261126-duc-l",
+   "skill": "Listening",
+   "session": 6,
+   "title": "Bài tập tuần · Listening",
+   "topic": "📅 Tuần ôn midterm",
+   "deadline": "2026-12-03",
+   "deadlineAt": "15:30",
+   "note": "T2–T3: Part 1 form (10 câu, tách 2 ngày) · T4: Part 2 MC + note completion. Ôn đủ 3 dạng đã học + midterm.",
+   "lessons": [
+    "dt-w20261126-duc-mon-l",
+    "dt-w20261126-duc-tue-l",
+    "dt-w20261126-duc-wed-l"
+   ]
+  },
+  {
+   "id": "hw-dt-w20261126-thu-s",
+   "skill": "Speaking",
+   "session": 6,
+   "title": "Bài tập tuần · Speaking",
+   "topic": "📅 Tuần ôn midterm",
+   "deadline": "2026-12-03",
+   "deadlineAt": "15:30",
+   "note": "Mỗi ngày 1 câu Part 1 ôn Free time, Food, Transport: đọc 🧭 phân tích, ghi từ khóa A / R / E / F, ghi âm thử rồi nộp.",
+   "lessons": [
+    "dt-w20261126-thu-mon-s",
+    "dt-w20261126-thu-tue-s",
+    "dt-w20261126-thu-wed-s"
+   ]
+  },
+  {
+   "id": "hw-dt-w20261126-thu-l",
+   "skill": "Listening",
+   "session": 6,
+   "title": "Bài tập tuần · Listening",
+   "topic": "📅 Tuần ôn midterm",
+   "deadline": "2026-12-03",
+   "deadlineAt": "15:30",
+   "note": "Bản hỗ trợ: nghe chậm 1 lần trước, có gợi ý từng câu · T2–T3: Part 1 form · T4: Part 2 MC + note completion.",
+   "lessons": [
+    "dt-w20261126-thu-mon-l",
+    "dt-w20261126-thu-tue-l",
+    "dt-w20261126-thu-wed-l"
+   ]
   }
  ],
  "lessons": [
@@ -13072,6 +13159,2824 @@
      ]
     }
    ]
+  },
+  {
+   "session": 5,
+   "deck": "vamt",
+   "topic": "Midterm review",
+   "for": [
+    "vananh"
+   ],
+   "id": "va-w20261128-mon",
+   "skill": "Speaking",
+   "opens": "2026-11-30",
+   "title": "Part 1 – Senior year & dream jobs (ôn Buổi 1 + 3)",
+   "subtitle": "2 câu Part 1 ôn lại Studies + Work & careers · đọc 🧭 phân tích câu hỏi → ghi từ khóa A.R.E. + Feeling → 🎙 ghi âm thử → 📤 nộp bài",
+   "sentences": [
+    {
+     "free": true,
+     "part": "Part 1",
+     "label": "Part 1 · Câu 1 (Work or studies)",
+     "q": "How do you feel about your senior year so far?",
+     "hint": "senior year · have a lot on my plate · stressed out · keep up with · a steep learning curve",
+     "guide": [
+      "<b>Đọc câu hỏi:</b> <i>How do you feel…so far?</i> → hỏi <b>cảm xúc</b> từ đầu năm tới giờ → hiện tại hoàn thành / hiện tại đơn.",
+      "<b>A – Answer:</b> 1 tính từ cảm xúc rõ ràng: <i>Honestly, it's been exhausting but exciting.</i>",
+      "<b>R – Reason:</b> vì sao: thi tốt nghiệp + xét tuyển · học thêm mỗi tối · <i>have a lot on my plate</i>.",
+      "<b>E – Example:</b> 1 tuần / 1 lần cụ thể (quá khứ đơn): <i>Last week I had three mock tests, so I…</i>",
+      "<b>F – Feeling:</b> <i>Still, I feel proud because I'm finally getting the hang of chemistry.</i>",
+      "<b>Từ nên dùng (đã học Buổi 1):</b> <i>stressed out, keep up with, fall behind</i>. <b>Lỗi hay gặp:</b> <i>I'm study</i> → <i>I'm studying</i> / <i>I study</i>.",
+      "<b>Nói 20–30 giây</b>, ghi <b>từ khóa</b> vào ô A / R / E / F, 🎙 thử → 📤 nộp (tối đa 3 lần)."
+     ],
+     "demo": {
+      "q": "Do you enjoy your extra classes?",
+      "notes": {
+       "A": "mostly yes",
+       "R": "teacher explains clearly · brush up on",
+       "E": "last month · biology · mock test 8",
+       "F": "more confident"
+      }
+     }
+    },
+    {
+     "free": true,
+     "part": "Part 1",
+     "label": "Part 1 · Câu 2",
+     "q": "What job did you want to do when you were a child?",
+     "hint": "career path · rewarding · be cut out for · career prospects · land a job",
+     "guide": [
+      "<b>Đọc câu hỏi:</b> <i>did you want… when you were a child</i> → <b>quá khứ đơn</b> (wanted, was, used to).",
+      "<b>A – Answer:</b> <i>When I was little, I wanted to be a teacher / a singer…</i>",
+      "<b>R – Reason:</b> vì sao hồi đó thích (ai truyền cảm hứng, xem gì trên TV).",
+      "<b>E – Example:</b> 1 kỷ niệm: <i>I used to line up my toys and teach them…</i>",
+      "<b>F – Feeling + bây giờ:</b> <i>Now I've changed my mind: dentistry is a more rewarding career path for me.</i>",
+      "<b>Từ nên dùng (Buổi 3):</b> <i>career path, rewarding, be cut out for</i>. <b>Lỗi hay gặp:</b> <i>When I am child</i> → <i>When I was a child</i>; <i>I want</i> → <i>I wanted</i>.",
+      "<b>Nói 20–30 giây</b>, ghi từ khóa, 🎙 thử → 📤 nộp."
+     ],
+     "demo": {
+      "q": "What job do your parents do?",
+      "notes": {
+       "A": "dad · engineer",
+       "R": "loves building things · job security",
+       "E": "last summer · took me to his site",
+       "F": "proud · not cut out for it"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "session": 5,
+   "deck": "vamt",
+   "topic": "Midterm review",
+   "for": [
+    "vananh"
+   ],
+   "id": "va-w20261128-tue",
+   "skill": "Speaking",
+   "opens": "2026-12-01",
+   "title": "Shadowing – Part 1 band 7 (2 câu midterm)",
+   "subtitle": "Listen & repeat: Nghe mẫu từng câu → nói lại · rồi shadow cả bài 2–3 lần · 2 bài mẫu 7.0 của đề midterm 28/11",
+   "video": "media/va-w20261128-tue.mp4",
+   "sentences": [
+    {
+     "text": "I'd 'love to be'come a 'dentist. //",
+     "start": 108.88,
+     "end": 111.23,
+     "chunks": [
+      [
+       2.8,
+       4.66
+      ]
+     ],
+     "label": "Bài 1 · What job would you like to do in the future?"
+    },
+    {
+     "text": "I've 'always loved bi'ology, / and 'dentistry has 'great ==ca'reer 'prospects== / because 'people will 'always need 'healthy 'teeth. //",
+     "start": 111.23,
+     "end": 118.57,
+     "chunks": [
+      [
+       7.52,
+       9.25
+      ],
+      [
+       11.58,
+       14.21
+      ],
+      [
+       17.44,
+       20.06
+      ]
+     ],
+     "label": "Bài 1 · What job would you like to do in the future?"
+    },
+    {
+     "text": "Last 'year, / I 'watched a 'dentist fix my 'little 'brother's =='cavity==, / and she was 'so 'patient / that he 'stopped 'crying. //",
+     "start": 118.57,
+     "end": 126.17,
+     "chunks": [
+      [
+       23.68,
+       24.62
+      ],
+      [
+       26.17,
+       29.44
+      ],
+      [
+       33.32,
+       34.78
+      ],
+      [
+       36.85,
+       38.28
+      ]
+     ],
+     "label": "Bài 1 · What job would you like to do in the future?"
+    },
+    {
+     "text": "'That's when I 'realized / it's a 'really ==re'warding== ++ca'reer path++, / and I think I'm !!'cut 'out for!! it. //",
+     "start": 126.17,
+     "end": 132.19,
+     "chunks": [
+      [
+       40.7,
+       42.27
+      ],
+      [
+       44.44,
+       46.62
+      ],
+      [
+       49.4,
+       51.26
+      ]
+     ],
+     "label": "Bài 1 · What job would you like to do in the future?"
+    },
+    {
+     "text": "To be 'honest, / not 'really. //",
+     "start": 132.19,
+     "end": 134.9,
+     "chunks": [
+      [
+       54.12,
+       55.24
+      ],
+      [
+       56.97,
+       57.98
+      ]
+     ],
+     "label": "Bài 2 · Do you think people your age have healthy eating habits?"
+    },
+    {
+     "text": "Most 'students my 'age are 'so 'busy / that they ++'skip 'meals++ / and !!'eat ‿ on the 'go!!. //",
+     "start": 134.9,
+     "end": 140.15,
+     "chunks": [
+      [
+       59.98,
+       62.06
+      ],
+      [
+       64.75,
+       66.12
+      ],
+      [
+       68.09,
+       69.34
+      ]
+     ],
+     "label": "Bài 2 · Do you think people your age have healthy eating habits?"
+    },
+    {
+     "text": "In my 'class, for ex'ample, / lots ‿ of 'friends ++'skip 'breakfast++ / and then ++'snack be'tween 'meals++ / on =='sugary== 'drinks like 'bubble 'tea. //",
+     "start": 140.15,
+     "end": 148.54,
+     "chunks": [
+      [
+       71.59,
+       73.43
+      ],
+      [
+       75.86,
+       77.95
+      ],
+      [
+       80.63,
+       82.43
+      ],
+      [
+       84.83,
+       87.15
+      ]
+     ],
+     "label": "Bài 2 · Do you think people your age have healthy eating habits?"
+    },
+    {
+     "text": "As ‿ a 'future 'dentist, / I find it a bit 'worrying, / because that's a 'major 'cause ‿ of ++'tooth de'cay++. //",
+     "start": 148.54,
+     "end": 155.02,
+     "chunks": [
+      [
+       90.46,
+       92.14
+      ],
+      [
+       94.42,
+       96.14
+      ],
+      [
+       98.46,
+       101.18
+      ]
+     ],
+     "label": "Bài 2 · Do you think people your age have healthy eating habits?"
+    }
+   ]
+  },
+  {
+   "session": 5,
+   "deck": "vamt",
+   "topic": "Midterm review",
+   "for": [
+    "vananh"
+   ],
+   "id": "va-w20261128-wed",
+   "type": "gap",
+   "skill": "Listening",
+   "part": "Part 1",
+   "opens": "2026-12-02",
+   "prep": 30,
+   "title": "Nghe Part 1 – Biology revision course (form, 10 câu)",
+   "subtitle": "30 giây đọc đề → nghe 1 lần như thi thật → nộp → xem 🔑 từ khóa ⇄ synonym, phân tích từng câu và transcript · ôn dạng form (midterm Part 1)",
+   "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+   "heading": "Bright Minds Tutoring Center – Registration Form",
+   "strategy": [
+    "<b>Form completion:</b> đọc đề 30 giây, gạch từ khóa từng dòng, đoán <b>loại thông tin</b> (tên đánh vần · số · ngày · giá · danh từ).",
+    "<b>Linear thinking:</b> câu hỏi theo thứ tự audio; mắt ở câu đang nghe + từ khóa câu kế; nghe tới từ khóa câu sau mà chưa có đáp án → bỏ, đi tiếp.",
+    "<b>Bẫy đổi ý:</b> <i>used to · at first · actually · I'm afraid · but if…</i> → đáp án là thông tin <b>sau</b> tín hiệu.",
+    "<b>ONE WORD AND/OR A NUMBER:</b> viết số bằng chữ số, đánh vần đúng từng chữ cái."
+   ],
+   "rows": [
+    "## Student",
+    "Name: Ha [[family name]] {1}",
+    "[[Date of birth]]: {2} 2009",
+    "[[School]]: {3} High School",
+    "## Course",
+    "[[Level]]: {4}",
+    "[[Day]]: {5}",
+    "[[Start time]]: {6} p.m.",
+    "[[Room]]: {7}",
+    "## Other details",
+    "[[Fee]] (before Friday): {8} dong a month",
+    "[[Bring]]: a {9}",
+    "[[Heard about]] the course from her chemistry {10}"
+   ],
+   "qs": {
+    "1": {
+     "ans": [
+      "Ly"
+     ],
+     "form": [
+      "Tên riêng (viết hoa)",
+      "Danh từ thường"
+     ],
+     "kw": [
+      [
+       "family name",
+       "N",
+       "my family name"
+      ]
+     ],
+     "why": [
+      "Đọc đề: [[family name]] → <b>họ</b>, thường đánh vần.",
+      "[[my family name is]] **Ly**, đánh vần L-Y."
+     ]
+    },
+    "2": {
+     "ans": [
+      "9 March",
+      "9th March",
+      "March 9",
+      "March 9th"
+     ],
+     "form": [
+      "Ngày",
+      "Năm"
+     ],
+     "kw": [
+      [
+       "Date of birth",
+       "N",
+       "your date of birth"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>___ 2009</i> → <b>ngày + tháng</b>.",
+      "**the ninth of March** → 9 March."
+     ]
+    },
+    "3": {
+     "ans": [
+      "Riverside"
+     ],
+     "form": [
+      "Tên riêng",
+      "Số"
+     ],
+     "kw": [
+      [
+       "School",
+       "N",
+       "which school do you go to"
+      ]
+     ],
+     "why": [
+      "Bẫy xưa – nay: [[I used to study at]] Lakeview…",
+      "[[Now I'm at]] **Riverside** High School."
+     ]
+    },
+    "4": {
+     "ans": [
+      "advanced"
+     ],
+     "form": [
+      "Tính từ",
+      "Danh từ"
+     ],
+     "kw": [
+      [
+       "Level",
+       "N",
+       "two levels … intermediate and advanced"
+      ]
+     ],
+     "why": [
+      "Bẫy: intermediate class [[is full, I'm afraid]].",
+      "[[I'd prefer]] the **advanced** class."
+     ]
+    },
+    "5": {
+     "ans": [
+      "Sunday"
+     ],
+     "form": [
+      "Thứ trong tuần",
+      "Giờ"
+     ],
+     "kw": [
+      [
+       "Day",
+       "N",
+       "Which day suits you"
+      ]
+     ],
+     "why": [
+      "Bẫy: Saturdays → em [[have extra math classes every Saturday]].",
+      "**Sunday**, please → Sunday it is."
+     ]
+    },
+    "6": {
+     "ans": [
+      "2.30",
+      "2:30",
+      "two thirty"
+     ],
+     "form": [
+      "Giờ",
+      "Ngày"
+     ],
+     "kw": [
+      [
+       "Start time",
+       "N",
+       "it starts … at"
+      ]
+     ],
+     "why": [
+      "Bẫy xưa – nay: [[used to start at two o'clock]].",
+      "[[this term it starts a little later]], at **two thirty**."
+     ]
+    },
+    "7": {
+     "ans": [
+      "305"
+     ],
+     "form": [
+      "Số",
+      "Chữ"
+     ],
+     "kw": [
+      [
+       "Room",
+       "N",
+       "room"
+      ]
+     ],
+     "why": [
+      "Đọc đề: [[Room]] → <b>số phòng</b>.",
+      "<i>three oh five</i> → **305** (oh = 0)."
+     ]
+    },
+    "8": {
+     "ans": [
+      "1,200,000",
+      "1200000",
+      "1.200.000"
+     ],
+     "form": [
+      "Số (giá)",
+      "Danh từ"
+     ],
+     "kw": [
+      [
+       "Fee",
+       "N",
+       "the fee"
+      ],
+      [
+       "before Friday",
+       "Adv",
+       "if you register before Friday"
+      ]
+     ],
+     "why": [
+      "Bẫy: [[The normal fee is]] 1,500,000.",
+      "[[if you register before Friday]], it's **one million two hundred thousand**."
+     ]
+    },
+    "9": {
+     "ans": [
+      "highlighter"
+     ],
+     "form": [
+      "Danh từ (đồ vật)",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "Bring",
+       "V",
+       "please bring"
+      ]
+     ],
+     "why": [
+      "Bẫy: [[you don't need to buy anything]] (sách được phát).",
+      "[[please bring]] a **highlighter**."
+     ]
+    },
+    "10": {
+     "ans": [
+      "teacher"
+     ],
+     "form": [
+      "Danh từ (người)",
+      "Tên riêng"
+     ],
+     "kw": [
+      [
+       "Heard about",
+       "V",
+       "How did you hear about us"
+      ]
+     ],
+     "why": [
+      "Bẫy: [[Was it our Facebook page?]] → [[Actually, no]].",
+      "My chemistry **teacher** recommended you."
+     ]
+    }
+   },
+   "audio": "media/va-w20261128-wed.mp3",
+   "transcript": [
+    {
+     "sp": "Receptionist",
+     "t": "Good morning, Bright Minds Tutoring Center. How can I help you?",
+     "at": 5.99
+    },
+    {
+     "sp": "Ha",
+     "t": "Hi. I'd like to sign up for a biology revision course. I'm in grade twelve, and I want to study dentistry next year.",
+     "at": 11.42
+    },
+    {
+     "sp": "Receptionist",
+     "t": "Great choice. Can I have your name, please?",
+     "at": 20.06
+    },
+    {
+     "sp": "Ha",
+     "t": "Sure. My first name is Ha, and **my family name is Ly**. That's **L, Y**.",
+     "at": 24.98,
+     "q": 1
+    },
+    {
+     "sp": "Receptionist",
+     "t": "**L, Y**. Thank you. And your date of birth?",
+     "at": 31.53,
+     "q": 1
+    },
+    {
+     "sp": "Ha",
+     "t": "It's **the ninth of March**, two thousand and nine.",
+     "at": 36.83,
+     "q": 2
+    },
+    {
+     "sp": "Receptionist",
+     "t": "The ninth of March. And which school do you go to?",
+     "at": 40.49
+    },
+    {
+     "sp": "Ha",
+     "t": "[[I used to study at Lakeview High School]], but I moved last year. **Now I'm at Riverside High School**.",
+     "at": 45.0,
+     "q": 3
+    },
+    {
+     "sp": "Receptionist",
+     "t": "Riverside. OK. We have two levels for grade twelve students, intermediate and advanced. [[The intermediate class is full]], I'm afraid.",
+     "at": 51.7
+    },
+    {
+     "sp": "Ha",
+     "t": "That's fine. **I'd prefer the advanced class** anyway, because I need a high score for medical school.",
+     "at": 63.3,
+     "q": 4
+    },
+    {
+     "sp": "Receptionist",
+     "t": "Perfect. The advanced class runs on Saturdays and Sundays. Which day suits you?",
+     "at": 70.26
+    },
+    {
+     "sp": "Ha",
+     "t": "[[I have extra math classes every Saturday]], so **Sunday, please**.",
+     "at": 77.93,
+     "q": 5
+    },
+    {
+     "sp": "Receptionist",
+     "t": "Sunday it is. [[The class used to start at two o'clock]], but this term it starts a little later, **at two thirty**.",
+     "at": 82.76,
+     "q": 6
+    },
+    {
+     "sp": "Ha",
+     "t": "Two thirty is fine. Which room is it in?",
+     "at": 91.09
+    },
+    {
+     "sp": "Receptionist",
+     "t": "It's on the third floor, **room three oh five**.",
+     "at": 94.96,
+     "q": 7
+    },
+    {
+     "sp": "Ha",
+     "t": "Room three oh five. And how much is the course?",
+     "at": 98.89
+    },
+    {
+     "sp": "Receptionist",
+     "t": "[[The normal fee is one million five hundred thousand dong a month]], but if you register before Friday, **it's one million two hundred thousand**.",
+     "at": 103.09,
+     "q": 8
+    },
+    {
+     "sp": "Ha",
+     "t": "Then I'll register today. Do I need to bring anything?",
+     "at": 112.73
+    },
+    {
+     "sp": "Receptionist",
+     "t": "We give you all the books, so [[you don't need to buy anything]]. But **please bring a highlighter**, because the teacher likes students to mark key words in the texts.",
+     "at": 117.06,
+     "q": 9
+    },
+    {
+     "sp": "Ha",
+     "t": "A highlighter. No problem.",
+     "at": 127.51
+    },
+    {
+     "sp": "Receptionist",
+     "t": "And one last question. How did you hear about us? [[Was it our Facebook page?]]",
+     "at": 130.66
+    },
+    {
+     "sp": "Ha",
+     "t": "[[Actually, no]]. **My chemistry teacher recommended you**. She said your courses are really rewarding.",
+     "at": 137.49,
+     "q": 10
+    },
+    {
+     "sp": "Receptionist",
+     "t": "That's great to hear. You're all set, Ha.",
+     "at": 144.94
+    }
+   ]
+  },
+  {
+   "session": 5,
+   "deck": "vamt",
+   "topic": "Midterm review",
+   "for": [
+    "vananh"
+   ],
+   "id": "va-w20261128-thu",
+   "type": "gap",
+   "skill": "Listening",
+   "part": "Part 3",
+   "opens": "2026-12-03",
+   "prep": 30,
+   "title": "Nghe Part 3 – Preparing for a mock test (sentence completion + MC)",
+   "subtitle": "30 giây đọc đề → nghe 1 lần như thi thật → nộp → xem 🔑 từ khóa ⇄ synonym, phân tích từng câu và transcript · ôn dạng sentence completion (Buổi 3) + MC dài (Buổi 2)",
+   "instructions": "Questions 21–24: Complete the sentences. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer. Questions 25–27: Choose the correct letter, A, B or C.",
+   "heading": "Bao and Linh: after the mock test",
+   "strategy": [
+    "<b>Sentence completion:</b> đọc câu trước, đoán dạng từ của ô trống (số? danh từ?); câu trong đề <b>paraphrase</b> lời nói, không chép y nguyên.",
+    "<b>MC dài – Linearthinking:</b> Simplify 3 phương án (2–4 từ) → nghe theo tuyến → đánh dấu ✓ ✗ ? → chốt theo tín hiệu <i>but · actually · in the end</i>.",
+    "<b>Part 3 – 2 người nói:</b> để ý <b>ai</b> nói gì (câu hỏi về Bao hay về Linh?) và ý kiến bị phản bác.",
+    "<b>NO MORE THAN TWO WORDS AND/OR A NUMBER:</b> tối đa 2 từ + 1 số."
+   ],
+   "rows": [
+    "Bao's [[overall score]] in the mock test was {21}.",
+    "This time Bao started [[reviewing]] {22} weeks before the test.",
+    "Bao uses [[flashcards]] for ten minutes every morning on the {23}.",
+    "The university now [[requires]] at least {24} for dentistry.",
+    "{25} In the end, how did Bao [[prepare]]?",
+    "{26} Which part of the test was [[hardest]] for Linh?",
+    "{27} Why does Linh prefer [[studying with friends]]?"
+   ],
+   "qs": {
+    "21": {
+     "ans": [
+      "6.5",
+      "six point five"
+     ],
+     "form": [
+      "Số",
+      "Danh từ"
+     ],
+     "kw": [
+      [
+       "overall score",
+       "N",
+       "overall"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>score was ___</i> → <b>số band</b>.",
+      "[[I got a]] **six point five** overall."
+     ]
+    },
+    "22": {
+     "ans": [
+      "3",
+      "three"
+     ],
+     "form": [
+      "Số",
+      "Tính từ"
+     ],
+     "kw": [
+      [
+       "reviewing",
+       "V",
+       "started reviewing"
+      ]
+     ],
+     "why": [
+      "Bẫy: [[last time I tried to cram for it the night before]].",
+      "[[This time I started reviewing]] **three weeks** before → 3."
+     ]
+    },
+    "23": {
+     "ans": [
+      "bus"
+     ],
+     "form": [
+      "Danh từ (nơi chốn / xe)",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "flashcards",
+       "N",
+       "an app"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>on the ___</i> → <b>danh từ</b>.",
+      "<i>flashcards</i> ⇄ [[an app]] … ten minutes every morning **on the bus**."
+     ]
+    },
+    "24": {
+     "ans": [
+      "6.5",
+      "six point five"
+     ],
+     "form": [
+      "Số",
+      "Danh từ"
+     ],
+     "kw": [
+      [
+       "requires",
+       "V",
+       "requires at least"
+      ]
+     ],
+     "why": [
+      "Bẫy xưa – nay: [[I thought it was six]] → [[It used to be six, but they changed it]].",
+      "requires at least **six point five**."
+     ]
+    },
+    "25": {
+     "opts": {
+      "A": "in a study group",
+      "B": "on his own with past papers",
+      "C": "with a private tutor"
+     },
+     "ans": [
+      "B"
+     ],
+     "kw": [
+      [
+       "In the end",
+       "Adv",
+       "in the end"
+      ]
+     ],
+     "why": [
+      "Simplify: A nhóm · B một mình + đề cũ · C gia sư.",
+      "Bẫy: [[I tried a study group at first]], nhưng chỉ chat.",
+      "[[So in the end]] **I studied alone, with past papers** → B."
+     ],
+     "optWhy": {
+      "A": "Nhượng bộ → đổi ý: <i>at first</i> … <i>but</i> chỉ chat.",
+      "B": "**studied alone, with past papers**.",
+      "C": "Có nhắc <i>my teacher</i> nhưng không phải gia sư riêng."
+     }
+    },
+    "26": {
+     "opts": {
+      "A": "reading",
+      "B": "listening",
+      "C": "speaking"
+     },
+     "ans": [
+      "B"
+     ],
+     "kw": [
+      [
+       "hardest",
+       "Adj",
+       "the real problem"
+      ]
+     ],
+     "why": [
+      "Simplify: A reading · B listening · C speaking.",
+      "Bẫy: [[Everyone thinks reading is the hardest]] → ý người khác.",
+      "[[for me the listening section was the real problem]] → B."
+     ],
+     "optWhy": {
+      "A": "Ý của mọi người, không phải Linh.",
+      "B": "**the listening section was the real problem**.",
+      "C": "Không nhắc."
+     }
+    },
+    "27": {
+     "opts": {
+      "A": "They explain grammar to her.",
+      "B": "They help her stay focused.",
+      "C": "They share past papers."
+     },
+     "ans": [
+      "B"
+     ],
+     "kw": [
+      [
+       "prefer studying with friends",
+       "V",
+       "I need my friends"
+      ]
+     ],
+     "why": [
+      "Simplify: A giải thích ngữ pháp · B giúp tập trung · C chia sẻ đề.",
+      "Linh: [[I can't concentrate on my own]].",
+      "**I need my friends to keep me focused** → B."
+     ],
+     "optWhy": {
+      "A": "Không nhắc.",
+      "B": "**keep me focused** = help her stay focused.",
+      "C": "Past papers là của Bao, học một mình."
+     }
+    }
+   },
+   "audio": "media/va-w20261128-thu.mp3",
+   "transcript": [
+    {
+     "sp": "Linh",
+     "t": "Bao, how did the mock test go? You looked really stressed out last week.",
+     "at": 7.01
+    },
+    {
+     "sp": "Bao",
+     "t": "It went better than I expected, actually. **I got a six point five overall**.",
+     "at": 12.59,
+     "q": 21
+    },
+    {
+     "sp": "Linh",
+     "t": "That's great. What did you do differently this time?",
+     "at": 18.88
+    },
+    {
+     "sp": "Bao",
+     "t": "Well, [[last time I tried to cram for it the night before]], and it was a disaster. **This time I started reviewing three weeks before the test**.",
+     "at": 23.58,
+     "q": 22
+    },
+    {
+     "sp": "Linh",
+     "t": "Three weeks. Wow. Did you study with a group?",
+     "at": 33.09
+    },
+    {
+     "sp": "Bao",
+     "t": "[[I tried a study group at first]], but we spent more time chatting than studying. **So in the end I studied alone, with past papers**.",
+     "at": 38.54,
+     "q": 25
+    },
+    {
+     "sp": "Linh",
+     "t": "I'm the opposite. I can't concentrate on my own. **I need my friends to keep me focused**.",
+     "at": 47.57,
+     "q": 27
+    },
+    {
+     "sp": "Bao",
+     "t": "And you? Which part of the test was the hardest for you?",
+     "at": 55.11
+    },
+    {
+     "sp": "Linh",
+     "t": "[[Everyone thinks reading is the hardest]], and it was long, but **for me the listening section was the real problem**. I fell behind in part three and never caught up.",
+     "at": 60.02,
+     "q": 26
+    },
+    {
+     "sp": "Bao",
+     "t": "That happens to me too. My teacher says you should always look at the next question, so you know when to move on.",
+     "at": 70.85
+    },
+    {
+     "sp": "Linh",
+     "t": "Good idea. I also need to brush up on my vocabulary. I keep forgetting words I learned in class.",
+     "at": 78.5
+    },
+    {
+     "sp": "Bao",
+     "t": "Have you tried flashcards? I use an app for ten minutes **every morning on the bus**.",
+     "at": 87.06,
+     "q": 23
+    },
+    {
+     "sp": "Linh",
+     "t": "Ten minutes every morning. That's not much.",
+     "at": 93.46
+    },
+    {
+     "sp": "Bao",
+     "t": "No, but it really adds up. My teacher calls it spaced repetition.",
+     "at": 97.79
+    },
+    {
+     "sp": "Linh",
+     "t": "OK, I'll try it. And what's your plan for the real exam?",
+     "at": 103.08
+    },
+    {
+     "sp": "Bao",
+     "t": "My goal is a seven, because I want to major in dentistry, and the university requires at least six point five.",
+     "at": 108.15
+    },
+    {
+     "sp": "Linh",
+     "t": "Six point five? [[I thought it was six]].",
+     "at": 115.77
+    },
+    {
+     "sp": "Bao",
+     "t": "**It used to be six, but they changed it this year**.",
+     "at": 119.93,
+     "q": 24
+    },
+    {
+     "sp": "Linh",
+     "t": "Then I'd better get the hang of the listening quickly.",
+     "at": 123.69
+    }
+   ]
+  },
+  {
+   "session": 5,
+   "deck": "vamt",
+   "topic": "Midterm review",
+   "for": [
+    "vananh"
+   ],
+   "id": "va-w20261128-fri",
+   "type": "gap",
+   "skill": "Listening",
+   "part": "Part 2",
+   "opens": "2026-12-04",
+   "prep": 30,
+   "title": "Nghe Part 2 – Five healthcare careers (matching)",
+   "subtitle": "30 giây đọc đề → nghe 1 lần như thi thật → nộp → xem 🔑 từ khóa ⇄ synonym, phân tích từng câu và transcript · ôn dạng matching (Buổi 4)",
+   "instructions": "What does the adviser say about each job? Choose FIVE answers from the list, A–G. There are two extra options.",
+   "heading": "Careers talk · Questions 11–15",
+   "strategy": [
+    "<b>Matching:</b> đọc A–G trước, Simplify mỗi lựa chọn 2–3 từ; danh sách dài hơn số câu → có 2 lựa chọn thừa.",
+    "<b>Nghe theo tuyến:</b> tên nghề xuất hiện đúng thứ tự đề; nghe tới nghề kế tiếp mà chưa chốt → đoán, đi tiếp.",
+    "<b>Distractor:</b> <i>people often think · a lot of students say · you might think · in the past</i> → ý <b>sai</b>; đáp án sau <i>but · actually · what really stands out</i>.",
+    "<b>Đánh dấu ✓ ✗ ?</b> cạnh lựa chọn khi nghe, lựa chọn đã dùng thì gạch."
+   ],
+   "rows": [
+    "{11} [[dentists]]",
+    "{12} [[nurses]]",
+    "{13} [[pharmacists]]",
+    "{14} [[lab technicians]]",
+    "{15} [[physiotherapists]]"
+   ],
+   "qs": {
+    "11": {
+     "opts": {
+      "A": "It has excellent job security.",
+      "B": "The training takes as long as a doctor's.",
+      "C": "You can start your own business quite early.",
+      "D": "You do not spend much time with patients.",
+      "E": "It is badly paid.",
+      "F": "The best part is seeing patients recover.",
+      "G": "It is mostly an office job."
+     },
+     "ans": [
+      "C"
+     ],
+     "kw": [
+      [
+       "start your own business",
+       "V",
+       "open your own business"
+      ],
+      [
+       "quite early",
+       "Adv",
+       "after just a few years"
+      ]
+     ],
+     "why": [
+      "Bẫy: [[People often think dentists only work in private clinics]].",
+      "**open your own business after just a few years** → C."
+     ],
+     "optWhy": {
+      "C": "**open your own business after just a few years**.",
+      "G": "Không nhắc văn phòng."
+     }
+    },
+    "12": {
+     "opts": {
+      "A": "It has excellent job security.",
+      "B": "The training takes as long as a doctor's.",
+      "C": "You can start your own business quite early.",
+      "D": "You do not spend much time with patients.",
+      "E": "It is badly paid.",
+      "F": "The best part is seeing patients recover.",
+      "G": "It is mostly an office job."
+     },
+     "ans": [
+      "A"
+     ],
+     "kw": [
+      [
+       "job security",
+       "N",
+       "job security is excellent"
+      ]
+     ],
+     "why": [
+      "Bẫy xưa – nay E: [[nursing is badly paid. In the past that was true]], nay lương tăng.",
+      "[[What really stands out]] … **job security is excellent** → A."
+     ],
+     "optWhy": {
+      "E": "Xưa – nay: lương đã tăng.",
+      "A": "**more jobs than nurses, so job security is excellent**."
+     }
+    },
+    "13": {
+     "opts": {
+      "A": "It has excellent job security.",
+      "B": "The training takes as long as a doctor's.",
+      "C": "You can start your own business quite early.",
+      "D": "You do not spend much time with patients.",
+      "E": "It is badly paid.",
+      "F": "The best part is seeing patients recover.",
+      "G": "It is mostly an office job."
+     },
+     "ans": [
+      "B"
+     ],
+     "kw": [
+      [
+       "as long as a doctor's",
+       "Adj",
+       "six years, the same as for doctors"
+      ]
+     ],
+     "why": [
+      "Bẫy: [[You might think pharmacists just sell medicine]].",
+      "[[Actually]], **the course is six years, the same as for doctors** → B."
+     ],
+     "optWhy": {
+      "B": "**the same as for doctors**.",
+      "G": "<i>just sell medicine</i> là ý sai, và không nói văn phòng."
+     }
+    },
+    "14": {
+     "opts": {
+      "A": "It has excellent job security.",
+      "B": "The training takes as long as a doctor's.",
+      "C": "You can start your own business quite early.",
+      "D": "You do not spend much time with patients.",
+      "E": "It is badly paid.",
+      "F": "The best part is seeing patients recover.",
+      "G": "It is mostly an office job."
+     },
+     "ans": [
+      "D"
+     ],
+     "kw": [
+      [
+       "not much time with patients",
+       "N",
+       "in a laboratory, not with people"
+      ]
+     ],
+     "why": [
+      "<i>not a big fan of talking to patients</i> → gợi ý.",
+      "**spend most of the day in a laboratory, not with people** → D."
+     ],
+     "optWhy": {
+      "D": "**in a laboratory, not with people**.",
+      "G": "Phòng lab ≠ office."
+     }
+    },
+    "15": {
+     "opts": {
+      "A": "It has excellent job security.",
+      "B": "The training takes as long as a doctor's.",
+      "C": "You can start your own business quite early.",
+      "D": "You do not spend much time with patients.",
+      "E": "It is badly paid.",
+      "F": "The best part is seeing patients recover.",
+      "G": "It is mostly an office job."
+     },
+     "ans": [
+      "F"
+     ],
+     "kw": [
+      [
+       "seeing patients recover",
+       "V",
+       "watching patients walk again"
+      ]
+     ],
+     "why": [
+      "Bẫy: [[Many people imagine it's an easy job]] → không có lựa chọn.",
+      "[[The most rewarding part]] … **watching patients walk again** → F."
+     ],
+     "optWhy": {
+      "F": "**watching patients walk again after an accident** = seeing patients recover."
+     }
+    }
+   },
+   "audio": "media/va-w20261128-fri.mp3",
+   "transcript": [
+    {
+     "sp": "Adviser",
+     "t": "Good afternoon, everyone. Today I'm going to talk about five careers in healthcare that many of you are interested in.",
+     "at": 10.82
+    },
+    {
+     "sp": "Adviser",
+     "t": "Let's begin with dentists. [[People often think dentists only work in private clinics]], and many do. But what I want you to remember is that it's one of the few jobs where **you can open your own business after just a few years**.",
+     "at": 19.97,
+     "q": 11
+    },
+    {
+     "sp": "Adviser",
+     "t": "Next, nurses. [[A lot of students say nursing is badly paid]]. In the past that was true, but salaries have gone up a lot recently. What really stands out, though, is that there are more jobs than nurses, **so job security is excellent**.",
+     "at": 36.51,
+     "q": 12
+    },
+    {
+     "sp": "Adviser",
+     "t": "Then pharmacists. [[You might think pharmacists just sell medicine]], but their training is surprisingly long and difficult. Actually, **the course is six years, the same as for doctors**.",
+     "at": 54.76,
+     "q": 13
+    },
+    {
+     "sp": "Adviser",
+     "t": "What about lab technicians? This is a great career path if you love biology but you're not a big fan of talking to patients, because **you spend most of the day in a laboratory, not with people**.",
+     "at": 68.66,
+     "q": 14
+    },
+    {
+     "sp": "Adviser",
+     "t": "And finally, physiotherapists. [[Many people imagine it's an easy job]], but it's very physical. The most rewarding part, according to the physiotherapists I've interviewed, **is watching patients walk again after an accident**.",
+     "at": 81.88,
+     "q": 15
+    },
+    {
+     "sp": "Adviser",
+     "t": "If you'd like more information about any of these careers, come and see me after school on Thursday.",
+     "at": 98.25
+    }
+   ]
+  },
+  {
+   "session": 6,
+   "deck": "dtmt",
+   "topic": "Midterm review",
+   "id": "dt-w20261126-duc-mon-l",
+   "type": "gap",
+   "skill": "Listening",
+   "part": "Part 1",
+   "opens": "2026-11-30",
+   "for": [
+    "duc"
+   ],
+   "title": "Nghe Part 1 · Joining a gym (câu 1–5)",
+   "subtitle": "30 giây đọc đề → nghe 1 lần như thi thật → nộp → xem 🔑 từ khóa ⇄ synonym, phân tích từng câu và transcript",
+   "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+   "heading": "City Sports Center – Membership Form",
+   "rows": [
+    "## New member",
+    "Name: Minh [[family name]] {1}",
+    "[[Phone]]: {2}",
+    "[[Age]]: {3}",
+    "Found the gym through: a {4}",
+    "[[Membership]]: {5}"
+   ],
+   "qs": {
+    "1": {
+     "ans": [
+      "Dang"
+     ],
+     "form": [
+      "Tên riêng (viết hoa)",
+      "Danh từ thường"
+     ],
+     "kw": [
+      [
+       "family name",
+       "N",
+       "my family name"
+      ]
+     ],
+     "why": [
+      "[[my family name is]] **Dang**, đánh vần D-A-N-G."
+     ]
+    },
+    "2": {
+     "ans": [
+      "0986312740"
+     ],
+     "form": [
+      "Số",
+      "Chữ"
+     ],
+     "kw": [
+      [
+       "Phone",
+       "N",
+       "your phone number"
+      ]
+     ],
+     "why": [
+      "<i>oh</i> = 0 → **0986312740**."
+     ]
+    },
+    "3": {
+     "ans": [
+      "22",
+      "twenty-two"
+     ],
+     "form": [
+      "Số",
+      "Danh từ"
+     ],
+     "kw": [
+      [
+       "Age",
+       "N",
+       "How old are you"
+      ]
+     ],
+     "why": [
+      "[[How old are you?]] → **twenty-two**."
+     ]
+    },
+    "4": {
+     "ans": [
+      "coworker",
+      "co-worker"
+     ],
+     "form": [
+      "Danh từ (người)",
+      "Tính từ"
+     ],
+     "kw": [
+      [
+       "Found … through",
+       "V",
+       "decided to come because"
+      ]
+     ],
+     "why": [
+      "Bẫy: [[At first I saw an ad]] → [[but actually]].",
+      "**a coworker recommended you**."
+     ]
+    },
+    "5": {
+     "ans": [
+      "monthly"
+     ],
+     "form": [
+      "Tính từ",
+      "Số"
+     ],
+     "kw": [
+      [
+       "Membership",
+       "N",
+       "which membership"
+      ]
+     ],
+     "why": [
+      "Bẫy: yearly [[is cheaper per month]], [[but]] không chắc ở lại.",
+      "**monthly**, please."
+     ]
+    }
+   },
+   "audio": "media/dt-w20261126-l1a.mp3",
+   "prep": 30,
+   "strategy": [
+    "<b>Form completion:</b> đọc đề 30 giây, gạch từ khóa từng dòng, đoán <b>loại thông tin</b> (tên đánh vần · số · ngày · giá · danh từ).",
+    "<b>Linear thinking:</b> câu hỏi theo thứ tự audio; mắt ở câu đang nghe + từ khóa câu kế; nghe tới từ khóa câu sau mà chưa có đáp án → bỏ, đi tiếp.",
+    "<b>Bẫy đổi ý:</b> <i>used to · at first · actually · I'm afraid · but if…</i> → đáp án là thông tin <b>sau</b> tín hiệu."
+   ],
+   "transcript": [
+    {
+     "sp": "Receptionist",
+     "t": "Good evening, City Sports Center. How can I help you?",
+     "at": 6.54
+    },
+    {
+     "sp": "Minh",
+     "t": "Hi. I just started a new job downtown, and I'd like to join the gym. I need somewhere to chill out after work.",
+     "at": 11.36
+    },
+    {
+     "sp": "Receptionist",
+     "t": "Sure. Can I have your name, please?",
+     "at": 20.98
+    },
+    {
+     "sp": "Minh",
+     "t": "It's Minh. And **my family name is Dang**. **D, A, N, G**.",
+     "at": 25.3,
+     "q": 1
+    },
+    {
+     "sp": "Receptionist",
+     "t": "**D, A, N, G**. Thank you. And your phone number?",
+     "at": 31.67,
+     "q": 1
+    },
+    {
+     "sp": "Minh",
+     "t": "It's **oh nine eight six, three one two, seven four oh**.",
+     "at": 37.08,
+     "q": 2
+    },
+    {
+     "sp": "Receptionist",
+     "t": "Oh nine eight six, three one two, seven four oh. How old are you?",
+     "at": 41.8
+    },
+    {
+     "sp": "Minh",
+     "t": "**I'm twenty-two**.",
+     "at": 47.64,
+     "q": 3
+    },
+    {
+     "sp": "Receptionist",
+     "t": "And how did you find us?",
+     "at": 49.92
+    },
+    {
+     "sp": "Minh",
+     "t": "[[At first I saw an ad on social media]], but actually I decided to come because **a coworker recommended you**.",
+     "at": 52.3,
+     "q": 4
+    },
+    {
+     "sp": "Receptionist",
+     "t": "That's nice. So, a coworker. Now, which membership would you like? We have a monthly one and a yearly one.",
+     "at": 60.31
+    },
+    {
+     "sp": "Minh",
+     "t": "[[The yearly one is cheaper per month]], but I'm not sure I'll stay in this city, **so monthly, please**.",
+     "at": 69.21,
+     "q": 5
+    }
+   ]
+  },
+  {
+   "session": 6,
+   "deck": "dtmt",
+   "topic": "Midterm review",
+   "id": "dt-w20261126-duc-tue-l",
+   "type": "gap",
+   "skill": "Listening",
+   "part": "Part 1",
+   "opens": "2026-12-01",
+   "for": [
+    "duc"
+   ],
+   "title": "Nghe Part 1 · Joining a gym (câu 6–10)",
+   "subtitle": "30 giây đọc đề → nghe 1 lần như thi thật → nộp → xem 🔑 từ khóa ⇄ synonym, phân tích từng câu và transcript",
+   "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+   "heading": "City Sports Center – Membership Form",
+   "rows": [
+    "## Membership details",
+    "[[Price]] this month: {6} dong",
+    "[[Closing time]] on weekdays: {7} p.m.",
+    "Free class: {8}",
+    "First class: on {9} evening",
+    "[[Bring]]: a {10} bottle"
+   ],
+   "qs": {
+    "6": {
+     "ans": [
+      "540,000",
+      "540000"
+     ],
+     "form": [
+      "Số (giá)",
+      "Danh từ"
+     ],
+     "kw": [
+      [
+       "Price this month",
+       "N",
+       "this month, everyone gets ten percent off"
+      ]
+     ],
+     "why": [
+      "Bẫy: 600,000 = giá thường.",
+      "[[this month, everyone gets ten percent off]] → **540,000**."
+     ]
+    },
+    "7": {
+     "ans": [
+      "10",
+      "ten"
+     ],
+     "form": [
+      "Giờ",
+      "Ngày"
+     ],
+     "kw": [
+      [
+       "Closing time",
+       "N",
+       "close at"
+      ]
+     ],
+     "why": [
+      "open 5.30 a.m. (không hỏi).",
+      "[[close at]] **ten at night** → 10 p.m."
+     ]
+    },
+    "8": {
+     "ans": [
+      "boxing"
+     ],
+     "form": [
+      "Danh từ (môn)",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "Free class",
+       "N",
+       "a free class"
+      ]
+     ],
+     "why": [
+      "Bẫy: swimming [[sounds relaxing, but I can't swim]].",
+      "[[I'd like to try]] the **boxing** class."
+     ]
+    },
+    "9": {
+     "ans": [
+      "Thursday"
+     ],
+     "form": [
+      "Thứ trong tuần",
+      "Giờ"
+     ],
+     "kw": [
+      [
+       "First class",
+       "N",
+       "The first class"
+      ]
+     ],
+     "why": [
+      "[[The first class is on]] **Thursday** evening."
+     ]
+    },
+    "10": {
+     "ans": [
+      "water"
+     ],
+     "form": [
+      "Danh từ",
+      "Tính từ"
+     ],
+     "kw": [
+      [
+       "Bring",
+       "V",
+       "you only need to bring"
+      ]
+     ],
+     "why": [
+      "Bẫy: [[We give you towels]].",
+      "[[only need to bring]] a **water** bottle."
+     ]
+    }
+   },
+   "audio": "media/dt-w20261126-l1b.mp3",
+   "prep": 30,
+   "strategy": [
+    "<b>Form completion:</b> đọc đề 30 giây, gạch từ khóa từng dòng, đoán <b>loại thông tin</b> (tên đánh vần · số · ngày · giá · danh từ).",
+    "<b>Linear thinking:</b> câu hỏi theo thứ tự audio; mắt ở câu đang nghe + từ khóa câu kế; nghe tới từ khóa câu sau mà chưa có đáp án → bỏ, đi tiếp.",
+    "<b>Bẫy đổi ý:</b> <i>used to · at first · actually · I'm afraid · but if…</i> → đáp án là thông tin <b>sau</b> tín hiệu."
+   ],
+   "transcript": [
+    {
+     "sp": "Receptionist",
+     "t": "OK, monthly membership. [[That's six hundred thousand dong a month]].",
+     "at": 5.38
+    },
+    {
+     "sp": "Minh",
+     "t": "Six hundred thousand. Is there a discount for young workers?",
+     "at": 10.97
+    },
+    {
+     "sp": "Receptionist",
+     "t": "Not for workers, I'm afraid, only for students. But this month, everyone gets ten percent off, **so it's five hundred and forty thousand**.",
+     "at": 16.61,
+     "q": 6
+    },
+    {
+     "sp": "Minh",
+     "t": "Great. What time do you open?",
+     "at": 25.96
+    },
+    {
+     "sp": "Receptionist",
+     "t": "On weekdays, we open at five thirty in the morning and **close at ten at night**.",
+     "at": 29.83,
+     "q": 7
+    },
+    {
+     "sp": "Minh",
+     "t": "Ten at night is perfect, because I usually finish work at seven.",
+     "at": 34.95
+    },
+    {
+     "sp": "Receptionist",
+     "t": "Would you like a free class? We have yoga, boxing and swimming.",
+     "at": 40.5
+    },
+    {
+     "sp": "Minh",
+     "t": "[[Swimming sounds relaxing, but I can't swim very well]]. **I'd like to try the boxing class**.",
+     "at": 45.61,
+     "q": 8
+    },
+    {
+     "sp": "Receptionist",
+     "t": "Boxing. Good choice. **The first class is on Thursday evening**.",
+     "at": 52.91,
+     "q": 9
+    },
+    {
+     "sp": "Minh",
+     "t": "Thursday. And what do I need to bring?",
+     "at": 59.23
+    },
+    {
+     "sp": "Receptionist",
+     "t": "[[We give you towels]], so **you only need to bring a water bottle**.",
+     "at": 63.59,
+     "q": 10
+    },
+    {
+     "sp": "Minh",
+     "t": "A water bottle. Do you have a parking lot?",
+     "at": 67.71
+    },
+    {
+     "sp": "Receptionist",
+     "t": "Yes, but it's very small. Most members come by bus, because the bus stop is right in front of the building.",
+     "at": 72.11
+    },
+    {
+     "sp": "Minh",
+     "t": "Then I'll take the bus. Thank you so much.",
+     "at": 79.65
+    }
+   ]
+  },
+  {
+   "session": 6,
+   "deck": "dtmt",
+   "topic": "Midterm review",
+   "id": "dt-w20261126-duc-wed-l",
+   "type": "gap",
+   "skill": "Listening",
+   "part": "Part 2",
+   "opens": "2026-12-02",
+   "for": [
+    "duc"
+   ],
+   "title": "Nghe Part 2 · City bus tour (MC + note completion)",
+   "subtitle": "30 giây đọc đề → nghe 1 lần như thi thật → nộp → xem 🔑 từ khóa ⇄ synonym, phân tích từng câu và transcript",
+   "instructions": "Choose the correct letter, A, B or C. (11–15) · Complete the notes. Write ONE WORD AND/OR A NUMBER (16–20).",
+   "heading": "Hanoi Open Bus Tour",
+   "rows": [
+    "{11} How long does the [[tour]] last?",
+    "{12} How often do the [[buses]] come?",
+    "{13} What does the [[ticket include]]?",
+    "{14} What does the guide [[advise]] at the lake?",
+    "{15} Where does the tour [[end]]?",
+    "## Notes",
+    "Number of [[stops]]: {16}",
+    "Old Quarter: hold on to your {17}",
+    "Lost your group? Call the tour {18}",
+    "No [[toilets]] at the {19}",
+    "Train station → most hotels: {20} minutes"
+   ],
+   "qs": {
+    "11": {
+     "opts": {
+      "A": "all day",
+      "B": "half a day",
+      "C": "three hours"
+     },
+     "ans": [
+      "C"
+     ],
+     "kw": [
+      [
+       "last",
+       "V",
+       "only lasts"
+      ]
+     ],
+     "why": [
+      "Bẫy: [[Many people think the tour takes all day]].",
+      "[[in fact it only lasts]] **three hours** → C."
+     ],
+     "optWhy": {
+      "A": "Ý sai của nhiều người.",
+      "B": "Không nhắc.",
+      "C": "**three hours**."
+     }
+    },
+    "12": {
+     "opts": {
+      "A": "every thirty minutes",
+      "B": "every hour",
+      "C": "every fifteen minutes"
+     },
+     "ans": [
+      "A"
+     ],
+     "kw": [
+      [
+       "How often",
+       "Adv",
+       "every"
+      ]
+     ],
+     "why": [
+      "Bẫy xưa – nay: [[not every hour like last year]].",
+      "**every thirty minutes** → A."
+     ],
+     "optWhy": {
+      "A": "**every thirty minutes**.",
+      "B": "Năm ngoái.",
+      "C": "Không nhắc."
+     }
+    },
+    "13": {
+     "opts": {
+      "A": "free snacks",
+      "B": "water and a map",
+      "C": "lunch"
+     },
+     "ans": [
+      "B"
+     ],
+     "kw": [
+      [
+       "ticket include",
+       "V",
+       "Your ticket includes"
+      ]
+     ],
+     "why": [
+      "Bẫy: [[Some tours give you free snacks, but we don't]].",
+      "**a bottle of water and a map** → B."
+     ],
+     "optWhy": {
+      "A": "Bị phủ định.",
+      "B": "**water and a map**.",
+      "C": "Chỉ nói quầy ăn gần trạm."
+     }
+    },
+    "14": {
+     "opts": {
+      "A": "take photos",
+      "B": "walk around the lake",
+      "C": "eat breakfast there"
+     },
+     "ans": [
+      "B"
+     ],
+     "kw": [
+      [
+       "advise",
+       "V",
+       "My advice is"
+      ]
+     ],
+     "why": [
+      "Bẫy: [[most people want to take photos]] → ý của người khác.",
+      "[[My advice is]] to **walk around the lake on foot** → B."
+     ],
+     "optWhy": {
+      "A": "Việc nhiều người làm, không phải lời khuyên.",
+      "B": "**walk around the lake on foot**.",
+      "C": "Không nhắc."
+     }
+    },
+    "15": {
+     "opts": {
+      "A": "at the hotel",
+      "B": "at the Old Quarter",
+      "C": "at the train station"
+     },
+     "ans": [
+      "C"
+     ],
+     "kw": [
+      [
+       "end",
+       "V",
+       "the tour ends"
+      ]
+     ],
+     "why": [
+      "Bẫy: [[not at the hotel]].",
+      "**the tour ends at the train station** → C."
+     ],
+     "optWhy": {
+      "A": "Bị phủ định.",
+      "B": "Trạm đầu tiên.",
+      "C": "**at the train station**."
+     }
+    },
+    "16": {
+     "ans": [
+      "8",
+      "eight"
+     ],
+     "form": [
+      "Số",
+      "Danh từ"
+     ],
+     "kw": [
+      [
+       "stops",
+       "N",
+       "stops at eight places"
+      ]
+     ],
+     "why": [
+      "**eight places** → 8."
+     ]
+    },
+    "17": {
+     "ans": [
+      "bags"
+     ],
+     "form": [
+      "Danh từ số nhiều",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "hold on to",
+       "V",
+       "please hold on to"
+      ]
+     ],
+     "why": [
+      "Old Quarter [[always crowded]] → hold on to your **bags**."
+     ]
+    },
+    "18": {
+     "ans": [
+      "office"
+     ],
+     "form": [
+      "Danh từ",
+      "Số"
+     ],
+     "kw": [
+      [
+       "Call",
+       "V",
+       "call the tour office"
+      ]
+     ],
+     "why": [
+      "[[call the tour]] **office**."
+     ]
+    },
+    "19": {
+     "ans": [
+      "museum"
+     ],
+     "form": [
+      "Danh từ (nơi chốn)",
+      "Tính từ"
+     ],
+     "kw": [
+      [
+       "toilets",
+       "N",
+       "Toilets are available at every stop except"
+      ]
+     ],
+     "why": [
+      "[[except]] the **museum**."
+     ]
+    },
+    "20": {
+     "ans": [
+      "10",
+      "ten"
+     ],
+     "form": [
+      "Số",
+      "Danh từ"
+     ],
+     "kw": [
+      [
+       "most hotels",
+       "N",
+       "to most hotels"
+      ]
+     ],
+     "why": [
+      "It's only **ten minutes** to most hotels."
+     ]
+    }
+   },
+   "audio": "media/dt-w20261126-l2.mp3",
+   "prep": 30,
+   "strategy": [
+    "<b>MC (11–15):</b> Simplify 3 phương án → nghe theo tuyến → ✓ ✗ ? → chốt sau <i>but · in fact · not … like last year</i>.",
+    "<b>Note completion (16–20):</b> đoán loại từ trước khi nghe (số? danh từ?).",
+    "<b>Bẫy:</b> <i>many people think · some tours… but we don't · not … but</i>."
+   ],
+   "transcript": [
+    {
+     "sp": "Lan",
+     "t": "Good morning, everyone, and welcome to the Hanoi Open Bus Tour. My name is Lan, and I'll be your guide today.",
+     "at": 6.29
+    },
+    {
+     "sp": "Lan",
+     "t": "Before we start, a few things you should know. [[Many people think the tour takes all day]], but **in fact it only lasts three hours**, so you'll be back before lunch.",
+     "at": 15.38,
+     "q": 11
+    },
+    {
+     "sp": "Lan",
+     "t": "**The bus stops at eight places**. You can get off at any stop and get back on later. **The buses come every thirty minutes**, [[not every hour like last year]].",
+     "at": 26.76,
+     "q": 16
+    },
+    {
+     "sp": "Lan",
+     "t": "**Your ticket includes a bottle of water and a map**. [[Some tours give you free snacks, but we don't]], I'm afraid. There are lots of food stalls near every stop, though.",
+     "at": 39.49,
+     "q": 13
+    },
+    {
+     "sp": "Lan",
+     "t": "Our first stop is the Old Quarter. It's always crowded, so **please hold on to your bags**.",
+     "at": 52.71,
+     "q": 17
+    },
+    {
+     "sp": "Lan",
+     "t": "At the second stop, the lake, [[most people want to take photos]]. **My advice is to walk around the lake on foot**, because it's the most peaceful part of the city in the morning.",
+     "at": 60.56,
+     "q": 14
+    },
+    {
+     "sp": "Lan",
+     "t": "Now, some practical information. If you lose your group, **call the tour office**. The number is on the back of your ticket.",
+     "at": 72.92,
+     "q": 18
+    },
+    {
+     "sp": "Lan",
+     "t": "Toilets are available at **every stop except the museum**, so please plan ahead.",
+     "at": 83.8,
+     "q": 19
+    },
+    {
+     "sp": "Lan",
+     "t": "And finally, **the tour ends at the train station**, [[not at the hotel]], but you can take a taxi or a ride-hailing app from there. **It's only ten minutes to most hotels**.",
+     "at": 89.95,
+     "q": 20
+    },
+    {
+     "sp": "Lan",
+     "t": "OK, let's go. Enjoy the tour.",
+     "at": 102.02
+    }
+   ]
+  },
+  {
+   "session": 6,
+   "deck": "dtmt",
+   "topic": "Midterm review",
+   "id": "dt-w20261126-duc-mon-s",
+   "for": [
+    "duc"
+   ],
+   "opens": "2026-11-30",
+   "type": "speak",
+   "skill": "Speaking",
+   "title": "Part 1 · Free time & travel food (ôn)",
+   "subtitle": "đọc 🧭 phân tích → ghi từ khóa A / R / E / F → ghi âm thử → nộp",
+   "sentences": [
+    {
+     "free": true,
+     "part": "Part 1",
+     "label": "Part 1 · Câu 1 (ôn Free time + Work)",
+     "q": "What do you usually do after work or class?",
+     "hint": "hang out · chill out · recharge · rush hour",
+     "demo": {
+      "q": "What do you usually do on Sunday mornings?",
+      "notes": {
+       "A": "go to the gym",
+       "R": "recharge · sit all day",
+       "E": "yesterday · 7 p.m. · stuck in traffic",
+       "F": "relaxed"
+      }
+     }
+    },
+    {
+     "free": true,
+     "part": "Part 1",
+     "label": "Part 1 · Câu 2 (ôn Travel + Food)",
+     "q": "What food do you like to eat when you travel?",
+     "hint": "local dish · street food · spicy · travel on a budget",
+     "demo": {
+      "q": "Do you like trying new restaurants?",
+      "notes": {
+       "A": "local street food",
+       "R": "cheap · try local dishes",
+       "E": "Da Nang · last summer · noodle soup",
+       "F": "excited"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "session": 6,
+   "deck": "dtmt",
+   "topic": "Midterm review",
+   "id": "dt-w20261126-thu-mon-l",
+   "type": "gap",
+   "skill": "Listening",
+   "part": "Part 1",
+   "opens": "2026-11-30",
+   "for": [
+    "thu"
+   ],
+   "title": "Nghe Part 1 · Joining a gym (câu 1–5) (bản hỗ trợ)",
+   "subtitle": "30 giây đọc đề → nghe 1 lần như thi thật → nộp → xem 🔑 từ khóa ⇄ synonym, phân tích từng câu và transcript",
+   "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+   "heading": "City Sports Center – Membership Form",
+   "rows": [
+    "## New member",
+    "Name: Minh [[family name]] {1}",
+    "[[Phone]]: {2}",
+    "[[Age]]: {3}",
+    "Found the gym through: a {4}",
+    "[[Membership]]: {5}"
+   ],
+   "qs": {
+    "1": {
+     "ans": [
+      "Dang"
+     ],
+     "form": [
+      "Tên riêng (viết hoa)",
+      "Danh từ thường"
+     ],
+     "kw": [
+      [
+       "family name",
+       "N",
+       "my family name"
+      ]
+     ],
+     "why": [
+      "[[my family name is]] **Dang**, đánh vần D-A-N-G."
+     ],
+     "hint": "Chờ đánh vần sau 'family name'"
+    },
+    "2": {
+     "ans": [
+      "0986312740"
+     ],
+     "form": [
+      "Số",
+      "Chữ"
+     ],
+     "kw": [
+      [
+       "Phone",
+       "N",
+       "your phone number"
+      ]
+     ],
+     "why": [
+      "<i>oh</i> = 0 → **0986312740**."
+     ],
+     "hint": "Một dãy số, 'oh' là số 0"
+    },
+    "3": {
+     "ans": [
+      "22",
+      "twenty-two"
+     ],
+     "form": [
+      "Số",
+      "Danh từ"
+     ],
+     "kw": [
+      [
+       "Age",
+       "N",
+       "How old are you"
+      ]
+     ],
+     "why": [
+      "[[How old are you?]] → **twenty-two**."
+     ],
+     "hint": "Câu hỏi 'How old…?'"
+    },
+    "4": {
+     "ans": [
+      "coworker",
+      "co-worker"
+     ],
+     "form": [
+      "Danh từ (người)",
+      "Tính từ"
+     ],
+     "kw": [
+      [
+       "Found … through",
+       "V",
+       "decided to come because"
+      ]
+     ],
+     "why": [
+      "Bẫy: [[At first I saw an ad]] → [[but actually]].",
+      "**a coworker recommended you**."
+     ],
+     "hint": "Nghe từ 'actually'"
+    },
+    "5": {
+     "ans": [
+      "monthly"
+     ],
+     "form": [
+      "Tính từ",
+      "Số"
+     ],
+     "kw": [
+      [
+       "Membership",
+       "N",
+       "which membership"
+      ]
+     ],
+     "why": [
+      "Bẫy: yearly [[is cheaper per month]], [[but]] không chắc ở lại.",
+      "**monthly**, please."
+     ],
+     "hint": "Hai loại: monthly / yearly"
+    }
+   },
+   "audio": "media/dt-w20261126-l1a.mp3",
+   "prep": 45,
+   "strategy": [
+    "<b>Form completion:</b> đọc đề 30 giây, gạch từ khóa từng dòng, đoán <b>loại thông tin</b> (tên đánh vần · số · ngày · giá · danh từ).",
+    "<b>Linear thinking:</b> câu hỏi theo thứ tự audio; mắt ở câu đang nghe + từ khóa câu kế; nghe tới từ khóa câu sau mà chưa có đáp án → bỏ, đi tiếp.",
+    "<b>Bẫy đổi ý:</b> <i>used to · at first · actually · I'm afraid · but if…</i> → đáp án là thông tin <b>sau</b> tín hiệu.",
+    "<b>ONE WORD AND/OR A NUMBER:</b> viết số bằng chữ số, đánh vần đúng từng chữ cái."
+   ],
+   "slowFirst": true,
+   "transcript": [
+    {
+     "sp": "Receptionist",
+     "t": "Good evening, City Sports Center. How can I help you?",
+     "at": 6.54
+    },
+    {
+     "sp": "Minh",
+     "t": "Hi. I just started a new job downtown, and I'd like to join the gym. I need somewhere to chill out after work.",
+     "at": 11.36
+    },
+    {
+     "sp": "Receptionist",
+     "t": "Sure. Can I have your name, please?",
+     "at": 20.98
+    },
+    {
+     "sp": "Minh",
+     "t": "It's Minh. And **my family name is Dang**. **D, A, N, G**.",
+     "at": 25.3,
+     "q": 1
+    },
+    {
+     "sp": "Receptionist",
+     "t": "**D, A, N, G**. Thank you. And your phone number?",
+     "at": 31.67,
+     "q": 1
+    },
+    {
+     "sp": "Minh",
+     "t": "It's **oh nine eight six, three one two, seven four oh**.",
+     "at": 37.08,
+     "q": 2
+    },
+    {
+     "sp": "Receptionist",
+     "t": "Oh nine eight six, three one two, seven four oh. How old are you?",
+     "at": 41.8
+    },
+    {
+     "sp": "Minh",
+     "t": "**I'm twenty-two**.",
+     "at": 47.64,
+     "q": 3
+    },
+    {
+     "sp": "Receptionist",
+     "t": "And how did you find us?",
+     "at": 49.92
+    },
+    {
+     "sp": "Minh",
+     "t": "[[At first I saw an ad on social media]], but actually I decided to come because **a coworker recommended you**.",
+     "at": 52.3,
+     "q": 4
+    },
+    {
+     "sp": "Receptionist",
+     "t": "That's nice. So, a coworker. Now, which membership would you like? We have a monthly one and a yearly one.",
+     "at": 60.31
+    },
+    {
+     "sp": "Minh",
+     "t": "[[The yearly one is cheaper per month]], but I'm not sure I'll stay in this city, **so monthly, please**.",
+     "at": 69.21,
+     "q": 5
+    }
+   ]
+  },
+  {
+   "session": 6,
+   "deck": "dtmt",
+   "topic": "Midterm review",
+   "id": "dt-w20261126-thu-tue-l",
+   "type": "gap",
+   "skill": "Listening",
+   "part": "Part 1",
+   "opens": "2026-12-01",
+   "for": [
+    "thu"
+   ],
+   "title": "Nghe Part 1 · Joining a gym (câu 6–10) (bản hỗ trợ)",
+   "subtitle": "30 giây đọc đề → nghe 1 lần như thi thật → nộp → xem 🔑 từ khóa ⇄ synonym, phân tích từng câu và transcript",
+   "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+   "heading": "City Sports Center – Membership Form",
+   "rows": [
+    "## Membership details",
+    "[[Price]] this month: {6} dong",
+    "[[Closing time]] on weekdays: {7} p.m.",
+    "Free class: {8}",
+    "First class: on {9} evening",
+    "[[Bring]]: a {10} bottle"
+   ],
+   "qs": {
+    "6": {
+     "ans": [
+      "540,000",
+      "540000"
+     ],
+     "form": [
+      "Số (giá)",
+      "Danh từ"
+     ],
+     "kw": [
+      [
+       "Price this month",
+       "N",
+       "this month, everyone gets ten percent off"
+      ]
+     ],
+     "why": [
+      "Bẫy: 600,000 = giá thường.",
+      "[[this month, everyone gets ten percent off]] → **540,000**."
+     ],
+     "hint": "Giá có giảm giá tháng này"
+    },
+    "7": {
+     "ans": [
+      "10",
+      "ten"
+     ],
+     "form": [
+      "Giờ",
+      "Ngày"
+     ],
+     "kw": [
+      [
+       "Closing time",
+       "N",
+       "close at"
+      ]
+     ],
+     "why": [
+      "open 5.30 a.m. (không hỏi).",
+      "[[close at]] **ten at night** → 10 p.m."
+     ],
+     "hint": "Mở cửa và đóng cửa: nghe giờ ĐÓNG"
+    },
+    "8": {
+     "ans": [
+      "boxing"
+     ],
+     "form": [
+      "Danh từ (môn)",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "Free class",
+       "N",
+       "a free class"
+      ]
+     ],
+     "why": [
+      "Bẫy: swimming [[sounds relaxing, but I can't swim]].",
+      "[[I'd like to try]] the **boxing** class."
+     ],
+     "hint": "Có 3 môn, anh ấy chọn 1"
+    },
+    "9": {
+     "ans": [
+      "Thursday"
+     ],
+     "form": [
+      "Thứ trong tuần",
+      "Giờ"
+     ],
+     "kw": [
+      [
+       "First class",
+       "N",
+       "The first class"
+      ]
+     ],
+     "why": [
+      "[[The first class is on]] **Thursday** evening."
+     ],
+     "hint": "Một ngày trong tuần"
+    },
+    "10": {
+     "ans": [
+      "water"
+     ],
+     "form": [
+      "Danh từ",
+      "Tính từ"
+     ],
+     "kw": [
+      [
+       "Bring",
+       "V",
+       "you only need to bring"
+      ]
+     ],
+     "why": [
+      "Bẫy: [[We give you towels]].",
+      "[[only need to bring]] a **water** bottle."
+     ],
+     "hint": "Khăn được phát, vậy phải mang gì?"
+    }
+   },
+   "audio": "media/dt-w20261126-l1b.mp3",
+   "prep": 45,
+   "strategy": [
+    "<b>Form completion:</b> đọc đề 30 giây, gạch từ khóa từng dòng, đoán <b>loại thông tin</b> (tên đánh vần · số · ngày · giá · danh từ).",
+    "<b>Linear thinking:</b> câu hỏi theo thứ tự audio; mắt ở câu đang nghe + từ khóa câu kế; nghe tới từ khóa câu sau mà chưa có đáp án → bỏ, đi tiếp.",
+    "<b>Bẫy đổi ý:</b> <i>used to · at first · actually · I'm afraid · but if…</i> → đáp án là thông tin <b>sau</b> tín hiệu.",
+    "<b>ONE WORD AND/OR A NUMBER:</b> viết số bằng chữ số, đánh vần đúng từng chữ cái."
+   ],
+   "slowFirst": true,
+   "transcript": [
+    {
+     "sp": "Receptionist",
+     "t": "OK, monthly membership. [[That's six hundred thousand dong a month]].",
+     "at": 5.38
+    },
+    {
+     "sp": "Minh",
+     "t": "Six hundred thousand. Is there a discount for young workers?",
+     "at": 10.97
+    },
+    {
+     "sp": "Receptionist",
+     "t": "Not for workers, I'm afraid, only for students. But this month, everyone gets ten percent off, **so it's five hundred and forty thousand**.",
+     "at": 16.61,
+     "q": 6
+    },
+    {
+     "sp": "Minh",
+     "t": "Great. What time do you open?",
+     "at": 25.96
+    },
+    {
+     "sp": "Receptionist",
+     "t": "On weekdays, we open at five thirty in the morning and **close at ten at night**.",
+     "at": 29.83,
+     "q": 7
+    },
+    {
+     "sp": "Minh",
+     "t": "Ten at night is perfect, because I usually finish work at seven.",
+     "at": 34.95
+    },
+    {
+     "sp": "Receptionist",
+     "t": "Would you like a free class? We have yoga, boxing and swimming.",
+     "at": 40.5
+    },
+    {
+     "sp": "Minh",
+     "t": "[[Swimming sounds relaxing, but I can't swim very well]]. **I'd like to try the boxing class**.",
+     "at": 45.61,
+     "q": 8
+    },
+    {
+     "sp": "Receptionist",
+     "t": "Boxing. Good choice. **The first class is on Thursday evening**.",
+     "at": 52.91,
+     "q": 9
+    },
+    {
+     "sp": "Minh",
+     "t": "Thursday. And what do I need to bring?",
+     "at": 59.23
+    },
+    {
+     "sp": "Receptionist",
+     "t": "[[We give you towels]], so **you only need to bring a water bottle**.",
+     "at": 63.59,
+     "q": 10
+    },
+    {
+     "sp": "Minh",
+     "t": "A water bottle. Do you have a parking lot?",
+     "at": 67.71
+    },
+    {
+     "sp": "Receptionist",
+     "t": "Yes, but it's very small. Most members come by bus, because the bus stop is right in front of the building.",
+     "at": 72.11
+    },
+    {
+     "sp": "Minh",
+     "t": "Then I'll take the bus. Thank you so much.",
+     "at": 79.65
+    }
+   ]
+  },
+  {
+   "session": 6,
+   "deck": "dtmt",
+   "topic": "Midterm review",
+   "id": "dt-w20261126-thu-wed-l",
+   "type": "gap",
+   "skill": "Listening",
+   "part": "Part 2",
+   "opens": "2026-12-02",
+   "for": [
+    "thu"
+   ],
+   "title": "Nghe Part 2 · City bus tour (MC + note completion) (bản hỗ trợ)",
+   "subtitle": "30 giây đọc đề → nghe 1 lần như thi thật → nộp → xem 🔑 từ khóa ⇄ synonym, phân tích từng câu và transcript",
+   "instructions": "Choose the correct letter, A, B or C. (11–15) · Complete the notes. Write ONE WORD AND/OR A NUMBER (16–20).",
+   "heading": "Hanoi Open Bus Tour",
+   "rows": [
+    "{11} How long does the [[tour]] last?",
+    "{12} How often do the [[buses]] come?",
+    "{13} What does the [[ticket include]]?",
+    "{14} What does the guide [[advise]] at the lake?",
+    "{15} Where does the tour [[end]]?",
+    "## Notes",
+    "Number of [[stops]]: {16}",
+    "Old Quarter: hold on to your {17}",
+    "Lost your group? Call the tour {18}",
+    "No [[toilets]] at the {19}",
+    "Train station → most hotels: {20} minutes"
+   ],
+   "qs": {
+    "11": {
+     "opts": {
+      "A": "all day",
+      "B": "half a day",
+      "C": "three hours"
+     },
+     "ans": [
+      "C"
+     ],
+     "kw": [
+      [
+       "last",
+       "V",
+       "only lasts"
+      ]
+     ],
+     "why": [
+      "Bẫy: [[Many people think the tour takes all day]].",
+      "[[in fact it only lasts]] **three hours** → C."
+     ],
+     "optWhy": {
+      "A": "Ý sai của nhiều người.",
+      "B": "Không nhắc.",
+      "C": "**three hours**."
+     }
+    },
+    "12": {
+     "opts": {
+      "A": "every thirty minutes",
+      "B": "every hour",
+      "C": "every fifteen minutes"
+     },
+     "ans": [
+      "A"
+     ],
+     "kw": [
+      [
+       "How often",
+       "Adv",
+       "every"
+      ]
+     ],
+     "why": [
+      "Bẫy xưa – nay: [[not every hour like last year]].",
+      "**every thirty minutes** → A."
+     ],
+     "optWhy": {
+      "A": "**every thirty minutes**.",
+      "B": "Năm ngoái.",
+      "C": "Không nhắc."
+     }
+    },
+    "13": {
+     "opts": {
+      "A": "free snacks",
+      "B": "water and a map",
+      "C": "lunch"
+     },
+     "ans": [
+      "B"
+     ],
+     "kw": [
+      [
+       "ticket include",
+       "V",
+       "Your ticket includes"
+      ]
+     ],
+     "why": [
+      "Bẫy: [[Some tours give you free snacks, but we don't]].",
+      "**a bottle of water and a map** → B."
+     ],
+     "optWhy": {
+      "A": "Bị phủ định.",
+      "B": "**water and a map**.",
+      "C": "Chỉ nói quầy ăn gần trạm."
+     }
+    },
+    "14": {
+     "opts": {
+      "A": "take photos",
+      "B": "walk around the lake",
+      "C": "eat breakfast there"
+     },
+     "ans": [
+      "B"
+     ],
+     "kw": [
+      [
+       "advise",
+       "V",
+       "My advice is"
+      ]
+     ],
+     "why": [
+      "Bẫy: [[most people want to take photos]] → ý của người khác.",
+      "[[My advice is]] to **walk around the lake on foot** → B."
+     ],
+     "optWhy": {
+      "A": "Việc nhiều người làm, không phải lời khuyên.",
+      "B": "**walk around the lake on foot**.",
+      "C": "Không nhắc."
+     }
+    },
+    "15": {
+     "opts": {
+      "A": "at the hotel",
+      "B": "at the Old Quarter",
+      "C": "at the train station"
+     },
+     "ans": [
+      "C"
+     ],
+     "kw": [
+      [
+       "end",
+       "V",
+       "the tour ends"
+      ]
+     ],
+     "why": [
+      "Bẫy: [[not at the hotel]].",
+      "**the tour ends at the train station** → C."
+     ],
+     "optWhy": {
+      "A": "Bị phủ định.",
+      "B": "Trạm đầu tiên.",
+      "C": "**at the train station**."
+     }
+    },
+    "16": {
+     "ans": [
+      "8",
+      "eight"
+     ],
+     "form": [
+      "Số",
+      "Danh từ"
+     ],
+     "kw": [
+      [
+       "stops",
+       "N",
+       "stops at eight places"
+      ]
+     ],
+     "why": [
+      "**eight places** → 8."
+     ],
+     "hint": "Một con số"
+    },
+    "17": {
+     "ans": [
+      "bags"
+     ],
+     "form": [
+      "Danh từ số nhiều",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "hold on to",
+       "V",
+       "please hold on to"
+      ]
+     ],
+     "why": [
+      "Old Quarter [[always crowded]] → hold on to your **bags**."
+     ],
+     "hint": "Chỗ đông người nên giữ gì?"
+    },
+    "18": {
+     "ans": [
+      "office"
+     ],
+     "form": [
+      "Danh từ",
+      "Số"
+     ],
+     "kw": [
+      [
+       "Call",
+       "V",
+       "call the tour office"
+      ]
+     ],
+     "why": [
+      "[[call the tour]] **office**."
+     ],
+     "hint": "Sau 'call the tour…'"
+    },
+    "19": {
+     "ans": [
+      "museum"
+     ],
+     "form": [
+      "Danh từ (nơi chốn)",
+      "Tính từ"
+     ],
+     "kw": [
+      [
+       "toilets",
+       "N",
+       "Toilets are available at every stop except"
+      ]
+     ],
+     "why": [
+      "[[except]] the **museum**."
+     ],
+     "hint": "Nghe từ 'except'"
+    },
+    "20": {
+     "ans": [
+      "10",
+      "ten"
+     ],
+     "form": [
+      "Số",
+      "Danh từ"
+     ],
+     "kw": [
+      [
+       "most hotels",
+       "N",
+       "to most hotels"
+      ]
+     ],
+     "why": [
+      "It's only **ten minutes** to most hotels."
+     ],
+     "hint": "Một con số (phút)"
+    }
+   },
+   "audio": "media/dt-w20261126-l2.mp3",
+   "prep": 45,
+   "strategy": [
+    "<b>MC (11–15):</b> Simplify 3 phương án → nghe theo tuyến → ✓ ✗ ? → chốt sau <i>but · in fact · not … like last year</i>.",
+    "<b>Note completion (16–20):</b> đoán loại từ trước khi nghe (số? danh từ?).",
+    "<b>Bẫy:</b> <i>many people think · some tours… but we don't · not … but</i>.",
+    "<b>Ví dụ trong đề:</b> câu 12 hỏi <i>how often</i> → nghe <i>every thirty minutes</i>, <i>not every hour like last year</i> = bẫy xưa – nay."
+   ],
+   "slowFirst": true,
+   "transcript": [
+    {
+     "sp": "Lan",
+     "t": "Good morning, everyone, and welcome to the Hanoi Open Bus Tour. My name is Lan, and I'll be your guide today.",
+     "at": 6.29
+    },
+    {
+     "sp": "Lan",
+     "t": "Before we start, a few things you should know. [[Many people think the tour takes all day]], but **in fact it only lasts three hours**, so you'll be back before lunch.",
+     "at": 15.38,
+     "q": 11
+    },
+    {
+     "sp": "Lan",
+     "t": "**The bus stops at eight places**. You can get off at any stop and get back on later. **The buses come every thirty minutes**, [[not every hour like last year]].",
+     "at": 26.76,
+     "q": 16
+    },
+    {
+     "sp": "Lan",
+     "t": "**Your ticket includes a bottle of water and a map**. [[Some tours give you free snacks, but we don't]], I'm afraid. There are lots of food stalls near every stop, though.",
+     "at": 39.49,
+     "q": 13
+    },
+    {
+     "sp": "Lan",
+     "t": "Our first stop is the Old Quarter. It's always crowded, so **please hold on to your bags**.",
+     "at": 52.71,
+     "q": 17
+    },
+    {
+     "sp": "Lan",
+     "t": "At the second stop, the lake, [[most people want to take photos]]. **My advice is to walk around the lake on foot**, because it's the most peaceful part of the city in the morning.",
+     "at": 60.56,
+     "q": 14
+    },
+    {
+     "sp": "Lan",
+     "t": "Now, some practical information. If you lose your group, **call the tour office**. The number is on the back of your ticket.",
+     "at": 72.92,
+     "q": 18
+    },
+    {
+     "sp": "Lan",
+     "t": "Toilets are available at **every stop except the museum**, so please plan ahead.",
+     "at": 83.8,
+     "q": 19
+    },
+    {
+     "sp": "Lan",
+     "t": "And finally, **the tour ends at the train station**, [[not at the hotel]], but you can take a taxi or a ride-hailing app from there. **It's only ten minutes to most hotels**.",
+     "at": 89.95,
+     "q": 20
+    },
+    {
+     "sp": "Lan",
+     "t": "OK, let's go. Enjoy the tour.",
+     "at": 102.02
+    }
+   ]
+  },
+  {
+   "session": 6,
+   "deck": "dtmt",
+   "topic": "Midterm review",
+   "id": "dt-w20261126-thu-mon-s",
+   "for": [
+    "thu"
+   ],
+   "opens": "2026-11-30",
+   "type": "speak",
+   "skill": "Speaking",
+   "title": "Part 1 · Do you like going out with friends at weekends? (ôn)",
+   "subtitle": "đọc 🧭 phân tích → ghi từ khóa A / R / E / F → ghi âm thử → nộp",
+   "sentences": [
+    {
+     "free": true,
+     "part": "Part 1",
+     "label": "Part 1 · Câu 1 (ôn Free time)",
+     "q": "Do you like going out with friends at weekends?",
+     "hint": "hang out · chill out · coffee shop",
+     "demo": {
+      "q": "Do you like watching movies at home?",
+      "notes": {
+       "A": "yes",
+       "R": "relax · talk",
+       "E": "last Saturday · coffee shop",
+       "F": "happy"
+      }
+     },
+     "guide": [
+      "<b>Đọc câu hỏi:</b> gạch từ khóa, xác định thì (thói quen → hiện tại đơn; <i>last…</i> → quá khứ đơn).",
+      "<b>A:</b> 1 câu trả lời thẳng (Yes / No / tên món, nơi chốn).",
+      "<b>R:</b> 1 lý do: <i>because…</i> / <i>It's…</i>",
+      "<b>E:</b> 1 lần cụ thể: <i>Last Saturday, I…</i> (quá khứ đơn, động từ -ed).",
+      "<b>F:</b> <i>It makes me feel…</i> / <i>I felt…</i>",
+      "<b>Dùng ≥ 1 từ đã học</b> trong gợi ý; ôn flashcard <b>dtmt</b> trước khi nói.",
+      "<b>Mục tiêu:</b> 4 câu, 20–25 giây."
+     ]
+    }
+   ]
+  },
+  {
+   "session": 6,
+   "deck": "dtmt",
+   "topic": "Midterm review",
+   "id": "dt-w20261126-thu-tue-s",
+   "for": [
+    "thu"
+   ],
+   "opens": "2026-12-01",
+   "type": "speak",
+   "skill": "Speaking",
+   "title": "Part 1 · Is there a place near your school or office where you like to eat? (ôn)",
+   "subtitle": "đọc 🧭 phân tích → ghi từ khóa A / R / E / F → ghi âm thử → nộp",
+   "sentences": [
+    {
+     "free": true,
+     "part": "Part 1",
+     "label": "Part 1 · Câu 2 (ôn Food)",
+     "q": "Is there a place near your school or office where you like to eat?",
+     "hint": "food stall · eat on a budget · lunch break · spicy",
+     "demo": {
+      "q": "Is there a café near your house that you like?",
+      "notes": {
+       "A": "a noodle stall",
+       "R": "cheap · close",
+       "E": "yesterday · lunch break · with coworkers",
+       "F": "full · happy"
+      }
+     },
+     "guide": [
+      "<b>Đọc câu hỏi:</b> gạch từ khóa, xác định thì (thói quen → hiện tại đơn; <i>last…</i> → quá khứ đơn).",
+      "<b>A:</b> 1 câu trả lời thẳng (Yes / No / tên món, nơi chốn).",
+      "<b>R:</b> 1 lý do: <i>because…</i> / <i>It's…</i>",
+      "<b>E:</b> 1 lần cụ thể: <i>Last Saturday, I…</i> (quá khứ đơn, động từ -ed).",
+      "<b>F:</b> <i>It makes me feel…</i> / <i>I felt…</i>",
+      "<b>Dùng ≥ 1 từ đã học</b> trong gợi ý; ôn flashcard <b>dtmt</b> trước khi nói.",
+      "<b>Mục tiêu:</b> 4 câu, 20–25 giây."
+     ]
+    }
+   ]
+  },
+  {
+   "session": 6,
+   "deck": "dtmt",
+   "topic": "Midterm review",
+   "id": "dt-w20261126-thu-wed-s",
+   "for": [
+    "thu"
+   ],
+   "opens": "2026-12-02",
+   "type": "speak",
+   "skill": "Speaking",
+   "title": "Part 1 · Is it easy to get around your city? (ôn)",
+   "subtitle": "đọc 🧭 phân tích → ghi từ khóa A / R / E / F → ghi âm thử → nộp",
+   "sentences": [
+    {
+     "free": true,
+     "part": "Part 1",
+     "label": "Part 1 · Câu 3 (ôn Transport)",
+     "q": "Is it easy to get around your city?",
+     "hint": "public transportation · crowded · rush hour · on foot",
+     "demo": {
+      "q": "Is your street noisy?",
+      "notes": {
+       "A": "not really",
+       "R": "traffic · rush hour",
+       "E": "yesterday · 40 minutes · bus crowded",
+       "F": "tired"
+      }
+     },
+     "guide": [
+      "<b>Đọc câu hỏi:</b> gạch từ khóa, xác định thì (thói quen → hiện tại đơn; <i>last…</i> → quá khứ đơn).",
+      "<b>A:</b> 1 câu trả lời thẳng (Yes / No / tên món, nơi chốn).",
+      "<b>R:</b> 1 lý do: <i>because…</i> / <i>It's…</i>",
+      "<b>E:</b> 1 lần cụ thể: <i>Last Saturday, I…</i> (quá khứ đơn, động từ -ed).",
+      "<b>F:</b> <i>It makes me feel…</i> / <i>I felt…</i>",
+      "<b>Dùng ≥ 1 từ đã học</b> trong gợi ý; ôn flashcard <b>dtmt</b> trước khi nói.",
+      "<b>Mục tiêu:</b> 4 câu, 20–25 giây."
+     ]
+    }
+   ]
   }
  ],
  "ipa": {
@@ -21769,6 +24674,2354 @@
       }
      ],
      "note": "run out of = hết · stock up on = mua trữ · go off = (đồ ăn) hỏng"
+    }
+   ]
+  },
+  {
+   "id": "vamt",
+   "title": "Midterm review · Buổi 1–4",
+   "session": 5,
+   "for": [
+    "vananh"
+   ],
+   "opens": "2026-11-30",
+   "cards": [
+    {
+     "mean": "khó, gặp khó",
+     "cat": "Studies & school life · Học tập (Buổi 1)",
+     "items": [
+      {
+       "w": "struggle with",
+       "type": "Vocab",
+       "ipa": "/ˈstrʌɡəl wɪð/",
+       "stress": "STRUG-gle with",
+       "band": "5.5–6.5",
+       "grammar": "sb + struggle with + N / V-ing",
+       "ex": "I still struggle with chemistry."
+      },
+      {
+       "w": "a tough nut to crack",
+       "type": "Idiom",
+       "ipa": "/ə ˌtʌf ˌnʌt tə ˈkræk/",
+       "stress": "a TOUGH NUT to CRACK",
+       "band": "7–8",
+       "grammar": "sth + is a tough nut to crack",
+       "ex": "Organic chemistry is a tough nut to crack."
+      },
+      {
+       "w": "a steep learning curve",
+       "type": "Collocation",
+       "ipa": "/ə ˌstip ˈlɝnɪŋ ˌkɝv/",
+       "stress": "a steep LEARN-ing curve",
+       "band": "7–8",
+       "grammar": "sth + has / sb + faces + a steep learning curve",
+       "ex": "Chemistry in 12th grade has a steep learning curve."
+      }
+     ],
+     "note": "struggle with: chủ ngữ là người · a tough nut to crack / a steep learning curve: chủ ngữ là môn, việc"
+    },
+    {
+     "mean": "học được, bắt đầu quen tay",
+     "cat": "Studies & school life · Học tập (Buổi 1)",
+     "items": [
+      {
+       "w": "pick up (a skill)",
+       "type": "Phrasal verb",
+       "ipa": "/ˌpɪk ˈʌp/",
+       "stress": "pick‿UP",
+       "band": "5.5–6.5",
+       "grammar": "tách được: pick up English / pick it up; QK picked up",
+       "ex": "I picked up a lot of English from YouTube."
+      },
+      {
+       "w": "get the hang of",
+       "type": "Idiom",
+       "ipa": "/ˌɡɛt ðə ˈhæŋ əv/",
+       "stress": "get the HANG‿of",
+       "band": "7–8",
+       "grammar": "get the hang of + N / V-ing; QK got",
+       "ex": "After a few weeks, I started to get the hang of chemical equations."
+      },
+      {
+       "w": "learn the ropes",
+       "type": "Idiom",
+       "ipa": "/ˌlɝn ðə ˈroʊps/",
+       "stress": "learn the ROPES",
+       "band": "7–8",
+       "grammar": "learn the ropes (of + N)",
+       "ex": "Dental students spend the first months learning the ropes in the clinic."
+      }
+     ],
+     "note": "pick up = học được tự nhiên, không cần cố · get the hang of = sau một thời gian mới làm được · learn the ropes = làm quen việc ở chỗ mới (lớp, câu lạc bộ, nơi thực tập)"
+    },
+    {
+     "mean": "ôn lại, xem lại",
+     "cat": "Studies & school life · Học tập (Buổi 1)",
+     "items": [
+      {
+       "w": "review (for a test)",
+       "type": "Vocab",
+       "ipa": "/rɪˈvju/",
+       "stress": "re-VIEW",
+       "band": "4–5",
+       "grammar": "review + N / review for + a test",
+       "ex": "I review for tests with my best friend."
+      },
+      {
+       "w": "go over",
+       "type": "Phrasal verb",
+       "ipa": "/ˌɡoʊ ˈoʊvɚ/",
+       "stress": "go‿O-ver",
+       "band": "4–5",
+       "grammar": "không tách được: + N; QK went over",
+       "ex": "I go over my notes before every class."
+      },
+      {
+       "w": "brush up on",
+       "type": "Phrasal verb",
+       "ipa": "/ˌbrʌʃ ˈʌp ɑn/",
+       "stress": "brush‿UP‿on",
+       "band": "7–8",
+       "grammar": "không tách được: + N",
+       "ex": "I need to brush up on my grammar before the test."
+      }
+     ],
+     "note": "review / go over = xem lại bài trước khi thi · brush up on = ôn lại kỹ năng đã quên bớt · Mỹ: review (Anh: revise)"
+    },
+    {
+     "mean": "theo kịp",
+     "cat": "Studies & school life · Học tập (Buổi 1)",
+     "items": [
+      {
+       "w": "keep up with",
+       "type": "Phrasal verb",
+       "ipa": "/ˌkip ˈʌp wɪð/",
+       "stress": "keep‿UP with",
+       "band": "5.5–6.5",
+       "grammar": "không tách được: + N; QK kept up with",
+       "ex": "It's hard to keep up with all the homework."
+      }
+     ],
+     "note": "↔ fall behind"
+    },
+    {
+     "mean": "chịu áp lực, căng thẳng",
+     "cat": "Studies & school life · Học tập (Buổi 1)",
+     "items": [
+      {
+       "w": "be under a lot of pressure",
+       "type": "Collocation",
+       "ipa": "/bi ˌʌndɚ ə ˌlɑɾ əv ˈprɛʃɚ/",
+       "stress": "un-der‿a LOT‿of PRES-sure",
+       "band": "4–5",
+       "grammar": "be under a lot of pressure + to V",
+       "ex": "It's normal to be under a lot of pressure in senior year."
+      },
+      {
+       "w": "be under pressure",
+       "type": "Collocation",
+       "ipa": "/bi ˌʌndɚ ˈprɛʃɚ/",
+       "stress": "be un-der PRES-sure",
+       "band": "4–5",
+       "grammar": "be under pressure + to V",
+       "ex": "I hate to be under pressure, so I start reviewing early."
+      },
+      {
+       "w": "stressed out",
+       "type": "Phrasal verb",
+       "ipa": "/ˌstrɛst ˈaʊt/",
+       "stress": "stressed‿OUT",
+       "band": "5.5–6.5",
+       "grammar": "be / get + stressed out (+ about N)",
+       "ex": "I get stressed out before every mock test."
+      },
+      {
+       "w": "stress (sb) out",
+       "type": "Phrasal verb",
+       "ipa": "/ˌstrɛs ˈaʊt/",
+       "stress": "stress‿OUT",
+       "band": "5.5–6.5",
+       "grammar": "sth + stresses + me / sb + out",
+       "ex": "Mock tests always stress out my classmates."
+      },
+      {
+       "w": "overwhelmed",
+       "type": "Vocab",
+       "ipa": "/ˌoʊvɚˈwɛlmd/",
+       "stress": "o-ver-WHELMED",
+       "band": "7–8",
+       "grammar": "feel overwhelmed + by / with + N",
+       "ex": "I felt overwhelmed by all the mock tests."
+      }
+     ],
+     "note": "under pressure = có áp lực phải làm gì (+ to V) · stressed out = căng thẳng cao độ (thân mật) · overwhelmed = quá tải, choáng ngợp"
+    },
+    {
+     "mean": "bận ngập đầu, nhiều bài vở",
+     "cat": "Studies & school life · Học tập (Buổi 1)",
+     "items": [
+      {
+       "w": "a heavy workload",
+       "type": "Collocation",
+       "ipa": "/ə ˌhɛvi ˈwɝkˌloʊd/",
+       "stress": "a heav-y WORK-load",
+       "band": "5.5–6.5",
+       "grammar": "have + a heavy workload",
+       "ex": "Seniors have a heavy workload."
+      },
+      {
+       "w": "have a lot on my plate",
+       "type": "Idiom",
+       "ipa": "/hæv ə ˈlɑt ɑn maɪ ˈpleɪt/",
+       "stress": "have‿a LOT‿on my PLATE",
+       "band": "7–8",
+       "grammar": "have a lot / too much + on + my/your + plate",
+       "ex": "With extra classes and IELTS, I have a lot on my plate."
+      }
+     ],
+     "note": "a heavy workload: have + a heavy workload · have a lot on my plate: chủ ngữ là người, thân mật"
+    },
+    {
+     "mean": "học dồn, thức đêm ôn thi",
+     "cat": "Studies & school life · Học tập (Buổi 1)",
+     "items": [
+      {
+       "w": "cram for",
+       "type": "Phrasal verb",
+       "ipa": "/ˈkræm fɚ/",
+       "stress": "CRAM for",
+       "band": "5.5–6.5",
+       "grammar": "cram for + an exam / a test; QK crammed",
+       "ex": "I used to cram for tests the night before."
+      },
+      {
+       "w": "pull an all-nighter",
+       "type": "Idiom",
+       "ipa": "/ˌpʊl ən ˌɔlˈnaɪɾɚ/",
+       "stress": "pull‿an all-NIGHT-er",
+       "band": "7–8",
+       "grammar": "pull + an all-nighter; QK pulled",
+       "ex": "I pulled an all-nighter before my history test."
+      }
+     ],
+     "note": "cram for = nhồi nhiều bài trong thời gian ngắn · pull an all-nighter = thức trắng cả đêm"
+    },
+    {
+     "mean": "bị tụt lại",
+     "cat": "Studies & school life · Học tập (Buổi 1)",
+     "items": [
+      {
+       "w": "fall behind",
+       "type": "Phrasal verb",
+       "ipa": "/ˌfɔl bɪˈhaɪnd/",
+       "stress": "fall be-HIND",
+       "band": "5.5–6.5",
+       "grammar": "không tân ngữ / + in + môn; QK fell behind",
+       "ex": "If I miss a class, I fall behind quickly."
+      }
+     ],
+     "note": "↔ keep up with (theo kịp)"
+    },
+    {
+     "mean": "học chuyên ngành, theo đuổi",
+     "cat": "Studies & school life · Học tập (Buổi 1)",
+     "items": [
+      {
+       "w": "major in",
+       "type": "Phrasal verb",
+       "ipa": "/ˈmeɪdʒɚ ɪn/",
+       "stress": "MA-jor‿in",
+       "band": "5.5–6.5",
+       "grammar": "major in + ngành",
+       "ex": "I want to major in dentistry."
+      },
+      {
+       "w": "pursue",
+       "type": "Vocab",
+       "ipa": "/pɚˈsu/",
+       "stress": "pur-SUE",
+       "band": "7–8",
+       "grammar": "pursue + a degree / a career",
+       "ex": "I plan to pursue a degree in dentistry."
+      }
+     ],
+     "note": "major in + ngành (Mỹ) · pursue + a degree / a career, trang trọng hơn"
+    },
+    {
+     "mean": "triển vọng nghề nghiệp",
+     "cat": "Studies & school life · Học tập (Buổi 1)",
+     "items": [
+      {
+       "w": "career prospects",
+       "type": "Collocation",
+       "ipa": "/kəˈrɪr ˈprɑˌspɛkts/",
+       "stress": "ca-REER PROS-pects",
+       "band": "7–8",
+       "grammar": "luôn số nhiều: prospects",
+       "ex": "Dentistry has great career prospects in Vietnam."
+      }
+     ]
+    },
+    {
+     "mean": "bước đệm",
+     "cat": "Studies & school life · Học tập (Buổi 1)",
+     "items": [
+      {
+       "w": "a stepping stone (to)",
+       "type": "Idiom",
+       "ipa": "/ə ˈstɛpɪŋ ˌstoʊn/",
+       "stress": "a STEP-ping stone",
+       "band": "7–8",
+       "grammar": "a stepping stone + to + N",
+       "ex": "IELTS is a stepping stone to a good university."
+      }
+     ]
+    },
+    {
+     "mean": "con đường sự nghiệp",
+     "cat": "Work & careers · Nghề nghiệp (Buổi 3)",
+     "items": [
+      {
+       "w": "career path",
+       "type": "Collocation",
+       "ipa": "/kəˈrɪr ˌpæθ/",
+       "stress": "ca-REER path",
+       "band": "5.5–6.5",
+       "grammar": "choose / follow + a career path",
+       "ex": "Dentistry is the career path I have wanted since ninth grade."
+      },
+      {
+       "w": "launch a career",
+       "type": "Collocation",
+       "ipa": "/ˌlɔntʃ ə kəˈrɪr/",
+       "stress": "launch_a ca-REER",
+       "band": "7–8",
+       "grammar": "launch + a / my career (in + N)",
+       "ex": "An internship can help you launch a career in dentistry."
+      },
+      {
+       "w": "a dead-end job",
+       "type": "Idiom",
+       "ipa": "/ə ˌdɛd ˈɛnd ˈdʒɑb/",
+       "stress": "a dead-END job",
+       "band": "7–8",
+       "grammar": "↔ a career path: việc không có tương lai",
+       "ex": "He quit a dead-end job to study nursing."
+      }
+     ],
+     "note": "career path = con đường dài hạn ↔ a dead-end job = việc không có tương lai · launch a career = bắt đầu sự nghiệp"
+    },
+    {
+     "mean": "sự hài lòng với công việc",
+     "cat": "Work & careers · Nghề nghiệp (Buổi 3)",
+     "items": [
+      {
+       "w": "job satisfaction",
+       "type": "Collocation",
+       "ipa": "/ˈdʒɑb ˌsætɪsˈfækʃən/",
+       "stress": "JOB sat-is-FAC-tion",
+       "band": "7–8",
+       "grammar": "không đếm được; get job satisfaction from + N / V-ing",
+       "ex": "Dentists get a lot of job satisfaction from helping patients smile again."
+      },
+      {
+       "w": "a sense of achievement",
+       "type": "Collocation",
+       "ipa": "/ə ˌsɛns əv əˈtʃivmənt/",
+       "stress": "a SENSE_of a-CHIEVE-ment",
+       "band": "7–8",
+       "grammar": "give sb + a sense of achievement",
+       "ex": "Fixing a broken tooth gives me a sense of achievement."
+      },
+      {
+       "w": "fulfilled",
+       "type": "Vocab",
+       "ipa": "/fʊlˈfɪld/",
+       "stress": "ful-FILLED",
+       "band": "7–8",
+       "grammar": "feel fulfilled (cảm xúc người)",
+       "ex": "Nurses often feel fulfilled at the end of a hard day."
+      },
+      {
+       "w": "over the moon",
+       "type": "Idiom",
+       "ipa": "/ˌoʊvɚ ðə ˈmun/",
+       "stress": "o-ver the MOON",
+       "band": "7–8",
+       "grammar": "be over the moon + about / with + N",
+       "ex": "I was over the moon when I got the internship."
+      }
+     ],
+     "note": "job satisfaction = hài lòng nói chung · a sense of achievement = cảm giác làm được việc khó · fulfilled = tính từ cho người"
+    },
+    {
+     "mean": "đáng công sức, cho nhiều niềm vui",
+     "cat": "Work & careers · Nghề nghiệp (Buổi 3)",
+     "items": [
+      {
+       "w": "rewarding",
+       "type": "Vocab",
+       "ipa": "/rɪˈwɔrdɪŋ/",
+       "stress": "re-WARD-ing",
+       "band": "5.5–6.5",
+       "grammar": "a rewarding job / It is rewarding to + V",
+       "ex": "Fixing a child’s teeth must be really rewarding."
+      },
+      {
+       "w": "worthwhile",
+       "type": "Vocab",
+       "ipa": "/ˌwɝθˈwaɪl/",
+       "stress": "worth-WHILE",
+       "band": "7–8",
+       "grammar": "sth is worthwhile / a worthwhile job",
+       "ex": "Helping people smile is a worthwhile job."
+      }
+     ],
+     "note": "rewarding = mang lại niềm vui, ý nghĩa (không nói về tiền) · worthwhile = đáng bỏ công"
+    },
+    {
+     "mean": "hợp với, sinh ra để làm (nghề)",
+     "cat": "Work & careers · Nghề nghiệp (Buổi 3)",
+     "items": [
+      {
+       "w": "be cut out for",
+       "type": "Idiom",
+       "ipa": "/bi ˌkʌt ˈaʊt fɚ/",
+       "stress": "be cut‿OUT for",
+       "band": "7–8",
+       "grammar": "hay dùng phủ định / câu hỏi; + N / V-ing",
+       "ex": "I am not cut out for sales because I am quite shy."
+      },
+      {
+       "w": "have a knack for",
+       "type": "Idiom",
+       "ipa": "/hæv ə ˈnæk fɚ/",
+       "stress": "have_a KNACK for",
+       "band": "7–8",
+       "grammar": "have a knack for + N / V-ing",
+       "ex": "I have a knack for calming down little kids."
+      },
+      {
+       "w": "skilled at",
+       "type": "Vocab",
+       "ipa": "/ˈskɪld æt/",
+       "stress": "SKILLED_at",
+       "band": "5.5–6.5",
+       "grammar": "skilled at + N / V-ing",
+       "ex": "Good dentists are skilled at explaining things simply."
+      }
+     ],
+     "note": "be cut out for = hợp bẩm sinh với nghề · have a knack for = có khiếu làm 1 việc nhỏ · skilled at = giỏi nhờ luyện"
+    },
+    {
+     "mean": "thăng tiến trong sự nghiệp",
+     "cat": "Work & careers · Nghề nghiệp (Buổi 3)",
+     "items": [
+      {
+       "w": "climb the career ladder",
+       "type": "Idiom",
+       "ipa": "/ˌklaɪm ðə kəˈrɪr ˌlædɚ/",
+       "stress": "climb the ca-REER lad-der",
+       "band": "7–8",
+       "grammar": "climb không đọc âm b; QK climbed",
+       "ex": "My aunt climbed the career ladder quickly and became a head nurse at thirty."
+      },
+      {
+       "w": "get promoted",
+       "type": "Collocation",
+       "ipa": "/ˌɡɛt prəˈmoʊɾɪd/",
+       "stress": "get pro-MOT-ed",
+       "band": "5.5–6.5",
+       "grammar": "get promoted + to + vị trí",
+       "ex": "She got promoted to manager last year."
+      },
+      {
+       "w": "work my way up",
+       "type": "Phrasal verb",
+       "ipa": "/ˌwɝk maɪ ˌweɪ ˈʌp/",
+       "stress": "work my way UP",
+       "band": "7–8",
+       "grammar": "work + my/your + way up (to + vị trí)",
+       "ex": "He worked his way up to head of the clinic."
+      },
+      {
+       "w": "start out (as)",
+       "type": "Phrasal verb",
+       "ipa": "/ˌstɑrt ˈaʊt/",
+       "stress": "start_OUT",
+       "band": "5.5–6.5",
+       "grammar": "start out as + nghề",
+       "ex": "My aunt started out as a dental assistant."
+      }
+     ],
+     "note": "climb the career ladder (idiom) · get promoted = được thăng 1 bậc · work my way up = đi lên từ vị trí thấp · start out as = vị trí đầu tiên"
+    },
+    {
+     "mean": "cân bằng công việc – cuộc sống",
+     "cat": "Work & careers · Nghề nghiệp (Buổi 3)",
+     "items": [
+      {
+       "w": "work-life balance",
+       "type": "Collocation",
+       "ipa": "/ˌwɝk ˈlaɪf ˌbæləns/",
+       "stress": "work-LIFE bal-ance",
+       "band": "5.5–6.5",
+       "grammar": "không đếm được: have / keep + a good work-life balance",
+       "ex": "Dentists can have a good work-life balance because they rarely work at night."
+      },
+      {
+       "w": "put in long hours",
+       "type": "Collocation",
+       "ipa": "/ˌpʊt ɪn ˌlɔŋ ˈaʊɚz/",
+       "stress": "put_in long HOURS",
+       "band": "5.5–6.5",
+       "grammar": "QK put",
+       "ex": "Surgeons often put in long hours."
+      },
+      {
+       "w": "work overtime",
+       "type": "Collocation",
+       "ipa": "/ˌwɝk ˈoʊvɚˌtaɪm/",
+       "stress": "work O-ver-time",
+       "band": "5.5–6.5",
+       "grammar": "không có \"the\": ✗ work the overtime",
+       "ex": "Nurses often work overtime on weekends."
+      }
+     ],
+     "note": "work-life balance không đếm được · put in long hours / work overtime = làm nhiều → mất cân bằng"
+    },
+    {
+     "mean": "sự ổn định, ít lo mất việc",
+     "cat": "Work & careers · Nghề nghiệp (Buổi 3)",
+     "items": [
+      {
+       "w": "job security",
+       "type": "Collocation",
+       "ipa": "/ˈdʒɑb sɪˌkjʊrəɾi/",
+       "stress": "JOB se-CU-ri-ty",
+       "band": "5.5–6.5",
+       "grammar": "không đếm được: offer / have + job security",
+       "ex": "Healthcare jobs offer great job security."
+      },
+      {
+       "w": "a decent salary",
+       "type": "Collocation",
+       "ipa": "/ə ˌdisənt ˈsæləri/",
+       "stress": "a DE-cent SAL-a-ry",
+       "band": "5.5–6.5",
+       "grammar": "earn + a decent salary",
+       "ex": "Dentists usually earn a decent salary."
+      },
+      {
+       "w": "earn a living",
+       "type": "Collocation",
+       "ipa": "/ˌɝn ə ˈlɪvɪŋ/",
+       "stress": "earn_a LIV-ing",
+       "band": "5.5–6.5",
+       "grammar": "earn a living + as / from + N",
+       "ex": "My uncle earns a living as a taxi driver."
+      }
+     ],
+     "note": "job security = không lo mất việc · a decent salary / earn a living = chuyện tiền"
+    },
+    {
+     "mean": "kiếm được việc (tốt, sau nhiều cố gắng)",
+     "cat": "Work & careers · Nghề nghiệp (Buổi 3)",
+     "items": [
+      {
+       "w": "land a job",
+       "type": "Collocation",
+       "ipa": "/ˌlænd ə ˈdʒɑb/",
+       "stress": "land‿a JOB",
+       "band": "7–8",
+       "grammar": "land + a job / an internship; QK landed",
+       "ex": "My cousin landed a job at a big hospital right after graduation."
+      },
+      {
+       "w": "secure a position",
+       "type": "Collocation",
+       "ipa": "/sɪˌkjʊr ə pəˈzɪʃən/",
+       "stress": "se-CURE a po-SI-tion",
+       "band": "7–8",
+       "grammar": "trang trọng hơn land a job",
+       "ex": "She secured a position at a top hospital."
+      },
+      {
+       "w": "accept a job offer",
+       "type": "Collocation",
+       "ipa": "/əkˌsɛpt ə ˈdʒɑb ˌɔfɚ/",
+       "stress": "ac-CEPT a JOB of-fer",
+       "band": "5.5–6.5",
+       "grammar": "↔ turn down a job offer",
+       "ex": "She accepted a job offer from a big hospital."
+      },
+      {
+       "w": "get into",
+       "type": "Phrasal verb",
+       "ipa": "/ˌɡɛt ˈɪntu/",
+       "stress": "get_IN-to",
+       "band": "5.5–6.5",
+       "grammar": "không tách: + an industry / a university",
+       "ex": "It is hard to get into medical school."
+      }
+     ],
+     "note": "apply for = ứng tuyển (chưa chắc được) → land / secure = đã có việc · land thân mật, secure trang trọng"
+    },
+    {
+     "mean": "bữa cơm nhà nấu",
+     "cat": "Food & drink · Ăn uống (Buổi 4)",
+     "items": [
+      {
+       "w": "a home-cooked meal",
+       "type": "Collocation",
+       "ipa": "/ə ˌhoʊmˈkʊkt ˈmil/",
+       "stress": "a home-COOKED MEAL",
+       "band": "5.5–6.5",
+       "grammar": "đếm được: have / enjoy + a home-cooked meal",
+       "ex": "Nothing beats a home-cooked meal after a long day at school."
+      },
+      {
+       "w": "homemade",
+       "type": "Vocab",
+       "ipa": "/ˌhoʊmˈmeɪd/",
+       "stress": "home-MADE",
+       "band": "4–5",
+       "grammar": "đứng trước N",
+       "ex": "I love my mom's homemade yogurt."
+      }
+     ],
+     "note": "a home-cooked meal = cơm nhà nấu · homemade = tự làm (tính từ)"
+    },
+    {
+     "mean": "bỏ bữa",
+     "cat": "Food & drink · Ăn uống (Buổi 4)",
+     "items": [
+      {
+       "w": "skip a meal",
+       "type": "Collocation",
+       "ipa": "/ˌskɪp ə ˈmil/",
+       "stress": "skip_a MEAL",
+       "band": "5.5–6.5",
+       "grammar": "skip breakfast / lunch (không có a); QK skipped /t/",
+       "ex": "I often skip breakfast when I have a mock test."
+      }
+     ]
+    },
+    {
+     "mean": "rất mê đồ ngọt",
+     "cat": "Food & drink · Ăn uống (Buổi 4)",
+     "items": [
+      {
+       "w": "have a sweet tooth",
+       "type": "Idiom",
+       "ipa": "/ˌhæv ə ˌswit ˈtuθ/",
+       "stress": "have_a sweet TOOTH",
+       "band": "7–8",
+       "grammar": "luôn số ít: a sweet tooth",
+       "ex": "I have a sweet tooth, which is funny for a future dentist."
+      },
+      {
+       "w": "can't resist",
+       "type": "Collocation",
+       "ipa": "/ˌkænt rɪˈzɪst/",
+       "stress": "can't re-SIST",
+       "band": "5.5–6.5",
+       "grammar": "+ N / V-ing",
+       "ex": "I can't resist fried chicken."
+      }
+     ],
+     "note": "have a sweet tooth = mê đồ ngọt · can't resist = không cưỡng lại được"
+    },
+    {
+     "mean": "ăn / dùng ít lại",
+     "cat": "Food & drink · Ăn uống (Buổi 4)",
+     "items": [
+      {
+       "w": "cut down on",
+       "type": "Phrasal verb",
+       "ipa": "/ˌkʌt ˈdaʊn ɑn/",
+       "stress": "cut DOWN_on",
+       "band": "5.5–6.5",
+       "grammar": "không tách: cut down on + N; QK cut",
+       "ex": "I'm trying to cut down on bubble tea."
+      },
+      {
+       "w": "cut back on",
+       "type": "Phrasal verb",
+       "ipa": "/ˌkʌt ˈbæk ɑn/",
+       "stress": "cut BACK_on",
+       "band": "5.5–6.5",
+       "grammar": "không tách",
+       "ex": "My dad cut back on coffee."
+      },
+      {
+       "w": "cut out",
+       "type": "Phrasal verb",
+       "ipa": "/ˌkʌt ˈaʊt/",
+       "stress": "cut_OUT",
+       "band": "5.5–6.5",
+       "grammar": "tách được",
+       "ex": "I cut out soda completely."
+      },
+      {
+       "w": "reduce",
+       "type": "Vocab",
+       "ipa": "/rɪˈdus/",
+       "stress": "re-DUCE",
+       "band": "5.5–6.5",
+       "grammar": "+ N; danh từ reduction",
+       "ex": "I want to reduce the sugar in my diet."
+      }
+     ],
+     "note": "cut down on = cut back on = giảm bớt · cut out = bỏ hẳn"
+    },
+    {
+     "mean": "nhìn / ngửi là thèm",
+     "cat": "Food & drink · Ăn uống (Buổi 4)",
+     "items": [
+      {
+       "w": "mouth-watering",
+       "type": "Vocab",
+       "ipa": "/ˈmaʊθˌwɔɾərɪŋ/",
+       "stress": "MOUTH-wa-ter-ing",
+       "band": "7–8",
+       "grammar": "đứng trước N: a mouth-watering dish",
+       "ex": "The smell of grilled pork near my school is mouth-watering."
+      },
+      {
+       "w": "flavorful",
+       "type": "Vocab",
+       "ipa": "/ˈfleɪvɚfəl/",
+       "stress": "FLA-vor-ful",
+       "band": "5.5–6.5",
+       "grammar": "Anh: flavourful",
+       "ex": "This broth is really flavorful."
+      },
+      {
+       "w": "to die for",
+       "type": "Idiom",
+       "ipa": "/tə ˈdaɪ fɔr/",
+       "stress": "to DIE for",
+       "band": "7–8",
+       "grammar": "sth is to die for",
+       "ex": "Her mango cake is to die for."
+      }
+     ],
+     "note": "mouth-watering = nhìn là thèm · flavorful / full of flavor = đậm đà · to die for = ngon tuyệt"
+    },
+    {
+     "mean": "bổ dưỡng",
+     "cat": "Food & drink · Ăn uống (Buổi 4)",
+     "items": [
+      {
+       "w": "nutritious",
+       "type": "Vocab",
+       "ipa": "/nuˈtrɪʃəs/",
+       "stress": "nu-TRI-tious",
+       "band": "5.5–6.5",
+       "grammar": "danh từ nutrition; -tious đọc /ʃəs/",
+       "ex": "Brown rice is more nutritious than white rice."
+      },
+      {
+       "w": "empty calories",
+       "type": "Collocation",
+       "ipa": "/ˌɛmpti ˈkæləriz/",
+       "stress": "EMP-ty CAL-o-ries",
+       "band": "7–8",
+       "grammar": "số nhiều",
+       "ex": "Soda is full of empty calories."
+      }
+     ],
+     "note": "nutritious = bổ dưỡng · ↔ empty calories = calo rỗng"
+    },
+    {
+     "mean": "thèm (một món)",
+     "cat": "Food & drink · Ăn uống (Buổi 4)",
+     "items": [
+      {
+       "w": "have a craving for",
+       "type": "Collocation",
+       "ipa": "/ˌhæv ə ˈkreɪvɪŋ fɚ/",
+       "stress": "have_a CRAV-ing for",
+       "band": "7–8",
+       "grammar": "+ N; động từ crave",
+       "ex": "During exam season, I always have a craving for something sweet."
+      },
+      {
+       "w": "crave",
+       "type": "Vocab",
+       "ipa": "/kreɪv/",
+       "stress": "CRAVE",
+       "band": "7–8",
+       "grammar": "crave + N",
+       "ex": "I crave sweets when I'm stressed."
+      }
+     ],
+     "note": "have a craving for = thèm · crave = động từ"
+    },
+    {
+     "mean": "vừa đi vừa ăn, ăn vội khi bận",
+     "cat": "Food & drink · Ăn uống (Buổi 4)",
+     "items": [
+      {
+       "w": "eat on the go",
+       "type": "Idiom",
+       "ipa": "/ˌit ɑn ðə ˈɡoʊ/",
+       "stress": "eat_on the GO",
+       "band": "7–8",
+       "grammar": "—",
+       "ex": "Many students in big cities eat on the go."
+      }
+     ]
+    },
+    {
+     "mean": "kết cấu món ăn (mềm, giòn, dai)",
+     "cat": "Food & drink · Ăn uống (Buổi 4)",
+     "items": [
+      {
+       "w": "texture",
+       "type": "Vocab",
+       "ipa": "/ˈtɛkstʃɚ/",
+       "stress": "TEX-ture",
+       "band": "5.5–6.5",
+       "grammar": "—",
+       "ex": "I love the crunchy texture of fried spring rolls."
+      }
+     ]
+    },
+    {
+     "mean": "mặn, đậm vị (không ngọt)",
+     "cat": "Food & drink · Ăn uống (Buổi 4)",
+     "items": [
+      {
+       "w": "savory",
+       "type": "Vocab",
+       "ipa": "/ˈseɪvəri/",
+       "stress": "SA-vor-y",
+       "band": "7–8",
+       "grammar": "Anh: savoury",
+       "ex": "I prefer savory snacks to sweet ones."
+      }
+     ]
+    },
+    {
+     "mean": "giá phải chăng",
+     "cat": "Food & drink · Ăn uống (Buổi 4)",
+     "items": [
+      {
+       "w": "reasonably priced",
+       "type": "Collocation",
+       "ipa": "/ˈriznəbli ˌpraɪst/",
+       "stress": "REA-son-a-bly PRICED",
+       "band": "5.5–6.5",
+       "grammar": "-ed đọc /t/",
+       "ex": "The food there is tasty and reasonably priced."
+      },
+      {
+       "w": "affordable",
+       "type": "Vocab",
+       "ipa": "/əˈfɔrdəbəl/",
+       "stress": "af-FORD-a-ble",
+       "band": "5.5–6.5",
+       "grammar": "an affordable restaurant",
+       "ex": "The cafeteria is very affordable."
+      },
+      {
+       "w": "budget-friendly",
+       "type": "Collocation",
+       "ipa": "/ˈbʌdʒɪt ˌfrɛndli/",
+       "stress": "BUD-get FRIEND-ly",
+       "band": "7–8",
+       "grammar": "đứng trước N",
+       "ex": "It's a budget-friendly café."
+      }
+     ],
+     "note": "reasonably priced = affordable = budget-friendly = giá hợp lý"
+    },
+    {
+     "mean": "sâu răng (quá trình)",
+     "cat": "Food & drink · Ăn uống (Buổi 4)",
+     "items": [
+      {
+       "w": "tooth decay",
+       "type": "Collocation",
+       "ipa": "/ˈtuθ dɪˌkeɪ/",
+       "stress": "TOOTH de-cay",
+       "band": "7–8",
+       "grammar": "không đếm được; cause / prevent + tooth decay",
+       "ex": "Sugary drinks are a major cause of tooth decay."
+      },
+      {
+       "w": "harmful",
+       "type": "Vocab",
+       "ipa": "/ˈhɑrmfəl/",
+       "stress": "HARM-ful",
+       "band": "5.5–6.5",
+       "grammar": "harmful to + N",
+       "ex": "Sugary drinks are harmful to your teeth."
+      },
+      {
+       "w": "cause tooth decay",
+       "type": "Collocation",
+       "ipa": "/ˌkɔz ˈtuθ dɪˌkeɪ/",
+       "stress": "cause TOOTH de-cay",
+       "band": "7–8",
+       "grammar": "cause + N",
+       "ex": "Sticky candy can cause tooth decay."
+      }
+     ],
+     "note": "tooth decay = sâu răng · cause tooth decay = gây sâu răng · harmful = có hại"
+    },
+    {
+     "mean": "nhiều đường",
+     "cat": "Food & drink · Ăn uống (Buổi 4)",
+     "items": [
+      {
+       "w": "sugary",
+       "type": "Vocab",
+       "ipa": "/ˈʃʊɡəri/",
+       "stress": "SU-gar-y",
+       "band": "5.5–6.5",
+       "grammar": "sugary drinks / snacks",
+       "ex": "Sugary snacks stick to your teeth."
+      },
+      {
+       "w": "high in sugar",
+       "type": "Collocation",
+       "ipa": "/ˌhaɪ ɪn ˈʃʊɡɚ/",
+       "stress": "high_in SU-gar",
+       "band": "5.5–6.5",
+       "grammar": "↔ low in sugar",
+       "ex": "Bubble tea is very high in sugar."
+      },
+      {
+       "w": "a sugar rush",
+       "type": "Collocation",
+       "ipa": "/ə ˈʃʊɡɚ ˌrʌʃ/",
+       "stress": "a SU-gar rush",
+       "band": "7–8",
+       "grammar": "get + a sugar rush",
+       "ex": "Kids get a sugar rush at parties."
+      }
+     ],
+     "note": "sugary = nhiều đường · high in sugar · a sugar rush"
+    },
+    {
+     "mean": "ăn vặt giữa các bữa",
+     "cat": "Food & drink · Ăn uống (Buổi 4)",
+     "items": [
+      {
+       "w": "snack between meals",
+       "type": "Collocation",
+       "ipa": "/ˈsnæk bɪˌtwin ˈmilz/",
+       "stress": "SNACK be-tween MEALS",
+       "band": "5.5–6.5",
+       "grammar": "snack là động từ",
+       "ex": "Try not to snack between meals if you want healthy teeth."
+      },
+      {
+       "w": "snack on",
+       "type": "Phrasal verb",
+       "ipa": "/ˈsnæk ɑn/",
+       "stress": "SNACK_on",
+       "band": "5.5–6.5",
+       "grammar": "+ N",
+       "ex": "I snack on nuts while I study."
+      }
+     ],
+     "note": "snack between meals = ăn vặt · snack on + N"
+    },
+    {
+     "mean": "năm cuối cấp (lớp 12)",
+     "cat": "Midterm extras · Từ thêm",
+     "items": [
+      {
+       "w": "senior year",
+       "type": "Collocation",
+       "ipa": "/ˌsinjɚ ˈjɪr/",
+       "stress": "SEN-ior YEAR",
+       "band": "5.5–6.5",
+       "grammar": "in my senior year",
+       "ex": "I have a lot on my plate in my senior year."
+      }
+     ],
+     "note": "senior year (Mỹ) = Year 12 / final year (Anh)"
+    }
+   ]
+  },
+  {
+   "id": "dtmt",
+   "title": "Midterm review · Buổi 1–5",
+   "session": 6,
+   "for": [
+    "duc",
+    "thu"
+   ],
+   "opens": "2026-11-30",
+   "cards": [
+    {
+     "mean": "thư giãn, xả hơi",
+     "cat": "Free time · Thời gian rảnh (Buổi 1)",
+     "items": [
+      {
+       "w": "relaxing",
+       "type": "Vocab",
+       "ipa": "/rɪˈlæksɪŋ/",
+       "stress": "re-LAX-ing",
+       "band": "4–5",
+       "grammar": "-ing tả sự việc (a relaxing day); -ed tả người (I feel relaxed)",
+       "ex": "Reading under a big tree looks really relaxing."
+      },
+      {
+       "w": "feel relaxed",
+       "type": "Collocation",
+       "ipa": "/ˌfiːl rɪˈlækst/",
+       "stress": "feel re-LAXED",
+       "band": "4–5",
+       "grammar": "feel + relaxed (-ed tả cảm xúc người)",
+       "ex": "The girl feels relaxed."
+      },
+      {
+       "w": "a relaxing weekend",
+       "type": "Collocation",
+       "ipa": "/ə rɪˌlæksɪŋ ˈwiːkend/",
+       "stress": "a re-LAX-ing WEEK-end",
+       "band": "4–5",
+       "grammar": "a + relaxing + N",
+       "ex": "They're having a relaxing weekend."
+      },
+      {
+       "w": "chill out",
+       "type": "Phrasal verb",
+       "ipa": "/ˌtʃɪl ˈaʊt/",
+       "stress": "chill‿OUT",
+       "band": "5.5–6.5",
+       "grammar": "không tân ngữ (+ with sth)",
+       "ex": "The girl on the bench is chilling out with a book."
+      },
+      {
+       "w": "wind down",
+       "type": "Phrasal verb",
+       "ipa": "/ˌwaɪnd ˈdaʊn/",
+       "stress": "wind DOWN",
+       "band": "7–8",
+       "grammar": "không tân ngữ; QK wound down",
+       "ex": "People come here to wind down."
+      },
+      {
+       "w": "kick back",
+       "type": "Phrasal verb",
+       "ipa": "/ˌkɪk ˈbæk/",
+       "stress": "kick BACK",
+       "band": "7–8",
+       "grammar": "không tân ngữ",
+       "ex": "The couple is kicking back with coffee."
+      },
+      {
+       "w": "take it easy",
+       "type": "Idiom",
+       "ipa": "/ˌteɪk ɪt ˈiːzi/",
+       "stress": "take‿it EA-sy",
+       "band": "5.5–6.5",
+       "grammar": "cụm cố định, luôn có it",
+       "ex": "On Sundays, I just take it easy."
+      }
+     ],
+     "note": "relaxing tả việc (a relaxing day), relaxed tả người (I feel relaxed) · chill out, kick back thân mật · wind down = thả lỏng sau khi căng thẳng"
+    },
+    {
+     "mean": "đi chơi, gặp gỡ bạn bè",
+     "cat": "Free time · Thời gian rảnh (Buổi 1)",
+     "items": [
+      {
+       "w": "hang out (with)",
+       "type": "Phrasal verb",
+       "ipa": "/ˌhæŋ ˈaʊt/",
+       "stress": "hang‿OUT",
+       "band": "4–5",
+       "grammar": "hang out + with sb (+ nơi chốn); QK hung out",
+       "ex": "Two friends are hanging out together and playing badminton."
+      },
+      {
+       "w": "hang out with friends",
+       "type": "Collocation",
+       "ipa": "/ˌhæŋ ˈaʊt wɪð ˈfrendz/",
+       "stress": "hang‿OUT with FRIENDS",
+       "band": "4–5",
+       "grammar": "hang out + with + sb",
+       "ex": "He wants to hang out with friends."
+      },
+      {
+       "w": "meet up (with sb)",
+       "type": "Phrasal verb",
+       "ipa": "/ˌmiːt ˈʌp/",
+       "stress": "meet‿UP",
+       "band": "4–5",
+       "grammar": "+ with sb; QK met up",
+       "ex": "I often meet up with friends at a café."
+      },
+      {
+       "w": "hang around (with sb)",
+       "type": "Phrasal verb",
+       "ipa": "/ˌhæŋ əˈraʊnd/",
+       "stress": "hang‿a-ROUND",
+       "band": "5.5–6.5",
+       "grammar": "+ with sb / + nơi chốn",
+       "ex": "Kids hang around the ice cream cart."
+      }
+     ],
+     "note": "hang out / meet up + with sb · hang around hơi ý la cà, không làm gì cụ thể"
+    },
+    {
+     "mean": "kỳ nghỉ, đi nghỉ",
+     "cat": "Travel · Du lịch (Buổi 3)",
+     "items": [
+      {
+       "w": "vacation",
+       "type": "Vocab",
+       "ipa": "/veɪˈkeɪʃn/",
+       "stress": "va-CA-tion",
+       "band": "3–3.5",
+       "grammar": "go on / be on + vacation (không nói go to vacation)",
+       "ex": "The people in the picture are on vacation by the sea."
+      },
+      {
+       "w": "getaway",
+       "type": "Vocab",
+       "ipa": "/ˈɡetəweɪ/",
+       "stress": "GET-a-way",
+       "band": "5.5–6.5",
+       "grammar": "a weekend getaway / a quick getaway",
+       "ex": "We planned a weekend getaway to Da Lat."
+      },
+      {
+       "w": "go on vacation",
+       "type": "Collocation",
+       "ipa": "/ˌɡoʊ ɑːn veɪˈkeɪʃn/",
+       "stress": "go‿on va-CA-tion",
+       "band": "3–3.5",
+       "grammar": "go on + vacation (+ to nơi chốn)",
+       "ex": "We go on vacation every summer."
+      },
+      {
+       "w": "a much-needed vacation",
+       "type": "Collocation",
+       "ipa": "/ə ˌmʌtʃ ˌniːdɪd veɪˈkeɪʃn/",
+       "stress": "a much-NEED-ed va-CA-tion",
+       "band": "7–8",
+       "grammar": "take / go on + a much-needed vacation",
+       "ex": "After my thesis, I took a much-needed vacation."
+      },
+      {
+       "w": "get away",
+       "type": "Phrasal verb",
+       "ipa": "/ˌɡet əˈweɪ/",
+       "stress": "get‿a-WAY",
+       "band": "4–5",
+       "grammar": "không tân ngữ (+ from sth); QK got away",
+       "ex": "I want to get away for a few days."
+      },
+      {
+       "w": "get away from it all",
+       "type": "Idiom",
+       "ipa": "/ɡet əˌweɪ frəm ɪt ˈɔːl/",
+       "stress": "get‿a-WAY from‿it ALL",
+       "band": "7–8",
+       "grammar": "cụm cố định, luôn có it all",
+       "ex": "After my internship, I need a trip to get away from it all."
+      },
+      {
+       "w": "a change of scenery",
+       "type": "Idiom",
+       "ipa": "/ə ˌtʃeɪndʒ əv ˈsiːnəri/",
+       "stress": "a CHANGE of SCE-ner-y",
+       "band": "7–8",
+       "grammar": "need / want + a change of scenery",
+       "ex": "After my exams, I needed a change of scenery."
+      }
+     ],
+     "note": "vacation (Mỹ) = holiday (Anh) · go on vacation (không nói go to vacation) · getaway = chuyến nghỉ ngắn · a change of scenery = đổi không khí"
+    },
+    {
+     "mean": "chuyến đi",
+     "cat": "Travel · Du lịch (Buổi 3)",
+     "items": [
+      {
+       "w": "trip",
+       "type": "Vocab",
+       "ipa": "/trɪp/",
+       "stress": "TRIP",
+       "band": "3–3.5",
+       "grammar": "danh từ đếm được: a trip, two trips; take / go on a trip",
+       "ex": "The two friends want to remember their trip."
+      },
+      {
+       "w": "excursion",
+       "type": "Vocab",
+       "ipa": "/ɪkˈskɝːʒn/",
+       "stress": "ex-CUR-sion",
+       "band": "7–8",
+       "grammar": "go on + an excursion + to + nơi chốn",
+       "ex": "The hotel offers a half-day excursion to the islands."
+      },
+      {
+       "w": "take a trip",
+       "type": "Collocation",
+       "ipa": "/ˌteɪk ə ˈtrɪp/",
+       "stress": "take‿a TRIP",
+       "band": "3–3.5",
+       "grammar": "take + a trip + to + nơi chốn",
+       "ex": "Let's take a trip to Da Lat."
+      },
+      {
+       "w": "go on a day trip",
+       "type": "Collocation",
+       "ipa": "/ˌɡoʊ ɑːn ə ˈdeɪ trɪp/",
+       "stress": "go‿on‿a DAY trip",
+       "band": "3–3.5",
+       "grammar": "go on + a day trip + to + nơi chốn",
+       "ex": "We went on a day trip to the islands."
+      }
+     ],
+     "note": "trip đếm được: take / go on a trip · excursion = chuyến tham quan ngắn, thường theo đoàn"
+    },
+    {
+     "mean": "du lịch tiết kiệm",
+     "cat": "Travel · Du lịch (Buổi 3)",
+     "items": [
+      {
+       "w": "travel on a budget",
+       "type": "Collocation",
+       "ipa": "/ˌtrævl ɑːn ə ˈbʌdʒɪt/",
+       "stress": "TRAV-el on‿a BUD-get",
+       "band": "5.5–6.5",
+       "grammar": "travel + on a budget; travel là động từ (không nói a travel)",
+       "ex": "As students, we travel on a budget."
+      },
+      {
+       "w": "a budget hotel",
+       "type": "Collocation",
+       "ipa": "/ə ˌbʌdʒɪt hoʊˈtel/",
+       "stress": "a BUD-get ho-TEL",
+       "band": "4–5",
+       "grammar": "stay in + a budget hotel",
+       "ex": "We stayed in a budget hotel near the beach."
+      }
+     ],
+     "note": "travel là động từ: travel on a budget (không nói a travel) · stay in a budget hotel"
+    },
+    {
+     "mean": "lịch trình chuyến đi",
+     "cat": "Travel · Du lịch (Buổi 3)",
+     "items": [
+      {
+       "w": "itinerary",
+       "type": "Vocab",
+       "ipa": "/aɪˈtɪnəreri/",
+       "stress": "i-TIN-er-ar-y",
+       "band": "7–8",
+       "grammar": "plan / make + an itinerary; số nhiều itineraries",
+       "ex": "We planned a three-day itinerary for our trip."
+      }
+     ]
+    },
+    {
+     "mean": "điểm đến, nơi nổi tiếng",
+     "cat": "Travel · Du lịch (Buổi 3)",
+     "items": [
+      {
+       "w": "destination",
+       "type": "Vocab",
+       "ipa": "/ˌdestɪˈneɪʃn/",
+       "stress": "des-ti-NA-tion",
+       "band": "4–5",
+       "grammar": "a popular / tourist destination",
+       "ex": "This beach is a popular destination in summer."
+      },
+      {
+       "w": "a popular destination",
+       "type": "Collocation",
+       "ipa": "/ə ˌpɑːpjələr ˌdestɪˈneɪʃn/",
+       "stress": "a POP-u-lar des-ti-NA-tion",
+       "band": "4–5",
+       "grammar": "a popular destination + for sb",
+       "ex": "Da Nang is a popular destination for students."
+      },
+      {
+       "w": "tourist attraction",
+       "type": "Collocation",
+       "ipa": "/ˈtʊrɪst əˌtrækʃn/",
+       "stress": "TOUR-ist at-trac-tion",
+       "band": "4–5",
+       "grammar": "a famous / popular + tourist attraction",
+       "ex": "Ha Long Bay is a famous tourist attraction."
+      },
+      {
+       "w": "landmark",
+       "type": "Vocab",
+       "ipa": "/ˈlændmɑːrk/",
+       "stress": "LAND-mark",
+       "band": "5.5–6.5",
+       "grammar": "a famous landmark + in + nơi chốn",
+       "ex": "The Golden Bridge is a famous landmark in Da Nang."
+      }
+     ],
+     "note": "destination = nơi mình đi tới · tourist attraction = điểm thu hút khách · landmark = công trình biểu tượng"
+    },
+    {
+     "mean": "chỗ ở",
+     "cat": "Travel · Du lịch (Buổi 3)",
+     "items": [
+      {
+       "w": "accommodation",
+       "type": "Vocab",
+       "ipa": "/əˌkɑːməˈdeɪʃn/",
+       "stress": "ac-com-mo-DA-tion",
+       "band": "5.5–6.5",
+       "grammar": "Anh: không đếm được; Mỹ hay dùng accommodations",
+       "ex": "The hotel on the left is her accommodation."
+      },
+      {
+       "w": "lodging",
+       "type": "Vocab",
+       "ipa": "/ˈlɑːdʒɪŋ/",
+       "stress": "LODG-ing",
+       "band": "7–8",
+       "grammar": "không đếm được; food and lodging",
+       "ex": "The company pays for food and lodging on business trips."
+      },
+      {
+       "w": "beach resort",
+       "type": "Collocation",
+       "ipa": "/ˈbiːtʃ rɪˌzɔːrt/",
+       "stress": "BEACH re-sort",
+       "band": "4–5",
+       "grammar": "stay at + a beach resort",
+       "ex": "The hotel in the picture is part of a beach resort."
+      },
+      {
+       "w": "a home away from home",
+       "type": "Idiom",
+       "ipa": "/ə ˌhoʊm əˌweɪ frəm ˈhoʊm/",
+       "stress": "a HOME‿a-way from HOME",
+       "band": "7–8",
+       "grammar": "be + a home away from home",
+       "ex": "My host family's house was a home away from home."
+      }
+     ],
+     "note": "accommodation: Anh không đếm được, Mỹ hay dùng accommodations · lodging trang trọng · a home away from home = nơi ở thân như nhà"
+    },
+    {
+     "mean": "món ăn, món đặc sản",
+     "cat": "Food · Ăn uống (Buổi 4)",
+     "items": [
+      {
+       "w": "dish",
+       "type": "Vocab",
+       "ipa": "/dɪʃ/",
+       "stress": "DISH",
+       "band": "3–3.5",
+       "grammar": "đếm được: a dish / two dishes; food không đếm được",
+       "ex": "Pho is my favorite Vietnamese dish."
+      },
+      {
+       "w": "specialty",
+       "type": "Vocab",
+       "ipa": "/ˈspeʃəlti/",
+       "stress": "SPE-cial-ty",
+       "band": "5.5–6.5",
+       "grammar": "đếm được (Mỹ); Anh: speciality",
+       "ex": "Banh xeo is a specialty of the south."
+      },
+      {
+       "w": "cuisine",
+       "type": "Vocab",
+       "ipa": "/kwɪˈziːn/",
+       "stress": "cui-SINE",
+       "band": "7–8",
+       "grammar": "Vietnamese / Thai / local + cuisine",
+       "ex": "My manager loves Vietnamese cuisine."
+      },
+      {
+       "w": "a local specialty",
+       "type": "Collocation",
+       "ipa": "/ə ˌloʊkl ˈspeʃəlti/",
+       "stress": "a LO-cal SPE-cial-ty",
+       "band": "4–5",
+       "grammar": "a local specialty + of / in + nơi chốn",
+       "ex": "Cao lau is a local specialty of Hoi An."
+      },
+      {
+       "w": "a signature dish",
+       "type": "Collocation",
+       "ipa": "/ə ˌsɪɡnətʃər ˈdɪʃ/",
+       "stress": "a SIG-na-ture DISH",
+       "band": "5.5–6.5",
+       "grammar": "my / the restaurant's + signature dish",
+       "ex": "Fried rice is a signature dish in my family."
+      }
+     ],
+     "note": "dish = 1 món cụ thể (đếm được) · specialty = đặc sản của 1 vùng (Anh: speciality) · signature dish = món tủ · cuisine = cả nền ẩm thực, trang trọng"
+    },
+    {
+     "mean": "cay",
+     "cat": "Food · Ăn uống (Buổi 4)",
+     "items": [
+      {
+       "w": "spicy",
+       "type": "Vocab",
+       "ipa": "/ˈspaɪsi/",
+       "stress": "SPI-cy",
+       "band": "3–3.5",
+       "grammar": "spicy + food / soup; too spicy for sb",
+       "ex": "This noodle soup is too spicy for me."
+      },
+      {
+       "w": "hot",
+       "type": "Vocab",
+       "ipa": "/hɑːt/",
+       "stress": "HOT",
+       "band": "3–3.5",
+       "grammar": "hot = cay (khi nói món ăn) hoặc nóng",
+       "ex": "This chili sauce is really hot."
+      },
+      {
+       "w": "fiery",
+       "type": "Vocab",
+       "ipa": "/ˈfaɪəri/",
+       "stress": "FI-er-y",
+       "band": "7–8",
+       "grammar": "a fiery + sauce / curry",
+       "ex": "The fiery sauce made my eyes water."
+      },
+      {
+       "w": "can't handle spicy food",
+       "type": "Collocation",
+       "ipa": "/ˌkænt ˌhændl ˈspaɪsi fuːd/",
+       "stress": "can't HAN-dle SPI-cy food",
+       "band": "5.5–6.5",
+       "grammar": "can / can't + handle + spicy food",
+       "ex": "I can't handle spicy food, so I order it mild."
+      },
+      {
+       "w": "spice things up",
+       "type": "Idiom",
+       "ipa": "/ˌspaɪs θɪŋz ˈʌp/",
+       "stress": "spice things UP",
+       "band": "7–8",
+       "grammar": "spice + things / sth + up",
+       "ex": "We tried a new restaurant to spice things up."
+      }
+     ],
+     "note": "hot cũng có nghĩa là nóng · fiery = cay xé · can't handle spicy food = không ăn được cay · spice things up = nghĩa bóng: làm thú vị hơn"
+    },
+    {
+     "mean": "nguyên liệu nấu ăn",
+     "cat": "Food · Ăn uống (Buổi 4)",
+     "items": [
+      {
+       "w": "ingredient",
+       "type": "Vocab",
+       "ipa": "/ɪnˈɡriːdiənt/",
+       "stress": "in-GRE-di-ent",
+       "band": "5.5–6.5",
+       "grammar": "đếm được: the ingredients of / for + dish",
+       "ex": "Fresh ingredients make a big difference."
+      },
+      {
+       "w": "fresh ingredients",
+       "type": "Collocation",
+       "ipa": "/ˌfreʃ ɪnˈɡriːdiənts/",
+       "stress": "fresh in-GRE-di-ents",
+       "band": "4–5",
+       "grammar": "use / buy + fresh ingredients (số nhiều)",
+       "ex": "This restaurant only uses fresh ingredients."
+      },
+      {
+       "w": "the main ingredient",
+       "type": "Collocation",
+       "ipa": "/ðə ˌmeɪn ɪnˈɡriːdiənt/",
+       "stress": "the MAIN in-GRE-di-ent",
+       "band": "4–5",
+       "grammar": "the main ingredient + of / in + dish",
+       "ex": "Rice is the main ingredient of this dish."
+      },
+      {
+       "w": "the secret ingredient",
+       "type": "Idiom",
+       "ipa": "/ðə ˌsiːkrət ɪnˈɡriːdiənt/",
+       "stress": "the SE-cret in-GRE-di-ent",
+       "band": "5.5–6.5",
+       "grammar": "the secret ingredient + of / in + sth",
+       "ex": "Teamwork is the secret ingredient of our project."
+      }
+     ],
+     "note": "ingredient đếm được: the ingredients of / for + món · the secret ingredient còn có nghĩa bóng: bí quyết thành công"
+    },
+    {
+     "mean": "công thức nấu ăn",
+     "cat": "Food · Ăn uống (Buổi 4)",
+     "items": [
+      {
+       "w": "recipe",
+       "type": "Vocab",
+       "ipa": "/ˈresəpi/",
+       "stress": "REC-i-pe",
+       "band": "4–5",
+       "grammar": "a recipe + for + dish",
+       "ex": "My mom gave me her recipe for fried rice."
+      },
+      {
+       "w": "follow a recipe",
+       "type": "Collocation",
+       "ipa": "/ˌfɑːloʊ ə ˈresəpi/",
+       "stress": "FOL-low‿a REC-i-pe",
+       "band": "4–5",
+       "grammar": "follow + a / my mom's + recipe",
+       "ex": "I always follow a recipe when I bake."
+      },
+      {
+       "w": "a family recipe",
+       "type": "Collocation",
+       "ipa": "/ə ˌfæməli ˈresəpi/",
+       "stress": "a FAM-i-ly REC-i-pe",
+       "band": "5.5–6.5",
+       "grammar": "đếm được",
+       "ex": "This fish sauce is a family recipe."
+      },
+      {
+       "w": "try out",
+       "type": "Phrasal verb",
+       "ipa": "/ˌtraɪ ˈaʊt/",
+       "stress": "try‿OUT",
+       "band": "5.5–6.5",
+       "grammar": "tách được: try out a recipe / try it out",
+       "ex": "I want to try out a new recipe this weekend."
+      },
+      {
+       "w": "a recipe for disaster",
+       "type": "Idiom",
+       "ipa": "/ə ˌresəpi fər dɪˈzæstər/",
+       "stress": "a REC-i-pe for di-SAS-ter",
+       "band": "7–8",
+       "grammar": "be + a recipe for disaster",
+       "ex": "Starting my thesis one week before the deadline is a recipe for disaster."
+      }
+     ],
+     "note": "recipe đọc 3 âm tiết REC-i-pe · follow a recipe = làm theo · try out = thử làm món mới · a recipe for disaster = nghĩa bóng: chắc chắn hỏng"
+    },
+    {
+     "mean": "nhà làm, tự nấu",
+     "cat": "Food · Ăn uống (Buổi 4)",
+     "items": [
+      {
+       "w": "homemade",
+       "type": "Vocab",
+       "ipa": "/ˌhoʊmˈmeɪd/",
+       "stress": "home-MADE",
+       "band": "4–5",
+       "grammar": "homemade + food / cake / sauce",
+       "ex": "I prefer homemade food to fast food."
+      },
+      {
+       "w": "home-cooked",
+       "type": "Vocab",
+       "ipa": "/ˌhoʊm ˈkʊkt/",
+       "stress": "home-COOKED",
+       "band": "4–5",
+       "grammar": "home-cooked + food / dinner",
+       "ex": "I eat home-cooked food on weekends."
+      },
+      {
+       "w": "heat up",
+       "type": "Phrasal verb",
+       "ipa": "/ˌhiːt ˈʌp/",
+       "stress": "heat‿UP",
+       "band": "3–3.5",
+       "grammar": "tách được: heat up the soup / heat it up",
+       "ex": "I heat up my lunch in the office microwave."
+      },
+      {
+       "w": "whip up",
+       "type": "Phrasal verb",
+       "ipa": "/ˌwɪp ˈʌp/",
+       "stress": "whip‿UP",
+       "band": "7–8",
+       "grammar": "tách được: whip up a meal / whip it up",
+       "ex": "I can whip up fried rice in ten minutes."
+      },
+      {
+       "w": "like mom used to make",
+       "type": "Idiom",
+       "ipa": "/laɪk ˈmɑːm juːst tə ˌmeɪk/",
+       "stress": "like MOM used to MAKE",
+       "band": "7–8",
+       "grammar": "N + like mom used to make (Anh: like mum used to make)",
+       "ex": "This soup tastes like mom used to make."
+      }
+     ],
+     "note": "homemade + đồ ăn; home-cooked hay đi với meal / food · heat up = hâm · whip up = nấu nhanh"
+    },
+    {
+     "mean": "đồ ăn mua về, gọi về",
+     "cat": "Food · Ăn uống (Buổi 4)",
+     "items": [
+      {
+       "w": "takeout",
+       "type": "Vocab",
+       "ipa": "/ˈteɪkaʊt/",
+       "stress": "TAKE-out",
+       "band": "4–5",
+       "grammar": "không đếm được (Mỹ): order / get takeout",
+       "ex": "We got takeout because we were too tired to cook."
+      },
+      {
+       "w": "takeaway",
+       "type": "Vocab",
+       "ipa": "/ˈteɪkəweɪ/",
+       "stress": "TAKE-a-way",
+       "band": "4–5",
+       "grammar": "Anh – Anh, đếm được: get a takeaway",
+       "ex": "In London, we got a takeaway every Friday."
+      },
+      {
+       "w": "delivery",
+       "type": "Vocab",
+       "ipa": "/dɪˈlɪvəri/",
+       "stress": "de-LIV-er-y",
+       "band": "4–5",
+       "grammar": "order / get + delivery (Mỹ, không đếm được)",
+       "ex": "It was raining, so we got delivery from a food app."
+      },
+      {
+       "w": "order in",
+       "type": "Phrasal verb",
+       "ipa": "/ˌɔːrdər ˈɪn/",
+       "stress": "or-der‿IN",
+       "band": "4–5",
+       "grammar": "không tân ngữ (Mỹ)",
+       "ex": "We were too busy, so we ordered in."
+      },
+      {
+       "w": "get food delivered",
+       "type": "Collocation",
+       "ipa": "/ˌɡet ˈfuːd dɪˌlɪvərd/",
+       "stress": "get FOOD de-LIV-ered",
+       "band": "4–5",
+       "grammar": "get + food / lunch + delivered",
+       "ex": "We get food delivered to the office on Fridays."
+      }
+     ],
+     "note": "takeout (Mỹ) = takeaway (Anh) · delivery = giao tận nơi · order in không có tân ngữ · get food delivered = gọi giao tận nơi"
+    },
+    {
+     "mean": "giờ nghỉ trưa",
+     "cat": "Food · Ăn uống (Buổi 4)",
+     "items": [
+      {
+       "w": "lunch break",
+       "type": "Collocation",
+       "ipa": "/ˈlʌntʃ breɪk/",
+       "stress": "LUNCH break",
+       "band": "4–5",
+       "grammar": "on / during + my lunch break",
+       "ex": "Our lunch break is only forty-five minutes."
+      }
+     ],
+     "note": "on / during my lunch break"
+    },
+    {
+     "mean": "mang cơm hộp đi làm",
+     "cat": "Food · Ăn uống (Buổi 4)",
+     "items": [
+      {
+       "w": "pack a lunch",
+       "type": "Collocation",
+       "ipa": "/ˌpæk ə ˈlʌntʃ/",
+       "stress": "pack‿a LUNCH",
+       "band": "5.5–6.5",
+       "grammar": "pack + a lunch; QK packed /t/",
+       "ex": "I pack a lunch to save money."
+      }
+     ],
+     "note": "pack a lunch (Mỹ) = bring a packed lunch (Anh)"
+    },
+    {
+     "mean": "ăn uống tiết kiệm",
+     "cat": "Food · Ăn uống (Buổi 4)",
+     "items": [
+      {
+       "w": "eat on a budget",
+       "type": "Collocation",
+       "ipa": "/ˌiːt ɑːn ə ˈbʌdʒɪt/",
+       "stress": "eat on‿a BUD-get",
+       "band": "5.5–6.5",
+       "grammar": "eat on a budget (as a student)",
+       "ex": "As a student, I have to eat on a budget."
+      },
+      {
+       "w": "be on a tight budget",
+       "type": "Collocation",
+       "ipa": "/bi ɑːn ə ˌtaɪt ˈbʌdʒɪt/",
+       "stress": "be on‿a TIGHT BUD-get",
+       "band": "5.5–6.5",
+       "grammar": "be on a tight budget",
+       "ex": "I'm on a tight budget until my first paycheck."
+      }
+     ],
+     "note": "eat on a budget · be on a tight budget = rất ít tiền"
+    },
+    {
+     "mean": "phương tiện công cộng",
+     "cat": "Transport & town · Đi lại (Buổi 5)",
+     "items": [
+      {
+       "w": "public transportation",
+       "type": "Vocab",
+       "ipa": "/ˌpʌblɪk ˌtrænspərˈteɪʃn/",
+       "stress": "PUB-lic trans-por-TA-tion",
+       "band": "4–5",
+       "grammar": "không đếm được; take / use + public transportation",
+       "ex": "Public transportation in my city is cheap but slow."
+      },
+      {
+       "w": "public transit",
+       "type": "Vocab",
+       "ipa": "/ˌpʌblɪk ˈtrænzɪt/",
+       "stress": "PUB-lic TRAN-sit",
+       "band": "5.5–6.5",
+       "grammar": "không đếm được (Mỹ)",
+       "ex": "Many people in New York use public transit."
+      },
+      {
+       "w": "take public transportation",
+       "type": "Collocation",
+       "ipa": "/ˌteɪk ˌpʌblɪk ˌtrænspərˈteɪʃn/",
+       "stress": "take PUB-lic trans-por-TA-tion",
+       "band": "4–5",
+       "grammar": "take / use + public transportation",
+       "ex": "More young people take public transportation now."
+      },
+      {
+       "w": "a reliable bus service",
+       "type": "Collocation",
+       "ipa": "/ə rɪˌlaɪəbl ˈbʌs ˌsɝːvɪs/",
+       "stress": "a re-LI-a-ble BUS ser-vice",
+       "band": "5.5–6.5",
+       "grammar": "have / need + a reliable bus service",
+       "ex": "My hometown doesn't have a reliable bus service."
+      },
+      {
+       "w": "hop on",
+       "type": "Phrasal verb",
+       "ipa": "/ˌhɑːp ˈɑːn/",
+       "stress": "hop‿ON",
+       "band": "5.5–6.5",
+       "grammar": "hop on + the bus / the subway",
+       "ex": "I just hop on the subway and I'm there in ten minutes."
+      }
+     ],
+     "note": "public transportation (Mỹ) = public transport (Anh), không đếm được · public transit = cách nói Mỹ khác · hop on = nhảy lên xe (thân mật)"
+    },
+    {
+     "mean": "đi xe buýt",
+     "cat": "Transport & town · Đi lại (Buổi 5)",
+     "items": [
+      {
+       "w": "take the bus",
+       "type": "Collocation",
+       "ipa": "/ˌteɪk ðə ˈbʌs/",
+       "stress": "take the BUS",
+       "band": "3–3.5",
+       "grammar": "take + the bus / the subway / a taxi",
+       "ex": "I take the bus when it rains."
+      },
+      {
+       "w": "catch the bus",
+       "type": "Collocation",
+       "ipa": "/ˌkætʃ ðə ˈbʌs/",
+       "stress": "CATCH the BUS",
+       "band": "4–5",
+       "grammar": "catch + the bus / the train; QK caught",
+       "ex": "I ran to catch the bus at seven."
+      },
+      {
+       "w": "miss the bus",
+       "type": "Collocation",
+       "ipa": "/ˌmɪs ðə ˈbʌs/",
+       "stress": "MISS the BUS",
+       "band": "3–3.5",
+       "grammar": "miss + the bus / the train",
+       "ex": "I missed the bus, so I was late for my interview."
+      }
+     ],
+     "note": "take the bus = go by bus · get on / off the bus = lên / xuống · không nói by a bus · catch the bus = kịp lên xe · miss the bus = lỡ xe"
+    },
+    {
+     "mean": "đi xe máy (người lái)",
+     "cat": "Transport & town · Đi lại (Buổi 5)",
+     "items": [
+      {
+       "w": "ride a motorbike",
+       "type": "Collocation",
+       "ipa": "/ˌraɪd ə ˈmoʊtərbaɪk/",
+       "stress": "ride‿a MO-tor-bike",
+       "band": "3–3.5",
+       "grammar": "ride + a motorbike / a bike; QK rode",
+       "ex": "I learned to ride a motorbike when I was eighteen."
+      },
+      {
+       "w": "ride to work",
+       "type": "Collocation",
+       "ipa": "/ˌraɪd tə ˈwɝːk/",
+       "stress": "RIDE to WORK",
+       "band": "3–3.5",
+       "grammar": "ride + to work / to school",
+       "ex": "I ride to work every day, even in the rain."
+      }
+     ],
+     "note": "ride a motorbike / a bike nhưng drive a car · give sb a ride = chở người khác · ride to work = chạy xe đi làm (xe máy, xe đạp)"
+    },
+    {
+     "mean": "đi bộ (tới đâu đó)",
+     "cat": "Transport & town · Đi lại (Buổi 5)",
+     "items": [
+      {
+       "w": "on foot",
+       "type": "Collocation",
+       "ipa": "/ɑːn ˈfʊt/",
+       "stress": "on FOOT",
+       "band": "3–3.5",
+       "grammar": "go / come + on foot",
+       "ex": "The market is close, so I go there on foot."
+      },
+      {
+       "w": "walk to work",
+       "type": "Collocation",
+       "ipa": "/ˌwɔːk tə ˈwɝːk/",
+       "stress": "WALK to WORK",
+       "band": "3–3.5",
+       "grammar": "walk + to + nơi chốn",
+       "ex": "I walk to work because my office is close."
+      },
+      {
+       "w": "stretch my legs",
+       "type": "Idiom",
+       "ipa": "/ˌstretʃ maɪ ˈleɡz/",
+       "stress": "STRETCH my LEGS",
+       "band": "5.5–6.5",
+       "grammar": "stretch + my / your + legs",
+       "ex": "I walk around the block to stretch my legs after work."
+      }
+     ],
+     "note": "on foot, không nói by foot · walk to + nơi chốn = go on foot · walk to work = đi bộ đi làm · stretch my legs = đi bộ cho giãn gân cốt, thư giãn"
+    },
+    {
+     "mean": "đi lại hằng ngày giữa nhà và chỗ làm / trường",
+     "cat": "Transport & town · Đi lại (Buổi 5)",
+     "items": [
+      {
+       "w": "commute",
+       "type": "Vocab",
+       "ipa": "/kəˈmjuːt/",
+       "stress": "com-MUTE",
+       "band": "5.5–6.5",
+       "grammar": "commute + to / from + nơi chốn; my commute (danh từ)",
+       "ex": "I commute forty minutes to my internship every day."
+      },
+      {
+       "w": "a long commute",
+       "type": "Collocation",
+       "ipa": "/ə ˌlɔːŋ kəˈmjuːt/",
+       "stress": "a LONG com-MUTE",
+       "band": "4–5",
+       "grammar": "have + a long / short commute",
+       "ex": "I have a long commute, about an hour each way."
+      },
+      {
+       "w": "a daily commute",
+       "type": "Collocation",
+       "ipa": "/ə ˌdeɪli kəˈmjuːt/",
+       "stress": "a DAI-ly com-MUTE",
+       "band": "5.5–6.5",
+       "grammar": "my daily commute + takes + time",
+       "ex": "My daily commute takes forty minutes."
+      },
+      {
+       "w": "pick sb up",
+       "type": "Phrasal verb",
+       "ipa": "/ˌpɪk ˈʌp/",
+       "stress": "pick‿UP",
+       "band": "4–5",
+       "grammar": "tách được: pick me up / pick my sister up",
+       "ex": "My dad picks me up after work when it rains."
+      },
+      {
+       "w": "drop sb off",
+       "type": "Phrasal verb",
+       "ipa": "/ˌdrɑːp ˈɔːf/",
+       "stress": "drop‿OFF",
+       "band": "4–5",
+       "grammar": "tách được: drop me off at + nơi chốn",
+       "ex": "My roommate dropped me off at the bus stop."
+      }
+     ],
+     "note": "commute = động từ và danh từ · a long / daily commute = quãng đi lại · pick sb up = đón · drop sb off = thả xuống, chở tới"
+    },
+    {
+     "mean": "xe cộ, giao thông trên đường",
+     "cat": "Transport & town · Đi lại (Buổi 5)",
+     "items": [
+      {
+       "w": "traffic",
+       "type": "Vocab",
+       "ipa": "/ˈtræfɪk/",
+       "stress": "TRAF-fic",
+       "band": "3–3.5",
+       "grammar": "không đếm được: a lot of traffic",
+       "ex": "The traffic is terrible after five p.m."
+      },
+      {
+       "w": "a traffic jam",
+       "type": "Collocation",
+       "ipa": "/ə ˈtræfɪk dʒæm/",
+       "stress": "a TRAF-fic jam",
+       "band": "3–3.5",
+       "grammar": "đếm được: get caught in + a traffic jam",
+       "ex": "We got caught in a traffic jam on the way home."
+      },
+      {
+       "w": "heavy traffic",
+       "type": "Collocation",
+       "ipa": "/ˌhevi ˈtræfɪk/",
+       "stress": "HEAV-y TRAF-fic",
+       "band": "4–5",
+       "grammar": "there is + heavy traffic",
+       "ex": "There is always heavy traffic at eight a.m."
+      },
+      {
+       "w": "congestion",
+       "type": "Vocab",
+       "ipa": "/kənˈdʒestʃən/",
+       "stress": "con-GES-tion",
+       "band": "7–8",
+       "grammar": "không đếm được; traffic congestion",
+       "ex": "Congestion downtown is worse every year."
+      },
+      {
+       "w": "pile up",
+       "type": "Phrasal verb",
+       "ipa": "/ˌpaɪl ˈʌp/",
+       "stress": "pile‿UP",
+       "band": "7–8",
+       "grammar": "không tân ngữ: traffic piles up",
+       "ex": "Traffic piles up near the bridge after five."
+      },
+      {
+       "w": "bumper-to-bumper",
+       "type": "Idiom",
+       "ipa": "/ˌbʌmpər tə ˈbʌmpər/",
+       "stress": "BUMP-er to BUMP-er",
+       "band": "7–8",
+       "grammar": "bumper-to-bumper traffic",
+       "ex": "The cars were bumper-to-bumper all the way home."
+      }
+     ],
+     "note": "traffic không đếm được (không nói a traffic, traffics) · heavy traffic, không nói big traffic · congestion trang trọng · bumper-to-bumper = xe nối đuôi"
+    },
+    {
+     "mean": "giờ cao điểm",
+     "cat": "Transport & town · Đi lại (Buổi 5)",
+     "items": [
+      {
+       "w": "rush hour",
+       "type": "Collocation",
+       "ipa": "/ˈrʌʃ ˌaʊər/",
+       "stress": "RUSH hour",
+       "band": "4–5",
+       "grammar": "at / during + rush hour",
+       "ex": "Never drive downtown during rush hour."
+      },
+      {
+       "w": "peak hours",
+       "type": "Collocation",
+       "ipa": "/ˈpiːk ˌaʊərz/",
+       "stress": "PEAK hours",
+       "band": "5.5–6.5",
+       "grammar": "at / during + peak hours",
+       "ex": "The subway is packed during peak hours."
+      },
+      {
+       "w": "the morning rush",
+       "type": "Collocation",
+       "ipa": "/ðə ˌmɔːrnɪŋ ˈrʌʃ/",
+       "stress": "the MORN-ing RUSH",
+       "band": "5.5–6.5",
+       "grammar": "the morning / evening + rush",
+       "ex": "I leave early to avoid the morning rush."
+      }
+     ],
+     "note": "rush hour không có -s khi nói chung: at / during rush hour · peak hours luôn số nhiều · the morning / evening rush = đợt cao điểm sáng / chiều"
+    },
+    {
+     "mean": "bị kẹt xe",
+     "cat": "Transport & town · Đi lại (Buổi 5)",
+     "items": [
+      {
+       "w": "be stuck in traffic",
+       "type": "Collocation",
+       "ipa": "/bi ˌstʌk ɪn ˈtræfɪk/",
+       "stress": "be STUCK‿in TRAF-fic",
+       "band": "4–5",
+       "grammar": "be / get + stuck in traffic",
+       "ex": "I was stuck in traffic for an hour yesterday."
+      },
+      {
+       "w": "get caught in traffic",
+       "type": "Collocation",
+       "ipa": "/ˌɡet ˌkɔːt ɪn ˈtræfɪk/",
+       "stress": "get CAUGHT‿in TRAF-fic",
+       "band": "4–5",
+       "grammar": "get caught in + traffic / the rain; QK got caught",
+       "ex": "I got caught in traffic and missed the first meeting."
+      },
+      {
+       "w": "be held up",
+       "type": "Phrasal verb",
+       "ipa": "/bi ˌheld ˈʌp/",
+       "stress": "be HELD‿UP",
+       "band": "5.5–6.5",
+       "grammar": "be held up + in traffic / at work",
+       "ex": "Sorry, I was held up in traffic."
+      }
+     ],
+     "note": "be / get stuck in traffic · stuck là quá khứ phân từ của stick, đọc /stʌk/ · get caught in = bị kẹt (bất ngờ) · be held up = bị giữ chân, trễ (lý do lịch sự khi xin lỗi)"
+    },
+    {
+     "mean": "đang bị trễ, sắp muộn",
+     "cat": "Transport & town · Đi lại (Buổi 5)",
+     "items": [
+      {
+       "w": "be running late",
+       "type": "Collocation",
+       "ipa": "/bi ˌrʌnɪŋ ˈleɪt/",
+       "stress": "be RUN-ning LATE",
+       "band": "5.5–6.5",
+       "grammar": "be + running late + for + N",
+       "ex": "Sorry, I'm running late. I'll be there in ten minutes."
+      },
+      {
+       "w": "be late for",
+       "type": "Collocation",
+       "ipa": "/bi ˈleɪt fər/",
+       "stress": "be LATE for",
+       "band": "3–3.5",
+       "grammar": "be late for + work / class / a meeting",
+       "ex": "I was late for class because of the rain."
+      },
+      {
+       "w": "be behind schedule",
+       "type": "Collocation",
+       "ipa": "/bi bɪˌhaɪnd ˈskedʒuːl/",
+       "stress": "be be-HIND SCHED-ule",
+       "band": "5.5–6.5",
+       "grammar": "be + behind schedule",
+       "ex": "The bus is ten minutes behind schedule."
+      }
+     ],
+     "note": "be running late dùng thì tiếp diễn; khác be late (đã muộn) · be late for + N = đã trễ · be behind schedule = chậm so với lịch (xe, dự án)"
+    },
+    {
+     "mean": "đi sớm để tránh kẹt xe",
+     "cat": "Transport & town · Đi lại (Buổi 5)",
+     "items": [
+      {
+       "w": "beat the traffic",
+       "type": "Idiom",
+       "ipa": "/ˌbiːt ðə ˈtræfɪk/",
+       "stress": "beat the TRAF-fic",
+       "band": "7–8",
+       "grammar": "leave early + to beat the traffic",
+       "ex": "I leave home at six thirty to beat the traffic."
+      },
+      {
+       "w": "avoid the traffic",
+       "type": "Collocation",
+       "ipa": "/əˌvɔɪd ðə ˈtræfɪk/",
+       "stress": "a-VOID the TRAF-fic",
+       "band": "4–5",
+       "grammar": "avoid + the traffic / rush hour",
+       "ex": "I work from home on Fridays to avoid the traffic."
+      },
+      {
+       "w": "get a head start",
+       "type": "Idiom",
+       "ipa": "/ˌɡet ə ˌhed ˈstɑːrt/",
+       "stress": "get‿a HEAD START",
+       "band": "7–8",
+       "grammar": "get a head start + on + N",
+       "ex": "I leave at six to get a head start on the day."
+      }
+     ],
+     "note": "beat the traffic = đi trước giờ cao điểm · avoid the traffic = trung tính · get a head start = bắt đầu sớm hơn người khác"
+    },
+    {
+     "mean": "khu phố, khu mình đang sống",
+     "cat": "Transport & town · Đi lại (Buổi 5)",
+     "items": [
+      {
+       "w": "neighborhood",
+       "type": "Vocab",
+       "ipa": "/ˈneɪbərhʊd/",
+       "stress": "NEIGH-bor-hood",
+       "band": "4–5",
+       "grammar": "in my neighborhood; đếm được",
+       "ex": "My neighborhood has a lot of small coffee shops."
+      },
+      {
+       "w": "a quiet neighborhood",
+       "type": "Collocation",
+       "ipa": "/ə ˌkwaɪət ˈneɪbərhʊd/",
+       "stress": "a QUI-et NEIGH-bor-hood",
+       "band": "4–5",
+       "grammar": "live in + a quiet neighborhood",
+       "ex": "I want to live in a quiet neighborhood with trees."
+      },
+      {
+       "w": "a residential area",
+       "type": "Collocation",
+       "ipa": "/ə ˌrezɪˈdenʃl ˈeriə/",
+       "stress": "a res-i-DEN-tial AR-e-a",
+       "band": "5.5–6.5",
+       "grammar": "live in + a residential area",
+       "ex": "I live in a residential area, far from the main road."
+      },
+      {
+       "w": "move in",
+       "type": "Phrasal verb",
+       "ipa": "/ˌmuːv ˈɪn/",
+       "stress": "move‿IN",
+       "band": "4–5",
+       "grammar": "không tân ngữ; move into + nơi chốn",
+       "ex": "A young couple moved in next door last month."
+      },
+      {
+       "w": "in my neck of the woods",
+       "type": "Idiom",
+       "ipa": "/ɪn maɪ ˌnek əv ðə ˈwʊdz/",
+       "stress": "in my NECK of the WOODS",
+       "band": "7–8",
+       "grammar": "đứng cuối câu, thân mật",
+       "ex": "There aren't many good gyms in my neck of the woods."
+      }
+     ],
+     "note": "neighborhood (Mỹ) = neighbourhood (Anh) · area chung chung · a residential area = khu dân cư, ít cửa hàng · in my neck of the woods = thân mật"
+    },
+    {
+     "mean": "trung tâm thành phố",
+     "cat": "Transport & town · Đi lại (Buổi 5)",
+     "items": [
+      {
+       "w": "downtown",
+       "type": "Vocab",
+       "ipa": "/ˌdaʊnˈtaʊn/",
+       "stress": "down-TOWN",
+       "band": "4–5",
+       "grammar": "go / work + downtown (không có to)",
+       "ex": "My office is downtown, so parking is expensive."
+      },
+      {
+       "w": "city center",
+       "type": "Vocab",
+       "ipa": "/ˌsɪti ˈsentər/",
+       "stress": "CI-ty CEN-ter",
+       "band": "3–3.5",
+       "grammar": "in the city center (Anh: city centre)",
+       "ex": "The museum is in the city center."
+      },
+      {
+       "w": "the business district",
+       "type": "Collocation",
+       "ipa": "/ðə ˈbɪznəs ˌdɪstrɪkt/",
+       "stress": "the BUS-i-ness dis-trict",
+       "band": "5.5–6.5",
+       "grammar": "in + the business district",
+       "ex": "Most banks are in the business district."
+      },
+      {
+       "w": "the hustle and bustle",
+       "type": "Idiom",
+       "ipa": "/ðə ˌhʌsl ən ˈbʌsl/",
+       "stress": "the HUS-tle and BUS-tle",
+       "band": "7–8",
+       "grammar": "the hustle and bustle + of city life",
+       "ex": "I love the hustle and bustle of Hanoi at night."
+      }
+     ],
+     "note": "downtown (Mỹ) = city centre (Anh) · go downtown, không nói go to downtown · the business district = khu văn phòng · the hustle and bustle = sự náo nhiệt"
+    },
+    {
+     "mean": "đông đúc, chật người",
+     "cat": "Transport & town · Đi lại (Buổi 5)",
+     "items": [
+      {
+       "w": "crowded",
+       "type": "Vocab",
+       "ipa": "/ˈkraʊdɪd/",
+       "stress": "CROWD-ed",
+       "band": "4–5",
+       "grammar": "be crowded with + N",
+       "ex": "The buses are always crowded in the morning."
+      },
+      {
+       "w": "busy",
+       "type": "Vocab",
+       "ipa": "/ˈbɪzi/",
+       "stress": "BUS-y",
+       "band": "3–3.5",
+       "grammar": "a busy street / road",
+       "ex": "My office is on a very busy street."
+      },
+      {
+       "w": "packed",
+       "type": "Vocab",
+       "ipa": "/pækt/",
+       "stress": "PACKED",
+       "band": "5.5–6.5",
+       "grammar": "-ed đọc /t/",
+       "ex": "The mall was packed on Saturday."
+      },
+      {
+       "w": "packed with people",
+       "type": "Collocation",
+       "ipa": "/ˌpækt wɪð ˈpiːpl/",
+       "stress": "PACKED with PEO-ple",
+       "band": "5.5–6.5",
+       "grammar": "be + packed with + N",
+       "ex": "The subway is packed with people at rush hour."
+      },
+      {
+       "w": "packed like sardines",
+       "type": "Idiom",
+       "ipa": "/ˌpækt laɪk sɑːrˈdiːnz/",
+       "stress": "PACKED like sar-DINES",
+       "band": "7–8",
+       "grammar": "be packed like sardines",
+       "ex": "We were packed like sardines on the bus."
+      }
+     ],
+     "note": "crowded đọc /ɪd/ ở cuối · packed mạnh hơn crowded · packed with + N · packed like sardines = chật như nêm (thân mật)"
+    },
+    {
+     "mean": "tiện lợi",
+     "cat": "Transport & town · Đi lại (Buổi 5)",
+     "items": [
+      {
+       "w": "convenient",
+       "type": "Vocab",
+       "ipa": "/kənˈviːniənt/",
+       "stress": "con-VEN-ient",
+       "band": "5.5–6.5",
+       "grammar": "more / the most convenient",
+       "ex": "Living near a subway station is very convenient."
+      },
+      {
+       "w": "handy",
+       "type": "Vocab",
+       "ipa": "/ˈhændi/",
+       "stress": "HAN-dy",
+       "band": "5.5–6.5",
+       "grammar": "it's handy + to V",
+       "ex": "It's handy to have a pharmacy next door."
+      },
+      {
+       "w": "easy to get to",
+       "type": "Collocation",
+       "ipa": "/ˌiːzi tə ˈɡet tuː/",
+       "stress": "EAS-y to GET to",
+       "band": "4–5",
+       "grammar": "S + be + easy to get to",
+       "ex": "The new mall is easy to get to by subway."
+      },
+      {
+       "w": "conveniently located",
+       "type": "Collocation",
+       "ipa": "/kənˌviːniəntli ˈloʊkeɪtɪd/",
+       "stress": "con-VEN-ient-ly LO-cat-ed",
+       "band": "7–8",
+       "grammar": "be + conveniently located + near / next to",
+       "ex": "My office is conveniently located next to a subway station."
+      }
+     ],
+     "note": "convenient đọc con-VEN-ient (3 âm tiết) · handy thân mật hơn · easy to get to = dễ đi tới · conveniently located = trang trọng, ở vị trí thuận tiện"
+    },
+    {
+     "mean": "yên bình",
+     "cat": "Transport & town · Đi lại (Buổi 5)",
+     "items": [
+      {
+       "w": "peaceful",
+       "type": "Vocab",
+       "ipa": "/ˈpiːsfl/",
+       "stress": "PEACE-ful",
+       "band": "4–5",
+       "grammar": "look / feel + peaceful",
+       "ex": "The park looks peaceful and green."
+      },
+      {
+       "w": "quiet",
+       "type": "Vocab",
+       "ipa": "/ˈkwaɪət/",
+       "stress": "QUI-et",
+       "band": "3–3.5",
+       "grammar": "quieter / the quietest",
+       "ex": "The streets are quiet after ten p.m."
+      },
+      {
+       "w": "tranquil",
+       "type": "Vocab",
+       "ipa": "/ˈtræŋkwɪl/",
+       "stress": "TRAN-quil",
+       "band": "7–8",
+       "grammar": "a tranquil lake / village",
+       "ex": "We stayed in a tranquil village in the mountains."
+      },
+      {
+       "w": "a peaceful atmosphere",
+       "type": "Collocation",
+       "ipa": "/ə ˌpiːsfl ˈætməsfɪr/",
+       "stress": "a PEACE-ful AT-mos-phere",
+       "band": "5.5–6.5",
+       "grammar": "have / enjoy + a peaceful atmosphere",
+       "ex": "The old town has a peaceful atmosphere in the morning."
+      },
+      {
+       "w": "peace and quiet",
+       "type": "Idiom",
+       "ipa": "/ˌpiːs ən ˈkwaɪət/",
+       "stress": "PEACE and QUI-et",
+       "band": "5.5–6.5",
+       "grammar": "enjoy / need + some peace and quiet",
+       "ex": "I go back home for some peace and quiet."
+      }
+     ],
+     "note": "peaceful dùng cho nơi chốn · quiet = yên tĩnh, ít tiếng · tranquil trang trọng · peace and quiet = sự yên tĩnh (danh từ)"
+    },
+    {
+     "mean": "nạp lại năng lượng",
+     "cat": "Midterm extras · Từ thêm",
+     "items": [
+      {
+       "w": "recharge",
+       "type": "Vocab",
+       "ipa": "/riˈtʃɑrdʒ/",
+       "stress": "re-CHARGE",
+       "band": "5.5–6.5",
+       "grammar": "recharge (my batteries)",
+       "ex": "I sleep late on Sundays to recharge."
+      }
+     ],
+     "note": "recharge = nghỉ ngơi lấy lại sức · chill out = thư giãn"
     }
    ]
   }

@@ -1,0 +1,158 @@
+[
+ {
+  "text": "I'd 'love to be'come a 'dentist. //",
+  "start": 108.88,
+  "end": 111.23,
+  "chunks": [
+   [
+    2.8,
+    4.66
+   ]
+  ],
+  "label": "Bài 1 · What job would you like to do in the future?"
+ },
+ {
+  "text": "I've 'always loved bi'ology, / and 'dentistry has 'great ==ca'reer 'prospects== / because 'people will 'always need 'healthy 'teeth. //",
+  "start": 111.23,
+  "end": 118.57,
+  "chunks": [
+   [
+    7.52,
+    9.25
+   ],
+   [
+    11.58,
+    14.21
+   ],
+   [
+    17.44,
+    20.06
+   ]
+  ],
+  "label": "Bài 1 · What job would you like to do in the future?"
+ },
+ {
+  "text": "Last 'year, / I 'watched a 'dentist fix my 'little 'brother's =='cavity==, / and she was 'so 'patient / that he 'stopped 'crying. //",
+  "start": 118.57,
+  "end": 126.17,
+  "chunks": [
+   [
+    23.68,
+    24.62
+   ],
+   [
+    26.17,
+    29.44
+   ],
+   [
+    33.32,
+    34.78
+   ],
+   [
+    36.85,
+    38.28
+   ]
+  ],
+  "label": "Bài 1 · What job would you like to do in the future?"
+ },
+ {
+  "text": "'That's when I 'realized / it's a 'really ==re'warding== ++ca'reer path++, / and I think I'm !!'cut 'out for!! it. //",
+  "start": 126.17,
+  "end": 132.19,
+  "chunks": [
+   [
+    40.7,
+    42.27
+   ],
+   [
+    44.44,
+    46.62
+   ],
+   [
+    49.4,
+    51.26
+   ]
+  ],
+  "label": "Bài 1 · What job would you like to do in the future?"
+ },
+ {
+  "text": "To be 'honest, / not 'really. //",
+  "start": 132.19,
+  "end": 134.9,
+  "chunks": [
+   [
+    54.12,
+    55.24
+   ],
+   [
+    56.97,
+    57.98
+   ]
+  ],
+  "label": "Bài 2 · Do you think people your age have healthy eating habits?"
+ },
+ {
+  "text": "Most 'students my 'age are 'so 'busy / that they ++'skip 'meals++ / and !!'eat ‿ on the 'go!!. //",
+  "start": 134.9,
+  "end": 140.15,
+  "chunks": [
+   [
+    59.98,
+    62.06
+   ],
+   [
+    64.75,
+    66.12
+   ],
+   [
+    68.09,
+    69.34
+   ]
+  ],
+  "label": "Bài 2 · Do you think people your age have healthy eating habits?"
+ },
+ {
+  "text": "In my 'class, for ex'ample, / lots ‿ of 'friends ++'skip 'breakfast++ / and then ++'snack be'tween 'meals++ / on =='sugary== 'drinks like 'bubble 'tea. //",
+  "start": 140.15,
+  "end": 148.54,
+  "chunks": [
+   [
+    71.59,
+    73.43
+   ],
+   [
+    75.86,
+    77.95
+   ],
+   [
+    80.63,
+    82.43
+   ],
+   [
+    84.83,
+    87.15
+   ]
+  ],
+  "label": "Bài 2 · Do you think people your age have healthy eating habits?"
+ },
+ {
+  "text": "As ‿ a 'future 'dentist, / I find it a bit 'worrying, / because that's a 'major 'cause ‿ of ++'tooth de'cay++. //",
+  "start": 148.54,
+  "end": 155.02,
+  "chunks": [
+   [
+    90.46,
+    92.14
+   ],
+   [
+    94.42,
+    96.14
+   ],
+   [
+    98.46,
+    101.18
+   ]
+  ],
+  "label": "Bài 2 · Do you think people your age have healthy eating habits?"
+ }
+]
