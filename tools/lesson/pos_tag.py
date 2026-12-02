@@ -5,13 +5,13 @@
   python3 tools/lesson/pos_tag.py data/lessons.json            # gắn cho mọi bộ, chỉ thẻ chưa có pos
   python3 tools/lesson/pos_tag.py data/lessons.json --redo     # gắn lại hết
 
-Giá trị: "danh từ" · "động từ" · "tính từ" · "trạng từ" · "cụm động từ" · "cụm danh từ" · "cụm tính từ" ·
-"phrasal verb" · "idiom". Web dùng ở 🧩 Crossword (gợi ý từ loại). make_deck.py gọi tag_item() nếu có spaCy.
+Giá trị (tiếng Anh, > 4 chữ thì viết tắt): "noun" · "verb" · "adj." · "adv." · "n. phr." · "v. phr." · "adj. phr." ·
+"adv. phr." · "phr. v." (phrasal verb) · "idm." (idiom). Web dùng ở 🧩 Crossword (gợi ý từ loại). make_deck.py gọi tag_item() nếu có spaCy.
 """
 import json, re, sys
 
-POS_VI = {"NOUN": "danh từ", "PROPN": "danh từ", "VERB": "động từ", "AUX": "động từ", "ADJ": "tính từ", "ADV": "trạng từ"}
-PHRASE_VI = {"NOUN": "cụm danh từ", "PROPN": "cụm danh từ", "VERB": "cụm động từ", "AUX": "cụm động từ", "ADJ": "cụm tính từ", "ADV": "cụm trạng từ"}
+POS_VI = {"NOUN": "noun", "PROPN": "noun", "VERB": "verb", "AUX": "verb", "ADJ": "adj.", "ADV": "adv."}
+PHRASE_VI = {"NOUN": "n. phr.", "PROPN": "n. phr.", "VERB": "v. phr.", "AUX": "v. phr.", "ADJ": "adj. phr.", "ADV": "adv. phr."}
 PH = re.compile(r"^(sth|sb|sb's|one's|someone|something|somebody|somebody's)$", re.I)
 _nlp = None
 
@@ -63,9 +63,9 @@ def head_pos(tokens):
 def tag_item(it):
     typ = it.get("type", "")
     if typ == "Phrasal verb":
-        return "phrasal verb"
+        return "phr. v."
     if typ == "Idiom":
-        return "idiom"
+        return "idm."
     words = core(it.get("w", ""))
     if not words:
         return ""
@@ -77,7 +77,7 @@ def tag_item(it):
         return POS_VI.get(toks[0].pos_, "")
     p = PHRASE_VI.get(head_pos(toks), "")
     if not p and words[0].lower() in ("a", "an", "the"):
-        p = "cụm danh từ"
+        p = "n. phr."
     return p
 
 

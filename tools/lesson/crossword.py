@@ -7,8 +7,8 @@
 File từ (mẫu tools/lesson/crossword/dt7.txt):
   #id=dt7
   #sub=Session 7 · words from Session 4–5
-  commute|Vocab|5.5–6.5|danh từ|the trip you make every day between home and work|đi lại hằng ngày|My commute takes forty minutes.|
-  (cột: cụm hiển thị | Vocab / Phrasal verb / Idiom | band | từ loại (danh từ · động từ · tính từ · trạng từ · cụm động từ…) |
+  commute|Vocab|5.5–6.5|noun|the trip you make every day between home and work|đi lại hằng ngày|My commute takes forty minutes.|
+  (cột: cụm hiển thị | Vocab / Phrasal verb / Idiom | band | từ loại (noun · verb · adj. · adv. · n. phr. · v. phr. · phr. v. · idm.) |
    gợi ý tiếng Anh (không chứa đáp án) | nghĩa Việt | câu ví dụ ngắn ≤ 12 từ có chứa đúng từ (web tự che) | ảnh .png (trống = lấy từ --pptx))
 
 Ra: <id>.html = 1 file HTML độc lập (template.html + dữ liệu, ảnh nhúng sẵn) → publish đè lên artifact Crossword cố định của lớp;

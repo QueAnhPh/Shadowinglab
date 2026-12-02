@@ -91,7 +91,7 @@ function start(D){
   let cur=order[0].k,dir=order[0].d;
   function card(){const w=D.words[cur];
     $('qn').textContent=w.n+' '+(w.d==='A'?'Across':'Down');$('qe').textContent=w.enum;
-    $('qt').innerHTML=`<span style="background:${COL[w.type]}">${w.type}</span>${w.pos?`<span style="background:#16181d">${w.pos}</span>`:''}<span style="background:var(--mute)">band ${w.band}</span>`;
+    $('qt').innerHTML=`<span style="background:${COL[w.type]}">${w.type}</span>${w.pos&&!/^(phr\. v\.|idm\.)$/.test(w.pos)?`<span style="background:#16181d">${w.pos}</span>`:''}<span style="background:var(--mute)">band ${w.band}</span>`;
     $('qex').textContent=w.ex?'e.g. '+w.ex:'';
     $('qi').src=w.img;$('qen').textContent=w.en;$('qvi').textContent=w.vi;
     $('qa').textContent=shown.has(cur)?w.disp.toUpperCase():'';$('show').textContent=shown.has(cur)?'Hide':'Show answer';
