@@ -593,6 +593,64 @@
     "dt-w20261126-thu-tue-l",
     "dt-w20261126-thu-wed-l"
    ]
+  },
+  {
+   "id": "hw-dt-w20261203-duc-s",
+   "skill": "Speaking",
+   "session": 7,
+   "title": "Bài tập tuần · Speaking",
+   "deadline": "2026-12-10",
+   "deadlineAt": "15:30",
+   "note": "Thứ Năm, Thứ Sáu: mỗi ngày 2 câu Part 1 (A.R.E. + F, dùng can / could) · Thứ Bảy: Shadowing Buổi 7 (My first internship) (mở khi giáo viên đăng), shadow 3 lần. Ôn flashcard Jobs, Work & Study trước.",
+   "lessons": [
+    "dt-w20261203-duc-thu",
+    "dt-w20261203-duc-fri"
+   ]
+  },
+  {
+   "id": "hw-dt-w20261203-duc-l",
+   "skill": "Listening",
+   "session": 7,
+   "title": "Bài tập tuần · Listening",
+   "deadline": "2026-12-10",
+   "deadlineAt": "15:30",
+   "note": "Thứ Hai, Thứ Ba: nghe Part 1 short-answer questions (5 câu/ngày) · Thứ Tư: nghe Part 2 short-answer (8 câu). Nghe 1 lần như thi thật, tối đa 2 từ và/hoặc 1 số.",
+   "lessons": [
+    "dt-w20261203-duc-mon",
+    "dt-w20261203-duc-tue",
+    "dt-w20261203-duc-wed"
+   ]
+  },
+  {
+   "id": "hw-dt-w20261203-thu-s",
+   "skill": "Speaking",
+   "session": 7,
+   "title": "Bài tập tuần · Speaking",
+   "deadline": "2026-12-10",
+   "deadlineAt": "15:30",
+   "note": "Mỗi ngày 1 câu Part 1: đọc 🧭 phân tích, ghi từ khóa A / R / E / F, ghi âm thử rồi nộp · Thứ Bảy thêm Shadowing Buổi 7 (My first internship) (mở khi giáo viên đăng).",
+   "lessons": [
+    "dt-w20261203-thu-thu",
+    "dt-w20261203-thu-fri",
+    "dt-w20261203-thu-sat",
+    "dt-w20261203-thu-mon-s",
+    "dt-w20261203-thu-tue-s",
+    "dt-w20261203-thu-wed-s"
+   ]
+  },
+  {
+   "id": "hw-dt-w20261203-thu-l",
+   "skill": "Listening",
+   "session": 7,
+   "title": "Bài tập tuần · Listening",
+   "deadline": "2026-12-10",
+   "deadlineAt": "15:30",
+   "note": "Thứ Hai, Thứ Ba: nghe Part 1 short-answer questions (bản hỗ trợ, 5 câu/ngày) · Thứ Tư: nghe Part 2 short-answer câu 11–16. Nghe chậm 1 lần rồi làm thật.",
+   "lessons": [
+    "dt-w20261203-thu-mon-l",
+    "dt-w20261203-thu-tue-l",
+    "dt-w20261203-thu-wed-l"
+   ]
   }
  ],
  "lessons": [
@@ -15977,6 +16035,2029 @@
      ]
     }
    ]
+  },
+  {
+   "id": "dt-w20261203-duc-thu",
+   "session": 7,
+   "topic": "Jobs, Work & Study",
+   "deck": "dt7",
+   "for": [
+    "duc"
+   ],
+   "opens": "2026-12-03",
+   "opensAt": "17:00",
+   "type": "speak",
+   "skill": "Speaking",
+   "title": "Part 1 · Hard parts of study & salary",
+   "subtitle": "Part 1 A.R.E. + Feeling · ghi từ khóa → ghi âm thử → nộp",
+   "sentences": [
+    {
+     "free": true,
+     "part": "Part 1",
+     "label": "Part 1 · Work or studies",
+     "q": "What is the most difficult part of your studies or your internship?",
+     "hint": "stressful, a tight deadline, under pressure, thesis",
+     "demo": {
+      "q": "What is the most difficult part of learning to drive?",
+      "notes": {
+       "A": "parking · the hardest",
+       "R": "small space · can't see behind",
+       "E": "last Sunday · tried 5 times · teacher laughed",
+       "F": "embarrassed · but better now"
+      }
+     }
+    },
+    {
+     "free": true,
+     "part": "Part 1",
+     "label": "Part 1 · Salary",
+     "q": "Is salary the most important thing for you when you choose a job?",
+     "hint": "a decent salary, work-life balance, career prospects, make ends meet",
+     "demo": {
+      "q": "Is price the most important thing for you when you buy a phone?",
+      "notes": {
+       "A": "not really · quality first",
+       "R": "cheap phone · breaks fast",
+       "E": "last year · bought a cheap one · broke after 3 months",
+       "F": "regret · now save money first"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "dt-w20261203-duc-fri",
+   "session": 7,
+   "topic": "Jobs, Work & Study",
+   "deck": "dt7",
+   "for": [
+    "duc"
+   ],
+   "opens": "2026-12-04",
+   "type": "speak",
+   "skill": "Speaking",
+   "title": "Part 1 · Childhood dream job & colleagues",
+   "subtitle": "Part 1 A.R.E. + Feeling · ghi từ khóa → ghi âm thử → nộp",
+   "sentences": [
+    {
+     "free": true,
+     "part": "Part 1",
+     "label": "Part 1 · Childhood dreams",
+     "q": "What job did you want to do when you were a child?",
+     "hint": "a dream job, could, career, start out as",
+     "demo": {
+      "q": "What sport did you want to play when you were a child?",
+      "notes": {
+       "A": "football · wanted to be a player",
+       "R": "my dad · watched every match",
+       "E": "age 10 · school team · couldn't run fast",
+       "F": "a bit sad · but now just for fun"
+      }
+     }
+    },
+    {
+     "free": true,
+     "part": "Part 1",
+     "label": "Part 1 · Work or studies",
+     "q": "Do you get along well with your classmates or your colleagues?",
+     "hint": "get along with, colleague, work in a team, teamwork",
+     "demo": {
+      "q": "Do you get along well with your neighbors?",
+      "notes": {
+       "A": "yes · most of them",
+       "R": "friendly · help each other",
+       "E": "last month · power cut · neighbor lent a fan",
+       "F": "lucky · warm"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "dt-w20261203-duc-mon",
+   "session": 7,
+   "topic": "Jobs, Work & Study",
+   "deck": "dt7",
+   "for": [
+    "duc"
+   ],
+   "opens": "2026-12-07",
+   "title": "Nghe Part 1 · Hotel internship (câu 1–5)",
+   "subtitle": "Short-answer questions · 5 câu · 30 giây đọc đề → nghe 1 lần như thi thật → xem 🔑 từ khóa + giải thích",
+   "prep": 30,
+   "type": "gap",
+   "skill": "Listening",
+   "part": "Part 1",
+   "audio": "media/dt-w20261203-l1a.mp3",
+   "instructions": "Answer the questions below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "heading": "Riverside Hotel – Summer Internship (Questions 1–5)",
+   "rows": [
+    "## Riverside Hotel · Summer internship",
+    "Which [[department]] does Kevin want to [[work in]]? {1}",
+    "What is Kevin's [[family name]]? {2}",
+    "[[How many weeks]] is the internship [[this year]]? {3}",
+    "[[How much]] do [[interns]] earn [[per hour]]? {4}",
+    "What must Kevin [[send with]] his résumé? {5}"
+   ],
+   "transcript": [
+    {
+     "sp": "Sarah",
+     "t": "Good afternoon, Riverside Hotel, Human Resources. Sarah speaking.",
+     "at": 18.08
+    },
+    {
+     "sp": "Kevin",
+     "t": "Hi, Sarah. My name's Kevin. I'm a final-year student, and I saw your advert for a summer [[internship]]. Is it still open?",
+     "at": 23.84
+    },
+    {
+     "sp": "Sarah",
+     "t": "Yes, it is. [[Which department]] are you interested in? We have places in the kitchen, at the front desk, and in sales.",
+     "at": 34.95
+    },
+    {
+     "sp": "Kevin",
+     "t": "Well, I'm a tourism student, so [[at first]] I thought about sales. [[But actually]], I'm better at talking to guests face to face. So I'd like to [[apply for]] the **front desk**.",
+     "at": 43.71,
+     "q": 1
+    },
+    {
+     "sp": "Sarah",
+     "t": "Good choice. Can I take your [[full name]], please?",
+     "at": 55.91
+    },
+    {
+     "sp": "Kevin",
+     "t": "Sure. It's Kevin **Ashford**. That's **A, S, H, F, O, R, D.**",
+     "at": 60.75,
+     "q": 2
+    },
+    {
+     "sp": "Sarah",
+     "t": "Thanks, Kevin. Do you have any questions about the internship?",
+     "at": 67.92
+    },
+    {
+     "sp": "Kevin",
+     "t": "Yes. [[How long]] is it? My friend did it [[last year]], and he said it was eight weeks.",
+     "at": 72.88
+    },
+    {
+     "sp": "Sarah",
+     "t": "That's right, it was eight weeks [[last year]]. [[But this year]] we've made it longer, [[so now]] it's **ten weeks**, from June to August.",
+     "at": 80.59,
+     "q": 3
+    },
+    {
+     "sp": "Kevin",
+     "t": "**Ten weeks.** Great. And is it [[paid]]? A lot of hotels only offer unpaid internships.",
+     "at": 89.1,
+     "q": 3
+    },
+    {
+     "sp": "Sarah",
+     "t": "We pay all our [[interns]]. Our [[full-time staff]] start at fifteen dollars an hour, and [[interns get]] **twelve dollars** [[an hour]].",
+     "at": 98.1,
+     "q": 4
+    },
+    {
+     "sp": "Kevin",
+     "t": "**Twelve dollars.** That's fine. What do I need to [[send]] you? Should I send a photo [[with my résumé]]?",
+     "at": 106.43,
+     "q": 4
+    },
+    {
+     "sp": "Sarah",
+     "t": "[[No, we don't need a photo]]. Just send your résumé [[and]] a short **cover letter**. Tell us why you want to work in a hotel.",
+     "at": 115.61,
+     "q": 5
+    },
+    {
+     "sp": "Kevin",
+     "t": "**A cover letter.** OK, I can do that.",
+     "at": 123.81,
+     "q": 5
+    }
+   ],
+   "sentences": [
+    {
+     "label": "Câu 1"
+    },
+    {
+     "label": "Câu 2"
+    },
+    {
+     "label": "Câu 3"
+    },
+    {
+     "label": "Câu 4"
+    },
+    {
+     "label": "Câu 5"
+    }
+   ],
+   "strategy": [
+    "<b>Đọc trước 30 giây:</b> khoanh <b>từ để hỏi</b> mỗi câu và đoán loại đáp án: <i>Which department</i> → bộ phận · <i>How many / How much</i> → số · <i>On what date</i> → ngày · <i>What … name</i> → tên (thường có đánh vần).",
+    "<b>Linear thinking:</b> câu hỏi đi <b>theo thứ tự audio</b>. Mắt đặt ở câu đang nghe <b>và</b> từ khóa câu kế tiếp; nghe thấy từ khóa câu sau mà chưa có đáp án → bỏ, đi tiếp.",
+    "<b>Bẫy đổi ý / xưa – nay:</b> thông tin đầu thường sai. Chờ <i>but actually · last year … but this year · usually … but · No, we don't need … · the website is wrong</i>.",
+    "<b>Giới hạn từ:</b> NO MORE THAN TWO WORDS AND/OR A NUMBER → bỏ từ thừa (<i>a short cover letter</i> → <b>cover letter</b>). Nộp xong đọc 🔑 từ khóa ⇄ synonym và nghe lại theo transcript chạy."
+   ],
+   "qs": {
+    "1": {
+     "ans": [
+      "front desk",
+      "the front desk",
+      "reception"
+     ],
+     "form": [
+      "Danh từ (bộ phận)",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "department",
+       "N",
+       "places in the kitchen, at the front desk, and in sales"
+      ],
+      [
+       "want to work in",
+       "V",
+       "I'd like to apply for"
+      ]
+     ],
+     "why": [
+      "Câu hỏi <b>Which department</b> → đáp án là 1 <b>bộ phận</b>; Sarah đưa 3 lựa chọn: kitchen, front desk, sales.",
+      "<i>sales</i> chỉ là ý [[at first]] → [[But actually]] đổi ý → bẫy.",
+      "<i>I'd like to</i> [[apply for]] (= want to work in) the **front desk** → front desk (2 từ)."
+     ]
+    },
+    "2": {
+     "ans": [
+      "Ashford"
+     ],
+     "form": [
+      "Tên riêng (viết hoa)",
+      "Danh từ thường"
+     ],
+     "kw": [
+      [
+       "family name",
+       "N",
+       "full name · spelling"
+      ]
+     ],
+     "why": [
+      "<b>Family name</b> = surname = họ → đề đã cho tên <i>Kevin</i>, chỉ cần phần sau.",
+      "Kevin đánh vần **A, S, H, F, O, R, D** → Ashford (dễ thiếu H: <i>Asford</i>)."
+     ]
+    },
+    "3": {
+     "ans": [
+      "10",
+      "ten",
+      "10 weeks",
+      "ten weeks"
+     ],
+     "form": [
+      "Số",
+      "Chữ"
+     ],
+     "kw": [
+      [
+       "How many weeks",
+       "N",
+       "how long"
+      ],
+      [
+       "this year",
+       "N",
+       "but this year … so now"
+      ]
+     ],
+     "why": [
+      "<i>eight weeks</i> đi với [[last year]] → bẫy xưa – nay.",
+      "[[But this year]] … [[so now]] it's **ten weeks** → 10."
+     ]
+    },
+    "4": {
+     "ans": [
+      "12",
+      "$12",
+      "12 dollars",
+      "twelve dollars",
+      "twelve"
+     ],
+     "form": [
+      "Số (tiền)",
+      "Danh từ"
+     ],
+     "kw": [
+      [
+       "interns",
+       "N",
+       "interns get"
+      ],
+      [
+       "per hour",
+       "N",
+       "an hour"
+      ]
+     ],
+     "why": [
+      "$15 = lương [[full-time staff]] → bẫy (có thật nhưng không phải intern).",
+      "[[interns get]] **twelve dollars** [[an hour]] → 12; Kevin nhắc lại <i>Twelve dollars</i>."
+     ]
+    },
+    "5": {
+     "ans": [
+      "cover letter",
+      "a cover letter"
+     ],
+     "form": [
+      "Danh từ (giấy tờ)",
+      "Tính từ"
+     ],
+     "kw": [
+      [
+       "send with his résumé",
+       "V",
+       "send your résumé and a short cover letter"
+      ]
+     ],
+     "why": [
+      "<i>photo</i> → [[No, we don't need a photo]] → bẫy nhắc rồi phủ định.",
+      "send your résumé [[and]] a short **cover letter** → cover letter (bỏ <i>short</i> cho đủ 2 từ)."
+     ]
+    }
+   }
+  },
+  {
+   "id": "dt-w20261203-duc-tue",
+   "session": 7,
+   "topic": "Jobs, Work & Study",
+   "deck": "dt7",
+   "for": [
+    "duc"
+   ],
+   "opens": "2026-12-08",
+   "title": "Nghe Part 1 · Hotel internship (câu 6–10)",
+   "subtitle": "Short-answer questions · 5 câu · 30 giây đọc đề → nghe 1 lần như thi thật → xem 🔑 từ khóa + giải thích",
+   "prep": 30,
+   "type": "gap",
+   "skill": "Listening",
+   "part": "Part 1",
+   "audio": "media/dt-w20261203-l1b.mp3",
+   "instructions": "Answer the questions below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "heading": "Riverside Hotel – Summer Internship (Questions 6–10)",
+   "rows": [
+    "## Riverside Hotel · Applying and interviews",
+    "On what [[date]] do [[applications close]]? {6}",
+    "On which [[street]] are the [[interviews]]? {7}",
+    "What will Kevin do [[after the questions]] in the interview? {8}",
+    "[[How many interns]] will the hotel take [[this summer]]? {9}",
+    "What do interns get [[free]] [[every day]]? {10}"
+   ],
+   "transcript": [
+    {
+     "sp": "Sarah",
+     "t": "So, Kevin, you'll need to send everything before the [[deadline]].",
+     "at": 18.02
+    },
+    {
+     "sp": "Kevin",
+     "t": "When is that? I think the website says the thirty-first of December.",
+     "at": 22.21
+    },
+    {
+     "sp": "Sarah",
+     "t": "[[A lot of students think that]], but the website is [[wrong]]. Applications [[actually close]] on the **twenty-eighth of December**.",
+     "at": 28.25,
+     "q": 6
+    },
+    {
+     "sp": "Kevin",
+     "t": "**The twenty-eighth.** I'll write that down. And [[where are the interviews]]? At the hotel?",
+     "at": 35.94,
+     "q": 6
+    },
+    {
+     "sp": "Sarah",
+     "t": "[[No]]. The hotel is on Mill Road, [[but the interviews]] are at our head office on **Bridge Street**. It's a ten-minute walk from here.",
+     "at": 43.75,
+     "q": 7
+    },
+    {
+     "sp": "Kevin",
+     "t": "**Bridge Street.** Got it. [[What happens in the interview]]? Is it just questions?",
+     "at": 52.39,
+     "q": 7
+    },
+    {
+     "sp": "Sarah",
+     "t": "[[First]], the manager asks you some questions about your studies and your skills. [[Then]] you do a short **role-play**. You check in a guest, just like a real receptionist.",
+     "at": 59.99,
+     "q": 8
+    },
+    {
+     "sp": "Kevin",
+     "t": "**A role-play.** That sounds a bit scary, but it's good practice. [[How many interns]] are you taking [[this summer]]?",
+     "at": 70.55,
+     "q": 8
+    },
+    {
+     "sp": "Sarah",
+     "t": "[[Usually]] we take six. [[But this summer]] the hotel is very busy, so we're taking **nine**.",
+     "at": 79.23,
+     "q": 9
+    },
+    {
+     "sp": "Kevin",
+     "t": "**Nine.** That's good news. Oh, one more thing. Is [[parking free]] for interns?",
+     "at": 85.45,
+     "q": 9
+    },
+    {
+     "sp": "Sarah",
+     "t": "I'm afraid [[parking isn't free]]. [[But]] you'll get a [[free]] **lunch** [[every day]] in the staff canteen.",
+     "at": 93.04,
+     "q": 10
+    },
+    {
+     "sp": "Kevin",
+     "t": "**A free lunch.** Perfect. Thank you so much, Sarah. I'll send in my application this week.",
+     "at": 99.12,
+     "q": 10
+    },
+    {
+     "sp": "Sarah",
+     "t": "You're welcome, Kevin. Good luck!",
+     "at": 107.34
+    }
+   ],
+   "sentences": [
+    {
+     "label": "Câu 6"
+    },
+    {
+     "label": "Câu 7"
+    },
+    {
+     "label": "Câu 8"
+    },
+    {
+     "label": "Câu 9"
+    },
+    {
+     "label": "Câu 10"
+    }
+   ],
+   "strategy": [
+    "<b>Đọc trước 30 giây:</b> khoanh <b>từ để hỏi</b> mỗi câu và đoán loại đáp án: <i>Which department</i> → bộ phận · <i>How many / How much</i> → số · <i>On what date</i> → ngày · <i>What … name</i> → tên (thường có đánh vần).",
+    "<b>Linear thinking:</b> câu hỏi đi <b>theo thứ tự audio</b>. Mắt đặt ở câu đang nghe <b>và</b> từ khóa câu kế tiếp; nghe thấy từ khóa câu sau mà chưa có đáp án → bỏ, đi tiếp.",
+    "<b>Bẫy đổi ý / xưa – nay:</b> thông tin đầu thường sai. Chờ <i>but actually · last year … but this year · usually … but · No, we don't need … · the website is wrong</i>.",
+    "<b>Giới hạn từ:</b> NO MORE THAN TWO WORDS AND/OR A NUMBER → bỏ từ thừa (<i>a short cover letter</i> → <b>cover letter</b>). Nộp xong đọc 🔑 từ khóa ⇄ synonym và nghe lại theo transcript chạy."
+   ],
+   "qs": {
+    "6": {
+     "ans": [
+      "28 December",
+      "December 28",
+      "28th December",
+      "December 28th",
+      "28/12",
+      "28 Dec"
+     ],
+     "form": [
+      "Ngày + tháng",
+      "Tên riêng"
+     ],
+     "kw": [
+      [
+       "applications close",
+       "V",
+       "applications actually close"
+      ]
+     ],
+     "why": [
+      "<i>thirty-first</i> = website ghi, nhưng [[the website is wrong]] → bẫy.",
+      "Applications [[actually close]] on the **twenty-eighth of December** → 28 December."
+     ]
+    },
+    "7": {
+     "ans": [
+      "Bridge Street",
+      "Bridge St",
+      "Bridge"
+     ],
+     "form": [
+      "Tên đường (viết hoa)",
+      "Số"
+     ],
+     "kw": [
+      [
+       "street",
+       "N",
+       "head office on Bridge Street"
+      ],
+      [
+       "interviews",
+       "N",
+       "the interviews are at"
+      ]
+     ],
+     "why": [
+      "Mill Road = địa chỉ <b>khách sạn</b>, không phải nơi phỏng vấn → bẫy.",
+      "[[but the interviews]] are at our head office on **Bridge Street**."
+     ]
+    },
+    "8": {
+     "ans": [
+      "role-play",
+      "a role-play",
+      "role play",
+      "a role play",
+      "roleplay"
+     ],
+     "form": [
+      "Danh từ (hoạt động)",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "after the questions",
+       "Adv",
+       "First … Then"
+      ]
+     ],
+     "why": [
+      "[[First]] = questions (đã có trong đề) → [[Then]] = bước <b>sau</b> → **role-play**."
+     ]
+    },
+    "9": {
+     "ans": [
+      "9",
+      "nine"
+     ],
+     "form": [
+      "Số",
+      "Chữ"
+     ],
+     "kw": [
+      [
+       "How many interns",
+       "N",
+       "how many interns"
+      ],
+      [
+       "this summer",
+       "N",
+       "but this summer"
+      ]
+     ],
+     "why": [
+      "six = [[Usually]] (mọi năm) → bẫy.",
+      "[[But this summer]] … we're taking **nine** → 9."
+     ]
+    },
+    "10": {
+     "ans": [
+      "lunch",
+      "a free lunch",
+      "free lunch",
+      "lunches"
+     ],
+     "form": [
+      "Danh từ",
+      "Tính từ"
+     ],
+     "kw": [
+      [
+       "free",
+       "Adj",
+       "you'll get a free lunch"
+      ],
+      [
+       "every day",
+       "Adv",
+       "every day"
+      ]
+     ],
+     "why": [
+      "[[parking isn't free]] → bẫy nhắc rồi phủ định.",
+      "[[But]] you'll get a [[free]] **lunch** [[every day]] → lunch."
+     ]
+    }
+   }
+  },
+  {
+   "id": "dt-w20261203-duc-wed",
+   "session": 7,
+   "topic": "Jobs, Work & Study",
+   "deck": "dt7",
+   "for": [
+    "duc"
+   ],
+   "opens": "2026-12-09",
+   "title": "Nghe Part 2 · City Youth Career Hub (short-answer)",
+   "subtitle": "Part 2 · 8 câu trả lời ngắn · 30 giây đọc đề → nghe 1 lần → xem 🔑 từ khóa + phân tích",
+   "prep": 30,
+   "type": "gap",
+   "skill": "Listening",
+   "part": "Part 2",
+   "audio": "media/dt-w20261203-l2.mp3",
+   "instructions": "Answer the questions below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "heading": "City Youth Career Hub · Questions 11–18",
+   "rows": [
+    "## City Youth Career Hub",
+    "In which [[month]] did the Career Hub [[open to the public]]? {11}",
+    "On which [[floor]] is the Career Hub? {12}",
+    "[[How much]] does a one-to-one session cost for [[students]]? {13}",
+    "[[How long]] does [[each résumé check]] take? {14}",
+    "On which [[day]] are [[practice interviews]] held [[now]]? {15}",
+    "[[How]] should people [[book]] a session? {16}",
+    "Which [[industry]] has [[the most job adverts]] this month? {17}",
+    "What is the [[real name]] of the [[Friday evening]] event? {18}"
+   ],
+   "transcript": [
+    {
+     "sp": "Anna",
+     "t": "Good morning, everyone. I'm Anna from the City Youth Career Hub, and I'd like to tell you how we can help you find your first job.",
+     "at": 21.21
+    },
+    {
+     "sp": "Anna",
+     "t": "First, a little history. The building was finished in March, [[but]] we [[only opened our doors to the public]] in **May**. Since then, more than two thousand young people have visited us.",
+     "at": 30.53,
+     "q": 11
+    },
+    {
+     "sp": "Anna",
+     "t": "You can find us in the Central Library building. Many visitors go to the [[ground floor]], [[but that's the library itself]]. The Career Hub is on the **third floor**, right next to the lifts.",
+     "at": 43.31,
+     "q": 12
+    },
+    {
+     "sp": "Anna",
+     "t": "Now, what do we offer? Our most popular service is a [[one-to-one session]] with a career adviser. For [[most people]], a session costs twenty dollars. [[But for students and fresh graduates]], it's [[completely]] **free**.",
+     "at": 56.89,
+     "q": 13
+    },
+    {
+     "sp": "Anna",
+     "t": "We also [[check résumés]]. We [[used to]] give each person fifteen minutes, [[but that wasn't enough]] time. [[So now]], each résumé check [[takes]] **twenty-five minutes**.",
+     "at": 73.16,
+     "q": 14
+    },
+    {
+     "sp": "Anna",
+     "t": "If you're nervous about job interviews, come to our [[practice interviews]]. They [[used to be on Fridays]]. [[But now]] they happen every **Tuesday**, from two until five.",
+     "at": 85.23,
+     "q": 15
+    },
+    {
+     "sp": "Anna",
+     "t": "[[How do you book]]? Please [[don't phone us]], because our lines are always busy. [[Instead]], book every session through our **website**. It only takes a minute.",
+     "at": 97.83,
+     "q": 16
+    },
+    {
+     "sp": "Anna",
+     "t": "Which jobs can you find on our board? [[Most people expect]] to see tech jobs first. [[Actually]], this month [[most of the job adverts]] are in **tourism**, because a lot of new hotels are opening.",
+     "at": 110.31,
+     "q": 17
+    },
+    {
+     "sp": "Anna",
+     "t": "And finally, every [[Friday evening]] we have an [[event]] where you can meet employers and other job seekers. [[Some people call it]] the networking night, [[but its real name]] is **Job Club**. So come along, and good luck with your job hunting.",
+     "at": 124.23,
+     "q": 18
+    }
+   ],
+   "sentences": [
+    {
+     "label": "Câu 11"
+    },
+    {
+     "label": "Câu 12"
+    },
+    {
+     "label": "Câu 13"
+    },
+    {
+     "label": "Câu 14"
+    },
+    {
+     "label": "Câu 15"
+    },
+    {
+     "label": "Câu 16"
+    },
+    {
+     "label": "Câu 17"
+    },
+    {
+     "label": "Câu 18"
+    }
+   ],
+   "strategy": [
+    "<b>30 giây đọc đề:</b> đọc tiêu đề (trung tâm hướng nghiệp cho người trẻ) → khoanh <b>từ để hỏi</b>: <i>In which month · On which floor · How much · How long · On which day · How · Which industry · What … name</i> → đoán loại đáp án.",
+    "<b>Linear thinking:</b> 1 người nói, câu hỏi đi đúng thứ tự 11 → 18. Mắt ở câu đang nghe + từ khóa câu kế tiếp (<i>floor → students → résumé → interviews → book</i>); lỡ câu nào thì bỏ, đi tiếp.",
+    "<b>Bẫy Part 2:</b> xưa – nay (<i>used to … but now / so now</i>) · nhắc rồi phủ định (<i>don't phone us … Instead</i>) · đoán sai (<i>Most people expect … Actually</i>) · tên gọi khác (<i>Some people call it … but its real name</i>).",
+    "<b>Giới hạn từ:</b> NO MORE THAN TWO WORDS AND/OR A NUMBER; không viết cả câu. Nộp xong xem 🔑 từ khóa ⇄ synonym + các bước giải thích, rồi nghe lại theo transcript chạy."
+   ],
+   "qs": {
+    "11": {
+     "ans": [
+      "May"
+     ],
+     "form": [
+      "Tháng (viết hoa)",
+      "Số"
+     ],
+     "kw": [
+      [
+       "open to the public",
+       "V",
+       "only opened our doors to the public"
+      ]
+     ],
+     "why": [
+      "March = tòa nhà <b>xây xong</b>, không phải mở cửa → bẫy.",
+      "[[but]] we [[only opened our doors to the public]] in **May** → May."
+     ]
+    },
+    "12": {
+     "ans": [
+      "third",
+      "3rd",
+      "third floor",
+      "3rd floor",
+      "the third floor"
+     ],
+     "form": [
+      "Số thứ tự (tầng)",
+      "Tên riêng"
+     ],
+     "kw": [
+      [
+       "floor",
+       "N",
+       "on the third floor"
+      ]
+     ],
+     "why": [
+      "[[ground floor]] = thư viện, [[but that's the library itself]] → bẫy.",
+      "The Career Hub is on the **third floor**."
+     ]
+    },
+    "13": {
+     "ans": [
+      "free",
+      "nothing",
+      "$0",
+      "0",
+      "zero"
+     ],
+     "form": [
+      "Tính từ / số tiền",
+      "Danh từ"
+     ],
+     "kw": [
+      [
+       "students",
+       "N",
+       "students and fresh graduates"
+      ],
+      [
+       "How much",
+       "N",
+       "costs … completely free"
+      ]
+     ],
+     "why": [
+      "$20 = [[most people]] → bẫy.",
+      "[[But for students and fresh graduates]], it's [[completely]] **free**."
+     ]
+    },
+    "14": {
+     "ans": [
+      "25 minutes",
+      "25",
+      "twenty-five minutes",
+      "twenty-five",
+      "25 mins"
+     ],
+     "form": [
+      "Số + đơn vị",
+      "Chữ"
+     ],
+     "kw": [
+      [
+       "How long",
+       "N",
+       "takes"
+      ],
+      [
+       "each résumé check",
+       "N",
+       "each résumé check"
+      ]
+     ],
+     "why": [
+      "fifteen = [[used to]] (trước đây) [[but that wasn't enough]] → bẫy xưa – nay.",
+      "[[So now]], each résumé check [[takes]] **twenty-five minutes**."
+     ]
+    },
+    "15": {
+     "ans": [
+      "Tuesday",
+      "Tuesdays",
+      "every Tuesday",
+      "Tue"
+     ],
+     "form": [
+      "Thứ trong tuần (viết hoa)",
+      "Số"
+     ],
+     "kw": [
+      [
+       "now",
+       "Adv",
+       "but now"
+      ],
+      [
+       "practice interviews",
+       "N",
+       "practice interviews"
+      ]
+     ],
+     "why": [
+      "Fridays = [[used to be on Fridays]] → bẫy xưa – nay.",
+      "[[But now]] they happen every **Tuesday**."
+     ]
+    },
+    "16": {
+     "ans": [
+      "website",
+      "the website",
+      "online",
+      "through the website",
+      "their website",
+      "our website"
+     ],
+     "form": [
+      "Danh từ (cách đặt lịch)",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "How should people book",
+       "V",
+       "How do you book"
+      ]
+     ],
+     "why": [
+      "[[don't phone us]] → bẫy nhắc rồi phủ định.",
+      "[[Instead]], book every session through our **website**."
+     ]
+    },
+    "17": {
+     "ans": [
+      "tourism",
+      "tourism jobs",
+      "the tourism industry",
+      "hotels"
+     ],
+     "form": [
+      "Danh từ (ngành)",
+      "Tính từ"
+     ],
+     "kw": [
+      [
+       "the most job adverts",
+       "N",
+       "most of the job adverts"
+      ]
+     ],
+     "why": [
+      "tech = [[Most people expect]] → bẫy.",
+      "[[Actually]] … [[most of the job adverts]] are in **tourism**."
+     ]
+    },
+    "18": {
+     "ans": [
+      "Job Club",
+      "the Job Club",
+      "job club"
+     ],
+     "form": [
+      "Tên riêng (viết hoa)",
+      "Số"
+     ],
+     "kw": [
+      [
+       "real name",
+       "N",
+       "its real name is"
+      ],
+      [
+       "Friday evening event",
+       "N",
+       "every Friday evening … an event"
+      ]
+     ],
+     "why": [
+      "networking night = [[Some people call it]] → không phải tên thật → bẫy.",
+      "[[but its real name]] is **Job Club**."
+     ]
+    }
+   }
+  },
+  {
+   "id": "dt-w20261203-thu-thu",
+   "session": 7,
+   "topic": "Jobs, Work & Study",
+   "deck": "dt7",
+   "for": [
+    "thu"
+   ],
+   "opens": "2026-12-03",
+   "opensAt": "17:00",
+   "type": "speak",
+   "skill": "Speaking",
+   "title": "Part 1 · Where I study",
+   "subtitle": "đọc 🧭 phân tích → ghi từ khóa A / R / E / F → ghi âm thử → nộp",
+   "sentences": [
+    {
+     "free": true,
+     "part": "Part 1",
+     "label": "Part 1 · Work or studies",
+     "q": "Where do you usually study or work on your thesis?",
+     "hint": "thesis, deadline, hard-working, quiet",
+     "guide": [
+      "<b>Câu hỏi hỏi gì?</b> Từ khóa: <b>Where</b> (ở đâu) · <b>usually</b> (thường) · <b>study or work on your thesis</b> (học hoặc làm khóa luận). Hỏi thói quen → <b>hiện tại đơn</b> (I usually study …).",
+      "<b>A – Answer:</b> nói thẳng 1 nơi. Khung: <i>I usually study in the library at my university.</i> / <i>I usually work on my thesis at home, in my bedroom.</i>",
+      "<b>R – Reason:</b> vì sao ở đó? Chọn 1 hướng: <b>yên tĩnh</b> (quiet)? có <b>wifi, máy tính</b>? <b>gần</b> nhà / trường? Khung: <i>because it's quiet and I can focus.</i> / <i>The main reason is that …</i>",
+      "<b>E – Example:</b> tự hỏi <b>When?</b> (tối qua, tuần trước) · <b>What did you do?</b> (viết khóa luận, ôn thi) · <b>How long?</b> Khung quá khứ: <i>Last week, I stayed there for … hours to finish …</i>",
+      "<b>F – Feeling:</b> khung: <i>I feel calm and focused there.</i> / <i>It makes me feel more hard-working.</i>",
+      "<b>Từ nên dùng:</b> <b>thesis</b>, <b>deadline</b>, <b>hard-working</b>, <b>quiet</b>. <b>Lỗi hay gặp:</b> <i>study <b>in</b> the library</i> / <i><b>at</b> home</i> (không nói <i>in home</i>); <i>work <b>on</b> my thesis</i> (không bỏ <i>on</i>); <i>thesis</i> đọc /ˈθiːsɪs/, đặt lưỡi giữa răng ở âm <b>th</b>.",
+      "<b>Mục tiêu:</b> 4 câu (A · R · E · F), nói <b>20–25 giây</b>."
+     ],
+     "demo": {
+      "q": "Where do you usually do your homework?",
+      "notes": {
+       "A": "my bedroom · at my desk",
+       "R": "quiet · my computer is there",
+       "E": "last night · finished a report · 11 p.m.",
+       "F": "comfortable · relaxed"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "dt-w20261203-thu-fri",
+   "session": 7,
+   "topic": "Jobs, Work & Study",
+   "deck": "dt7",
+   "for": [
+    "thu"
+   ],
+   "opens": "2026-12-04",
+   "type": "speak",
+   "skill": "Speaking",
+   "title": "Part 1 · A subject I was good at",
+   "subtitle": "đọc 🧭 phân tích → ghi từ khóa A / R / E / F → ghi âm thử → nộp",
+   "sentences": [
+    {
+     "free": true,
+     "part": "Part 1",
+     "label": "Part 1 · School subjects",
+     "q": "Which subject were you good at in high school?",
+     "hint": "be good at, pass an exam, could, major",
+     "guide": [
+      "<b>Câu hỏi hỏi gì?</b> Từ khóa: <b>Which subject</b> (môn nào) · <b>were you good at</b> (đã giỏi) · <b>in high school</b> (hồi cấp 3). Có <b>were</b> → chuyện <b>đã qua</b> → dùng <b>quá khứ đơn</b> (I was good at …, I could …).",
+      "<b>A – Answer:</b> nói thẳng 1 môn. Khung: <i>I was good at English / math / literature in high school.</i>",
+      "<b>R – Reason:</b> vì sao giỏi? Chọn 1 hướng: <b>thầy cô</b> dạy hay? em <b>thích</b> môn đó? học <b>chăm</b>? Khung: <i>because my teacher was … and I could …</i> / <i>I studied it every day, so …</i>",
+      "<b>E – Example:</b> tự hỏi <b>When?</b> (lớp 11, lớp 12) · <b>What happened?</b> (thi được điểm cao, đạt giải). Khung quá khứ: <i>In grade 12, I passed the … exam with a high score.</i>",
+      "<b>F – Feeling + nối với bây giờ:</b> khung: <i>I felt really proud.</i> / <i>That's why I chose … as my major.</i>",
+      "<b>Từ nên dùng:</b> <b>be good at</b>, <b>pass an exam</b>, <b>could</b>, <b>major</b>. <b>Lỗi hay gặp:</b> <i>good <b>at</b></i> (không nói <i>good in</i>); <i>I <b>could</b> solve</i> (sau could là động từ nguyên mẫu, không <i>could solved</i>); <i>math</i> không có -s (Mỹ).",
+      "<b>Mục tiêu:</b> 4 câu (A · R · E · F), nói <b>20–25 giây</b>."
+     ],
+     "demo": {
+      "q": "Which sport were you good at in high school?",
+      "notes": {
+       "A": "badminton",
+       "R": "played with my brother · every evening",
+       "E": "grade 11 · school contest · second place",
+       "F": "proud · still play"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "dt-w20261203-thu-sat",
+   "session": 7,
+   "topic": "Jobs, Work & Study",
+   "deck": "dt7",
+   "for": [
+    "thu"
+   ],
+   "opens": "2026-12-05",
+   "type": "speak",
+   "skill": "Speaking",
+   "title": "Part 1 · When I have a deadline",
+   "subtitle": "đọc 🧭 phân tích → ghi từ khóa A / R / E / F → ghi âm thử → nộp",
+   "sentences": [
+    {
+     "free": true,
+     "part": "Part 1",
+     "label": "Part 1 · Deadlines",
+     "q": "What do you usually do when you have a lot of homework or a deadline?",
+     "hint": "deadline, meet a deadline, stressful, work hard",
+     "guide": [
+      "<b>Câu hỏi hỏi gì?</b> Từ khóa: <b>What do you usually do</b> (em thường làm gì) · <b>when you have a lot of homework or a deadline</b> (khi nhiều bài hoặc sắp tới hạn chót). Hỏi thói quen → <b>hiện tại đơn</b> (I usually …).",
+      "<b>A – Answer:</b> nói 1 việc em hay làm. Khung: <i>I usually make a plan and do the hardest task first.</i> / <i>To be honest, I usually stay up late.</i>",
+      "<b>R – Reason:</b> vì sao làm vậy? Chọn 1 hướng: để <b>kịp hạn</b> (meet the deadline)? cho <b>đỡ căng thẳng</b>? vì em hay <b>quên</b>? Khung: <i>because I want to meet the deadline.</i> / <i>so that I don't feel stressed.</i>",
+      "<b>E – Example:</b> tự hỏi <b>When?</b> (tuần trước, tháng trước) · <b>What deadline?</b> (báo cáo, bài thuyết trình, khóa luận) · <b>What did you do?</b> Khung quá khứ: <i>Last week, I had a report for my internship, so I worked until …</i>",
+      "<b>F – Feeling:</b> khung: <i>It was stressful, but I felt so relieved when I finished.</i>",
+      "<b>Từ nên dùng:</b> <b>deadline</b>, <b>meet a deadline</b>, <b>stressful</b>, <b>work hard</b>. <b>Lỗi hay gặp:</b> <i>meet <b>the</b> deadline</i> (không nói <i>catch the deadline</i>); <i>work <b>hard</b></i> (không nói <i>work hardly</i>); kể tuần trước: <i>I <b>had</b></i>, <i>I <b>worked</b></i> (-ed đọc /t/).",
+      "<b>Mục tiêu:</b> 4 câu (A · R · E · F), nói <b>20–25 giây</b>."
+     ],
+     "demo": {
+      "q": "What do you usually do when you have a free evening?",
+      "notes": {
+       "A": "watch a movie · at home",
+       "R": "relax · after a long day",
+       "E": "last Friday · Korean movie · with my sister",
+       "F": "happy · relaxed"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "dt-w20261203-thu-mon-s",
+   "session": 7,
+   "topic": "Jobs, Work & Study",
+   "deck": "dt7",
+   "for": [
+    "thu"
+   ],
+   "opens": "2026-12-07",
+   "type": "speak",
+   "skill": "Speaking",
+   "title": "Part 1 · Big company or small company",
+   "subtitle": "đọc 🧭 phân tích → ghi từ khóa A / R / E / F → ghi âm thử → nộp",
+   "sentences": [
+    {
+     "free": true,
+     "part": "Part 1",
+     "label": "Part 1 · Work or studies",
+     "q": "Would you like to work for a big company or a small company?",
+     "hint": "career, colleague, salary, gain experience",
+     "guide": [
+      "<b>Câu hỏi hỏi gì?</b> Từ khóa: <b>Would you like</b> (em có muốn – nói về <b>tương lai</b>) · <b>a big company or a small company</b> (chọn <b>1 trong 2</b>). Trả lời: <i>I'd like to …</i>",
+      "<b>A – Answer:</b> chọn 1. Khung: <i>I'd like to work for a big company.</i> / <i>I'd prefer a small company.</i>",
+      "<b>R – Reason:</b> chọn 1 hướng: công ty lớn <b>lương cao</b> (salary), học được nhiều (gain experience)? công ty nhỏ <b>đồng nghiệp thân</b> (colleague), làm được nhiều việc? Khung: <i>because I can …</i> / <i>The main reason is that …</i>",
+      "<b>E – Example:</b> nghĩ tới 1 người hoặc 1 lần thật: <b>Who?</b> (anh chị, bạn) · <b>Where?</b> (công ty nào) · <b>What happened?</b> Khung quá khứ: <i>My cousin worked for a big bank, and she learned …</i> / <i>At my internship, my colleagues …</i>",
+      "<b>F – Feeling:</b> khung: <i>I think it's the right choice for me.</i> / <i>I'm excited about my career.</i>",
+      "<b>Từ nên dùng:</b> <b>career</b>, <b>colleague</b>, <b>salary</b>, <b>gain experience</b>. <b>Lỗi hay gặp:</b> <i>work <b>for</b> a company</i> (không nói <i>work in a company</i> khi nói về chủ); <i>I'd like <b>to</b> work</i> (không bỏ <i>to</i>); <i>colleague</i> đọc 2 âm tiết <b>COL-league</b>.",
+      "<b>Mục tiêu:</b> 4 câu (A · R · E · F), nói <b>20–25 giây</b>."
+     ],
+     "demo": {
+      "q": "Would you like to live in a big city or a small town?",
+      "notes": {
+       "A": "a big city",
+       "R": "more jobs · more fun",
+       "E": "last summer · visited Ho Chi Minh City · busy, exciting",
+       "F": "excited · want to move"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "dt-w20261203-thu-mon-l",
+   "session": 7,
+   "topic": "Jobs, Work & Study",
+   "deck": "dt7",
+   "for": [
+    "thu"
+   ],
+   "opens": "2026-12-07",
+   "title": "Nghe Part 1 · Hotel internship (câu 1–5, bản hỗ trợ)",
+   "subtitle": "Short-answer questions · 5 câu · nghe chậm 1 lần để làm quen, rồi làm thật",
+   "prep": 45,
+   "slowFirst": true,
+   "type": "gap",
+   "skill": "Listening",
+   "part": "Part 1",
+   "audio": "media/dt-w20261203-l1a.mp3",
+   "instructions": "Answer the questions below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "heading": "Riverside Hotel – Summer Internship (Questions 1–5)",
+   "rows": [
+    "## Riverside Hotel · Summer internship",
+    "Which [[department]] does Kevin want to [[work in]]? {1}",
+    "What is Kevin's [[family name]]? {2}",
+    "[[How many weeks]] is the internship [[this year]]? {3}",
+    "[[How much]] do [[interns]] earn [[per hour]]? {4}",
+    "What must Kevin [[send with]] his résumé? {5}"
+   ],
+   "transcript": [
+    {
+     "sp": "Sarah",
+     "t": "Good afternoon, Riverside Hotel, Human Resources. Sarah speaking.",
+     "at": 18.08
+    },
+    {
+     "sp": "Kevin",
+     "t": "Hi, Sarah. My name's Kevin. I'm a final-year student, and I saw your advert for a summer [[internship]]. Is it still open?",
+     "at": 23.84
+    },
+    {
+     "sp": "Sarah",
+     "t": "Yes, it is. [[Which department]] are you interested in? We have places in the kitchen, at the front desk, and in sales.",
+     "at": 34.95
+    },
+    {
+     "sp": "Kevin",
+     "t": "Well, I'm a tourism student, so [[at first]] I thought about sales. [[But actually]], I'm better at talking to guests face to face. So I'd like to [[apply for]] the **front desk**.",
+     "at": 43.71,
+     "q": 1
+    },
+    {
+     "sp": "Sarah",
+     "t": "Good choice. Can I take your [[full name]], please?",
+     "at": 55.91
+    },
+    {
+     "sp": "Kevin",
+     "t": "Sure. It's Kevin **Ashford**. That's **A, S, H, F, O, R, D.**",
+     "at": 60.75,
+     "q": 2
+    },
+    {
+     "sp": "Sarah",
+     "t": "Thanks, Kevin. Do you have any questions about the internship?",
+     "at": 67.92
+    },
+    {
+     "sp": "Kevin",
+     "t": "Yes. [[How long]] is it? My friend did it [[last year]], and he said it was eight weeks.",
+     "at": 72.88
+    },
+    {
+     "sp": "Sarah",
+     "t": "That's right, it was eight weeks [[last year]]. [[But this year]] we've made it longer, [[so now]] it's **ten weeks**, from June to August.",
+     "at": 80.59,
+     "q": 3
+    },
+    {
+     "sp": "Kevin",
+     "t": "**Ten weeks.** Great. And is it [[paid]]? A lot of hotels only offer unpaid internships.",
+     "at": 89.1,
+     "q": 3
+    },
+    {
+     "sp": "Sarah",
+     "t": "We pay all our [[interns]]. Our [[full-time staff]] start at fifteen dollars an hour, and [[interns get]] **twelve dollars** [[an hour]].",
+     "at": 98.1,
+     "q": 4
+    },
+    {
+     "sp": "Kevin",
+     "t": "**Twelve dollars.** That's fine. What do I need to [[send]] you? Should I send a photo [[with my résumé]]?",
+     "at": 106.43,
+     "q": 4
+    },
+    {
+     "sp": "Sarah",
+     "t": "[[No, we don't need a photo]]. Just send your résumé [[and]] a short **cover letter**. Tell us why you want to work in a hotel.",
+     "at": 115.61,
+     "q": 5
+    },
+    {
+     "sp": "Kevin",
+     "t": "**A cover letter.** OK, I can do that.",
+     "at": 123.81,
+     "q": 5
+    }
+   ],
+   "sentences": [
+    {
+     "label": "Câu 1"
+    },
+    {
+     "label": "Câu 2"
+    },
+    {
+     "label": "Câu 3"
+    },
+    {
+     "label": "Câu 4"
+    },
+    {
+     "label": "Câu 5"
+    }
+   ],
+   "strategy": [
+    "<b>Nghe chậm 0.75× 1 lần trước</b> (nút 🐢) để làm quen giọng: <b>Sarah</b> (phòng nhân sự khách sạn, nữ) trả lời, <b>Kevin</b> (sinh viên năm cuối, nam) gọi hỏi về kỳ thực tập hè. Lần này chưa chấm.",
+    "<b>Đọc đề 45 giây:</b> đọc 💡 gợi ý dưới mỗi câu, khoanh <b>từ để hỏi</b> và đoán <b>loại đáp án</b>. Vd. câu 1 <i>Which department</i> → tên 1 <b>bộ phận</b>; câu 2 <i>family name</i> → <b>họ</b> (có đánh vần); câu 3 <i>How many weeks</i> → <b>số</b>; câu 4 <i>How much</i> → <b>tiền</b>.",
+    "<b>Linear thinking:</b> câu 1–5 đi <b>đúng thứ tự</b> audio. Vd. nghe <i>full name</i> là tới câu 2; nghe <i>How long</i> là câu 3; nghe <i>is it paid</i> là câu 4; nghe <i>send</i> là câu 5. Lỡ câu nào thì bỏ, nhìn sang câu kế tiếp ngay.",
+    "<b>Thông tin đầu tiên thường là bẫy.</b> Vd. câu 1: <i>at first … sales</i>, rồi <b>But actually</b> → đổi ý; câu 3: <i>eight weeks</i> là <b>last year</b>; câu 4: <i>fifteen dollars</i> là lương <b>full-time staff</b>, không phải intern.",
+    "<b>Giới hạn 2 từ + 1 số:</b> câu 5 Sarah nói <i>a short cover letter</i> → chỉ viết <b>cover letter</b> (2 từ). Câu 5 Kevin hỏi <i>photo</i> nhưng Sarah nói <b>No</b>.",
+    "<b>Chính tả:</b> tên riêng ghi theo phần đánh vần, viết hoa; nhớ số viết bằng chữ số (10, 12) cho nhanh. Nộp xong đọc 🔑 từ khóa ⇄ synonym + các bước giải thích, rồi bấm phát audio: transcript chạy theo, bấm dòng để nghe lại chỗ có đáp án."
+   ],
+   "qs": {
+    "1": {
+     "ans": [
+      "front desk",
+      "the front desk",
+      "reception"
+     ],
+     "form": [
+      "Danh từ (bộ phận)",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "department",
+       "N",
+       "places in the kitchen, at the front desk, and in sales"
+      ],
+      [
+       "want to work in",
+       "V",
+       "I'd like to apply for"
+      ]
+     ],
+     "hint": "Sarah nhắc 3 bộ phận. Kevin đổi ý sau 'But actually'.",
+     "why": [
+      "Từ để hỏi <b>Which department</b> (bộ phận nào) → đáp án là tên 1 <b>bộ phận</b> trong khách sạn.",
+      "Sarah nói 3 chỗ còn trống: <i>the kitchen</i> (bếp), <i>the front desk</i> (quầy lễ tân), <i>sales</i> (bán hàng).",
+      "Kevin: [[at first]] I thought about <i>sales</i> → [[But actually]] (nhưng thật ra) → đổi ý, loại sales.",
+      "<i>I'd like to</i> [[apply for]] the **front desk** → viết <b>front desk</b> (2 từ, đúng giới hạn)."
+     ]
+    },
+    "2": {
+     "ans": [
+      "Ashford"
+     ],
+     "form": [
+      "Tên riêng (viết hoa)",
+      "Danh từ thường"
+     ],
+     "kw": [
+      [
+       "family name",
+       "N",
+       "full name · spelling"
+      ]
+     ],
+     "hint": "Family name = họ (đứng sau Kevin). Ghi từng chữ cái khi Kevin đánh vần.",
+     "why": [
+      "<b>Family name</b> = <i>surname</i> = <b>họ</b>. Người nước ngoài: tên trước, họ sau → <i>Kevin</i> là tên, cần phần <b>sau</b>.",
+      "Từ tín hiệu: Sarah hỏi [[full name]] → Kevin nói tên rồi <b>đánh vần</b>.",
+      "Ghi từng chữ: A (<i>ay</i>), S (<i>ess</i>), H (<i>aitch</i>), F (<i>eff</i>), O (<i>oh</i>), R (<i>ar</i>), D (<i>dee</i>).",
+      "Chốt **Ashford**, viết hoa chữ đầu."
+     ]
+    },
+    "3": {
+     "ans": [
+      "10",
+      "ten",
+      "10 weeks",
+      "ten weeks"
+     ],
+     "form": [
+      "Số",
+      "Chữ"
+     ],
+     "kw": [
+      [
+       "How many weeks",
+       "N",
+       "how long"
+      ],
+      [
+       "this year",
+       "N",
+       "but this year … so now"
+      ]
+     ],
+     "hint": "Có 2 con số tuần: năm ngoái và năm nay. Đề hỏi 'this year'.",
+     "why": [
+      "<b>How many weeks</b> → đáp án là 1 <b>con số</b>; từ khóa quan trọng: <b>this year</b>.",
+      "Kevin hỏi [[How long]] (bao lâu) = how many weeks.",
+      "<i>eight weeks</i> = [[last year]] (năm ngoái) → bẫy.",
+      "[[But this year]] we've made it longer (dài hơn) → [[so now]] it's **ten weeks** → viết 10."
+     ]
+    },
+    "4": {
+     "ans": [
+      "12",
+      "$12",
+      "12 dollars",
+      "twelve dollars",
+      "twelve"
+     ],
+     "form": [
+      "Số (tiền)",
+      "Danh từ"
+     ],
+     "kw": [
+      [
+       "interns",
+       "N",
+       "interns get"
+      ],
+      [
+       "per hour",
+       "N",
+       "an hour"
+      ]
+     ],
+     "hint": "Có 2 mức lương: nhân viên chính thức và thực tập sinh.",
+     "why": [
+      "<b>How much … per hour</b> → đáp án là <b>tiền</b>; ai nhận? <b>interns</b> (thực tập sinh).",
+      "<i>fifteen dollars an hour</i> = [[full-time staff]] (nhân viên chính thức) → không phải interns → bẫy.",
+      "[[interns get]] **twelve dollars** [[an hour]] (<i>an hour</i> = per hour).",
+      "Kevin nhắc lại <i>Twelve dollars</i> → viết 12 hoặc $12."
+     ]
+    },
+    "5": {
+     "ans": [
+      "cover letter",
+      "a cover letter"
+     ],
+     "form": [
+      "Danh từ (giấy tờ)",
+      "Tính từ"
+     ],
+     "kw": [
+      [
+       "send with his résumé",
+       "V",
+       "send your résumé and a short cover letter"
+      ]
+     ],
+     "hint": "Kevin hỏi về 1 thứ nhưng Sarah nói 'No'. Nghe sau 'résumé and…'.",
+     "why": [
+      "<b>What must Kevin send with his résumé?</b> → cần 1 <b>giấy tờ</b> gửi kèm sơ yếu lý lịch.",
+      "Kevin hỏi gửi <i>a photo</i> (ảnh) → Sarah: [[No, we don't need a photo]] → bẫy.",
+      "Just send your résumé [[and]] a short **cover letter** (thư xin việc).",
+      "Giới hạn 2 từ → viết <b>cover letter</b> (bỏ <i>short</i>)."
+     ]
+    }
+   }
+  },
+  {
+   "id": "dt-w20261203-thu-tue-s",
+   "session": 7,
+   "topic": "Jobs, Work & Study",
+   "deck": "dt7",
+   "for": [
+    "thu"
+   ],
+   "opens": "2026-12-08",
+   "type": "speak",
+   "skill": "Speaking",
+   "title": "Part 1 · Before an exam or interview",
+   "subtitle": "đọc 🧭 phân tích → ghi từ khóa A / R / E / F → ghi âm thử → nộp",
+   "sentences": [
+    {
+     "free": true,
+     "part": "Part 1",
+     "label": "Part 1 · Exams & interviews",
+     "q": "How do you feel before an exam or a job interview?",
+     "hint": "stressful, a job interview, pass an exam, nervous",
+     "guide": [
+      "<b>Câu hỏi hỏi gì?</b> Từ khóa: <b>How do you feel</b> (em cảm thấy thế nào) · <b>before</b> (trước) · <b>an exam or a job interview</b> (kỳ thi hoặc phỏng vấn xin việc, chọn 1). Hỏi chung → <b>hiện tại đơn</b> (I usually feel …).",
+      "<b>A – Answer:</b> nói thẳng cảm xúc. Khung: <i>I usually feel very nervous before an exam.</i> / <i>To be honest, I feel quite calm.</i>",
+      "<b>R – Reason:</b> vì sao? Chọn 1 hướng: sợ <b>quên bài</b>? kỳ thi <b>quan trọng</b>? hay em đã <b>chuẩn bị kỹ</b>? Khung: <i>because I'm afraid I will …</i> / <i>because I always prepare well.</i>",
+      "<b>E – Example:</b> tự hỏi <b>When?</b> (kỳ thi cuối kỳ, buổi phỏng vấn thực tập) · <b>What did you do?</b> (ôn bài, tập trả lời). Khung quá khứ: <i>Last semester, before my final exam, I couldn't sleep, so I …</i>",
+      "<b>F – Feeling:</b> khung: <i>When I passed the exam, I felt so relieved.</i>",
+      "<b>Từ nên dùng:</b> <b>stressful</b>, <b>a job interview</b>, <b>pass an exam</b>, <b>nervous</b>. <b>Lỗi hay gặp:</b> <i>I feel nervous</i> (không nói <i>I am feel</i>); <i>stressful</i> = việc gây căng thẳng, <i>stressed</i> = người bị căng thẳng (<i>I'm stressed</i>); <i>pass</i> = thi đỗ, không phải <i>đi thi</i> (đi thi = <i>take an exam</i>).",
+      "<b>Mục tiêu:</b> 4 câu (A · R · E · F), nói <b>20–25 giây</b>."
+     ],
+     "demo": {
+      "q": "How do you feel before a long trip?",
+      "notes": {
+       "A": "excited · a bit tired",
+       "R": "new places · but packing",
+       "E": "last Tet · bus to my hometown · 6 hours",
+       "F": "happy when I arrived"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "dt-w20261203-thu-tue-l",
+   "session": 7,
+   "topic": "Jobs, Work & Study",
+   "deck": "dt7",
+   "for": [
+    "thu"
+   ],
+   "opens": "2026-12-08",
+   "title": "Nghe Part 1 · Hotel internship (câu 6–10, bản hỗ trợ)",
+   "subtitle": "Short-answer questions · 5 câu · nghe chậm 1 lần để làm quen, rồi làm thật",
+   "prep": 45,
+   "slowFirst": true,
+   "type": "gap",
+   "skill": "Listening",
+   "part": "Part 1",
+   "audio": "media/dt-w20261203-l1b.mp3",
+   "instructions": "Answer the questions below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "heading": "Riverside Hotel – Summer Internship (Questions 6–10)",
+   "rows": [
+    "## Riverside Hotel · Applying and interviews",
+    "On what [[date]] do [[applications close]]? {6}",
+    "On which [[street]] are the [[interviews]]? {7}",
+    "What will Kevin do [[after the questions]] in the interview? {8}",
+    "[[How many interns]] will the hotel take [[this summer]]? {9}",
+    "What do interns get [[free]] [[every day]]? {10}"
+   ],
+   "transcript": [
+    {
+     "sp": "Sarah",
+     "t": "So, Kevin, you'll need to send everything before the [[deadline]].",
+     "at": 18.02
+    },
+    {
+     "sp": "Kevin",
+     "t": "When is that? I think the website says the thirty-first of December.",
+     "at": 22.21
+    },
+    {
+     "sp": "Sarah",
+     "t": "[[A lot of students think that]], but the website is [[wrong]]. Applications [[actually close]] on the **twenty-eighth of December**.",
+     "at": 28.25,
+     "q": 6
+    },
+    {
+     "sp": "Kevin",
+     "t": "**The twenty-eighth.** I'll write that down. And [[where are the interviews]]? At the hotel?",
+     "at": 35.94,
+     "q": 6
+    },
+    {
+     "sp": "Sarah",
+     "t": "[[No]]. The hotel is on Mill Road, [[but the interviews]] are at our head office on **Bridge Street**. It's a ten-minute walk from here.",
+     "at": 43.75,
+     "q": 7
+    },
+    {
+     "sp": "Kevin",
+     "t": "**Bridge Street.** Got it. [[What happens in the interview]]? Is it just questions?",
+     "at": 52.39,
+     "q": 7
+    },
+    {
+     "sp": "Sarah",
+     "t": "[[First]], the manager asks you some questions about your studies and your skills. [[Then]] you do a short **role-play**. You check in a guest, just like a real receptionist.",
+     "at": 59.99,
+     "q": 8
+    },
+    {
+     "sp": "Kevin",
+     "t": "**A role-play.** That sounds a bit scary, but it's good practice. [[How many interns]] are you taking [[this summer]]?",
+     "at": 70.55,
+     "q": 8
+    },
+    {
+     "sp": "Sarah",
+     "t": "[[Usually]] we take six. [[But this summer]] the hotel is very busy, so we're taking **nine**.",
+     "at": 79.23,
+     "q": 9
+    },
+    {
+     "sp": "Kevin",
+     "t": "**Nine.** That's good news. Oh, one more thing. Is [[parking free]] for interns?",
+     "at": 85.45,
+     "q": 9
+    },
+    {
+     "sp": "Sarah",
+     "t": "I'm afraid [[parking isn't free]]. [[But]] you'll get a [[free]] **lunch** [[every day]] in the staff canteen.",
+     "at": 93.04,
+     "q": 10
+    },
+    {
+     "sp": "Kevin",
+     "t": "**A free lunch.** Perfect. Thank you so much, Sarah. I'll send in my application this week.",
+     "at": 99.12,
+     "q": 10
+    },
+    {
+     "sp": "Sarah",
+     "t": "You're welcome, Kevin. Good luck!",
+     "at": 107.34
+    }
+   ],
+   "sentences": [
+    {
+     "label": "Câu 6"
+    },
+    {
+     "label": "Câu 7"
+    },
+    {
+     "label": "Câu 8"
+    },
+    {
+     "label": "Câu 9"
+    },
+    {
+     "label": "Câu 10"
+    }
+   ],
+   "strategy": [
+    "<b>Nghe chậm 0.75× 1 lần trước</b> (nút 🐢) để làm quen giọng: <b>Sarah</b> (nữ) nói về hạn nộp hồ sơ và buổi phỏng vấn, <b>Kevin</b> (nam) hỏi thêm. Lần này chưa chấm.",
+    "<b>Đọc đề 45 giây:</b> đọc 💡 gợi ý dưới mỗi câu, khoanh <b>từ để hỏi</b> và đoán <b>loại đáp án</b>. Vd. câu 6 <i>On what date</i> → <b>ngày + tháng</b>; câu 7 <i>On which street</i> → <b>tên đường</b>; câu 9 <i>How many</i> → <b>số</b>; câu 10 → 1 <b>thứ</b> được miễn phí.",
+    "<b>Linear thinking:</b> câu 6–10 đi <b>đúng thứ tự</b> audio. Vd. nghe <i>deadline</i> là tới câu 6; nghe <i>where are the interviews</i> là câu 7; nghe <i>What happens in the interview</i> là câu 8; nghe <i>parking</i> là câu 10. Lỡ câu nào thì bỏ, nhìn sang câu kế tiếp ngay.",
+    "<b>Thông tin đầu tiên thường là bẫy.</b> Vd. câu 6: <i>the website says the thirty-first</i> → Sarah nói website <b>wrong</b>; câu 7: <i>Mill Road</i> là đường của khách sạn; câu 9: <i>Usually … six</i>, <b>But this summer</b> → nghe số sau.",
+    "<b>Giới hạn 2 từ + 1 số:</b> câu 8 hỏi việc làm <b>sau</b> phần câu hỏi → nghe <i>First … Then …</i>, lấy phần sau <i>Then</i>.",
+    "<b>Chính tả:</b> tên riêng ghi theo phần đánh vần, viết hoa; nhớ số viết bằng chữ số (10, 12) cho nhanh. Nộp xong đọc 🔑 từ khóa ⇄ synonym + các bước giải thích, rồi bấm phát audio: transcript chạy theo, bấm dòng để nghe lại chỗ có đáp án."
+   ],
+   "qs": {
+    "6": {
+     "ans": [
+      "28 December",
+      "December 28",
+      "28th December",
+      "December 28th",
+      "28/12",
+      "28 Dec"
+     ],
+     "form": [
+      "Ngày + tháng",
+      "Tên riêng"
+     ],
+     "kw": [
+      [
+       "applications close",
+       "V",
+       "applications actually close"
+      ]
+     ],
+     "hint": "Có 2 ngày. Một ngày là thông tin sai trên website.",
+     "why": [
+      "<b>On what date</b> → đáp án là <b>ngày + tháng</b>; từ khóa <b>applications close</b> = hạn nộp hồ sơ (deadline).",
+      "Kevin: <i>the website says the thirty-first of December</i> → Sarah: [[A lot of students think that]], but the website is [[wrong]] → loại 31.",
+      "Applications [[actually close]] (thật ra đóng) on the **twenty-eighth of December**.",
+      "Viết <b>28 December</b> (hoặc December 28)."
+     ]
+    },
+    "7": {
+     "ans": [
+      "Bridge Street",
+      "Bridge St",
+      "Bridge"
+     ],
+     "form": [
+      "Tên đường (viết hoa)",
+      "Số"
+     ],
+     "kw": [
+      [
+       "street",
+       "N",
+       "head office on Bridge Street"
+      ],
+      [
+       "interviews",
+       "N",
+       "the interviews are at"
+      ]
+     ],
+     "hint": "Có 2 con đường: 1 là khách sạn, 1 là nơi phỏng vấn.",
+     "why": [
+      "<b>On which street … interviews</b> → đáp án là <b>tên đường</b> nơi phỏng vấn.",
+      "Kevin đoán <i>At the hotel?</i> → Sarah: [[No]].",
+      "<i>The hotel is on Mill Road</i> → đường của khách sạn → bẫy.",
+      "[[but the interviews]] are at our head office on **Bridge Street** → viết <b>Bridge Street</b>, viết hoa."
+     ]
+    },
+    "8": {
+     "ans": [
+      "role-play",
+      "a role-play",
+      "role play",
+      "a role play",
+      "roleplay"
+     ],
+     "form": [
+      "Danh từ (hoạt động)",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "after the questions",
+       "Adv",
+       "First … Then"
+      ]
+     ],
+     "hint": "Nghe 2 bước: 'First…' rồi 'Then…'. Đề hỏi bước sau.",
+     "why": [
+      "<b>What will Kevin do after the questions</b> → hỏi bước <b>thứ hai</b> của buổi phỏng vấn.",
+      "[[First]], the manager asks you some questions → bước 1 (đề đã nói rồi).",
+      "[[Then]] (sau đó) you do a short **role-play** = đóng vai (check-in cho khách như lễ tân thật).",
+      "Kevin nhắc lại <i>A role-play</i> → viết <b>role-play</b>."
+     ]
+    },
+    "9": {
+     "ans": [
+      "9",
+      "nine"
+     ],
+     "form": [
+      "Số",
+      "Chữ"
+     ],
+     "kw": [
+      [
+       "How many interns",
+       "N",
+       "how many interns"
+      ],
+      [
+       "this summer",
+       "N",
+       "but this summer"
+      ]
+     ],
+     "hint": "Có 2 con số: mọi năm và hè này.",
+     "why": [
+      "<b>How many interns … this summer</b> → đáp án là <b>số</b>, từ khóa <b>this summer</b>.",
+      "[[Usually]] we take six → mọi năm → bẫy.",
+      "[[But this summer]] the hotel is very busy (rất đông khách) → so we're taking **nine**.",
+      "Kevin nhắc lại <i>Nine</i> → viết 9."
+     ]
+    },
+    "10": {
+     "ans": [
+      "lunch",
+      "a free lunch",
+      "free lunch",
+      "lunches"
+     ],
+     "form": [
+      "Danh từ",
+      "Tính từ"
+     ],
+     "kw": [
+      [
+       "free",
+       "Adj",
+       "you'll get a free lunch"
+      ],
+      [
+       "every day",
+       "Adv",
+       "every day"
+      ]
+     ],
+     "hint": "Kevin hỏi về 1 thứ nhưng nó KHÔNG miễn phí. Nghe sau 'But…'.",
+     "why": [
+      "<b>What do interns get free every day?</b> → 1 thứ <b>miễn phí, mỗi ngày</b>.",
+      "Kevin hỏi [[parking free]]? → Sarah: [[parking isn't free]] (gửi xe không miễn phí) → bẫy.",
+      "[[But]] you'll get a [[free]] **lunch** [[every day]] in the staff canteen (căng tin nhân viên).",
+      "Viết <b>lunch</b> (hoặc free lunch)."
+     ]
+    }
+   }
+  },
+  {
+   "id": "dt-w20261203-thu-wed-s",
+   "session": 7,
+   "topic": "Jobs, Work & Study",
+   "deck": "dt7",
+   "for": [
+    "thu"
+   ],
+   "opens": "2026-12-09",
+   "type": "speak",
+   "skill": "Speaking",
+   "title": "Part 1 · Working abroad",
+   "subtitle": "đọc 🧭 phân tích → ghi từ khóa A / R / E / F → ghi âm thử → nộp",
+   "sentences": [
+    {
+     "free": true,
+     "part": "Part 1",
+     "label": "Part 1 · Working abroad",
+     "q": "Would you like to work in another country in the future?",
+     "hint": "career, a decent salary, gain experience, work-life balance",
+     "guide": [
+      "<b>Câu hỏi hỏi gì?</b> Từ khóa: <b>Would you like to</b> (em có muốn – <b>tương lai</b>) · <b>work in another country</b> (làm việc ở nước khác). Trả lời: <i>Yes, I'd like to …</i> / <i>No, I'd rather …</i>",
+      "<b>A – Answer:</b> khung: <i>Yes, I'd love to work in Japan / Singapore one day.</i> / <i>Not really. I'd rather stay in Vietnam.</i>",
+      "<b>R – Reason:</b> chọn 1 hướng: <b>lương tốt</b> (a decent salary)? <b>học thêm</b> kinh nghiệm (gain experience)? hay muốn <b>ở gần gia đình</b>? Khung: <i>because I can …</i> / <i>because I want to be near my family.</i>",
+      "<b>E – Example:</b> nghĩ tới 1 người thật: <b>Who?</b> (anh chị họ, bạn) · <b>Where?</b> (nước nào) · <b>What happened?</b> Khung quá khứ: <i>My cousin moved to Korea last year, and she …</i>",
+      "<b>F – Feeling:</b> khung: <i>It makes me feel excited, but a bit scared.</i>",
+      "<b>Từ nên dùng:</b> <b>career</b>, <b>a decent salary</b>, <b>gain experience</b>, <b>work-life balance</b>. <b>Lỗi hay gặp:</b> <i>work <b>in</b> another country</i> / <i>work <b>abroad</b></i> (không nói <i>work in abroad</i>); <i>I'd <b>rather</b> stay</i> (sau <i>rather</i> là động từ nguyên mẫu); <i>experience</i> không đếm được, không thêm -s.",
+      "<b>Mục tiêu:</b> 4 câu (A · R · E · F), nói <b>20–25 giây</b>."
+     ],
+     "demo": {
+      "q": "Would you like to study in another country in the future?",
+      "notes": {
+       "A": "maybe · Japan",
+       "R": "good universities · learn Japanese",
+       "E": "last year · my friend · scholarship · Tokyo",
+       "F": "excited · a bit scared"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "dt-w20261203-thu-wed-l",
+   "session": 7,
+   "topic": "Jobs, Work & Study",
+   "deck": "dt7",
+   "for": [
+    "thu"
+   ],
+   "opens": "2026-12-09",
+   "title": "Nghe Part 2 · City Youth Career Hub (short-answer, bản hỗ trợ)",
+   "subtitle": "Part 2 · 6 câu trả lời ngắn (câu 11–16) · nghe chậm 1 lần để làm quen, rồi làm thật",
+   "prep": 45,
+   "slowFirst": true,
+   "type": "gap",
+   "skill": "Listening",
+   "part": "Part 2",
+   "audio": "media/dt-w20261203-l2.mp3",
+   "instructions": "Answer the questions below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer. (Em làm câu 11–16; đoạn cuối audio nói về câu 17–18, em nghe để quen.)",
+   "heading": "City Youth Career Hub · Questions 11–16",
+   "rows": [
+    "## City Youth Career Hub",
+    "In which [[month]] did the Career Hub [[open to the public]]? {11}",
+    "On which [[floor]] is the Career Hub? {12}",
+    "[[How much]] does a one-to-one session cost for [[students]]? {13}",
+    "[[How long]] does [[each résumé check]] take? {14}",
+    "On which [[day]] are [[practice interviews]] held [[now]]? {15}",
+    "[[How]] should people [[book]] a session? {16}"
+   ],
+   "transcript": [
+    {
+     "sp": "Anna",
+     "t": "Good morning, everyone. I'm Anna from the City Youth Career Hub, and I'd like to tell you how we can help you find your first job.",
+     "at": 21.21
+    },
+    {
+     "sp": "Anna",
+     "t": "First, a little history. The building was finished in March, [[but]] we [[only opened our doors to the public]] in **May**. Since then, more than two thousand young people have visited us.",
+     "at": 30.53,
+     "q": 11
+    },
+    {
+     "sp": "Anna",
+     "t": "You can find us in the Central Library building. Many visitors go to the [[ground floor]], [[but that's the library itself]]. The Career Hub is on the **third floor**, right next to the lifts.",
+     "at": 43.31,
+     "q": 12
+    },
+    {
+     "sp": "Anna",
+     "t": "Now, what do we offer? Our most popular service is a [[one-to-one session]] with a career adviser. For [[most people]], a session costs twenty dollars. [[But for students and fresh graduates]], it's [[completely]] **free**.",
+     "at": 56.89,
+     "q": 13
+    },
+    {
+     "sp": "Anna",
+     "t": "We also [[check résumés]]. We [[used to]] give each person fifteen minutes, [[but that wasn't enough]] time. [[So now]], each résumé check [[takes]] **twenty-five minutes**.",
+     "at": 73.16,
+     "q": 14
+    },
+    {
+     "sp": "Anna",
+     "t": "If you're nervous about job interviews, come to our [[practice interviews]]. They [[used to be on Fridays]]. [[But now]] they happen every **Tuesday**, from two until five.",
+     "at": 85.23,
+     "q": 15
+    },
+    {
+     "sp": "Anna",
+     "t": "[[How do you book]]? Please [[don't phone us]], because our lines are always busy. [[Instead]], book every session through our **website**. It only takes a minute.",
+     "at": 97.83,
+     "q": 16
+    },
+    {
+     "sp": "Anna",
+     "t": "Which jobs can you find on our board? [[Most people expect]] to see tech jobs first. [[Actually]], this month [[most of the job adverts]] are in **tourism**, because a lot of new hotels are opening.",
+     "at": 110.31,
+     "q": 17
+    },
+    {
+     "sp": "Anna",
+     "t": "And finally, every [[Friday evening]] we have an [[event]] where you can meet employers and other job seekers. [[Some people call it]] the networking night, [[but its real name]] is **Job Club**. So come along, and good luck with your job hunting.",
+     "at": 124.23,
+     "q": 18
+    }
+   ],
+   "sentences": [
+    {
+     "label": "Câu 11"
+    },
+    {
+     "label": "Câu 12"
+    },
+    {
+     "label": "Câu 13"
+    },
+    {
+     "label": "Câu 14"
+    },
+    {
+     "label": "Câu 15"
+    },
+    {
+     "label": "Câu 16"
+    }
+   ],
+   "strategy": [
+    "<b>Nghe chậm 0.75× 1 lần trước</b> (nút 🐢): chỉ 1 người nói, <b>Anna</b> giới thiệu trung tâm hướng nghiệp cho người trẻ trên radio. Lần này chưa chấm.",
+    "<b>Đọc đề 45 giây:</b> đọc 💡 gợi ý dưới mỗi câu. Vd. câu 11 <i>month</i> → <b>tháng</b>; câu 12 <i>floor</i> → <b>tầng mấy</b>; câu 13 <i>How much</i> → <b>giá</b>; câu 14 <i>How long</i> → <b>bao nhiêu phút</b>; câu 15 <i>day</i> → <b>thứ</b>.",
+    "<b>Linear thinking:</b> nghe <i>opened</i> = câu 11 · <i>floor</i> = 12 · <i>session costs</i> = 13 · <i>résumé check</i> = 14 · <i>practice interviews</i> = 15 · <i>How do you book</i> = 16. Lỡ câu nào thì bỏ, nhìn câu sau.",
+    "<b>Thông tin đầu thường là bẫy.</b> Vd. câu 11: <i>finished in March</i> là xây xong, chưa mở; câu 12: <i>ground floor</i> là thư viện; câu 14, 15: <i>used to …</i> là chuyện cũ, nghe tiếp <b>now</b>.",
+    "<b>Từ báo đổi ý:</b> <i>but · instead · so now · but now</i> → đáp án thường nằm <b>ngay sau</b> những từ này. Vd. câu 16: <i>don't phone us … <b>Instead</b> …</i>",
+    "<b>Chính tả:</b> tháng, thứ viết hoa (May, Tuesday); câu 13 đáp án có thể là 1 tính từ (không phải số). Nộp xong đọc 🔑 từ khóa ⇄ synonym + các bước giải thích, rồi bấm phát audio: transcript chạy theo."
+   ],
+   "qs": {
+    "11": {
+     "ans": [
+      "May"
+     ],
+     "form": [
+      "Tháng (viết hoa)",
+      "Số"
+     ],
+     "kw": [
+      [
+       "open to the public",
+       "V",
+       "only opened our doors to the public"
+      ]
+     ],
+     "hint": "Có 2 tháng: 1 tháng xây xong, 1 tháng mở cửa.",
+     "why": [
+      "<b>In which month … open to the public</b> → đáp án là <b>tháng</b>; từ khóa <b>open</b>.",
+      "<i>The building was finished in March</i> → tòa nhà xây xong (finished), chưa mở → bẫy.",
+      "[[but]] we [[only opened our doors to the public]] (mở cửa đón khách) in **May**.",
+      "Viết <b>May</b>, viết hoa."
+     ]
+    },
+    "12": {
+     "ans": [
+      "third",
+      "3rd",
+      "third floor",
+      "3rd floor",
+      "the third floor"
+     ],
+     "form": [
+      "Số thứ tự (tầng)",
+      "Tên riêng"
+     ],
+     "kw": [
+      [
+       "floor",
+       "N",
+       "on the third floor"
+      ]
+     ],
+     "hint": "Có 2 tầng được nhắc. Tầng trệt là thư viện.",
+     "why": [
+      "<b>On which floor</b> → đáp án là <b>tầng mấy</b>.",
+      "<i>Many visitors go to the</i> [[ground floor]] (tầng trệt) → [[but that's the library itself]] (đó là thư viện) → bẫy.",
+      "The Career Hub is on the **third floor**, right next to the lifts (cạnh thang máy).",
+      "Viết <b>third</b> hoặc <b>3rd</b>."
+     ]
+    },
+    "13": {
+     "ans": [
+      "free",
+      "nothing",
+      "$0",
+      "0",
+      "zero"
+     ],
+     "form": [
+      "Tính từ / số tiền",
+      "Danh từ"
+     ],
+     "kw": [
+      [
+       "students",
+       "N",
+       "students and fresh graduates"
+      ],
+      [
+       "How much",
+       "N",
+       "costs … completely free"
+      ]
+     ],
+     "hint": "Có 2 mức giá: cho đa số người và cho sinh viên.",
+     "why": [
+      "<b>How much … for students</b> → đáp án là <b>giá tiền</b> dành cho <b>sinh viên</b>.",
+      "For [[most people]], a session costs twenty dollars → giá cho đa số → bẫy.",
+      "[[But for students and fresh graduates]] (sinh viên, người mới tốt nghiệp) → it's [[completely]] **free**.",
+      "Viết <b>free</b> (miễn phí)."
+     ]
+    },
+    "14": {
+     "ans": [
+      "25 minutes",
+      "25",
+      "twenty-five minutes",
+      "twenty-five",
+      "25 mins"
+     ],
+     "form": [
+      "Số + đơn vị",
+      "Chữ"
+     ],
+     "kw": [
+      [
+       "How long",
+       "N",
+       "takes"
+      ],
+      [
+       "each résumé check",
+       "N",
+       "each résumé check"
+      ]
+     ],
+     "hint": "Có thời gian cũ và thời gian bây giờ. Nghe 'So now…'.",
+     "why": [
+      "<b>How long … each résumé check</b> → đáp án là <b>thời lượng</b> (số + minutes).",
+      "We [[used to]] give each person fifteen minutes → <i>used to</i> = trước đây → bẫy.",
+      "[[but that wasn't enough]] time → [[So now]] (vì vậy bây giờ) …",
+      "… each résumé check [[takes]] **twenty-five minutes** → viết <b>25 minutes</b>."
+     ]
+    },
+    "15": {
+     "ans": [
+      "Tuesday",
+      "Tuesdays",
+      "every Tuesday",
+      "Tue"
+     ],
+     "form": [
+      "Thứ trong tuần (viết hoa)",
+      "Số"
+     ],
+     "kw": [
+      [
+       "now",
+       "Adv",
+       "but now"
+      ],
+      [
+       "practice interviews",
+       "N",
+       "practice interviews"
+      ]
+     ],
+     "hint": "Có ngày cũ và ngày bây giờ.",
+     "why": [
+      "<b>On which day … now</b> → đáp án là <b>thứ</b>; từ khóa <b>now</b>.",
+      "They [[used to be on Fridays]] (trước đây vào thứ Sáu) → bẫy.",
+      "[[But now]] they happen every **Tuesday**, from two until five.",
+      "Viết <b>Tuesday</b>, viết hoa."
+     ]
+    },
+    "16": {
+     "ans": [
+      "website",
+      "the website",
+      "online",
+      "through the website",
+      "their website",
+      "our website"
+     ],
+     "form": [
+      "Danh từ (cách đặt lịch)",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "How should people book",
+       "V",
+       "How do you book"
+      ]
+     ],
+     "hint": "1 cách KHÔNG được dùng. Nghe sau 'Instead…'.",
+     "why": [
+      "<b>How should people book a session?</b> → đáp án là <b>cách</b> đặt lịch.",
+      "Please [[don't phone us]] (đừng gọi điện) → bẫy.",
+      "[[Instead]] (thay vào đó), book every session through our **website**.",
+      "Viết <b>website</b> (hoặc online)."
+     ]
+    }
+   }
   }
  ],
  "ipa": {
@@ -27022,6 +29103,1149 @@
       }
      ],
      "note": "recharge = nghỉ ngơi lấy lại sức · chill out = thư giãn"
+    }
+   ]
+  },
+  {
+   "id": "dt7",
+   "title": "Jobs, Work & Study",
+   "session": 7,
+   "for": [
+    "duc",
+    "thu"
+   ],
+   "cards": [
+    {
+     "mean": "kỳ thực tập",
+     "cat": "Study & graduation · Học & tốt nghiệp",
+     "items": [
+      {
+       "w": "internship",
+       "type": "Vocab",
+       "ipa": "/ˈɪntɝːnʃɪp/",
+       "stress": "IN-tern-ship",
+       "band": "4–5",
+       "grammar": "do / have + an internship + at + công ty",
+       "ex": "I'm doing a three-month internship at a bank."
+      },
+      {
+       "w": "work placement",
+       "type": "Collocation",
+       "ipa": "/ˈwɝːk ˌpleɪsmənt/",
+       "stress": "WORK place-ment",
+       "band": "5.5–6.5",
+       "grammar": "Anh; a work placement at + công ty",
+       "ex": "My cousin in London did a work placement at a hotel."
+      },
+      {
+       "w": "do an internship",
+       "type": "Collocation",
+       "ipa": "/ˌduː ən ˈɪntɝːnʃɪp/",
+       "stress": "do‿an IN-tern-ship",
+       "band": "4–5",
+       "grammar": "do + an internship + at",
+       "ex": "I'm doing an internship at a travel agency."
+      },
+      {
+       "w": "an unpaid internship",
+       "type": "Collocation",
+       "ipa": "/ən ʌnˌpeɪd ˈɪntɝːnʃɪp/",
+       "stress": "an un-PAID IN-tern-ship",
+       "band": "5.5–6.5",
+       "grammar": "do + an unpaid internship",
+       "ex": "I did an unpaid internship for two months."
+      },
+      {
+       "w": "learn the ropes",
+       "type": "Idiom",
+       "ipa": "/ˌlɝːn ðə ˈroʊps/",
+       "stress": "learn the ROPES",
+       "band": "7–8",
+       "grammar": "thân mật; QK learned",
+       "ex": "In my first week, I just tried to learn the ropes."
+      }
+     ],
+     "note": "internship (Mỹ) ≈ work placement (Anh) · do an internship = đi thực tập · an unpaid internship = thực tập không lương · learn the ropes = học việc từ đầu (thân mật)"
+    },
+    {
+     "mean": "tốt nghiệp",
+     "cat": "Study & graduation · Học & tốt nghiệp",
+     "items": [
+      {
+       "w": "graduate",
+       "type": "Vocab",
+       "ipa": "/ˈɡrædʒueɪt/",
+       "stress": "GRAD-u-ate",
+       "band": "4–5",
+       "grammar": "graduate + from + trường; -ed /ɪd/",
+       "ex": "I will graduate next June."
+      },
+      {
+       "w": "finish university",
+       "type": "Collocation",
+       "ipa": "/ˌfɪnɪʃ ˌjuːnɪˈvɝːsəti/",
+       "stress": "FIN-ish u-ni-VER-si-ty",
+       "band": "3–3.5",
+       "grammar": "finish + university / college",
+       "ex": "After I finish university, I want to work abroad."
+      },
+      {
+       "w": "graduate from",
+       "type": "Collocation",
+       "ipa": "/ˈɡrædʒueɪt frəm/",
+       "stress": "GRAD-u-ate from",
+       "band": "4–5",
+       "grammar": "graduate from + tên trường",
+       "ex": "I will graduate from Hanoi University next year."
+      },
+      {
+       "w": "a fresh graduate",
+       "type": "Collocation",
+       "ipa": "/ə ˌfreʃ ˈɡrædʒuət/",
+       "stress": "a FRESH GRAD-u-ate",
+       "band": "5.5–6.5",
+       "grammar": "danh từ đọc /-ət/",
+       "ex": "It's hard for a fresh graduate to find a good job."
+      }
+     ],
+     "note": "graduate (động từ /-eɪt/) · a graduate (danh từ /-ət/) · graduate from + trường (không bỏ from) · a fresh graduate = SV mới ra trường · finish university = cách nói đơn giản"
+    },
+    {
+     "mean": "chuyên ngành",
+     "cat": "Study & graduation · Học & tốt nghiệp",
+     "items": [
+      {
+       "w": "major",
+       "type": "Vocab",
+       "ipa": "/ˈmeɪdʒər/",
+       "stress": "MA-jor",
+       "band": "4–5",
+       "grammar": "my major is + N; major in + N",
+       "ex": "My major is Business Administration."
+      },
+      {
+       "w": "major in",
+       "type": "Collocation",
+       "ipa": "/ˈmeɪdʒər ɪn/",
+       "stress": "MA-jor‿in",
+       "band": "4–5",
+       "grammar": "major in + N",
+       "ex": "I major in Finance."
+      },
+      {
+       "w": "field of study",
+       "type": "Collocation",
+       "ipa": "/ˌfiːld əv ˈstʌdi/",
+       "stress": "FIELD of STUD-y",
+       "band": "5.5–6.5",
+       "grammar": "trang trọng hơn major",
+       "ex": "Marketing is a popular field of study in Vietnam."
+      },
+      {
+       "w": "choose a major",
+       "type": "Collocation",
+       "ipa": "/ˌtʃuːz ə ˈmeɪdʒər/",
+       "stress": "choose‿a MA-jor",
+       "band": "4–5",
+       "grammar": "QK chose /tʃoʊz/",
+       "ex": "I chose my major because of my parents."
+      }
+     ],
+     "note": "major (Mỹ) = subject / degree (Anh) · major in + ngành (không major about) · field of study = trang trọng hơn · choose a major = chọn ngành"
+    },
+    {
+     "mean": "thi đỗ",
+     "cat": "Study & graduation · Học & tốt nghiệp",
+     "items": [
+      {
+       "w": "pass an exam",
+       "type": "Collocation",
+       "ipa": "/ˌpæs ən ɪɡˈzæm/",
+       "stress": "pass‿an ex-AM",
+       "band": "3–3.5",
+       "grammar": "pass / fail / take + an exam; -ed /t/",
+       "ex": "I passed all my exams last semester."
+      },
+      {
+       "w": "fail an exam",
+       "type": "Collocation",
+       "ipa": "/ˌfeɪl ən ɪɡˈzæm/",
+       "stress": "FAIL an ex-AM",
+       "band": "3–3.5",
+       "grammar": "fail + an exam / a subject; -ed /d/",
+       "ex": "He failed his math exam, so he took it again."
+      },
+      {
+       "w": "take an exam",
+       "type": "Collocation",
+       "ipa": "/ˌteɪk ən ɪɡˈzæm/",
+       "stress": "TAKE an ex-AM",
+       "band": "3–3.5",
+       "grammar": "take + an exam (= đi thi); QK took",
+       "ex": "I'm taking the IELTS exam in April."
+      }
+     ],
+     "note": "pass an exam ≠ fail an exam (trượt) · take an exam = đi thi (chưa biết kết quả) · không nói pass a test score"
+    },
+    {
+     "mean": "khóa luận tốt nghiệp",
+     "cat": "Study & graduation · Học & tốt nghiệp",
+     "items": [
+      {
+       "w": "thesis",
+       "type": "Vocab",
+       "ipa": "/ˈθiːsɪs/",
+       "stress": "THE-sis",
+       "band": "5.5–6.5",
+       "grammar": "write + a thesis + about / on",
+       "ex": "I'm writing my graduation thesis about online shopping."
+      },
+      {
+       "w": "hand in",
+       "type": "Phrasal verb",
+       "ipa": "/ˌhænd ˈɪn/",
+       "stress": "hand‿IN",
+       "band": "4–5",
+       "grammar": "tách được: hand it in",
+       "ex": "I have to hand in my thesis before May."
+      }
+     ],
+     "note": "thesis số nhiều theses /ˈθiːsiːz/ · write a thesis = viết khóa luận · hand in = nộp (bài, báo cáo)"
+    },
+    {
+     "mean": "kỹ năng",
+     "cat": "Skills & abilities · Kỹ năng",
+     "items": [
+      {
+       "w": "skill",
+       "type": "Vocab",
+       "ipa": "/skɪl/",
+       "stress": "SKILL",
+       "band": "3–3.5",
+       "grammar": "đếm được: a skill, skills",
+       "ex": "Communication is the most important skill at work."
+      },
+      {
+       "w": "ability",
+       "type": "Vocab",
+       "ipa": "/əˈbɪləti/",
+       "stress": "a-BIL-i-ty",
+       "band": "4–5",
+       "grammar": "the ability + to V",
+       "ex": "She has the ability to stay calm under pressure."
+      },
+      {
+       "w": "soft skills",
+       "type": "Collocation",
+       "ipa": "/ˌsɔːft ˈskɪlz/",
+       "stress": "SOFT skills",
+       "band": "5.5–6.5",
+       "grammar": "luôn số nhiều",
+       "ex": "Employers care about soft skills like teamwork."
+      },
+      {
+       "w": "improve my skills",
+       "type": "Collocation",
+       "ipa": "/ɪmˌpruːv maɪ ˈskɪlz/",
+       "stress": "im-PROVE my SKILLS",
+       "band": "4–5",
+       "grammar": "improve + my / your skills",
+       "ex": "I take online courses to improve my skills."
+      },
+      {
+       "w": "brush up on",
+       "type": "Phrasal verb",
+       "ipa": "/ˌbrʌʃ ˈʌp ɑːn/",
+       "stress": "brush‿UP‿on",
+       "band": "7–8",
+       "grammar": "không tách: brush up on + N",
+       "ex": "I need to brush up on my English before the interview."
+      }
+     ],
+     "note": "skill = kỹ năng học được · ability = khả năng (có sẵn hoặc học) · soft skills = kỹ năng mềm · brush up on = ôn lại thứ đã biết nhưng quên"
+    },
+    {
+     "mean": "giỏi về",
+     "cat": "Skills & abilities · Kỹ năng",
+     "items": [
+      {
+       "w": "be good at",
+       "type": "Collocation",
+       "ipa": "/bi ˈɡʊd æt/",
+       "stress": "be GOOD‿at",
+       "band": "3–3.5",
+       "grammar": "be good at + N / V-ing",
+       "ex": "I'm good at talking to customers."
+      },
+      {
+       "w": "be bad at",
+       "type": "Collocation",
+       "ipa": "/bi ˈbæd æt/",
+       "stress": "be BAD‿at",
+       "band": "3–3.5",
+       "grammar": "be bad at + N / V-ing",
+       "ex": "I'm bad at math, so I chose Marketing."
+      }
+     ],
+     "note": "be good at + N / V-ing (không be good in) · be bad at = kém · be skilled at = trang trọng hơn"
+    },
+    {
+     "mean": "học được (một cách tự nhiên)",
+     "cat": "Skills & abilities · Kỹ năng",
+     "items": [
+      {
+       "w": "pick up",
+       "type": "Phrasal verb",
+       "ipa": "/ˌpɪk ˈʌp/",
+       "stress": "pick‿UP",
+       "band": "5.5–6.5",
+       "grammar": "pick up + a skill / a language; tách được: pick it up",
+       "ex": "I picked up a lot of Excel skills at my internship."
+      },
+      {
+       "w": "learn the hard way",
+       "type": "Idiom",
+       "ipa": "/ˌlɝːn ðə ˌhɑːrd ˈweɪ/",
+       "stress": "learn the HARD WAY",
+       "band": "7–8",
+       "grammar": "thường ở quá khứ: I learned the hard way that…",
+       "ex": "I learned the hard way that I should save my work."
+      }
+     ],
+     "note": "pick up a skill = học được khi làm, không cần lớp · learn = học nói chung · learn the hard way = học từ thất bại"
+    },
+    {
+     "mean": "chăm chỉ",
+     "cat": "Skills & abilities · Kỹ năng",
+     "items": [
+      {
+       "w": "hard-working",
+       "type": "Vocab",
+       "ipa": "/ˌhɑːrd ˈwɝːkɪŋ/",
+       "stress": "hard-WORK-ing",
+       "band": "3–3.5",
+       "grammar": "be + hard-working; a hard-working + N",
+       "ex": "My manager says I'm very hard-working."
+      },
+      {
+       "w": "diligent",
+       "type": "Vocab",
+       "ipa": "/ˈdɪlɪdʒənt/",
+       "stress": "DIL-i-gent",
+       "band": "7–8",
+       "grammar": "trang trọng; a diligent student",
+       "ex": "She is a diligent student who never misses a class."
+      },
+      {
+       "w": "work hard",
+       "type": "Collocation",
+       "ipa": "/ˌwɝːk ˈhɑːrd/",
+       "stress": "work HARD",
+       "band": "3–3.5",
+       "grammar": "không nói work hardly (= hầu như không làm)",
+       "ex": "I work hard because I want a promotion."
+      },
+      {
+       "w": "go the extra mile",
+       "type": "Idiom",
+       "ipa": "/ˌɡoʊ ði ˌekstrə ˈmaɪl/",
+       "stress": "go the EX-tra MILE",
+       "band": "7–8",
+       "grammar": "QK went the extra mile",
+       "ex": "She always goes the extra mile for her customers."
+      }
+     ],
+     "note": "hard-working (tính từ) · work hard (động từ + trạng từ; không nói work hardly) · diligent = trang trọng · go the extra mile = làm nhiều hơn mức được yêu cầu"
+    },
+    {
+     "mean": "làm việc nhóm",
+     "cat": "Skills & abilities · Kỹ năng",
+     "items": [
+      {
+       "w": "work in a team",
+       "type": "Collocation",
+       "ipa": "/ˌwɝːk ɪn ə ˈtiːm/",
+       "stress": "work‿in‿a TEAM",
+       "band": "4–5",
+       "grammar": "prefer to + work in a team / alone",
+       "ex": "I prefer to work in a team because I can learn from others."
+      },
+      {
+       "w": "teamwork",
+       "type": "Vocab",
+       "ipa": "/ˈtiːmwɝːk/",
+       "stress": "TEAM-work",
+       "band": "4–5",
+       "grammar": "không đếm được",
+       "ex": "Good teamwork made our project a success."
+      }
+     ],
+     "note": "work in a team = làm cùng nhiều người · teamwork = tinh thần đồng đội (không đếm được) · work alone = làm một mình"
+    },
+    {
+     "mean": "kinh nghiệm",
+     "cat": "Skills & abilities · Kỹ năng",
+     "items": [
+      {
+       "w": "experience",
+       "type": "Vocab",
+       "ipa": "/ɪkˈspɪriəns/",
+       "stress": "ex-PE-ri-ence",
+       "band": "4–5",
+       "grammar": "không đếm được; have + experience + in",
+       "ex": "Many companies want graduates with experience."
+      },
+      {
+       "w": "know-how",
+       "type": "Vocab",
+       "ipa": "/ˈnoʊhaʊ/",
+       "stress": "KNOW-how",
+       "band": "7–8",
+       "grammar": "không đếm được; technical know-how",
+       "ex": "He has the know-how to fix any computer."
+      },
+      {
+       "w": "work experience",
+       "type": "Collocation",
+       "ipa": "/ˈwɝːk ɪkˌspɪriəns/",
+       "stress": "WORK ex-pe-ri-ence",
+       "band": "4–5",
+       "grammar": "không đếm được",
+       "ex": "I don't have much work experience yet."
+      }
+     ],
+     "note": "experience (kinh nghiệm) không đếm được: a lot of experience, không many experiences · an experience = 1 trải nghiệm · know-how = bí quyết thực tế"
+    },
+    {
+     "mean": "tích lũy kinh nghiệm",
+     "cat": "Skills & abilities · Kỹ năng",
+     "items": [
+      {
+       "w": "gain experience",
+       "type": "Collocation",
+       "ipa": "/ˌɡeɪn ɪkˈspɪriəns/",
+       "stress": "gain‿ex-PE-ri-ence",
+       "band": "5.5–6.5",
+       "grammar": "gain + experience + in + lĩnh vực",
+       "ex": "I took an internship to gain experience."
+      },
+      {
+       "w": "hands-on experience",
+       "type": "Collocation",
+       "ipa": "/ˌhændz ɑːn ɪkˈspɪriəns/",
+       "stress": "HANDS-on ex-PE-ri-ence",
+       "band": "7–8",
+       "grammar": "không đếm được",
+       "ex": "The internship gave me hands-on experience."
+      }
+     ],
+     "note": "gain experience = get experience (trang trọng hơn) · hands-on experience = kinh nghiệm thực hành, tự tay làm"
+    },
+    {
+     "mean": "đồng nghiệp",
+     "cat": "Working life · Đi làm",
+     "items": [
+      {
+       "w": "colleague",
+       "type": "Vocab",
+       "ipa": "/ˈkɑːliːɡ/",
+       "stress": "COL-league",
+       "band": "4–5",
+       "grammar": "đếm được; 2 âm tiết",
+       "ex": "My colleagues helped me a lot in my first week."
+      },
+      {
+       "w": "coworker",
+       "type": "Vocab",
+       "ipa": "/ˈkoʊwɝːkər/",
+       "stress": "CO-work-er",
+       "band": "4–5",
+       "grammar": "Mỹ, thân mật",
+       "ex": "My coworkers and I have lunch together."
+      },
+      {
+       "w": "get along with",
+       "type": "Phrasal verb",
+       "ipa": "/ˌɡet əˈlɔːŋ wɪð/",
+       "stress": "get‿a-LONG with",
+       "band": "4–5",
+       "grammar": "không tách: get along with + sb",
+       "ex": "I get along with everyone in my team."
+      },
+      {
+       "w": "a close colleague",
+       "type": "Collocation",
+       "ipa": "/ə ˌkloʊs ˈkɑːliːɡ/",
+       "stress": "a CLOSE COL-league",
+       "band": "5.5–6.5",
+       "grammar": "close tính từ đọc /s/",
+       "ex": "A close colleague helped me prepare for the meeting."
+      }
+     ],
+     "note": "colleague = trang trọng hơn · coworker (Mỹ) = thân mật hơn · get along with = hòa hợp · a close colleague = đồng nghiệp thân"
+    },
+    {
+     "mean": "lương",
+     "cat": "Working life · Đi làm",
+     "items": [
+      {
+       "w": "salary",
+       "type": "Vocab",
+       "ipa": "/ˈsæləri/",
+       "stress": "SAL-a-ry",
+       "band": "4–5",
+       "grammar": "earn / get + a salary",
+       "ex": "The salary is not high, but I learn a lot."
+      },
+      {
+       "w": "income",
+       "type": "Vocab",
+       "ipa": "/ˈɪnkʌm/",
+       "stress": "IN-come",
+       "band": "4–5",
+       "grammar": "không nói big income → a high income",
+       "ex": "Part-time jobs give students a small income."
+      },
+      {
+       "w": "a decent salary",
+       "type": "Collocation",
+       "ipa": "/ə ˌdiːsnt ˈsæləri/",
+       "stress": "a DE-cent SAL-a-ry",
+       "band": "5.5–6.5",
+       "grammar": "earn + a decent salary",
+       "ex": "I want a job with a decent salary."
+      },
+      {
+       "w": "get a raise",
+       "type": "Collocation",
+       "ipa": "/ˌɡet ə ˈreɪz/",
+       "stress": "get‿a RAISE",
+       "band": "5.5–6.5",
+       "grammar": "ask for / get + a raise (Anh: a pay rise)",
+       "ex": "She got a raise after one year."
+      },
+      {
+       "w": "make ends meet",
+       "type": "Idiom",
+       "ipa": "/ˌmeɪk ˌendz ˈmiːt/",
+       "stress": "make ENDS MEET",
+       "band": "7–8",
+       "grammar": "thường ở phủ định / khó khăn",
+       "ex": "With a small salary, it's hard to make ends meet."
+      }
+     ],
+     "note": "salary = lương tháng / năm cố định · pay = tiền công nói chung · income = thu nhập (mọi nguồn) · get a raise (Mỹ) = a pay rise (Anh) · make ends meet = vừa đủ sống"
+    },
+    {
+     "mean": "hạn chót",
+     "cat": "Working life · Đi làm",
+     "items": [
+      {
+       "w": "deadline",
+       "type": "Vocab",
+       "ipa": "/ˈdedlaɪn/",
+       "stress": "DEAD-line",
+       "band": "4–5",
+       "grammar": "the deadline + for + N",
+       "ex": "The deadline for my thesis is in May."
+      },
+      {
+       "w": "due date",
+       "type": "Collocation",
+       "ipa": "/ˈduː ˌdeɪt/",
+       "stress": "DUE date",
+       "band": "4–5",
+       "grammar": "the due date + for + N",
+       "ex": "The due date for this report is Friday."
+      },
+      {
+       "w": "miss a deadline",
+       "type": "Collocation",
+       "ipa": "/ˌmɪs ə ˈdedlaɪn/",
+       "stress": "miss‿a DEAD-line",
+       "band": "4–5",
+       "grammar": "-ed /t/",
+       "ex": "I missed a deadline once and my boss was angry."
+      },
+      {
+       "w": "against the clock",
+       "type": "Idiom",
+       "ipa": "/əˌɡenst ðə ˈklɑːk/",
+       "stress": "a-GAINST the CLOCK",
+       "band": "7–8",
+       "grammar": "work / race + against the clock",
+       "ex": "We worked against the clock to finish the slides."
+      }
+     ],
+     "note": "deadline · due date = ngày đến hạn (bài, hóa đơn) · miss a deadline = trễ hạn · against the clock = chạy đua với thời gian"
+    },
+    {
+     "mean": "kịp hạn chót",
+     "cat": "Working life · Đi làm",
+     "items": [
+      {
+       "w": "meet a deadline",
+       "type": "Collocation",
+       "ipa": "/ˌmiːt ə ˈdedlaɪn/",
+       "stress": "meet‿a DEAD-line",
+       "band": "5.5–6.5",
+       "grammar": "QK met",
+       "ex": "I stayed up late to meet the deadline."
+      },
+      {
+       "w": "a tight deadline",
+       "type": "Collocation",
+       "ipa": "/ə ˌtaɪt ˈdedlaɪn/",
+       "stress": "a TIGHT DEAD-line",
+       "band": "5.5–6.5",
+       "grammar": "work to + a tight deadline",
+       "ex": "We had a tight deadline for the project."
+      },
+      {
+       "w": "under pressure",
+       "type": "Collocation",
+       "ipa": "/ˌʌndər ˈpreʃər/",
+       "stress": "un-der PRES-sure",
+       "band": "5.5–6.5",
+       "grammar": "be / work + under pressure",
+       "ex": "I work better under pressure."
+      }
+     ],
+     "note": "meet a deadline ≠ miss a deadline · a tight deadline = hạn gấp · under pressure = chịu áp lực"
+    },
+    {
+     "mean": "làm thêm giờ",
+     "cat": "Working life · Đi làm",
+     "items": [
+      {
+       "w": "work overtime",
+       "type": "Collocation",
+       "ipa": "/ˌwɝːk ˈoʊvərtaɪm/",
+       "stress": "work‿O-ver-time",
+       "band": "5.5–6.5",
+       "grammar": "không có the: work overtime",
+       "ex": "During the busy season, we often work overtime."
+      },
+      {
+       "w": "take on",
+       "type": "Phrasal verb",
+       "ipa": "/ˌteɪk ˈɑːn/",
+       "stress": "take‿ON",
+       "band": "7–8",
+       "grammar": "tách được: take it on; QK took on",
+       "ex": "I took on too many tasks and felt exhausted."
+      },
+      {
+       "w": "a heavy workload",
+       "type": "Collocation",
+       "ipa": "/ə ˌhevi ˈwɝːkloʊd/",
+       "stress": "a HEAV-y WORK-load",
+       "band": "5.5–6.5",
+       "grammar": "have + a heavy workload",
+       "ex": "I have a heavy workload at the end of the month."
+      }
+     ],
+     "note": "work overtime = làm quá giờ quy định (thường có thêm tiền) · take on = nhận thêm việc · a heavy workload = khối lượng việc lớn"
+    },
+    {
+     "mean": "làm bán thời gian",
+     "cat": "Working life · Đi làm",
+     "items": [
+      {
+       "w": "work part-time",
+       "type": "Collocation",
+       "ipa": "/ˌwɝːk ˌpɑːrt ˈtaɪm/",
+       "stress": "work part-TIME",
+       "band": "4–5",
+       "grammar": "work part-time + at / in + nơi",
+       "ex": "I work part-time in a coffee shop on weekends."
+      }
+     ],
+     "note": "work part-time · a part-time job = việc bán thời gian · part-time không có s"
+    },
+    {
+     "mean": "toàn thời gian",
+     "cat": "Working life · Đi làm",
+     "items": [
+      {
+       "w": "full-time",
+       "type": "Vocab",
+       "ipa": "/ˌfʊl ˈtaɪm/",
+       "stress": "full-TIME",
+       "band": "4–5",
+       "grammar": "a full-time job; work full-time",
+       "ex": "After I graduate, I want a full-time job."
+      }
+     ],
+     "note": "full-time ≠ part-time · a full-time job · work full-time"
+    },
+    {
+     "mean": "việc giờ hành chính",
+     "cat": "Working life · Đi làm",
+     "items": [
+      {
+       "w": "a nine-to-five job",
+       "type": "Collocation",
+       "ipa": "/ə ˌnaɪn tə ˈfaɪv ˌdʒɑːb/",
+       "stress": "a NINE-to-FIVE job",
+       "band": "5.5–6.5",
+       "grammar": "have / want + a nine-to-five job",
+       "ex": "I don't want a nine-to-five job; I want to work freelance."
+      }
+     ],
+     "note": "a nine-to-five job = việc 9 giờ sáng – 5 giờ chiều, ổn định · freelance = làm tự do"
+    },
+    {
+     "mean": "căng thẳng, áp lực",
+     "cat": "Working life · Đi làm",
+     "items": [
+      {
+       "w": "stressful",
+       "type": "Vocab",
+       "ipa": "/ˈstresfl/",
+       "stress": "STRESS-ful",
+       "band": "4–5",
+       "grammar": "việc / tình huống + be stressful",
+       "ex": "The last week before a deadline is always stressful."
+      },
+      {
+       "w": "demanding",
+       "type": "Vocab",
+       "ipa": "/dɪˈmændɪŋ/",
+       "stress": "de-MAND-ing",
+       "band": "5.5–6.5",
+       "grammar": "a demanding job / boss",
+       "ex": "Nursing is a very demanding job."
+      },
+      {
+       "w": "stress out",
+       "type": "Phrasal verb",
+       "ipa": "/ˌstres ˈaʊt/",
+       "stress": "stress‿OUT",
+       "band": "5.5–6.5",
+       "grammar": "it stresses me out; be stressed out",
+       "ex": "Deadlines always stress me out."
+      },
+      {
+       "w": "snowed under",
+       "type": "Idiom",
+       "ipa": "/ˌsnoʊd ˈʌndər/",
+       "stress": "snowed UN-der",
+       "band": "7–8",
+       "grammar": "be snowed under + with work",
+       "ex": "I'm snowed under with work this week."
+      }
+     ],
+     "note": "stressful = (việc) gây căng thẳng · stressed = (người) bị căng thẳng · demanding = đòi hỏi cao · snowed under = ngập việc"
+    },
+    {
+     "mean": "cân bằng công việc – cuộc sống",
+     "cat": "Working life · Đi làm",
+     "items": [
+      {
+       "w": "work-life balance",
+       "type": "Collocation",
+       "ipa": "/ˌwɝːk ˈlaɪf ˌbæləns/",
+       "stress": "work-LIFE bal-ance",
+       "band": "5.5–6.5",
+       "grammar": "have / keep + a good work-life balance",
+       "ex": "A good work-life balance is more important than a high salary."
+      }
+     ],
+     "note": "work-life balance không đếm được · have / keep a good work-life balance"
+    },
+    {
+     "mean": "nộp đơn xin",
+     "cat": "Finding a job · Tìm việc",
+     "items": [
+      {
+       "w": "apply for",
+       "type": "Phrasal verb",
+       "ipa": "/əˈplaɪ fər/",
+       "stress": "ap-PLY for",
+       "band": "4–5",
+       "grammar": "apply for + a job / a position; QK applied /d/",
+       "ex": "I applied for five jobs last month."
+      },
+      {
+       "w": "send in",
+       "type": "Phrasal verb",
+       "ipa": "/ˌsend ˈɪn/",
+       "stress": "send‿IN",
+       "band": "4–5",
+       "grammar": "tách được: send it in; QK sent",
+       "ex": "Please send in your application by Friday."
+      },
+      {
+       "w": "submit an application",
+       "type": "Collocation",
+       "ipa": "/səbˌmɪt ən ˌæplɪˈkeɪʃn/",
+       "stress": "sub-MIT‿an ap-pli-CA-tion",
+       "band": "5.5–6.5",
+       "grammar": "QK submitted /ɪd/",
+       "ex": "I submitted an application online last night."
+      },
+      {
+       "w": "apply for a position",
+       "type": "Collocation",
+       "ipa": "/əˌplaɪ fər ə pəˈzɪʃn/",
+       "stress": "ap-PLY for‿a po-SI-tion",
+       "band": "5.5–6.5",
+       "grammar": "trang trọng hơn apply for a job",
+       "ex": "I applied for a position in the HR team."
+      }
+     ],
+     "note": "apply for + việc / học bổng · apply to + công ty / trường · send in = gửi hồ sơ · submit an application = nộp hồ sơ (trang trọng)"
+    },
+    {
+     "mean": "sơ yếu lý lịch xin việc",
+     "cat": "Finding a job · Tìm việc",
+     "items": [
+      {
+       "w": "résumé",
+       "type": "Vocab",
+       "ipa": "/ˈrezəmeɪ/",
+       "stress": "RES-u-me",
+       "band": "4–5",
+       "grammar": "write / update + my résumé",
+       "ex": "I updated my résumé before the job fair."
+      },
+      {
+       "w": "CV",
+       "type": "Vocab",
+       "ipa": "/ˌsiː ˈviː/",
+       "stress": "C-V",
+       "band": "4–5",
+       "grammar": "Anh; send + your CV",
+       "ex": "Please send your CV to our HR team."
+      }
+     ],
+     "note": "résumé (Mỹ) = CV (Anh) · đọc RES-u-me, khác resume /rɪˈzuːm/ = tiếp tục · update my résumé = cập nhật"
+    },
+    {
+     "mean": "đơn đăng ký",
+     "cat": "Finding a job · Tìm việc",
+     "items": [
+      {
+       "w": "application form",
+       "type": "Collocation",
+       "ipa": "/ˌæplɪˈkeɪʃn fɔːrm/",
+       "stress": "ap-pli-CA-tion form",
+       "band": "4–5",
+       "grammar": "fill out / fill in + an application form",
+       "ex": "Please fill out the application form online."
+      },
+      {
+       "w": "fill out",
+       "type": "Phrasal verb",
+       "ipa": "/ˌfɪl ˈaʊt/",
+       "stress": "fill‿OUT",
+       "band": "4–5",
+       "grammar": "tách được: fill it out (Anh: fill in)",
+       "ex": "I filled out three application forms today."
+      }
+     ],
+     "note": "an application form · fill out (Mỹ) = fill in (Anh) = điền đơn"
+    },
+    {
+     "mean": "phỏng vấn xin việc",
+     "cat": "Finding a job · Tìm việc",
+     "items": [
+      {
+       "w": "a job interview",
+       "type": "Collocation",
+       "ipa": "/ə ˈdʒɑːb ˌɪntərvjuː/",
+       "stress": "a JOB in-ter-view",
+       "band": "4–5",
+       "grammar": "have / go to + a job interview",
+       "ex": "I was so nervous before my first job interview."
+      }
+     ],
+     "note": "a job interview · have / attend / go to + a job interview · interviewer = người phỏng vấn"
+    },
+    {
+     "mean": "việc đi tìm việc",
+     "cat": "Finding a job · Tìm việc",
+     "items": [
+      {
+       "w": "job hunting",
+       "type": "Collocation",
+       "ipa": "/ˈdʒɑːb ˌhʌntɪŋ/",
+       "stress": "JOB hunt-ing",
+       "band": "5.5–6.5",
+       "grammar": "go job hunting; job hunting + takes time",
+       "ex": "Job hunting takes a lot of time and energy."
+      },
+      {
+       "w": "look for a job",
+       "type": "Collocation",
+       "ipa": "/ˌlʊk fər ə ˈdʒɑːb/",
+       "stress": "LOOK for‿a JOB",
+       "band": "3–3.5",
+       "grammar": "be looking for + a job",
+       "ex": "I'm looking for a job in marketing."
+      }
+     ],
+     "note": "job hunting (danh từ) · go job hunting · look for a job = cách nói đơn giản"
+    },
+    {
+     "mean": "kiếm được việc (sau khi cố gắng)",
+     "cat": "Finding a job · Tìm việc",
+     "items": [
+      {
+       "w": "land a job",
+       "type": "Collocation",
+       "ipa": "/ˌlænd ə ˈdʒɑːb/",
+       "stress": "land‿a JOB",
+       "band": "7–8",
+       "grammar": "land + a job / an internship; -ed /ɪd/",
+       "ex": "She landed a job at a big company before she graduated."
+      },
+      {
+       "w": "find a job",
+       "type": "Collocation",
+       "ipa": "/ˌfaɪnd ə ˈdʒɑːb/",
+       "stress": "FIND‿a JOB",
+       "band": "3–3.5",
+       "grammar": "QK found",
+       "ex": "It took me three months to find a job."
+      }
+     ],
+     "note": "land a job = get a job (thân mật, nhấn sự thành công) · find a job = cách nói đơn giản"
+    },
+    {
+     "mean": "ngày hội việc làm",
+     "cat": "Finding a job · Tìm việc",
+     "items": [
+      {
+       "w": "job fair",
+       "type": "Collocation",
+       "ipa": "/ˈdʒɑːb fer/",
+       "stress": "JOB fair",
+       "band": "4–5",
+       "grammar": "at + a job fair",
+       "ex": "I met three employers at the job fair."
+      },
+      {
+       "w": "career fair",
+       "type": "Collocation",
+       "ipa": "/kəˈrɪr ˌfer/",
+       "stress": "ca-REER fair",
+       "band": "4–5",
+       "grammar": "= job fair",
+       "ex": "Our university holds a career fair every spring."
+      }
+     ],
+     "note": "a job fair = a career fair · gặp nhà tuyển dụng (employers) trực tiếp"
+    },
+    {
+     "mean": "trung tâm hướng nghiệp",
+     "cat": "Finding a job · Tìm việc",
+     "items": [
+      {
+       "w": "careers center",
+       "type": "Collocation",
+       "ipa": "/kəˈrɪrz ˌsentər/",
+       "stress": "ca-REERS cen-ter",
+       "band": "5.5–6.5",
+       "grammar": "the university careers center",
+       "ex": "The university careers center helped me with my résumé."
+      },
+      {
+       "w": "career advice",
+       "type": "Collocation",
+       "ipa": "/kəˈrɪr ədˌvaɪs/",
+       "stress": "ca-REER ad-VICE",
+       "band": "5.5–6.5",
+       "grammar": "không đếm được",
+       "ex": "I asked my teacher for career advice."
+      }
+     ],
+     "note": "careers center (Mỹ) = careers centre (Anh) · career advice = lời khuyên nghề nghiệp"
+    },
+    {
+     "mean": "buổi hội thảo thực hành",
+     "cat": "Finding a job · Tìm việc",
+     "items": [
+      {
+       "w": "workshop",
+       "type": "Vocab",
+       "ipa": "/ˈwɝːkʃɑːp/",
+       "stress": "WORK-shop",
+       "band": "4–5",
+       "grammar": "a workshop + on + chủ đề",
+       "ex": "I went to a workshop on interview skills."
+      },
+      {
+       "w": "seminar",
+       "type": "Vocab",
+       "ipa": "/ˈsemɪnɑːr/",
+       "stress": "SEM-i-nar",
+       "band": "5.5–6.5",
+       "grammar": "a seminar + on + chủ đề",
+       "ex": "We have a seminar on digital marketing next week."
+      }
+     ],
+     "note": "workshop = học bằng cách làm, ngắn · seminar = buổi thảo luận chuyên đề"
+    },
+    {
+     "mean": "sự nghiệp",
+     "cat": "Jobs & careers · Nghề nghiệp",
+     "items": [
+      {
+       "w": "career",
+       "type": "Vocab",
+       "ipa": "/kəˈrɪr/",
+       "stress": "ca-REER",
+       "band": "4–5",
+       "grammar": "a career + in + lĩnh vực",
+       "ex": "I want a career in marketing."
+      },
+      {
+       "w": "profession",
+       "type": "Vocab",
+       "ipa": "/prəˈfeʃn/",
+       "stress": "pro-FES-sion",
+       "band": "5.5–6.5",
+       "grammar": "by profession; the teaching profession",
+       "ex": "She is a lawyer by profession."
+      },
+      {
+       "w": "career path",
+       "type": "Collocation",
+       "ipa": "/kəˈrɪr ˌpæθ/",
+       "stress": "ca-REER path",
+       "band": "5.5–6.5",
+       "grammar": "choose / follow + a career path",
+       "ex": "I'm still thinking about my career path."
+      },
+      {
+       "w": "career prospects",
+       "type": "Collocation",
+       "ipa": "/kəˈrɪr ˌprɑːspekts/",
+       "stress": "ca-REER PROS-pects",
+       "band": "7–8",
+       "grammar": "luôn số nhiều",
+       "ex": "IT graduates have good career prospects."
+      },
+      {
+       "w": "start out",
+       "type": "Phrasal verb",
+       "ipa": "/ˌstɑːrt ˈaʊt/",
+       "stress": "start‿OUT",
+       "band": "5.5–6.5",
+       "grammar": "start out + as + a / an + nghề",
+       "ex": "My boss started out as a sales assistant."
+      }
+     ],
+     "note": "career (cả đời làm nghề) ≠ job (1 công việc cụ thể) · profession = nghề cần học chuyên môn · career path = hướng đi · career prospects = triển vọng · start out as = khởi đầu là"
+    },
+    {
+     "mean": "công việc mơ ước",
+     "cat": "Jobs & careers · Nghề nghiệp",
+     "items": [
+      {
+       "w": "a dream job",
+       "type": "Collocation",
+       "ipa": "/ə ˌdriːm ˈdʒɑːb/",
+       "stress": "a DREAM job",
+       "band": "4–5",
+       "grammar": "my dream job + is + to V / V-ing",
+       "ex": "My dream job is working for an airline."
+      }
+     ],
+     "note": "a dream job · my dream job is + V-ing / N"
+    },
+    {
+     "mean": "thăng tiến dần",
+     "cat": "Jobs & careers · Nghề nghiệp",
+     "items": [
+      {
+       "w": "climb the career ladder",
+       "type": "Idiom",
+       "ipa": "/ˌklaɪm ðə kəˈrɪr ˌlædər/",
+       "stress": "CLIMB the ca-REER lad-der",
+       "band": "7–8",
+       "grammar": "b câm trong climb /klaɪm/",
+       "ex": "I want to climb the career ladder and become a manager."
+      },
+      {
+       "w": "get promoted",
+       "type": "Collocation",
+       "ipa": "/ˌɡet prəˈmoʊtɪd/",
+       "stress": "get pro-MO-ted",
+       "band": "5.5–6.5",
+       "grammar": "get promoted + to + chức vụ",
+       "ex": "He got promoted to team leader after two years."
+      }
+     ],
+     "note": "climb the career ladder = lên chức từng bước · get promoted = được thăng chức"
+    },
+    {
+     "mean": "đầu bếp",
+     "cat": "Jobs & careers · Nghề nghiệp",
+     "items": [
+      {
+       "w": "chef",
+       "type": "Vocab",
+       "ipa": "/ʃef/",
+       "stress": "CHEF",
+       "band": "3–3.5",
+       "grammar": "ch đọc /ʃ/",
+       "ex": "He worked as a chef in a hotel kitchen."
+      },
+      {
+       "w": "cook",
+       "type": "Vocab",
+       "ipa": "/kʊk/",
+       "stress": "COOK",
+       "band": "3–3.5",
+       "grammar": "a good cook (người)",
+       "ex": "My mom is a great cook."
+      }
+     ],
+     "note": "chef = đầu bếp chuyên nghiệp · cook = người nấu (ai cũng được) · head chef = bếp trưởng"
+    },
+    {
+     "mean": "nhân viên bán hàng",
+     "cat": "Jobs & careers · Nghề nghiệp",
+     "items": [
+      {
+       "w": "sales assistant",
+       "type": "Collocation",
+       "ipa": "/ˈseɪlz əˌsɪstənt/",
+       "stress": "SALES as-sis-tant",
+       "band": "4–5",
+       "grammar": "work as + a sales assistant",
+       "ex": "She works as a sales assistant in a phone shop."
+      },
+      {
+       "w": "salesclerk",
+       "type": "Vocab",
+       "ipa": "/ˈseɪlzklɝːk/",
+       "stress": "SALES-clerk",
+       "band": "4–5",
+       "grammar": "Mỹ",
+       "ex": "The salesclerk helped me find the right size."
+      }
+     ],
+     "note": "sales assistant (Anh) = salesclerk (Mỹ) · work as + a / an + nghề"
+    },
+    {
+     "mean": "lễ tân",
+     "cat": "Jobs & careers · Nghề nghiệp",
+     "items": [
+      {
+       "w": "receptionist",
+       "type": "Vocab",
+       "ipa": "/rɪˈsepʃənɪst/",
+       "stress": "re-CEP-tion-ist",
+       "band": "4–5",
+       "grammar": "work as + a receptionist",
+       "ex": "The receptionist gave me a visitor badge."
+      }
+     ],
+     "note": "receptionist (người) · reception = quầy lễ tân"
     }
    ]
   }
