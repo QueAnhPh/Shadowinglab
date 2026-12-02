@@ -33,6 +33,7 @@ File này là **nguồn chung** cho mọi project / lịch tự động soạn b
 - **🧠 Nhớ lại (từ 10/11/2026, mọi lớp):** chế độ ôn chính, theo nguyên tắc **retrieval** (tự nhớ ra thay vì nhìn lại) + **spacing** (giãn cách) + **interleaving** (trộn bộ cũ). HS thấy **nghĩa + câu ví dụ có chỗ trống** → gõ từ; bí thì gợi ý kiểu **Hangman** (ô chữ theo số chữ cái, đoán từng chữ, 6 tim; 💡 mở 1 chữ, chữ đầu trước; 🔊 nghe từ; 🏳 chịu). Không gợi ý → hộp +1; ≤ 2 gợi ý/lần sai → giữ hộp; nhiều hơn / chịu → về hộp 1 và hỏi lại sau 4 thẻ. Hộp 1–6 = hỏi lại sau 1 · 2 · 4 · 7 · 14 · 30 ngày. Mỗi lượt "hôm nay" = ≤ 20 thẻ đến hạn (mọi bộ đã mở) + ≤ 8 thẻ mới (bộ mới nhất), xáo trộn. Thẻ nhóm: gõ từ nào trong nhóm cũng đúng; hộp < 3 hỏi từ chính (`items[0]`), hộp ≥ 3 hỏi ngẫu nhiên từ trong nhóm. Lưu `localStorage sr:<hs>` + Firestore `users/{uid}.sr` (+ `srlog` theo ngày).
   - **Soạn thẻ để Nhớ lại chạy tốt:** từ đầu nhóm (`items[0]`) = từ dễ, hay dùng nhất; **câu ví dụ phải chứa đúng từ / cụm** (được chia -s/-ed/-ing) để web đục lỗ; nghĩa tiếng Việt đủ rõ để nhớ ra từ, không chỉ 1 chữ chung chung.
   - Web tự nhắc trước bài tập khi có ≥ 5 thẻ đến hạn (1 lần/ngày); không cần soạn bài riêng.
+- **🧩 Crossword trên web (từ 3/12/2026, mọi lớp):** tự có, không cần soạn. Ôn xong 🧠 Nhớ lại (nút cuối màn kết quả) hoặc nút 🧩 Crossword ở trang Flashcard → `#fcx` (mọi bộ đã mở) / `#fcx-<deckId>` (1 bộ). Mỗi ván bốc **ngẫu nhiên** ≤ 8 thẻ, lấy **từ chính** (`items[0]`, 3–13 chữ cái, câu ví dụ đục lỗ được); gợi ý = nghĩa thẻ + câu ví dụ có chỗ trống + loại từ; nút Xem đáp án, Kiểm tra, Xem hết, 🔁 Ván mới. Khác ô chữ slide 3 (mục 6: 8 từ cố định, có hình).
 - **🎮 Game đồng nghĩa:** tự có cho mọi bộ có nhóm ≥ 2 từ (cuối phần flashcard + nút dưới mỗi bộ). Mỗi câu hiện 1 từ, ẩn các từ còn lại; SpeakBack đưa ngẫu nhiên 3–4 từ, HS chọn tất cả từ cùng nghĩa; 10 câu / lượt, lưu kỷ lục.
 
 ## 2. Bài nói (thẻ tự trả lời `free: true`, máy chấm khi HS bấm 📤)
@@ -82,7 +83,7 @@ File này là **nguồn chung** cho mọi project / lịch tự động soạn b
 
 | Ngày | Thay đổi |
 | --- | --- |
-| 3/12/2026 | Crossword ôn ≤ 8 từ cũ đầu buổi thay quiz nhớ lại (mục 6): `crossword.html`, `tools/lesson/crossword.py`, dữ liệu `data/crossword/` |
+| 3/12/2026 | 🧩 Crossword trên web sau Nhớ lại: từ ngẫu nhiên trong flashcard (mục 1). Crossword ôn ≤ 8 từ cũ đầu buổi thay quiz nhớ lại trên slide 3 (mục 6): `crossword.html`, `tools/lesson/crossword.py`, dữ liệu `data/crossword/` |
 | 14/11/2026 | Lịch tự động chạy trong project có gắn repo; phiên không có Projects dùng bản dự phòng `claude/...` trên Google Drive theo `CLAUDE.md` (mục 0) |
 | 18/11/2026 | Flashcard: mục trong bộ chia theo mảng của topic tuần đó (`English · tiếng Việt`), bỏ mục A–D / Alternatives; đã chia lại dt1, dt3, dt4, dt5, va1, va3 (nội dung thẻ, tiến độ ôn giữ nguyên) |
 | 12/11/2026 | Flashcard: nhắc lại quy tắc gom nhóm (1 thẻ = 1 từ bảng Vocab + synonym / collocation / phrasal verb / idiom, lưu ý so sánh; bộ ≈ 44–46 thẻ); `make_deck.py` báo lỗi bộ chưa gom; `dt4` gom lại 85 → 46 thẻ |
