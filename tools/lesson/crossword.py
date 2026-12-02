@@ -10,11 +10,11 @@ File từ (mẫu tools/lesson/crossword/dt7.txt):
   commute|Vocab|5.5–6.5|the trip you make every day between home and work|đi lại hằng ngày|
   (cột: cụm hiển thị | Vocab / Phrasal verb / Idiom | band | gợi ý tiếng Anh (không chứa từ đáp án) | nghĩa Việt | ảnh .png (để trống = lấy từ --pptx))
 
-Ra: data/crossword/<id>.json (web: speakback.pages.dev/crossword.html#<id>) và --shot = ảnh 1280×720 cho slide.
+Ra: <id>.html = 1 file HTML độc lập (template.html + dữ liệu, ảnh nhúng sẵn) → publish đè lên artifact Crossword cố định của lớp;
+    --shot = ảnh 1280×720 cho slide 3. Không dùng SpeakBack.
 """
 import argparse, base64, io, json, os, random, re, sys
 
-ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 
 def read_words(path):
@@ -145,7 +145,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("words")
     ap.add_argument("--pptx", nargs="*", default=[])
-    ap.add_argument("--out", help="mặc định data/crossword/<id>.json")
+    ap.add_argument("--out", help="file HTML ra, mặc định <id>.html ở thư mục hiện tại")
     ap.add_argument("--shot", help="ảnh PNG 1280×720 cho slide")
     a = ap.parse_args()
     meta, words = read_words(a.words)
@@ -167,9 +167,10 @@ def main():
                         en=w["en"], vi=w["vi"], enum=enum,
                         img="data:image/png;base64," + base64.b64encode(bio.getvalue()).decode()))
     data = dict(id=meta.get("id", ""), sub=meta.get("sub", ""), h=h, w=wd, words=out)
-    dst = a.out or os.path.join(ROOT, "data", "crossword", data["id"] + ".json")
-    os.makedirs(os.path.dirname(dst), exist_ok=True)
-    json.dump(data, open(dst, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    tpl = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "crossword", "template.html"), encoding="utf-8").read()
+    html = tpl.replace("/*DATA*/null", json.dumps(data, ensure_ascii=False), 1)
+    dst = a.out or (data["id"] + ".html")
+    open(dst, "w", encoding="utf-8").write(html)
     grid = [["."] * wd for _ in range(h)]
     for o in out:
         for i, ch in enumerate(o["ans"]):
@@ -178,10 +179,7 @@ def main():
     print("\n".join(" ".join(x) for x in grid))
     print(f"{h}×{wd} · {len(out)} từ · từ số 1 = {[o['disp'] for o in out if o['n'] == 1]} → {dst}")
     if a.shot:
-        html = open(os.path.join(ROOT, "crossword.html"), encoding="utf-8").read()
-        html = html.replace("<script>\n{", "<script>window.CW_DATA=" + json.dumps(data, ensure_ascii=False) + ";</script>\n<script>\n{", 1)
-        tmp = os.path.abspath(a.shot) + ".html"
-        open(tmp, "w", encoding="utf-8").write(html)
+        tmp = os.path.abspath(dst)
         from playwright.sync_api import sync_playwright
         with sync_playwright() as p:
             b = p.chromium.launch()
@@ -190,7 +188,6 @@ def main():
             pg.wait_for_timeout(1500)
             pg.screenshot(path=a.shot)
             b.close()
-        os.remove(tmp)
         print("ảnh slide:", a.shot)
 
 
