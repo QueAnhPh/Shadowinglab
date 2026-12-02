@@ -63,6 +63,7 @@ File này là **nguồn chung** cho mọi project / lịch tự động soạn b
 - `opens: "YYYY-MM-DD"` = ngày làm; trước ngày đó HS không thấy bài (giáo viên thấy hết). `opensAt: "HH:MM"` (tuỳ chọn) = giờ mở trong ngày (vd. bài tối sau buổi học).
 - **Gói bài tập theo ngày, hạn nộp = buổi học kế tiếp (mọi lớp, từ 9/11/2026):** mỗi gói tuần bắt đầu **sau buổi học** (bài đầu có `opensAt` = giờ tan học) và kết thúc **trước buổi học tuần sau**. Mục `homework` của gói có `deadline` = ngày buổi học kế tiếp + `deadlineAt` = **giờ bắt đầu buổi đó** (Vân Anh: Thứ Bảy `"17:30"` · Đức–Thư: Thứ Năm `"15:30"`). Web hiện *Deadline …, 17:30 (trước buổi học)*, qua giờ đó thì báo quá hạn.
 - Dải **"Tuần này"** trên trang HS chạy theo chu kỳ bài tập (từ bài đầu tiên tới buổi học kế tiếp, ngày học có 📚), không theo Thứ Hai → Chủ nhật. Chủ nhật nghỉ: không đặt bài nào `opens` Chủ nhật.
+- **Bài chỉ ôn flashcard (ngày có buổi học, từ 3/12/2026):** `{"id", "session", "topic", "deck": "<id bộ>", "for", "opens", "opensAt", "type": "deck", "skill": "Speaking", "title": "Ôn flashcard · <Topic>", "subtitle"}`, không có `sentences`, **không** đưa vào `lessons` của homework. Web hiện trang lối vào 🃏 Học bộ thẻ · 🎮 Game đồng nghĩa · 🧩 Crossword · 🧠 Nhớ lại; HS bấm 1 lối là tính đã xong. Bài này mở đúng giờ (`opensAt`) nên bộ thẻ cùng `session` mở theo.
 - **Tiêu đề bài (`title`) chỉ ghi nội dung** (vd. *Part 1 – Study habits*, *Nghe Part 2 – Careers Fair (multiple choice)*), không ghi thứ / ngày: web tự hiện nhãn ngày `T2 9/11` từ `opens`, xếp bài theo ngày trong thư mục tuần, tách **✅ Đã làm** riêng (cả trang HS và màn giáo viên).
 - Bài nghe tính **xong khi đã nộp** (điểm đúng / sai ghi riêng); chỉ bài **chưa xong** mới báo qua hạn.
 - Tuần học dạng gì thì gói bài tập có dạng đó (Speaking: Part vừa dạy · Listening: dạng bài vừa đào sâu); được thêm, không được thiếu. Lịch từng ngày của mỗi lớp ghi ở project / lịch soạn đề của lớp đó.
@@ -84,6 +85,7 @@ File này là **nguồn chung** cho mọi project / lịch tự động soạn b
 
 | Ngày | Thay đổi |
 | --- | --- |
+| 3/12/2026 | Bài chỉ ôn flashcard `type: "deck"` cho ngày có buổi học (không nộp, không tính homework), mục 4 |
 | 3/12/2026 | Flashcard có `pos` (từ loại tiếng Anh viết tắt) + `pic` (hình từ PPT, `fc_pics.py`). 🧩 Crossword trên web sau Nhớ lại: từ ngẫu nhiên trong flashcard (mục 1). Crossword ôn ≤ 8 từ cũ đầu buổi thay quiz nhớ lại trên slide 3: artifact cố định mỗi lớp, không qua SpeakBack (mục 6): `crossword.html`, `tools/lesson/crossword.py`, dữ liệu `data/crossword/` |
 | 14/11/2026 | Lịch tự động chạy trong project có gắn repo; phiên không có Projects dùng bản dự phòng `claude/...` trên Google Drive theo `CLAUDE.md` (mục 0) |
 | 18/11/2026 | Flashcard: mục trong bộ chia theo mảng của topic tuần đó (`English · tiếng Việt`), bỏ mục A–D / Alternatives; đã chia lại dt1, dt3, dt4, dt5, va1, va3 (nội dung thẻ, tiến độ ôn giữ nguyên) |

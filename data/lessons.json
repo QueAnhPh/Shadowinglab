@@ -601,10 +601,10 @@
    "title": "Bài tập tuần · Speaking",
    "deadline": "2026-12-10",
    "deadlineAt": "15:30",
-   "note": "Thứ Năm, Thứ Sáu: mỗi ngày 2 câu Part 1 (A.R.E. + F, dùng can / could) · Thứ Bảy: Shadowing Buổi 7 (My first internship) (mở khi giáo viên đăng), shadow 3 lần. Ôn flashcard Jobs, Work & Study trước.",
+   "note": "Thứ Năm: chỉ ôn flashcard Jobs, Work & Study + 🎮 game (không nộp) · Thứ Sáu: 2 câu Part 1 (A.R.E. + F, dùng can / could) · Thứ Bảy: 2 câu Part 1 + Shadowing Buổi 7 (My first internship) (mở khi giáo viên đăng), shadow 3 lần.",
    "lessons": [
-    "dt-w20261203-duc-thu",
-    "dt-w20261203-duc-fri"
+    "dt-w20261203-duc-fri",
+    "dt-w20261203-duc-sat"
    ]
   },
   {
@@ -628,9 +628,8 @@
    "title": "Bài tập tuần · Speaking",
    "deadline": "2026-12-10",
    "deadlineAt": "15:30",
-   "note": "Mỗi ngày 1 câu Part 1: đọc 🧭 phân tích, ghi từ khóa A / R / E / F, ghi âm thử rồi nộp · Thứ Bảy thêm Shadowing Buổi 7 (My first internship) (mở khi giáo viên đăng).",
+   "note": "Thứ Năm: chỉ ôn flashcard + 🎮 game (không nộp) · Thứ Sáu – Thứ Tư: mỗi ngày 1 câu Part 1: đọc 🧭 phân tích, ghi từ khóa A / R / E / F, ghi âm thử rồi nộp · Thứ Bảy thêm Shadowing Buổi 7 (My first internship) (mở khi giáo viên đăng).",
    "lessons": [
-    "dt-w20261203-thu-thu",
     "dt-w20261203-thu-fri",
     "dt-w20261203-thu-sat",
     "dt-w20261203-thu-mon-s",
@@ -16046,44 +16045,10 @@
    ],
    "opens": "2026-12-03",
    "opensAt": "17:00",
-   "type": "speak",
+   "type": "deck",
    "skill": "Speaking",
-   "title": "Part 1 · Hard parts of study & salary",
-   "subtitle": "Part 1 A.R.E. + Feeling · ghi từ khóa → ghi âm thử → nộp",
-   "sentences": [
-    {
-     "free": true,
-     "part": "Part 1",
-     "label": "Part 1 · Work or studies",
-     "q": "What is the most difficult part of your studies or your internship?",
-     "hint": "stressful, a tight deadline, under pressure, thesis",
-     "demo": {
-      "q": "What is the most difficult part of learning to drive?",
-      "notes": {
-       "A": "parking · the hardest",
-       "R": "small space · can't see behind",
-       "E": "last Sunday · tried 5 times · teacher laughed",
-       "F": "embarrassed · but better now"
-      }
-     }
-    },
-    {
-     "free": true,
-     "part": "Part 1",
-     "label": "Part 1 · Salary",
-     "q": "Is salary the most important thing for you when you choose a job?",
-     "hint": "a decent salary, work-life balance, career prospects, make ends meet",
-     "demo": {
-      "q": "Is price the most important thing for you when you buy a phone?",
-      "notes": {
-       "A": "not really · quality first",
-       "R": "cheap phone · breaks fast",
-       "E": "last year · bought a cheap one · broke after 3 months",
-       "F": "regret · now save money first"
-      }
-     }
-    }
-   ]
+   "title": "Ôn flashcard · Jobs, Work & Study",
+   "subtitle": "Ôn từ vựng vừa học trên lớp: 🃏 học thẻ → 🎮 game đồng nghĩa → 🧩 crossword"
   },
   {
    "id": "dt-w20261203-duc-fri",
@@ -16128,6 +16093,54 @@
        "R": "friendly · help each other",
        "E": "last month · power cut · neighbor lent a fan",
        "F": "lucky · warm"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "dt-w20261203-duc-sat",
+   "session": 7,
+   "topic": "Jobs, Work & Study",
+   "deck": "dt7",
+   "for": [
+    "duc"
+   ],
+   "opens": "2026-12-05",
+   "type": "speak",
+   "skill": "Speaking",
+   "title": "Part 1 · Hard parts of study & salary",
+   "subtitle": "Part 1 A.R.E. + Feeling · ghi từ khóa → ghi âm thử → nộp",
+   "sentences": [
+    {
+     "free": true,
+     "part": "Part 1",
+     "label": "Part 1 · Work or studies",
+     "q": "What is the most difficult part of your studies or your internship?",
+     "hint": "stressful, a tight deadline, under pressure, thesis",
+     "demo": {
+      "q": "What is the most difficult part of learning to drive?",
+      "notes": {
+       "A": "parking · the hardest",
+       "R": "small space · can't see behind",
+       "E": "last Sunday · tried 5 times · teacher laughed",
+       "F": "embarrassed · but better now"
+      }
+     }
+    },
+    {
+     "free": true,
+     "part": "Part 1",
+     "label": "Part 1 · Salary",
+     "q": "Is salary the most important thing for you when you choose a job?",
+     "hint": "a decent salary, work-life balance, career prospects, make ends meet",
+     "demo": {
+      "q": "Is price the most important thing for you when you buy a phone?",
+      "notes": {
+       "A": "not really · quality first",
+       "R": "cheap phone · breaks fast",
+       "E": "last year · bought a cheap one · broke after 3 months",
+       "F": "regret · now save money first"
       }
      }
     }
@@ -16983,37 +16996,10 @@
    ],
    "opens": "2026-12-03",
    "opensAt": "17:00",
-   "type": "speak",
+   "type": "deck",
    "skill": "Speaking",
-   "title": "Part 1 · Where I study",
-   "subtitle": "đọc 🧭 phân tích → ghi từ khóa A / R / E / F → ghi âm thử → nộp",
-   "sentences": [
-    {
-     "free": true,
-     "part": "Part 1",
-     "label": "Part 1 · Work or studies",
-     "q": "Where do you usually study or work on your thesis?",
-     "hint": "thesis, deadline, hard-working, quiet",
-     "guide": [
-      "<b>Câu hỏi hỏi gì?</b> Từ khóa: <b>Where</b> (ở đâu) · <b>usually</b> (thường) · <b>study or work on your thesis</b> (học hoặc làm khóa luận). Hỏi thói quen → <b>hiện tại đơn</b> (I usually study …).",
-      "<b>A – Answer:</b> nói thẳng 1 nơi. Khung: <i>I usually study in the library at my university.</i> / <i>I usually work on my thesis at home, in my bedroom.</i>",
-      "<b>R – Reason:</b> vì sao ở đó? Chọn 1 hướng: <b>yên tĩnh</b> (quiet)? có <b>wifi, máy tính</b>? <b>gần</b> nhà / trường? Khung: <i>because it's quiet and I can focus.</i> / <i>The main reason is that …</i>",
-      "<b>E – Example:</b> tự hỏi <b>When?</b> (tối qua, tuần trước) · <b>What did you do?</b> (viết khóa luận, ôn thi) · <b>How long?</b> Khung quá khứ: <i>Last week, I stayed there for … hours to finish …</i>",
-      "<b>F – Feeling:</b> khung: <i>I feel calm and focused there.</i> / <i>It makes me feel more hard-working.</i>",
-      "<b>Từ nên dùng:</b> <b>thesis</b>, <b>deadline</b>, <b>hard-working</b>, <b>quiet</b>. <b>Lỗi hay gặp:</b> <i>study <b>in</b> the library</i> / <i><b>at</b> home</i> (không nói <i>in home</i>); <i>work <b>on</b> my thesis</i> (không bỏ <i>on</i>); <i>thesis</i> đọc /ˈθiːsɪs/, đặt lưỡi giữa răng ở âm <b>th</b>.",
-      "<b>Mục tiêu:</b> 4 câu (A · R · E · F), nói <b>20–25 giây</b>."
-     ],
-     "demo": {
-      "q": "Where do you usually do your homework?",
-      "notes": {
-       "A": "my bedroom · at my desk",
-       "R": "quiet · my computer is there",
-       "E": "last night · finished a report · 11 p.m.",
-       "F": "comfortable · relaxed"
-      }
-     }
-    }
-   ]
+   "title": "Ôn flashcard · Jobs, Work & Study",
+   "subtitle": "Ôn từ vựng vừa học trên lớp: 🃏 học thẻ → 🎮 game đồng nghĩa → 🧩 crossword"
   },
   {
    "id": "dt-w20261203-thu-fri",

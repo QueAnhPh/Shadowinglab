@@ -923,7 +923,7 @@ function lessonButton(L) {
   const n = L.sentences.filter(s => isMine(L, s)).length;
   const hwChip = H ? (() => { const d = dueInfo(H.deadline, H.deadlineAt); return `<span class="due ${p >= 100 ? "" : d.cls}">${p >= 100 ? "✅ Đã xong" : "📝 Homework · " + esc(d.chip)}</span>`; })() : "";
   return `<button class="lesson" data-id="${L.id}"><span class="ring" style="--p:${p}"><i>${p}%</i></span>
-    <span class="t"><b>${esc(L.title)}${r ? `<span class="role">Em nói phần ${esc(r)}</span>` : ""}</b><span>${L.type === "dictation" ? "Nghe chép" : L.type === "gap" ? "Nghe điền từ (IELTS)" : L.sentences.some(s => s.free) ? "Luyện nói + tự trả lời" : "Shadowing"} · ${n} câu</span>${hwChip ? `<span class="chips">${hwChip}</span>` : ""}</span></button>`;
+    <span class="t"><b>${esc(L.title)}${r ? `<span class="role">Em nói phần ${esc(r)}</span>` : ""}</b><span>${L.type === "deck" ? "Ôn flashcard + 🎮 game · không nộp bài" : `${L.type === "dictation" ? "Nghe chép" : L.type === "gap" ? "Nghe điền từ (IELTS)" : L.sentences.some(s => s.free) ? "Luyện nói + tự trả lời" : "Shadowing"} · ${n} câu`}</span>${hwChip ? `<span class="chips">${hwChip}</span>` : ""}</span></button>`;
 }
 /* homework still to do: not finished, deadline not passed more than 7 days ago */
 function pendingHomework(mine) {
@@ -1036,7 +1036,7 @@ function weekRange(sid, n) {
   return a.getMonth() === b.getMonth() ? `${a.getDate()}–${b.getDate()}/${b.getMonth() + 1}` : `${a.getDate()}/${a.getMonth() + 1}–${b.getDate()}/${b.getMonth() + 1}`;
 }
 function weekNo(w, sid) { return w.n || (w.week ? weekOfDate(sid, parseDay(w.week)) : null); }
-function isShadow(L) { return !L.sentences.some(s => s.free); }
+function isShadow(L) { return L.type !== "deck" && !L.sentences.some(s => s.free); }
 /* tiêu đề gọn: bỏ "Thứ Hai · " ở đầu (ngày đã có ở nhãn ngày) */
 function cleanTitle(L) { return String(L.title || "").replace(/^(Thứ (Hai|Ba|Tư|Năm|Sáu|Bảy)|Chủ nhật)( \(tối\))?\s*·\s*/, ""); }
 /* nhãn ngày làm: "T2 9/11" (+ giờ mở nếu có) · bài buổi học: "Buổi N" */
@@ -1051,7 +1051,7 @@ function dueText(H) { const d = parseDay(H.deadline); return `${WD_SHORT[d.getDa
 function weekRow(L) {
   const lock = lockedUntil(L), done = isDone(L), p = lock ? 0 : lessonProgress(L);
   const ic = lock ? "🔒" : done ? "✅" : p > 0 ? `<b>${p}%</b>` : "▶️";
-  const sub = lock ? `Mở ${esc(lock)}` : L.type === "gap" ? (Object.values(L.qs || {}).some(q => q.opts) ? "Nghe trắc nghiệm" : "Nghe điền từ") : L.type === "dictation" ? "Nghe chép" : `${kindIcon(L)} ${L.sentences.filter(s => isMine(L, s)).length} câu${isShadowL(L) ? " · nghe rồi nói lại" : ""}`;
+  const sub = lock ? `Mở ${esc(lock)}` : L.type === "gap" ? (Object.values(L.qs || {}).some(q => q.opts) ? "Nghe trắc nghiệm" : "Nghe điền từ") : L.type === "dictation" ? "Nghe chép" : L.type === "deck" ? "🃏 Ôn flashcard + game · không nộp bài" : `${kindIcon(L)} ${L.sentences.filter(s => isMine(L, s)).length} câu${isShadowL(L) ? " · nghe rồi nói lại" : ""}`;
   return `<button class="wrow${done ? " done" : ""}${lock ? " locked" : ""}" ${lock ? "disabled" : `data-id="${L.id}"`}><span class="wd">${esc(dayLabel(L))}</span><span class="wi">${ic}</span><span class="wt"><b>${esc(cleanTitle(L))}</b><span>${sub}</span></span></button>`;
 }
 function weekFolders(sid, mine) {
@@ -1079,7 +1079,7 @@ function weekFolders(sid, mine) {
         <span class="wp">${w && !w.draft ? "📈 " : ""}${!open.length ? "bài mở theo ngày" : `${doneN}/${open.length} bài`}${open.length ? ` <span class="ring sm" style="--p:${pct}"><i>${pct}%</i></span>` : ""}</span></summary>
       ${review}
       <div class="wgrid">
-        <div class="wcol"><h4>🗣️ Speaking · cần làm</h4>${sub("🎙 Tự trả lời", sp.filter(L => !isShadow(L)))}${sub("🎧🗣️ Shadowing (nghe rồi nói lại)", sp.filter(isShadow))}${sp.length ? "" : `<p class="muted small">${dn.some(L => skillOf(L) === "Speaking") ? "Xong hết bài nói rồi 🎉" : "Tuần này không có bài nói."}</p>`}</div>
+        <div class="wcol"><h4>🗣️ Speaking · cần làm</h4>${sub("🃏 Ôn flashcard (không nộp bài)", sp.filter(L => L.type === "deck"))}${sub("🎙 Tự trả lời", sp.filter(L => L.type !== "deck" && !isShadow(L)))}${sub("🎧🗣️ Shadowing (nghe rồi nói lại)", sp.filter(isShadow))}${sp.length ? "" : `<p class="muted small">${dn.some(L => skillOf(L) === "Speaking") ? "Xong hết bài nói rồi 🎉" : "Tuần này không có bài nói."}</p>`}</div>
         ${col("🎧 Listening · cần làm", li, dn.some(L => skillOf(L) === "Listening") ? "Xong hết bài nghe rồi 🎉" : "Tuần này không có bài nghe.")}
       </div>${dn.length ? `<details class="wdone"><summary>✅ Đã làm (${dn.length})</summary><div class="wlist">${dn.map(weekRow).join("")}</div></details>` : ""}</details>`;
   }).join("");
@@ -1132,9 +1132,9 @@ function doneBox(mine) {
 function isoDay(d) { return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; }
 const WD_SHORT = ["CN", "T2", "T3", "T4", "T5", "T6", "T7"];
 /* biểu tượng loại bài: 🎧 nghe làm đề · 🎧🗣️ shadowing (nghe rồi nói lại) · 🗣️ tự nói */
-function isShadowL(L) { return L.type !== "gap" && L.type !== "dictation" && !(L.sentences || []).some(s => s.free); }
-function kindIcon(L) { return L.type === "gap" || L.type === "dictation" ? "🎧" : isShadowL(L) ? "🎧🗣️" : "🗣️"; }
-function kindOf(L) { return L.type === "gap" ? "🎧 Nghe" : L.type === "dictation" ? "🎧 Nghe chép" : isShadowL(L) ? "🎧🗣️ Nghe & nói" : "🗣️ Nói"; }
+function isShadowL(L) { return L.type !== "gap" && L.type !== "dictation" && L.type !== "deck" && !(L.sentences || []).some(s => s.free); }
+function kindIcon(L) { return L.type === "deck" ? "🃏" : L.type === "gap" || L.type === "dictation" ? "🎧" : isShadowL(L) ? "🎧🗣️" : "🗣️"; }
+function kindOf(L) { return L.type === "deck" ? "🃏 Ôn từ" : L.type === "gap" ? "🎧 Nghe" : L.type === "dictation" ? "🎧 Nghe chép" : isShadowL(L) ? "🎧🗣️ Nghe & nói" : "🗣️ Nói"; }
 function todoRow(L, note, cls) {
   return `<button class="trow ${cls || ""}" data-id="${L.id}"><span class="tk">${kindOf(L)}</span><span class="t"><b>${esc(L.title)}</b>${note ? `<span>${note}</span>` : ""}</span><span class="go">›</span></button>`;
 }
@@ -1309,8 +1309,28 @@ function notesText(L, S, i) {
   return noteFields(S).map(([k, lab]) => n[k] ? `${lab}: ${n[k]}` : "").filter(Boolean).join(" | ").slice(0, 900);
 }
 
+/* bài chỉ ôn flashcard: lối vào học thẻ, 🎮 game, 🧠 nhớ lại, 🧩 crossword của bộ L.deck; không nộp bài */
+function viewDeckLesson(L) {
+  const D = deckOf(L), ok = D && deckOpen(D);
+  const mark = () => { const b = store.get(`best:${student}:${L.id}`, {}); if ((b[0] || 0) < 100) { b[0] = 100; store.set(`best:${student}:${L.id}`, b); syncBest(L.id, b); } };
+  const go = [
+    ["learn", "🃏 Học bộ thẻ", "lật thẻ, đoán nghĩa từng từ của buổi học", D ? `fc-${D.id}~${L.id}` : "fc"],
+    ["game", "🎮 Game đồng nghĩa", "chọn các từ cùng nghĩa, 10 câu một lượt", D ? `fcg-${D.id}~${L.id}` : "fc"],
+    ["xw", "🧩 Crossword", "ô chữ từ bộ thẻ, có nghĩa + câu ví dụ gợi ý", D ? `fcx-${D.id}` : "fcx"],
+    ["recall", "🧠 Nhớ lại", "tự gõ lại từ, trộn từ các buổi trước", D ? `fcr-${D.id}~${L.id}` : "fcr"]
+  ];
+  $("#app").innerHTML = `${banner()}
+    <button class="back" id="backBtn">← Danh sách bài</button>
+    <h2>${esc(L.title)}</h2>
+    <p class="muted">${esc(L.subtitle || "Ôn từ vựng vừa học trên lớp")}. Hôm nay không có bài nộp, không tính vào homework.</p>
+    ${ok ? `<div class="lessons">${go.map(([k, t, sub, h]) => `<button class="lesson" data-go="${esc(h)}"><span class="ring" style="--p:0"><i>${t.split(" ")[0]}</i></span><span class="t"><b>${esc(t.slice(t.indexOf(" ") + 1))}</b><span>${esc(sub)}</span></span></button>`).join("")}</div>`
+      : `<div class="notice">Bộ flashcard của buổi này chưa mở. Quay lại sau nha.</div>`}`;
+  $("#backBtn").addEventListener("click", () => { location.hash = ""; });
+  $("#app").querySelectorAll("[data-go]").forEach(b => b.addEventListener("click", () => { mark(); location.hash = b.dataset.go; }));
+}
 function viewLesson(L) {
   if (lockedUntil(L)) { location.hash = ""; return; }
+  if (L.type === "deck") return viewDeckLesson(L);
   if (L.type === "dictation") return viewDictation(L);
   if (L.type === "gap") return viewGap(L);
   const best = store.get(`best:${student}:${L.id}`, {});
@@ -1406,6 +1426,8 @@ function viewLesson(L) {
    Mỗi câu = 1 "sentence" ảo để tiến độ / màn giáo viên dùng chung (best[i] = 100 nếu đúng). */
 function prepGap(d) {
   for (const L of d.lessons) if (L.type === "gap") L.sentences = Object.keys(L.qs).map(n => ({ gap: true, n }));
+  /* bài chỉ ôn flashcard (type "deck"): 1 mục giả, xong = đã mở 1 hoạt động ôn từ */
+  for (const L of d.lessons) if (L.type === "deck") L.sentences = [{ deck: true }];
 }
 const gapKey = L => `gap:${student}:${L.id}`;
 const normAns = t => String(t || "").toLowerCase().replace(/[’']/g, "'").replace(/[.,;:!?"]/g, "").replace(/\s+/g, " ").trim();
@@ -2347,7 +2369,7 @@ async function autoFeedback(L, i, card, dataURL, subAt) {
 /* words the recognizer marked wrong in the latest take of each sentence (this device + takes synced from the account) */
 function wordReport(sid) {
   const weak = new Map(), fixed = new Map();
-  for (const L of DATA.lessons.filter(x => x.for.includes(sid) && x.type !== "dictation" && x.type !== "gap")) {
+  for (const L of DATA.lessons.filter(x => x.for.includes(sid) && x.type !== "dictation" && x.type !== "gap" && x.type !== "deck")) {
     const all = store.get(`takes:${sid}:${L.id}`, {});
     for (const [i, t] of Object.entries(all)) {
       const S = L.sentences[i]; if (!S || S.free || !t.last) continue;
@@ -2682,6 +2704,13 @@ async function loadSubs(rows) {
 async function viewTeacherLesson(sid, L) {
   const S = DATA.students.find(x => x.id === sid);
   if (L.type === "gap") return viewTeacherGap(sid, L, S);
+  if (L.type === "deck") {
+    const docs0 = TEACH.filter(u => u.student === sid), seen = docs0.some(u => ((u.best || {})[L.id] || {})[0] >= 100) || markedDone(sid, L);
+    $("#app").innerHTML = `<button class="back" id="backBtn">← Tiến độ của lớp</button><h2>${esc(S.name)} · ${esc(L.title)}</h2>
+      <p class="muted">Bài chỉ ôn flashcard ${esc(L.deck || "")} (không nộp, không tính homework) · ${seen ? "✅ em đã vào ôn" : "chưa vào ôn"}</p>`;
+    $("#backBtn").addEventListener("click", () => { teachOpen = sid; location.hash = ""; });
+    return;
+  }
   const docs = TEACH.filter(u => u.student === sid);
   const best = {};
   for (const u of docs) for (const [i, v] of Object.entries((u.best || {})[L.id] || {})) if (best[i] == null || v > best[i]) best[i] = v;
@@ -3485,7 +3514,7 @@ function route() {
   if (fm) { const D = myDecks().find(x => x.id === fm[1]); setNav("fc"); if (D && deckOpen(D)) return viewDeck(D, fm[2] || ""); return viewDecks(); }
   setNav(id ? "" : "home");
   const L = DATA.lessons.find(x => x.id === id && x.for.includes(student));
-  if (L) { if (lockedUntil(L)) { location.hash = ""; return; } if (fcGate(L)) { viewList(); return; } viewLesson(L); } else viewList();
+  if (L) { if (lockedUntil(L)) { location.hash = ""; return; } if (L.type !== "deck" && fcGate(L)) { viewList(); return; } viewLesson(L); } else viewList();
 }
 window.addEventListener("hashchange", route);
 /* nút nổi theo trang: ⬆ lên đầu · ← quay lại (khi trang có nút quay lại), hiện khi đã cuộn xuống */
