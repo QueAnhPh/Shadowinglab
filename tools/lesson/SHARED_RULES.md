@@ -69,10 +69,20 @@ File này là **nguồn chung** cho mọi project / lịch tự động soạn b
 
 - `data/lessons.json` là nguồn duy nhất: chỉ thêm/thay mục theo id, giữ `indent=1`, `ensure_ascii=False`. `git pull --rebase` trước khi commit; kiểm tra bằng Playwright trước khi push.
 
+## 6. Crossword ôn từ cũ đầu buổi (từ 3/12/2026, mọi lớp)
+
+- **Thay slide "Quiz nhớ lại 8 từ"** (slide 3, Warm-up 5'). Web: `https://speakback.pages.dev/crossword.html#<id>` (`dt<N>` Đức–Thư, `va<N>` Vân Anh), khung 16:9 vừa 1 slide, không cuộn.
+- **Tối đa 8 từ, chỉ từ / cụm thông dụng, dễ dùng khi nói** (bỏ từ hẹp, sách vở, idiom hiếm). Lấy từ 2 buổi trước (ưu tiên từ cốt lõi nhóm A + cụm đã dạy); trộn Vocab · Phrasal verb · Idiom (≥ 1 phrasal verb, ≤ 2 idiom).
+- **Mở game = chọn sẵn từ số 1** (thẻ gợi ý lớn bên phải): hình của từ (lấy đúng hình thẻ từ trong PPT buổi cũ, `--pptx`), gợi ý tiếng Anh (không chứa đáp án), nghĩa Việt, nhãn loại + band, số chữ (4,1,5,5). Nút **Show answer** ngay dưới gợi ý; ◀ ▶ và chip số để đổi từ; Check · Show all · Reset.
+- **Dựng:** file từ `tools/lesson/crossword/<id>.txt` (mẫu `dt7.txt`) → `python3 tools/lesson/crossword.py tools/lesson/crossword/<id>.txt --pptx "<PPT buổi cũ 1>" "<PPT buổi cũ 2>" --shot crossword.png` → `data/crossword/<id>.json` + ảnh 1280×720. Script báo lỗi khi gợi ý lộ đáp án, không đủ 5–8 từ hay thiếu hình.
+- **Slide 3 PPT:** ảnh `crossword.png` phủ kín slide + nút xanh *► Click to play · speakback.pages.dev/crossword.html#<id>* (x 60 px, y 650 px, 560 × 46 px), cả ảnh và nút gắn hyperlink. Notes: cách chơi + đáp án theo số (có nhấn âm) + "mất mạng thì GV đọc gợi ý trên hình". Agenda ghi *Crossword 8 từ cũ*.
+- Đẩy `data/crossword/<id>.json` + file từ lên repo **trước buổi học** (link trên slide mới chạy).
+
 ## Nhật ký thay đổi
 
 | Ngày | Thay đổi |
 | --- | --- |
+| 3/12/2026 | Crossword ôn ≤ 8 từ cũ đầu buổi thay quiz nhớ lại (mục 6): `crossword.html`, `tools/lesson/crossword.py`, dữ liệu `data/crossword/` |
 | 14/11/2026 | Lịch tự động chạy trong project có gắn repo; phiên không có Projects dùng bản dự phòng `claude/...` trên Google Drive theo `CLAUDE.md` (mục 0) |
 | 18/11/2026 | Flashcard: mục trong bộ chia theo mảng của topic tuần đó (`English · tiếng Việt`), bỏ mục A–D / Alternatives; đã chia lại dt1, dt3, dt4, dt5, va1, va3 (nội dung thẻ, tiến độ ôn giữ nguyên) |
 | 12/11/2026 | Flashcard: nhắc lại quy tắc gom nhóm (1 thẻ = 1 từ bảng Vocab + synonym / collocation / phrasal verb / idiom, lưu ý so sánh; bộ ≈ 44–46 thẻ); `make_deck.py` báo lỗi bộ chưa gom; `dt4` gom lại 85 → 46 thẻ |

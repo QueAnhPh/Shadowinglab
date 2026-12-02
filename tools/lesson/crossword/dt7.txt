@@ -1,0 +1,10 @@
+#id=dt7
+#sub=Session 7 · words from Session 4 (Food) + 5 (Transport)
+commute|Vocab|5.5–6.5|the trip you make every day between home and work or school|đi lại hằng ngày (nhà ↔ chỗ làm / trường)
+homemade|Vocab|4–5|cooked in your own kitchen, not bought in a shop|nhà làm, tự nấu
+convenient|Vocab|5.5–6.5|easy to use or get to, so it saves you time|tiện lợi
+eat out|Phrasal verb|3–3.5|have a meal at a restaurant instead of at home|ăn ở ngoài (quán, nhà hàng)
+cut down on|Phrasal verb|4–5|eat or use less of something, e.g. sugar|ăn / dùng ít đi
+get around|Phrasal verb|5.5–6.5|travel from place to place in a city|đi lại (trong một nơi)
+have a sweet tooth|Idiom|5.5–6.5|love sugary food like cakes and candy|hảo ngọt, mê đồ ngọt
+beat the traffic|Idiom|7–8|leave early so you avoid the rush-hour jams|đi sớm để tránh kẹt xe
