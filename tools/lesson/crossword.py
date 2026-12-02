@@ -7,14 +7,32 @@
 File từ (mẫu tools/lesson/crossword/dt7.txt):
   #id=dt7
   #sub=Session 7 · words from Session 4–5
-  commute|Vocab|5.5–6.5|the trip you make every day between home and work|đi lại hằng ngày|
-  (cột: cụm hiển thị | Vocab / Phrasal verb / Idiom | band | gợi ý tiếng Anh (không chứa từ đáp án) | nghĩa Việt | ảnh .png (để trống = lấy từ --pptx))
+  commute|Vocab|5.5–6.5|danh từ|the trip you make every day between home and work|đi lại hằng ngày|My commute takes forty minutes.|
+  (cột: cụm hiển thị | Vocab / Phrasal verb / Idiom | band | từ loại (danh từ · động từ · tính từ · trạng từ · cụm động từ…) |
+   gợi ý tiếng Anh (không chứa đáp án) | nghĩa Việt | câu ví dụ ngắn ≤ 12 từ có chứa đúng từ (web tự che) | ảnh .png (trống = lấy từ --pptx))
 
 Ra: <id>.html = 1 file HTML độc lập (template.html + dữ liệu, ảnh nhúng sẵn) → publish đè lên artifact Crossword cố định của lớp;
     --shot = ảnh 1280×720 cho slide 3. Không dùng SpeakBack.
 """
 import argparse, base64, io, json, os, random, re, sys
 
+
+
+IRR = {"be": "be|is|am|are|was|were|been|being", "have": "have|has|had|having", "go": "go|goes|went|gone|going",
+       "get": "get|gets|got|gotten|getting", "eat": "eat|eats|ate|eaten|eating", "take": "take|takes|took|taken|taking",
+       "beat": "beat|beats|beating", "cut": "cut|cuts|cutting", "my": "my|your|his|her|our|their"}
+
+
+def blank(ex, disp):
+    """câu ví dụ với cụm đáp án thay bằng ____ (chấp nhận đuôi -s/-ed/-ing)."""
+    ws = [x for x in re.findall(r"[A-Za-z']+", re.sub(r"\(.*?\)", " ", disp)) if not re.match(r"^(sth|sb|sb's|one's)$", x, re.I)]
+    if not ws:
+        return None
+    pat = r"[\s\-]+(?:\w+[\s\-]+)?".join(f"(?:{IRR[w.lower()]})" if w.lower() in IRR else (re.escape(w[:-1]) + r"\w*" if len(w) >= 4 else re.escape(w)) for w in ws)
+    m = re.search(rf"\b{pat}\b", ex, re.I)
+    if not m:
+        return None
+    return ex[:m.start()] + "_" * min(14, max(4, len(m.group()))) + ex[m.end():]
 
 
 def read_words(path):
@@ -28,17 +46,22 @@ def read_words(path):
             meta[k.strip()] = v.strip()
             continue
         p = [x.strip() for x in ln.split("|")]
-        if len(p) < 5:
-            sys.exit(f"Thiếu cột: {ln}")
-        disp, typ, band, en, vi = p[:5]
-        img = p[5] if len(p) > 5 else ""
+        if len(p) < 7:
+            sys.exit(f"Thiếu cột (cần 7): {ln}")
+        disp, typ, band, pos, en, vi, ex = p[:7]
+        img = p[7] if len(p) > 7 else ""
+        gap = blank(ex, disp)
+        if not gap:
+            sys.exit(f"Câu ví dụ không chứa '{disp}': {ex}")
+        if len(ex.split()) > 12:
+            sys.exit(f"Câu ví dụ dài quá 12 từ: {ex}")
         if typ not in ("Vocab", "Phrasal verb", "Idiom", "Collocation"):
             sys.exit(f"type sai: {typ}")
         ans = re.sub(r"[^A-Za-z]", "", disp).upper()
         for part in re.findall(r"[A-Za-z]{4,}", disp):
             if part.lower() in en.lower():
                 sys.exit(f"Gợi ý tiếng Anh lộ đáp án '{part}': {en}")
-        words.append(dict(ans=ans, disp=disp, type=typ, band=band, en=en, vi=vi, imgpath=img))
+        words.append(dict(ans=ans, disp=disp, type=typ, band=band, pos=pos, en=en, vi=vi, ex=gap, imgpath=img))
     if not 5 <= len(words) <= 8:
         sys.exit(f"Cần 5–8 từ, đang có {len(words)}")
     return meta, words
@@ -164,7 +187,7 @@ def main():
         im.save(bio, "PNG", optimize=True)
         enum = "(" + ",".join(str(len(x)) for x in re.findall(r"[A-Za-z]+", w["disp"])) + ")"
         out.append(dict(ans=ans, disp=w["disp"], r=r, c=c, d=d, n=n, type=w["type"], band=w["band"],
-                        en=w["en"], vi=w["vi"], enum=enum,
+                        pos=w["pos"], en=w["en"], vi=w["vi"], ex=w["ex"], enum=enum,
                         img="data:image/png;base64," + base64.b64encode(bio.getvalue()).decode()))
     data = dict(id=meta.get("id", ""), sub=meta.get("sub", ""), h=h, w=wd, words=out)
     tpl = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "crossword", "template.html"), encoding="utf-8").read()

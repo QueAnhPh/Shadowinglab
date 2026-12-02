@@ -14,7 +14,7 @@ Output card: {"mean", "note"?, "cat", "items": [{w, type, ipa, stress, band, gra
 
 Usage: make_deck.py <cards.txt> <lessons.json> --for duc,thu [--opens YYYY-MM-DD] [--link lessonId,…]
 """
-import argparse, json, re, sys
+import os, argparse, json, re, sys
 from collections import Counter
 TYPES = ["Vocab", "Phrasal verb", "Collocation", "Idiom"]
 BANDS = {"3–3.5", "4–5", "5.5–6.5", "7–8", "8.5–9"}
@@ -82,6 +82,16 @@ meta, cards = parse(a.cards)
 deck = {"id": meta["id"], "title": meta["title"], "session": int(meta["session"]), "for": a.who.split(",")}
 # deck.topic left out on purpose: weekly lessons use "📅 Tuần …" topics, and web matches decks by session when topic differs
 if a.opens: deck["opens"] = a.opens
+# từ loại cho 🧩 Crossword (cần spaCy; thiếu thì web dùng loại thẻ)
+try:
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from pos_tag import tag_item
+    for c in cards:
+        for it in c["items"]:
+            p = tag_item(it)
+            if p: it["pos"] = p
+except Exception as e:
+    print("⚠ chưa gắn từ loại (pip install spacy + en_core_web_sm):", type(e).__name__)
 deck["cards"] = cards
 d = json.load(open(a.lessons, encoding="utf-8"))
 ds = d.setdefault("decks", [])

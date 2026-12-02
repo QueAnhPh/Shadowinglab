@@ -3339,8 +3339,9 @@ function xwPick(only) {
       .filter(o => o.a.length >= 3 && o.a.length <= 13 && srBlank(o.it.ex, o.it.w));
     if (opts.length) { const o = opts[0]; pool.push({ D, cd: c, it: o.it, a: o.a }); }
   }));
-  const seen = new Set();
-  return shuffle(pool).filter(x => !seen.has(x.a) && seen.add(x.a)).slice(0, 14);
+  const seen = new Set(), short = x => (x.it.ex || "").split(/\s+/).length <= 12;
+  const all = shuffle(pool).filter(x => !seen.has(x.a) && seen.add(x.a));
+  return [...all.filter(short), ...all.filter(x => !short(x))].slice(0, 14);  /* ưu tiên câu ví dụ ngắn */
 }
 function viewCrossword(only, ret) {
   const back = () => { location.hash = only ? "fc-" + only.id : "fc"; };
@@ -3378,7 +3379,7 @@ function viewCrossword(only, ret) {
     const grid = $(".xgrid"), inp = id => grid.querySelector(`input[data-id="${id}"]`), cell = id => grid.querySelector(`[data-c="${id}"]`);
     const clue = () => { const x = G.words[cur];
       $("#xn").textContent = x.n + (x.d === "A" ? " ngang" : " dọc"); $("#xe").textContent = "(" + (srCore(x.it.w).match(/[A-Za-z]+/g) || []).map(p => p.length).join(",") + ")";
-      $("#xt").textContent = x.it.type; $("#xm").textContent = x.cd.mean; $("#xex").innerHTML = srBlank(x.it.ex, x.it.w) || "";
+      $("#xt").textContent = x.it.pos || x.it.type; $("#xm").textContent = x.cd.mean; $("#xex").innerHTML = srBlank(x.it.ex, x.it.w) || "";
       $("#xa").textContent = shown.has(cur) ? x.it.w : ""; $("#xs").textContent = shown.has(cur) ? "Ẩn" : "Xem đáp án";
       $("#app").querySelectorAll(".xchips .chip").forEach(b => b.classList.toggle("on", +b.dataset.k === cur)); };
     const sel = (k, fid, nofocus) => { cur = k; const x = G.words[k]; dir = x.d;
