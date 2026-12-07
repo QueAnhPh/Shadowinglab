@@ -17,7 +17,7 @@
 const PROJECT = "speakback-522aa";
 const TEACHERS = ["phqa8899@gmail.com"];
 const MODEL = "claude-sonnet-5-5";
-const PER_CARD = 3, PER_WEEK = 15, TEACHER_WEEK = 10;   // 15 = tối đa 5 câu tự trả lời/tuần (Thư: T2–T4 + T6–T7) × 3 lần nộp
+const PER_CARD = 3, PER_WEEK = 15, TEACHER_WEEK = 10;   // 15 = tối đa 5 câu tự trả lời/tuần (T2–T4 + T6–T7) × 3 lần nộp
 const FS = "https://firestore.googleapis.com/v1/projects/" + PROJECT + "/databases/(default)/documents";
 const JWK_URL = "https://www.googleapis.com/service_accounts/v1/jwk/securetoken@system.gserviceaccount.com";
 

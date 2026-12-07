@@ -2564,7 +2564,7 @@ let teachOpen = null;
 /* lớp = các HS cùng ngày bắt đầu tuần 1 (students[].weeks.start); HS chưa có thì đứng riêng */
 function classesOf(rows) { return rows.map(r => [r]); }   // mỗi HS 1 bảng riêng (bài tập từng bạn khác nhau)
 const PASS = 70;   // màn giáo viên: bài từ 70% trở lên tính là đạt (xanh), 100% = ✅, dưới 70% mà qua hạn = đỏ
-/* nhóm homework theo tuần (mới nhất trước): nhãn "Tuần N · d–d/m · Đức, Thư" */
+/* nhóm homework theo tuần (mới nhất trước): nhãn "Tuần N · d–d/m · Đức" */
 function hwWeeks(hws) {
   const m = new Map();
   hws.slice().sort((a, b) => b.deadline.localeCompare(a.deadline)).forEach(H => {
