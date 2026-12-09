@@ -636,6 +636,33 @@
     "dt-w20261203-thu-tue-l",
     "dt-w20261203-thu-wed-l"
    ]
+  },
+  {
+   "id": "hw-dt-w20261210-duc-s",
+   "skill": "Speaking",
+   "session": 8,
+   "title": "Bài tập tuần · Speaking",
+   "deadline": "2026-12-17",
+   "deadlineAt": "15:30",
+   "note": "Thứ Năm: chỉ ôn flashcard Health & Fitness + 🎮 game (không nộp) · Thứ Sáu: 1 cue card Part 2 (STAR + F, nói từng gợi ý 20–30\" rồi ghép 1'–1'30) + 1 câu Part 1 · Thứ Bảy: Shadowing bài mẫu Part 2 (A stressful month) (mở khi giáo viên đăng), shadow 3 lần → nói trọn cue card Thứ Sáu (1'–1'30, được nhìn ghi chú) + 1 câu Part 1.",
+   "lessons": [
+    "dt-w20261210-duc-fri",
+    "dt-w20261210-duc-sat"
+   ]
+  },
+  {
+   "id": "hw-dt-w20261210-duc-l",
+   "skill": "Listening",
+   "session": 8,
+   "title": "Bài tập tuần · Listening",
+   "deadline": "2026-12-17",
+   "deadlineAt": "15:30",
+   "note": "Thứ Hai, Thứ Ba: nghe Part 1 form / note completion (5 câu/ngày) · Thứ Tư: nghe Part 2 matching (5 câu, 7 lựa chọn). Nghe 1 lần như thi thật.",
+   "lessons": [
+    "dt-w20261210-duc-mon",
+    "dt-w20261210-duc-tue",
+    "dt-w20261210-duc-wed"
+   ]
   }
  ],
  "lessons": [
@@ -13334,6 +13361,903 @@
       "networking night = [[Some people call it]] → không phải tên thật → bẫy.",
       "[[but its real name]] is **Job Club**."
      ]
+    }
+   }
+  },
+  {
+   "id": "dt-w20261210-duc-thu",
+   "session": 8,
+   "topic": "Health & Fitness",
+   "deck": "dt8",
+   "for": [
+    "duc"
+   ],
+   "opens": "2026-12-10",
+   "opensAt": "17:00",
+   "type": "deck",
+   "skill": "Speaking",
+   "title": "Ôn flashcard · Health & Fitness",
+   "subtitle": "Ôn từ vựng vừa học trên lớp: 🃏 học thẻ → 🎮 game đồng nghĩa → 🧩 crossword"
+  },
+  {
+   "id": "dt-w20261210-duc-fri",
+   "session": 8,
+   "topic": "Health & Fitness",
+   "deck": "dt8",
+   "for": [
+    "duc"
+   ],
+   "opens": "2026-12-11",
+   "type": "speak",
+   "skill": "Speaking",
+   "title": "Part 2 · A healthy habit (từng gợi ý) + Part 1 · Sitting at work",
+   "subtitle": "Cue card STAR + F: 1' chuẩn bị → nói từng đoạn 20–30\" → ghép 1'–1'30 → nộp · thêm 1 câu Part 1",
+   "sentences": [
+    {
+     "free": true,
+     "part": "Part 2",
+     "label": "Part 2 · Cue card · nói từng gợi ý",
+     "q": "Describe a healthy habit you have started.",
+     "cue": [
+      "what the habit is",
+      "when you started it",
+      "why you started it"
+     ],
+     "explain": "explain how this habit has helped you",
+     "star": true,
+     "hint": "get into the habit of, make time for, energetic, stay in shape, relieve stress",
+     "guide": [
+      "<b>Câu hỏi hỏi gì?</b> Từ khóa: <b>a healthy habit</b> (1 thói quen tốt cho sức khỏe) · <b>you have started</b> (đã bắt đầu, <b>bây giờ vẫn làm</b>). Lúc bắt đầu → <b>quá khứ đơn</b> (<i>I started … last …</i>); thói quen bây giờ → <b>hiện tại đơn</b> (<i>Now I … every …</i>). Chọn 1 chuyện thật: ngủ trước 12 giờ, chạy bộ, uống đủ nước, bớt điện thoại trước khi ngủ, đi bộ sau giờ làm…",
+      "<b>1 phút chuẩn bị:</b> bấm ⏱, ghi <b>4 dòng keyword</b> vào ô S · T · A · R + F (mỗi dòng 3–5 từ, không viết cả câu). Hôm nay <b>nói từng đoạn</b>: mỗi đoạn bấm 🎙 Ghi âm thử, nói <b>20–30 giây</b>, nghe lại rồi sang đoạn sau.",
+      "<b>Đoạn 1 · Mở bài + S (what + when):</b> tự hỏi <i>What is it? When did you start? Where were you then?</i> Khung: <i>I'd like to talk about a healthy habit I started …</i> · <i>It happened when I was …</i> · <i>At that time, I …</i>",
+      "<b>Đoạn 2 · T (why):</b> chọn 1 hướng: hay <b>stay up late</b> → <i>exhausted</i>? <b>sit for hours</b> → <i>back pain</i>? căng thẳng vì thi, khóa luận, thực tập? Khung: <i>The problem was that …</i> · <i>I realized I had to …</i>",
+      "<b>Đoạn 3 · A (em làm thế nào):</b> tự hỏi <i>How often? With who? What do you use?</i> Khung: <i>First, I … · Then I … · Now I … every …</i> · <i>I got into the habit of + V-ing …</i>",
+      "<b>Đoạn 4 · R + F (and explain how it has helped you):</b> Khung: <i>As a result, I …</i> · <i>Honestly, I feel much more energetic …</i> · <i>It taught me that …</i> Đây là phần ăn điểm, đừng bỏ.",
+      "<b>Ghép lại rồi nộp:</b> nói liền 4 đoạn nhìn ghi chú, mục tiêu <b>1'–1'30</b>, rồi 📤. <b>Từ nên dùng:</b> get into the habit of, make time for, energetic, stay in shape, relieve stress. <b>Lỗi hay gặp:</b> <i>get into the habit of <b>going</b></i> (V-ing, không <i>to go</i>) · lúc bắt đầu dùng quá khứ: <i>start<b>ed</b></i> đọc /ɪd/ · <i>very exhausted</i> → <i><b>completely</b> exhausted</i>."
+     ],
+     "demo": {
+      "q": "Describe a time when you learned a new skill.",
+      "notes": {
+       "open": "learning to swim · last summer",
+       "S": "summer after 2nd year · pool near home",
+       "T": "couldn't swim · beach trip with friends",
+       "A": "lessons 3 times / week · practiced breathing",
+       "R": "swam 50 m after 1 month",
+       "F": "proud · not afraid of water now"
+      }
+     }
+    },
+    {
+     "free": true,
+     "part": "Part 1",
+     "label": "Part 1 · Work or studies",
+     "q": "Do you often sit for a long time when you study or work?",
+     "hint": "sit for hours, desk job, back pain, bad posture",
+     "demo": {
+      "q": "Do you often walk a lot in your daily life?",
+      "notes": {
+       "A": "not much · motorbike everywhere",
+       "R": "hot weather · places are far",
+       "E": "last Sunday · walked around the lake · 1 hour",
+       "F": "tired · but fresh"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "dt-w20261210-duc-sat",
+   "session": 8,
+   "topic": "Health & Fitness",
+   "deck": "dt8",
+   "for": [
+    "duc"
+   ],
+   "opens": "2026-12-12",
+   "type": "speak",
+   "skill": "Speaking",
+   "title": "Part 2 · A healthy habit (nói trọn) + Part 1 · Gyms",
+   "subtitle": "Shadowing trước → nói trọn cue card Thứ Sáu 1'–1'30 (được nhìn ghi chú) → 1 câu Part 1",
+   "sentences": [
+    {
+     "free": true,
+     "part": "Part 2",
+     "label": "Part 2 · Cue card · nói trọn (lần 2)",
+     "q": "Describe a healthy habit you have started.",
+     "cue": [
+      "what the habit is",
+      "when you started it",
+      "why you started it"
+     ],
+     "explain": "explain how this habit has helped you",
+     "star": true,
+     "hint": "get into the habit of, make time for, energetic, stay in shape, relieve stress, completely exhausted",
+     "guide": [
+      "<b>Trước khi nói:</b> làm bài Shadowing <i>A stressful month</i> 2–3 lần, để ý từ nối <i>Then · So · In the end · Honestly</i>.",
+      "<b>Xem lại bài Thứ Sáu:</b> đọc nhận xét máy chấm, chọn <b>1 lỗi</b> để sửa; thêm <b>2 từ mới</b> của bộ dt8 (vd. <i>completely exhausted, mental health, back on my feet</i>).",
+      "<b>1 phút chuẩn bị:</b> bấm ⏱, ghi lại 4 dòng keyword S · T · A · R + F (được nhìn ghi chú khi nói, như thi thật).",
+      "<b>Nói trọn 1 lần, 1'–1'30:</b> không dừng quá 3 giây; bí thì dùng câu nối <i>What I mean is …</i> rồi nói tiếp → 📤 nộp."
+     ],
+     "demo": {
+      "q": "Describe a time when you learned a new skill.",
+      "notes": {
+       "open": "learning to swim · last summer",
+       "S": "summer after 2nd year · pool near home",
+       "T": "couldn't swim · beach trip with friends",
+       "A": "lessons 3 times / week · practiced breathing",
+       "R": "swam 50 m after 1 month",
+       "F": "proud · not afraid of water now"
+      }
+     }
+    },
+    {
+     "free": true,
+     "part": "Part 1",
+     "label": "Part 1 · Gyms",
+     "q": "Have you ever been to a gym?",
+     "hint": "gym membership, work out, personal trainer, stay in shape",
+     "demo": {
+      "q": "Have you ever taken a cooking class?",
+      "notes": {
+       "A": "yes · just once",
+       "R": "wanted to cook for my family",
+       "E": "last summer · Thai food · 3 lessons",
+       "F": "fun · still cook it at home"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "dt-w20261210-duc-mon",
+   "session": 8,
+   "topic": "Health & Fitness",
+   "deck": "dt8",
+   "for": [
+    "duc"
+   ],
+   "opens": "2026-12-14",
+   "title": "Nghe Part 1 · Joining a sports center (câu 1–5)",
+   "subtitle": "Form completion · 5 câu · 30 giây đọc đề → nghe 1 lần như thi thật → xem 🔑 từ khóa + giải thích",
+   "prep": 30,
+   "type": "gap",
+   "skill": "Listening",
+   "part": "Part 1",
+   "audio": "media/dt-w20261210-l1a.mp3",
+   "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+   "heading": "Greenfield Sports Center (Questions 1–5)",
+   "rows": [
+    "## Greenfield Sports Center · New member form",
+    "[[Name]]: Daniel {1}",
+    "[[Job]]: {2}",
+    "[[Type of membership]]: {3}",
+    "[[Price]]: ${4} [[per month]]",
+    "[[Start date]]: {5}"
+   ],
+   "transcript": [
+    {
+     "sp": "Emma",
+     "t": "Good morning, Greenfield Sports Center. Emma speaking. How can I help you?",
+     "at": 18.65
+    },
+    {
+     "sp": "Daniel",
+     "t": "Hi. I'd like to become a member. I've just started a [[desk job]], and I really need to [[get back in shape]].",
+     "at": 25.11
+    },
+    {
+     "sp": "Emma",
+     "t": "Great. I can fill in the form for you now. What's [[your name]], please?",
+     "at": 33.93
+    },
+    {
+     "sp": "Daniel",
+     "t": "Daniel **Pearce**. That's **P, E, A, R, C, E.**",
+     "at": 39.81,
+     "q": 1
+    },
+    {
+     "sp": "Emma",
+     "t": "Thank you, Daniel. And [[what do you do]]?",
+     "at": 45.06
+    },
+    {
+     "sp": "Daniel",
+     "t": "Well, [[until last month]] I was an intern at a bank. [[But now]] I've got a full-time job there. I'm an **accountant**.",
+     "at": 48.63,
+     "q": 2
+    },
+    {
+     "sp": "Emma",
+     "t": "**An accountant.** Lovely. Now, which [[type of membership]] would you like? We have student, off-peak, and standard.",
+     "at": 57.94,
+     "q": 2
+    },
+    {
+     "sp": "Daniel",
+     "t": "I graduated in the summer, so I guess [[I can't get the student price]].",
+     "at": 66.77,
+     "q": 3
+    },
+    {
+     "sp": "Emma",
+     "t": "[[I'm afraid not]]. Off-peak is cheaper, [[but]] you can only come before five o'clock.",
+     "at": 72.15,
+     "q": 3
+    },
+    {
+     "sp": "Daniel",
+     "t": "[[That's no good]]. I work from nine to five. So I'll take the **standard** membership.",
+     "at": 78.14,
+     "q": 3
+    },
+    {
+     "sp": "Emma",
+     "t": "OK, **standard**. That's **forty-five dollars** [[a month]]. Off-peak is thirty, if you change your mind later.",
+     "at": 85.48,
+     "q": 4
+    },
+    {
+     "sp": "Daniel",
+     "t": "**Forty-five** is fine. Can I [[start]] on the first of January? It's my New Year's resolution!",
+     "at": 93.21,
+     "q": 5
+    },
+    {
+     "sp": "Emma",
+     "t": "A lot of people say that! [[But]] we're [[closed]] for the holiday from the first to the third. So [[the earliest date]] is the **fourth of January**.",
+     "at": 101.52,
+     "q": 5
+    },
+    {
+     "sp": "Daniel",
+     "t": "**The fourth** is fine, then.",
+     "at": 110.61,
+     "q": 5
+    }
+   ],
+   "sentences": [
+    {
+     "label": "Câu 1"
+    },
+    {
+     "label": "Câu 2"
+    },
+    {
+     "label": "Câu 3"
+    },
+    {
+     "label": "Câu 4"
+    },
+    {
+     "label": "Câu 5"
+    }
+   ],
+   "strategy": [
+    "<b>Đọc trước 30 giây:</b> đọc tiêu đề form + từng dòng, đoán loại đáp án: <i>Name</i> → họ (có đánh vần) · <i>Job</i> → nghề · <i>Price $</i> → số · <i>Start date / Day</i> → ngày, thứ.",
+    "<b>Linear thinking:</b> các dòng đi <b>theo thứ tự audio</b>. Mắt ở dòng đang nghe + từ khóa dòng kế tiếp; nghe tới từ khóa dòng sau mà chưa có đáp án → bỏ, đi tiếp.",
+    "<b>Bẫy đổi ý / xưa – nay:</b> thông tin đầu thường sai. Chờ <i>but now · I'm afraid not · Sorry · That's no good · used to … but now · You don't need …</i>",
+    "<b>Chính tả:</b> tên đánh vần viết hoa, đúng từng chữ; ô có sẵn <b>$</b> hay <b>a</b> thì không viết lại. Nộp xong đọc 🔑 từ khóa ⇄ synonym, rồi nghe lại theo transcript chạy."
+   ],
+   "qs": {
+    "1": {
+     "ans": [
+      "Pearce"
+     ],
+     "form": [
+      "Tên riêng (viết hoa)",
+      "Danh từ thường"
+     ],
+     "kw": [
+      [
+       "Name",
+       "N",
+       "What's your name … That's P, E, A, R, C, E"
+      ]
+     ],
+     "why": [
+      "Đề đã cho tên <i>Daniel</i> → cần <b>họ</b>; Daniel đánh vần ngay sau khi nói tên.",
+      "Ghi từng chữ cái: P (<i>pee</i>) · E (<i>ee</i>) · A (<i>ay</i>) · R (<i>ar</i>) · C (<i>see</i>) · E → **Pearce**, viết hoa chữ đầu."
+     ]
+    },
+    "2": {
+     "ans": [
+      "accountant",
+      "an accountant"
+     ],
+     "form": [
+      "Danh từ (nghề)",
+      "Tính từ"
+     ],
+     "kw": [
+      [
+       "Job",
+       "N",
+       "what do you do"
+      ]
+     ],
+     "why": [
+      "<i>What do you do?</i> = hỏi <b>nghề</b> → nghe danh từ chỉ người.",
+      "<i>intern</i> = [[until last month]] (đã qua) → bẫy xưa – nay; [[But now]] … I'm an **accountant**."
+     ]
+    },
+    "3": {
+     "ans": [
+      "standard",
+      "standard membership"
+     ],
+     "form": [
+      "Tính từ / tên gói",
+      "Số"
+     ],
+     "kw": [
+      [
+       "Type of membership",
+       "N",
+       "student, off-peak, and standard"
+      ]
+     ],
+     "why": [
+      "Emma đọc 3 gói: student · off-peak · standard → đáp án là 1 trong 3.",
+      "student: [[I can't get the student price]] (đã tốt nghiệp) · off-peak: chỉ trước 5 giờ → [[That's no good]].",
+      "Chốt: I'll take the **standard** membership."
+     ]
+    },
+    "4": {
+     "ans": [
+      "45",
+      "45.00",
+      "forty-five"
+     ],
+     "form": [
+      "Số (tiền)",
+      "Chữ"
+     ],
+     "kw": [
+      [
+       "Price per month",
+       "N",
+       "forty-five dollars a month"
+      ]
+     ],
+     "why": [
+      "Đề có sẵn <b>$</b> → chỉ viết số.",
+      "thirty = giá <i>off-peak</i> (gói khác) → bẫy; gói standard = **forty-five dollars** [[a month]] → 45."
+     ]
+    },
+    "5": {
+     "ans": [
+      "4 January",
+      "January 4",
+      "4th January",
+      "January 4th",
+      "4/1",
+      "4 Jan",
+      "Jan 4",
+      "the fourth of January"
+     ],
+     "form": [
+      "Ngày + tháng",
+      "Số tiền"
+     ],
+     "kw": [
+      [
+       "Start date",
+       "N",
+       "the earliest date"
+      ]
+     ],
+     "why": [
+      "Daniel muốn <i>the first of January</i> → [[But]] trung tâm [[closed]] từ 1 đến 3 → bẫy.",
+      "[[the earliest date]] is the **fourth of January** → 4 January."
+     ]
+    }
+   }
+  },
+  {
+   "id": "dt-w20261210-duc-tue",
+   "session": 8,
+   "topic": "Health & Fitness",
+   "deck": "dt8",
+   "for": [
+    "duc"
+   ],
+   "opens": "2026-12-15",
+   "title": "Nghe Part 1 · Joining a sports center (câu 6–10)",
+   "subtitle": "Note completion · 5 câu · 30 giây đọc đề → nghe 1 lần như thi thật → xem 🔑 từ khóa + giải thích",
+   "prep": 30,
+   "type": "gap",
+   "skill": "Listening",
+   "part": "Part 1",
+   "audio": "media/dt-w20261210-l1b.mp3",
+   "instructions": "Complete the notes below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "heading": "Greenfield Sports Center (Questions 6–10)",
+   "rows": [
+    "## Greenfield Sports Center · First month",
+    "[[Free class]] in the first month: {6}",
+    "[[Day]] of the class: {7} (6:30 p.m.)",
+    "[[Bring]] on the [[first visit]]: a {8}",
+    "Free [[health check]] with a {9}",
+    "[[Locker]]: ${10} a month"
+   ],
+   "transcript": [
+    {
+     "sp": "Emma",
+     "t": "Now, Daniel, every new member gets one [[free class]] in the first month.",
+     "at": 18.02
+    },
+    {
+     "sp": "Daniel",
+     "t": "Oh, nice. Can I choose a spin class?",
+     "at": 22.78,
+     "q": 6
+    },
+    {
+     "sp": "Emma",
+     "t": "[[Sorry]], spin classes [[always cost extra]]. [[But]] you can join a **yoga** class [[for free]].",
+     "at": 27.12,
+     "q": 6
+    },
+    {
+     "sp": "Daniel",
+     "t": "**Yoga**, then. It might help me relieve stress after work. [[Which days]] are the classes?",
+     "at": 33.26,
+     "q": 6
+    },
+    {
+     "sp": "Emma",
+     "t": "There's one on Monday evening, [[but that class is already full]]. So [[the best one for you]] is on **Wednesday**, at six thirty.",
+     "at": 40.9,
+     "q": 7
+    },
+    {
+     "sp": "Daniel",
+     "t": "**Wednesday** works for me. What do I need to [[bring]] on my [[first visit]]? My ID card?",
+     "at": 49.19,
+     "q": 7
+    },
+    {
+     "sp": "Emma",
+     "t": "[[You don't need your ID card]]. We [[just need]] a **photo** for your membership card.",
+     "at": 56.84,
+     "q": 8
+    },
+    {
+     "sp": "Daniel",
+     "t": "**A photo.** No problem. Is there a [[health check]] before I start?",
+     "at": 62.13,
+     "q": 8
+    },
+    {
+     "sp": "Emma",
+     "t": "Yes, and it's free. [[It isn't with a doctor]], though. One of our **personal trainers** checks your weight and your fitness, and then plans your workouts.",
+     "at": 68.49,
+     "q": 9
+    },
+    {
+     "sp": "Daniel",
+     "t": "**A personal trainer.** That sounds useful. Oh, and can I rent a [[locker]]?",
+     "at": 78.64,
+     "q": 9
+    },
+    {
+     "sp": "Emma",
+     "t": "Of course. Lockers [[used to]] cost eight dollars a month, [[but now]] they're only **five**.",
+     "at": 85.4,
+     "q": 10
+    },
+    {
+     "sp": "Daniel",
+     "t": "**Five dollars.** Perfect. Thanks, Emma. See you in January!",
+     "at": 91.48,
+     "q": 10
+    },
+    {
+     "sp": "Emma",
+     "t": "See you then, Daniel. Have a great holiday.",
+     "at": 98.95
+    }
+   ],
+   "sentences": [
+    {
+     "label": "Câu 6"
+    },
+    {
+     "label": "Câu 7"
+    },
+    {
+     "label": "Câu 8"
+    },
+    {
+     "label": "Câu 9"
+    },
+    {
+     "label": "Câu 10"
+    }
+   ],
+   "strategy": [
+    "<b>Đọc trước 30 giây:</b> đọc tiêu đề form + từng dòng, đoán loại đáp án: <i>Name</i> → họ (có đánh vần) · <i>Job</i> → nghề · <i>Price $</i> → số · <i>Start date / Day</i> → ngày, thứ.",
+    "<b>Linear thinking:</b> các dòng đi <b>theo thứ tự audio</b>. Mắt ở dòng đang nghe + từ khóa dòng kế tiếp; nghe tới từ khóa dòng sau mà chưa có đáp án → bỏ, đi tiếp.",
+    "<b>Bẫy đổi ý / xưa – nay:</b> thông tin đầu thường sai. Chờ <i>but now · I'm afraid not · Sorry · That's no good · used to … but now · You don't need …</i>",
+    "<b>Chính tả:</b> tên đánh vần viết hoa, đúng từng chữ; ô có sẵn <b>$</b> hay <b>a</b> thì không viết lại. Nộp xong đọc 🔑 từ khóa ⇄ synonym, rồi nghe lại theo transcript chạy."
+   ],
+   "qs": {
+    "6": {
+     "ans": [
+      "yoga",
+      "a yoga class",
+      "yoga class"
+     ],
+     "form": [
+      "Danh từ (tên lớp)",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "Free class",
+       "N",
+       "join a yoga class for free"
+      ]
+     ],
+     "why": [
+      "Daniel hỏi <i>spin class</i> → [[always cost extra]] (không miễn phí) → bẫy.",
+      "[[But]] you can join a **yoga** class [[for free]] → yoga."
+     ]
+    },
+    "7": {
+     "ans": [
+      "Wednesday",
+      "Wed"
+     ],
+     "form": [
+      "Thứ trong tuần (viết hoa)",
+      "Số"
+     ],
+     "kw": [
+      [
+       "Day",
+       "N",
+       "the best one for you is on Wednesday"
+      ]
+     ],
+     "why": [
+      "Monday evening → [[but that class is already full]] → bẫy.",
+      "So the best one for you is on **Wednesday** (6:30 khớp giờ trong đề)."
+     ]
+    },
+    "8": {
+     "ans": [
+      "photo",
+      "a photo",
+      "photograph"
+     ],
+     "form": [
+      "Danh từ",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "Bring on the first visit",
+       "V",
+       "What do I need to bring on my first visit"
+      ]
+     ],
+     "why": [
+      "Daniel đoán <i>ID card</i> → [[You don't need your ID card]] → bẫy nhắc rồi phủ định.",
+      "We [[just need]] a **photo** → photo (đề có sẵn <i>a</i>)."
+     ]
+    },
+    "9": {
+     "ans": [
+      "personal trainer",
+      "trainer"
+     ],
+     "form": [
+      "Danh từ (người)",
+      "Tính từ"
+     ],
+     "kw": [
+      [
+       "health check",
+       "N",
+       "checks your weight and your fitness"
+      ]
+     ],
+     "why": [
+      "[[It isn't with a doctor]] → loại <i>doctor</i>.",
+      "One of our **personal trainers** checks… → personal trainer (2 từ, số ít vì đề có <i>a</i>)."
+     ]
+    },
+    "10": {
+     "ans": [
+      "5",
+      "5.00",
+      "five"
+     ],
+     "form": [
+      "Số (tiền)",
+      "Chữ"
+     ],
+     "kw": [
+      [
+       "Locker … a month",
+       "N",
+       "lockers … a month"
+      ]
+     ],
+     "why": [
+      "eight dollars = [[used to]] (trước đây) → bẫy xưa – nay.",
+      "[[but now]] they're only **five** → 5."
+     ]
+    }
+   }
+  },
+  {
+   "id": "dt-w20261210-duc-wed",
+   "session": 8,
+   "topic": "Health & Fitness",
+   "deck": "dt8",
+   "for": [
+    "duc"
+   ],
+   "opens": "2026-12-16",
+   "title": "Nghe Part 2 · Riverside Health Center (matching)",
+   "subtitle": "Matching · 5 câu, 7 lựa chọn (2 thừa) · 30 giây đọc đề → nghe 1 lần → xem 🔑 từ khóa + vì sao loại từng lựa chọn",
+   "prep": 30,
+   "type": "gap",
+   "skill": "Listening",
+   "part": "Part 2",
+   "audio": "media/dt-w20261210-l2.mp3",
+   "instructions": "What is special about each place? Choose FIVE answers from the box (A–G) for Questions 11–15. Two letters are not used.",
+   "heading": "Riverside Health Center · Questions 11–15",
+   "rows": [
+    "## Riverside Health Center · What is special about each place?",
+    "{11} [[The gym]]",
+    "{12} [[The swimming pool]]",
+    "{13} [[The yoga studio]]",
+    "{14} [[The quiet room]]",
+    "{15} [[The health clinic]]"
+   ],
+   "transcript": [
+    {
+     "sp": "Megan",
+     "t": "Hello, everyone, and welcome to Riverside Health Center. My name is Megan, and I'm the manager here. We opened six months ago, and most of our members are young office workers with [[desk jobs]]. So we designed everything to help you [[stay in shape]] and [[relieve stress]].",
+     "at": 19.61
+    },
+    {
+     "sp": "Megan",
+     "t": "Let's start with [[the gym]], here on the ground floor. [[Many people think]] the gym closes at ten, like the rest of the building. [[Actually]], it never closes. It's **open twenty-four hours a day**, so you can work out even after a late shift. [[We wanted to make the gym bigger]] this year, [[but sadly, there wasn't enough space]].",
+     "at": 40.4,
+     "q": 11
+    },
+    {
+     "sp": "Megan",
+     "t": "Next to the gym is [[the swimming pool]]. Last month, we **added two more lanes**, so it's now **twice as big as before**. [[You don't need to book]] a lane. Just come in, [[but]] remember that the pool closes at nine in the evening.",
+     "at": 64.5,
+     "q": 12
+    },
+    {
+     "sp": "Megan",
+     "t": "Upstairs, on the first floor, is [[the yoga studio]]. Our classes are very popular, so **you have to book a place** on our app **at least one day before**. And please note that [[yoga classes aren't free]]. Each class costs three dollars.",
+     "at": 81.93,
+     "q": 13
+    },
+    {
+     "sp": "Megan",
+     "t": "Also on the first floor is [[the quiet room]]. This is where you can sit, read, or take a short nap when you feel exhausted. It's **free for all members**, with **no extra charge**. [[Sorry, but you can't bring a friend here]]. It's only for members.",
+     "at": 100.61,
+     "q": 14
+    },
+    {
+     "sp": "Megan",
+     "t": "Finally, on the second floor, we have [[our health clinic]]. You can make an appointment for a checkup, or get advice about back pain. The clinic is open from Monday to Saturday, [[but]] it's **closed on Sundays**. [[Some people think the clinic is only for adults]], [[but actually]], children can see our doctors, too.",
+     "at": 120.64,
+     "q": 15
+    },
+    {
+     "sp": "Megan",
+     "t": "OK, now let's walk back to the gym, and I'll show you the equipment.",
+     "at": 143.59
+    }
+   ],
+   "sentences": [
+    {
+     "label": "Câu 11"
+    },
+    {
+     "label": "Câu 12"
+    },
+    {
+     "label": "Câu 13"
+    },
+    {
+     "label": "Câu 14"
+    },
+    {
+     "label": "Câu 15"
+    }
+   ],
+   "strategy": [
+    "<b>30 giây đọc đề:</b> đọc <b>7 lựa chọn A–G trước</b>, gạch 1–2 từ khóa mỗi lựa chọn (<i>book · 24 hours · free · Sundays · bigger · over 18 · friend</i>) và đoán cách nói khác (<i>bigger</i> ⇄ <i>added more lanes, twice as big</i>).",
+    "<b>Nghe tên nơi → nghe ý:</b> 5 nơi (11–15) đi <b>đúng thứ tự</b> bài nói, lựa chọn A–G thì <b>không</b>. Nghe tên nơi kế tiếp mà chưa chọn được → bỏ, đi tiếp.",
+    "<b>Bẫy nhắc rồi phủ định:</b> <i>Many people think … Actually · We wanted to … but · You don't need to · aren't free · you can't bring · Some people think … but actually</i> → lựa chọn vừa được nhắc là bẫy.",
+    "<b>Gạch lựa chọn đã dùng:</b> mỗi chữ cái dùng 1 lần, còn 2 lựa chọn thừa. Nộp xong xem ❌ / ✅ từng lựa chọn + transcript chạy."
+   ],
+   "qs": {
+    "11": {
+     "ans": [
+      "B"
+     ],
+     "kw": [
+      [
+       "open 24 hours",
+       "Adj",
+       "never closes · open twenty-four hours a day"
+      ]
+     ],
+     "why": [
+      "Nghe tên <b>the gym</b> → bắt đầu câu 11.",
+      "[[Many people think]] … closes at ten → [[Actually]] it never closes → **open twenty-four hours a day** = B.",
+      "[[We wanted to make the gym bigger]] … [[but sadly, there wasn't enough space]] → E là bẫy."
+     ],
+     "optWhy": {
+      "A": "Không ai nói phải đặt trước cho chỗ này.",
+      "B": "<i>never closes · open twenty-four hours a day</i> = open 24 hours.",
+      "C": "Không nói miễn phí cho hội viên.",
+      "D": "Không nói đóng cửa Chủ nhật.",
+      "E": "Bẫy nhắc rồi phủ định: muốn làm to hơn [[but … there wasn't enough space]] → chưa làm.",
+      "F": "Không ai nói chỉ cho người trên 18 tuổi (lựa chọn thừa).",
+      "G": "Không nói được dẫn bạn vào miễn phí (lựa chọn thừa)."
+     },
+     "opts": {
+      "A": "You need to book it in advance.",
+      "B": "It is open 24 hours.",
+      "C": "It is free for all members.",
+      "D": "It is closed on Sundays.",
+      "E": "It has just been made bigger.",
+      "F": "It is only for people over 18.",
+      "G": "You can bring a friend for free."
+     }
+    },
+    "12": {
+     "ans": [
+      "E"
+     ],
+     "kw": [
+      [
+       "just been made bigger",
+       "V",
+       "added two more lanes · twice as big as before"
+      ]
+     ],
+     "why": [
+      "Nghe <b>the swimming pool</b> → câu 12.",
+      "Last month … **added two more lanes** · **twice as big as before** = vừa được làm to hơn → E.",
+      "[[You don't need to book]] → loại A; đóng cửa 9 giờ tối → loại B."
+     ],
+     "optWhy": {
+      "A": "Bẫy: [[You don't need to book]] a lane → ngược với A.",
+      "B": "Bẫy: pool <i>closes at nine in the evening</i> → không mở 24 giờ.",
+      "C": "Không nói miễn phí cho hội viên.",
+      "D": "Không nói đóng cửa Chủ nhật.",
+      "E": "<i>Last month … added two more lanes … twice as big</i> = has just been made bigger.",
+      "F": "Không ai nói chỉ cho người trên 18 tuổi (lựa chọn thừa).",
+      "G": "Không nói được dẫn bạn vào miễn phí (lựa chọn thừa)."
+     },
+     "opts": {
+      "A": "You need to book it in advance.",
+      "B": "It is open 24 hours.",
+      "C": "It is free for all members.",
+      "D": "It is closed on Sundays.",
+      "E": "It has just been made bigger.",
+      "F": "It is only for people over 18.",
+      "G": "You can bring a friend for free."
+     }
+    },
+    "13": {
+     "ans": [
+      "A"
+     ],
+     "kw": [
+      [
+       "book it in advance",
+       "V",
+       "book a place … at least one day before"
+      ]
+     ],
+     "why": [
+      "Nghe <b>the yoga studio</b> → câu 13.",
+      "you have to **book a place** … **at least one day before** = book in advance → A.",
+      "[[yoga classes aren't free]] → loại C."
+     ],
+     "optWhy": {
+      "A": "<i>book a place on our app at least one day before</i> = book in advance.",
+      "B": "Không nói mở 24 giờ.",
+      "C": "Bẫy: [[yoga classes aren't free]], mỗi lớp 3 đô.",
+      "D": "Không nói đóng cửa Chủ nhật.",
+      "E": "Không nói vừa mở rộng.",
+      "F": "Không ai nói chỉ cho người trên 18 tuổi (lựa chọn thừa).",
+      "G": "Không nói được dẫn bạn vào miễn phí (lựa chọn thừa)."
+     },
+     "opts": {
+      "A": "You need to book it in advance.",
+      "B": "It is open 24 hours.",
+      "C": "It is free for all members.",
+      "D": "It is closed on Sundays.",
+      "E": "It has just been made bigger.",
+      "F": "It is only for people over 18.",
+      "G": "You can bring a friend for free."
+     }
+    },
+    "14": {
+     "ans": [
+      "C"
+     ],
+     "kw": [
+      [
+       "free for all members",
+       "Adj",
+       "free for all members, with no extra charge"
+      ]
+     ],
+     "why": [
+      "Nghe <b>the quiet room</b> → câu 14.",
+      "**free for all members** · **no extra charge** → C.",
+      "[[you can't bring a friend here]] → G là bẫy."
+     ],
+     "optWhy": {
+      "A": "Không ai nói phải đặt trước cho chỗ này.",
+      "B": "Không nói mở 24 giờ.",
+      "C": "<i>free for all members, with no extra charge</i>.",
+      "D": "Không nói đóng cửa Chủ nhật.",
+      "E": "Không nói vừa mở rộng.",
+      "F": "Không ai nói chỉ cho người trên 18 tuổi (lựa chọn thừa).",
+      "G": "Bẫy nhắc rồi phủ định: [[Sorry, but you can't bring a friend here]]."
+     },
+     "opts": {
+      "A": "You need to book it in advance.",
+      "B": "It is open 24 hours.",
+      "C": "It is free for all members.",
+      "D": "It is closed on Sundays.",
+      "E": "It has just been made bigger.",
+      "F": "It is only for people over 18.",
+      "G": "You can bring a friend for free."
+     }
+    },
+    "15": {
+     "ans": [
+      "D"
+     ],
+     "kw": [
+      [
+       "closed on Sundays",
+       "Adj",
+       "open from Monday to Saturday, but closed on Sundays"
+      ]
+     ],
+     "why": [
+      "Nghe <b>our health clinic</b> → câu 15.",
+      "open Monday to Saturday [[but]] **closed on Sundays** → D.",
+      "[[Some people think the clinic is only for adults]], [[but actually]] children can see doctors too → F là bẫy."
+     ],
+     "optWhy": {
+      "A": "Không ai nói phải đặt trước cho chỗ này.",
+      "B": "Không nói mở 24 giờ.",
+      "C": "Không nói miễn phí cho hội viên.",
+      "D": "<i>open from Monday to Saturday, but it's closed on Sundays</i>.",
+      "E": "Không nói vừa mở rộng.",
+      "F": "Bẫy: [[Some people think … only for adults]], [[but actually]] trẻ em cũng khám được.",
+      "G": "Không nói được dẫn bạn vào miễn phí (lựa chọn thừa)."
+     },
+     "opts": {
+      "A": "You need to book it in advance.",
+      "B": "It is open 24 hours.",
+      "C": "It is free for all members.",
+      "D": "It is closed on Sundays.",
+      "E": "It has just been made bigger.",
+      "F": "It is only for people over 18.",
+      "G": "You can bring a friend for free."
+     }
     }
    }
   }
@@ -26687,6 +27611,1314 @@
      ],
      "note": "receptionist (người) · reception = quầy lễ tân",
      "pic": "media/fc/3548c9650b.png"
+    }
+   ]
+  },
+  {
+   "id": "dt8",
+   "title": "Health & Fitness",
+   "session": 8,
+   "for": [
+    "duc"
+   ],
+   "cards": [
+    {
+     "mean": "lối sống lành mạnh",
+     "cat": "Staying fit · Giữ dáng khỏe mạnh",
+     "items": [
+      {
+       "w": "a healthy lifestyle",
+       "type": "Collocation",
+       "ipa": "/ə ˌhelθi ˈlaɪfstaɪl/",
+       "stress": "a HEAL-thy LIFE-style",
+       "band": "4–5",
+       "grammar": "have / keep + a healthy lifestyle",
+       "ex": "It's hard to have a healthy lifestyle in my final year.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "lead a healthy lifestyle",
+       "type": "Collocation",
+       "ipa": "/ˌliːd ə ˌhelθi ˈlaɪfstaɪl/",
+       "stress": "lead‿a HEAL-thy LIFE-style",
+       "band": "5.5–6.5",
+       "grammar": "lead /liːd/, QK led /led/",
+       "ex": "It's not easy to lead a healthy lifestyle with a desk job.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "an active lifestyle",
+       "type": "Collocation",
+       "ipa": "/ən ˌæktɪv ˈlaɪfstaɪl/",
+       "stress": "an AC-tive LIFE-style",
+       "band": "5.5–6.5",
+       "grammar": "ngược nghĩa: an inactive lifestyle",
+       "ex": "My grandpa has an active lifestyle; he walks every day.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "a healthy lifestyle = cách nói chung · lead a healthy lifestyle = sống lành mạnh (lead QK led) · an active lifestyle = năng động, hay vận động"
+    },
+    {
+     "mean": "tập thể dục",
+     "cat": "Staying fit · Giữ dáng khỏe mạnh",
+     "items": [
+      {
+       "w": "work out",
+       "type": "Phrasal verb",
+       "ipa": "/ˌwɝːk ˈaʊt/",
+       "stress": "work‿OUT",
+       "band": "4–5",
+       "grammar": "không tân ngữ; -ed /t/; danh từ: a workout",
+       "ex": "I work out three times a week after work.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "exercise",
+       "type": "Vocab",
+       "ipa": "/ˈeksərsaɪz/",
+       "stress": "EX-er-cise",
+       "band": "3–3.5",
+       "grammar": "exercise (V) / do exercise",
+       "ex": "I try to exercise for thirty minutes a day.",
+       "pos": "verb"
+      },
+      {
+       "w": "warm up",
+       "type": "Phrasal verb",
+       "ipa": "/ˌwɔːrm ˈʌp/",
+       "stress": "warm‿UP",
+       "band": "4–5",
+       "grammar": "không tân ngữ; danh từ: a warm-up",
+       "ex": "I always warm up for five minutes before I run.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "hit the gym",
+       "type": "Collocation",
+       "ipa": "/ˌhɪt ðə ˈdʒɪm/",
+       "stress": "hit the GYM",
+       "band": "5.5–6.5",
+       "grammar": "thân mật; QK hit",
+       "ex": "I hit the gym right after work.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "break a sweat",
+       "type": "Idiom",
+       "ipa": "/ˌbreɪk ə ˈswet/",
+       "stress": "break‿a SWEAT",
+       "band": "7–8",
+       "grammar": "thường ở phủ định: didn't break a sweat",
+       "ex": "I didn't even break a sweat in that yoga class.",
+       "pos": "idm."
+      }
+     ],
+     "note": "work out = tập (gym), nhấn OUT · exercise = cách nói chung · warm up = khởi động trước khi tập · hit the gym = đi tập gym (thân mật) · break a sweat = tập ra mồ hôi"
+    },
+    {
+     "mean": "giữ dáng, giữ thể lực",
+     "cat": "Staying fit · Giữ dáng khỏe mạnh",
+     "items": [
+      {
+       "w": "stay in shape",
+       "type": "Collocation",
+       "ipa": "/ˌsteɪ ɪn ˈʃeɪp/",
+       "stress": "stay‿in SHAPE",
+       "band": "5.5–6.5",
+       "grammar": "stay / keep + in shape",
+       "ex": "I go swimming on weekends to stay in shape.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "keep fit",
+       "type": "Collocation",
+       "ipa": "/ˌkiːp ˈfɪt/",
+       "stress": "keep FIT",
+       "band": "4–5",
+       "grammar": "không nói keep fitness",
+       "ex": "I swim twice a week to keep fit.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "get back in shape",
+       "type": "Collocation",
+       "ipa": "/ˌɡet ˌbæk ɪn ˈʃeɪp/",
+       "stress": "get BACK‿in SHAPE",
+       "band": "5.5–6.5",
+       "grammar": "+ after + sự kiện",
+       "ex": "I want to get back in shape after my exams.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "build up",
+       "type": "Phrasal verb",
+       "ipa": "/ˌbɪld ˈʌp/",
+       "stress": "build‿UP",
+       "band": "5.5–6.5",
+       "grammar": "tách được: build it up",
+       "ex": "I'm trying to build up my strength at the gym.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "fit as a fiddle",
+       "type": "Idiom",
+       "ipa": "/ˌfɪt əz ə ˈfɪdl/",
+       "stress": "FIT as‿a FID-dle",
+       "band": "7–8",
+       "grammar": "⚠ cũ, thân mật; be + fit as a fiddle",
+       "ex": "My grandma is eighty, but she's fit as a fiddle.",
+       "pos": "idm."
+      }
+     ],
+     "note": "stay in shape = keep fit (cùng nghĩa) · get back in shape = lấy lại vóc dáng · build up = tăng dần sức bền · fit as a fiddle = khỏe như vâm (cũ, thân mật)"
+    },
+    {
+     "mean": "tràn đầy năng lượng",
+     "cat": "Staying fit · Giữ dáng khỏe mạnh",
+     "items": [
+      {
+       "w": "energetic",
+       "type": "Vocab",
+       "ipa": "/ˌenərˈdʒetɪk/",
+       "stress": "en-er-GET-ic",
+       "band": "5.5–6.5",
+       "grammar": "feel / be + energetic",
+       "ex": "I feel more energetic when I sleep well.",
+       "pos": "adj."
+      },
+      {
+       "w": "full of energy",
+       "type": "Collocation",
+       "ipa": "/ˌfʊl əv ˈenərdʒi/",
+       "stress": "full of EN-er-gy",
+       "band": "4–5",
+       "grammar": "be / feel + full of energy",
+       "ex": "I feel full of energy after a good breakfast.",
+       "pos": "adj. phr."
+      },
+      {
+       "w": "lively",
+       "type": "Vocab",
+       "ipa": "/ˈlaɪvli/",
+       "stress": "LIVE-ly",
+       "band": "5.5–6.5",
+       "grammar": "tính từ (không phải trạng từ)",
+       "ex": "My roommate is lively and always makes us laugh.",
+       "pos": "adj."
+      },
+      {
+       "w": "active",
+       "type": "Vocab",
+       "ipa": "/ˈæktɪv/",
+       "stress": "AC-tive",
+       "band": "3–3.5",
+       "grammar": "an active person / stay active",
+       "ex": "I try to stay active even on rainy days.",
+       "pos": "adj."
+      }
+     ],
+     "note": "energetic = tính từ · full of energy = cụm dễ dùng · lively = sôi nổi, hoạt bát (tả người, không khí) · active = năng động, hay vận động"
+    },
+    {
+     "mean": "đi chạy bộ",
+     "cat": "Staying fit · Giữ dáng khỏe mạnh",
+     "items": [
+      {
+       "w": "go for a run",
+       "type": "Collocation",
+       "ipa": "/ˌɡoʊ fər ə ˈrʌn/",
+       "stress": "go for‿a RUN",
+       "band": "4–5",
+       "grammar": "QK went for a run",
+       "ex": "I go for a run in the park before class.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "go running",
+       "type": "Collocation",
+       "ipa": "/ˌɡoʊ ˈrʌnɪŋ/",
+       "stress": "go RUN-ning",
+       "band": "3–3.5",
+       "grammar": "go + V-ing (go swimming, go cycling)",
+       "ex": "We go running every Sunday morning.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "go for a run = 1 lần chạy · go running = chạy bộ (thói quen) · QK went for a run"
+    },
+    {
+     "mean": "theo dõi",
+     "cat": "Staying fit · Giữ dáng khỏe mạnh",
+     "items": [
+      {
+       "w": "keep track of",
+       "type": "Collocation",
+       "ipa": "/ˌkiːp ˈtræk əv/",
+       "stress": "keep TRACK of",
+       "band": "5.5–6.5",
+       "grammar": "keep track of + N",
+       "ex": "My watch keeps track of my steps and sleep.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "keep an eye on",
+       "type": "Idiom",
+       "ipa": "/ˌkiːp ən ˈaɪ ɑːn/",
+       "stress": "keep‿an EYE‿on",
+       "band": "5.5–6.5",
+       "grammar": "keep an eye on + N",
+       "ex": "I keep an eye on how much sugar I eat.",
+       "pos": "idm."
+      }
+     ],
+     "note": "keep track of + N (bước chân, giấc ngủ, chi tiêu) · keep an eye on = để mắt tới (thân mật hơn)"
+    },
+    {
+     "mean": "ngủ đủ giấc",
+     "cat": "Sleep & stress · Giấc ngủ và căng thẳng",
+     "items": [
+      {
+       "w": "get enough sleep",
+       "type": "Collocation",
+       "ipa": "/ˌɡet ɪˌnʌf ˈsliːp/",
+       "stress": "get‿e-NOUGH SLEEP",
+       "band": "4–5",
+       "grammar": "sleep không đếm được",
+       "ex": "During exam season, I never get enough sleep.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "a good night's sleep",
+       "type": "Collocation",
+       "ipa": "/ə ˌɡʊd ˌnaɪts ˈsliːp/",
+       "stress": "a GOOD NIGHT'S SLEEP",
+       "band": "5.5–6.5",
+       "grammar": "have / get + a good night's sleep",
+       "ex": "I need a good night's sleep before the interview.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "doze off",
+       "type": "Phrasal verb",
+       "ipa": "/ˌdoʊz ˈɔːf/",
+       "stress": "doze‿OFF",
+       "band": "5.5–6.5",
+       "grammar": "không tân ngữ; -ed /d/",
+       "ex": "I dozed off in class after a long night.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "wind down",
+       "type": "Phrasal verb",
+       "ipa": "/ˌwaɪnd ˈdaʊn/",
+       "stress": "wind DOWN",
+       "band": "7–8",
+       "grammar": "wind đọc /waɪnd/; QK wound /waʊnd/",
+       "ex": "I read a book to wind down before bed.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "hit the sack",
+       "type": "Idiom",
+       "ipa": "/ˌhɪt ðə ˈsæk/",
+       "stress": "hit the SACK",
+       "band": "7–8",
+       "grammar": "⚠ thân mật; QK hit",
+       "ex": "I was so tired that I hit the sack at nine.",
+       "pos": "idm."
+      }
+     ],
+     "note": "sleep không đếm được (enough sleep, không enough sleeps) · a good night's sleep = 1 giấc ngủ ngon · doze off = ngủ thiếp đi · wind down = thư giãn trước khi ngủ · hit the sack = đi ngủ (thân mật)"
+    },
+    {
+     "mean": "thức khuya",
+     "cat": "Sleep & stress · Giấc ngủ và căng thẳng",
+     "items": [
+      {
+       "w": "stay up late",
+       "type": "Collocation",
+       "ipa": "/ˌsteɪ ʌp ˈleɪt/",
+       "stress": "stay‿up LATE",
+       "band": "4–5",
+       "grammar": "-ed /d/: stayed up late",
+       "ex": "I often stay up late to work on my thesis.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "go to bed late",
+       "type": "Collocation",
+       "ipa": "/ˌɡoʊ tə ˌbed ˈleɪt/",
+       "stress": "go to BED LATE",
+       "band": "3–3.5",
+       "grammar": "ngược nghĩa: go to bed early",
+       "ex": "I went to bed late because of a football match.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "stay up late = chủ động thức · go to bed late = đi ngủ muộn (trung tính)"
+    },
+    {
+     "mean": "thức trắng đêm",
+     "cat": "Sleep & stress · Giấc ngủ và căng thẳng",
+     "items": [
+      {
+       "w": "pull an all-nighter",
+       "type": "Idiom",
+       "ipa": "/ˌpʊl ən ˌɔːlˈnaɪtər/",
+       "stress": "pull‿an all-NIGHT-er",
+       "band": "7–8",
+       "grammar": "thân mật; -ed /d/: pulled",
+       "ex": "I pulled an all-nighter to finish my report.",
+       "pos": "idm."
+      },
+      {
+       "w": "stay up all night",
+       "type": "Collocation",
+       "ipa": "/ˌsteɪ ʌp ˌɔːl ˈnaɪt/",
+       "stress": "stay‿up all NIGHT",
+       "band": "4–5",
+       "grammar": "không có the: all night",
+       "ex": "I stayed up all night before my final exam.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "pull an all-nighter = thức suốt đêm để học / làm (thân mật) · stay up all night = cách nói trung tính"
+    },
+    {
+     "mean": "giảm căng thẳng",
+     "cat": "Sleep & stress · Giấc ngủ và căng thẳng",
+     "items": [
+      {
+       "w": "relieve stress",
+       "type": "Collocation",
+       "ipa": "/rɪˌliːv ˈstres/",
+       "stress": "re-LIEVE STRESS",
+       "band": "5.5–6.5",
+       "grammar": "relieve + stress / pain",
+       "ex": "Listening to music helps me relieve stress.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "reduce stress",
+       "type": "Collocation",
+       "ipa": "/rɪˌduːs ˈstres/",
+       "stress": "re-DUCE STRESS",
+       "band": "5.5–6.5",
+       "grammar": "reduce + stress / risk",
+       "ex": "Yoga can reduce stress and improve sleep.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "unwind",
+       "type": "Vocab",
+       "ipa": "/ʌnˈwaɪnd/",
+       "stress": "un-WIND",
+       "band": "5.5–6.5",
+       "grammar": "không tân ngữ; QK unwound /ʌnˈwaʊnd/",
+       "ex": "I like to unwind with a movie on Friday night.",
+       "pos": "verb"
+      },
+      {
+       "w": "calm down",
+       "type": "Phrasal verb",
+       "ipa": "/ˌkɑːm ˈdaʊn/",
+       "stress": "calm DOWN",
+       "band": "4–5",
+       "grammar": "tách được: calm me down",
+       "ex": "Deep breathing helps me calm down before an exam.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "take my mind off",
+       "type": "Idiom",
+       "ipa": "/ˌteɪk maɪ ˈmaɪnd ɔːf/",
+       "stress": "take my MIND‿off",
+       "band": "7–8",
+       "grammar": "take my / your mind off + N",
+       "ex": "Playing football takes my mind off work.",
+       "pos": "idm."
+      }
+     ],
+     "note": "relieve stress = reduce stress (reduce trang trọng hơn) · unwind = thả lỏng · calm down = bình tĩnh lại · take my mind off sth = làm quên đi chuyện lo"
+    },
+    {
+     "mean": "sức khỏe tinh thần",
+     "cat": "Sleep & stress · Giấc ngủ và căng thẳng",
+     "items": [
+      {
+       "w": "mental health",
+       "type": "Collocation",
+       "ipa": "/ˌmentl ˈhelθ/",
+       "stress": "MEN-tal HEALTH",
+       "band": "5.5–6.5",
+       "grammar": "không đếm được",
+       "ex": "Young workers should take care of their mental health.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "mental and physical health",
+       "type": "Collocation",
+       "ipa": "/ˌmentl ən ˌfɪzɪkl ˈhelθ/",
+       "stress": "MEN-tal and PHYS-i-cal HEALTH",
+       "band": "5.5–6.5",
+       "grammar": "không đếm được",
+       "ex": "Exercise is good for both mental and physical health.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "well-being",
+       "type": "Vocab",
+       "ipa": "/ˌwelˈbiːɪŋ/",
+       "stress": "well-BE-ing",
+       "band": "7–8",
+       "grammar": "không đếm được",
+       "ex": "Good sleep is important for your well-being.",
+       "pos": "adv."
+      }
+     ],
+     "note": "mental health không đếm được · mental and physical health = cả tinh thần và thể chất · well-being = sự khỏe mạnh, hạnh phúc (trang trọng)"
+    },
+    {
+     "mean": "kiệt sức",
+     "cat": "Sleep & stress · Giấc ngủ và căng thẳng",
+     "items": [
+      {
+       "w": "exhausted",
+       "type": "Vocab",
+       "ipa": "/ɪɡˈzɔːstɪd/",
+       "stress": "ex-HAUST-ed",
+       "band": "5.5–6.5",
+       "grammar": "người + be / feel + exhausted",
+       "ex": "I was exhausted after a ten-hour shift.",
+       "pos": "verb"
+      },
+      {
+       "w": "completely exhausted",
+       "type": "Collocation",
+       "ipa": "/kəmˌpliːtli ɪɡˈzɔːstɪd/",
+       "stress": "com-PLETE-ly ex-HAUST-ed",
+       "band": "5.5–6.5",
+       "grammar": "không nói very exhausted",
+       "ex": "I was completely exhausted after the trip.",
+       "pos": "adj. phr."
+      },
+      {
+       "w": "worn out",
+       "type": "Vocab",
+       "ipa": "/ˌwɔːrn ˈaʊt/",
+       "stress": "worn‿OUT",
+       "band": "5.5–6.5",
+       "grammar": "be / feel + worn out",
+       "ex": "After the job fair, I felt completely worn out.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "drained",
+       "type": "Vocab",
+       "ipa": "/dreɪnd/",
+       "stress": "DRAINED",
+       "band": "7–8",
+       "grammar": "feel + drained (tinh thần)",
+       "ex": "Long meetings make me feel drained.",
+       "pos": "verb"
+      },
+      {
+       "w": "dead on my feet",
+       "type": "Idiom",
+       "ipa": "/ˌded ɑːn maɪ ˈfiːt/",
+       "stress": "DEAD‿on my FEET",
+       "band": "7–8",
+       "grammar": "⚠ thân mật; be + dead on my feet",
+       "ex": "After two shifts in a row, I was dead on my feet.",
+       "pos": "idm."
+      }
+     ],
+     "note": "exhausted = người kiệt sức · exhausting = việc gây kiệt sức · worn out = mệt rã (thân mật) · drained = cạn sức (cả tinh thần) · completely exhausted (không nói very exhausted)"
+    },
+    {
+     "mean": "tạo thói quen",
+     "cat": "Sleep & stress · Giấc ngủ và căng thẳng",
+     "items": [
+      {
+       "w": "get into the habit of",
+       "type": "Collocation",
+       "ipa": "/ˌɡet ˌɪntə ðə ˈhæbɪt əv/",
+       "stress": "get in-to the HAB-it of",
+       "band": "5.5–6.5",
+       "grammar": "+ V-ing; QK got into",
+       "ex": "I got into the habit of walking after dinner.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "make it a habit to",
+       "type": "Collocation",
+       "ipa": "/ˌmeɪk ɪt ə ˈhæbɪt tə/",
+       "stress": "make‿it‿a HAB-it to",
+       "band": "5.5–6.5",
+       "grammar": "+ V nguyên mẫu",
+       "ex": "I make it a habit to drink water before coffee.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "break a habit",
+       "type": "Collocation",
+       "ipa": "/ˌbreɪk ə ˈhæbɪt/",
+       "stress": "break‿a HAB-it",
+       "band": "5.5–6.5",
+       "grammar": "QK broke",
+       "ex": "It took me a month to break a habit of checking my phone in bed.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "get into the habit of + V-ing · make it a habit to + V · break a habit = bỏ thói quen"
+    },
+    {
+     "mean": "dành thời gian cho",
+     "cat": "Sleep & stress · Giấc ngủ và căng thẳng",
+     "items": [
+      {
+       "w": "make time for",
+       "type": "Collocation",
+       "ipa": "/ˌmeɪk ˈtaɪm fɔːr/",
+       "stress": "make TIME for",
+       "band": "5.5–6.5",
+       "grammar": "make time for + N",
+       "ex": "Even when I'm busy, I make time for exercise.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "set aside time for",
+       "type": "Collocation",
+       "ipa": "/ˌset əˌsaɪd ˈtaɪm fɔːr/",
+       "stress": "set a-SIDE TIME for",
+       "band": "7–8",
+       "grammar": "QK set (không đổi)",
+       "ex": "I set aside time for a walk every evening.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "make time for + N · set aside time for = dành riêng thời gian (trang trọng hơn)"
+    },
+    {
+     "mean": "nghiện",
+     "cat": "Sleep & stress · Giấc ngủ và căng thẳng",
+     "items": [
+      {
+       "w": "be addicted to",
+       "type": "Collocation",
+       "ipa": "/bi əˈdɪktɪd tə/",
+       "stress": "be ad-DICT-ed to",
+       "band": "5.5–6.5",
+       "grammar": "+ N / V-ing",
+       "ex": "I think I'm addicted to my phone.",
+       "pos": "adj. phr."
+      },
+      {
+       "w": "be hooked on",
+       "type": "Idiom",
+       "ipa": "/bi ˈhʊkt ɑːn/",
+       "stress": "be HOOKED‿on",
+       "band": "7–8",
+       "grammar": "⚠ thân mật; + N / V-ing",
+       "ex": "My brother is hooked on online games.",
+       "pos": "idm."
+      }
+     ],
+     "note": "be addicted to + N / V-ing (to là giới từ) · be hooked on = nghiện (thân mật)"
+    },
+    {
+     "mean": "bỏ (thói quen)",
+     "cat": "Sleep & stress · Giấc ngủ và căng thẳng",
+     "items": [
+      {
+       "w": "give up",
+       "type": "Phrasal verb",
+       "ipa": "/ˌɡɪv ˈʌp/",
+       "stress": "give‿UP",
+       "band": "4–5",
+       "grammar": "tách được: give it up; QK gave up",
+       "ex": "I gave up sugary drinks last month.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "cut out",
+       "type": "Phrasal verb",
+       "ipa": "/ˌkʌt ˈaʊt/",
+       "stress": "cut‿OUT",
+       "band": "5.5–6.5",
+       "grammar": "tách được: cut it out; QK cut out",
+       "ex": "My doctor told me to cut out fried food.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "quit",
+       "type": "Vocab",
+       "ipa": "/kwɪt/",
+       "stress": "QUIT",
+       "band": "4–5",
+       "grammar": "quit + N / V-ing; QK quit",
+       "ex": "My dad quit smoking ten years ago.",
+       "pos": "verb"
+      }
+     ],
+     "note": "give up + N / V-ing · cut out = bỏ hẳn 1 món khỏi bữa ăn · quit = bỏ (thuốc lá, việc làm)"
+    },
+    {
+     "mean": "bị cảm lạnh",
+     "cat": "Getting sick & seeing a doctor · Ốm và đi khám",
+     "items": [
+      {
+       "w": "catch a cold",
+       "type": "Collocation",
+       "ipa": "/ˌkætʃ ə ˈkoʊld/",
+       "stress": "catch‿a COLD",
+       "band": "4–5",
+       "grammar": "QK caught /kɔːt/",
+       "ex": "I caught a cold last week because of the rain.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "get sick",
+       "type": "Collocation",
+       "ipa": "/ˌɡet ˈsɪk/",
+       "stress": "get SICK",
+       "band": "3–3.5",
+       "grammar": "QK got sick",
+       "ex": "I always get sick when the weather changes.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "come down with",
+       "type": "Phrasal verb",
+       "ipa": "/ˌkʌm ˈdaʊn wɪð/",
+       "stress": "come DOWN with",
+       "band": "7–8",
+       "grammar": "+ a cold / the flu; QK came",
+       "ex": "I think I'm coming down with a cold.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "feel under the weather",
+       "type": "Idiom",
+       "ipa": "/ˌfiːl ˌʌndər ðə ˈweðər/",
+       "stress": "feel UN-der the WEATH-er",
+       "band": "7–8",
+       "grammar": "QK felt",
+       "ex": "I'm feeling a bit under the weather today.",
+       "pos": "idm."
+      }
+     ],
+     "note": "catch a cold (QK caught) · get sick = bị ốm (chung) · come down with = bắt đầu bị bệnh nhẹ · feel under the weather = thấy không khỏe"
+    },
+    {
+     "mean": "triệu chứng",
+     "cat": "Getting sick & seeing a doctor · Ốm và đi khám",
+     "items": [
+      {
+       "w": "symptom",
+       "type": "Vocab",
+       "ipa": "/ˈsɪmptəm/",
+       "stress": "SYMP-tom",
+       "band": "5.5–6.5",
+       "grammar": "đếm được: symptoms",
+       "ex": "My symptoms were a fever and a headache.",
+       "pos": "noun"
+      },
+      {
+       "w": "mild symptoms",
+       "type": "Collocation",
+       "ipa": "/ˌmaɪld ˈsɪmptəmz/",
+       "stress": "MILD SYMP-toms",
+       "band": "5.5–6.5",
+       "grammar": "ngược nghĩa: severe symptoms",
+       "ex": "I only had mild symptoms, so I stayed home.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "have a sore throat",
+       "type": "Collocation",
+       "ipa": "/ˌhæv ə ˌsɔːr ˈθroʊt/",
+       "stress": "have‿a SORE THROAT",
+       "band": "5.5–6.5",
+       "grammar": "have + a sore throat / a fever",
+       "ex": "I had a sore throat, so I couldn't talk much.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "sign",
+       "type": "Vocab",
+       "ipa": "/saɪn/",
+       "stress": "SIGN",
+       "band": "4–5",
+       "grammar": "a sign of + N",
+       "ex": "Feeling tired all day can be a sign of stress.",
+       "pos": "noun"
+      }
+     ],
+     "note": "symptom (đếm được, hay số nhiều) · mild symptoms = triệu chứng nhẹ · have a sore throat = bị đau họng · sign = dấu hiệu (chung)"
+    },
+    {
+     "mean": "hồi phục",
+     "cat": "Getting sick & seeing a doctor · Ốm và đi khám",
+     "items": [
+      {
+       "w": "recover",
+       "type": "Vocab",
+       "ipa": "/rɪˈkʌvər/",
+       "stress": "re-COV-er",
+       "band": "5.5–6.5",
+       "grammar": "recover + from + bệnh; -ed /d/",
+       "ex": "It took me a week to recover from the flu.",
+       "pos": "verb"
+      },
+      {
+       "w": "get better",
+       "type": "Collocation",
+       "ipa": "/ˌɡet ˈbetər/",
+       "stress": "get BET-ter",
+       "band": "3–3.5",
+       "grammar": "QK got better",
+       "ex": "I stayed in bed and got better in two days.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "get over",
+       "type": "Phrasal verb",
+       "ipa": "/ˌɡet ˈoʊvər/",
+       "stress": "get‿O-ver",
+       "band": "5.5–6.5",
+       "grammar": "không tách: get over a cold",
+       "ex": "It took me a week to get over the flu.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "make a full recovery",
+       "type": "Collocation",
+       "ipa": "/ˌmeɪk ə ˌfʊl rɪˈkʌvəri/",
+       "stress": "make‿a FULL re-COV-er-y",
+       "band": "7–8",
+       "grammar": "+ from + bệnh",
+       "ex": "She made a full recovery from the surgery.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "back on my feet",
+       "type": "Idiom",
+       "ipa": "/ˌbæk ɑːn maɪ ˈfiːt/",
+       "stress": "BACK‿on my FEET",
+       "band": "7–8",
+       "grammar": "be / get + back on my feet",
+       "ex": "After a week in bed, I was back on my feet.",
+       "pos": "idm."
+      }
+     ],
+     "note": "recover from + bệnh · get better = khỏe lên (dễ) · get over = khỏi bệnh · make a full recovery = bình phục hoàn toàn · back on my feet = khỏe lại"
+    },
+    {
+     "mean": "đi khám bác sĩ",
+     "cat": "Getting sick & seeing a doctor · Ốm và đi khám",
+     "items": [
+      {
+       "w": "see a doctor",
+       "type": "Collocation",
+       "ipa": "/ˌsiː ə ˈdɑːktər/",
+       "stress": "see‿a DOC-tor",
+       "band": "4–5",
+       "grammar": "QK saw a doctor",
+       "ex": "If the pain doesn't stop, you should see a doctor.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "go to the doctor",
+       "type": "Collocation",
+       "ipa": "/ˌɡoʊ tə ðə ˈdɑːktər/",
+       "stress": "go to the DOC-tor",
+       "band": "3–3.5",
+       "grammar": "Anh: go to the doctor's",
+       "ex": "I went to the doctor because of my cough.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "get medical advice",
+       "type": "Collocation",
+       "ipa": "/ˌɡet ˌmedɪkl ədˈvaɪs/",
+       "stress": "get MED-i-cal ad-VICE",
+       "band": "5.5–6.5",
+       "grammar": "advice không đếm được",
+       "ex": "If you feel sick for a week, get medical advice.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "see a doctor = go to the doctor (Mỹ) = go to the doctor's (Anh) · get medical advice = xin ý kiến chuyên môn"
+    },
+    {
+     "mean": "phòng khám",
+     "cat": "Getting sick & seeing a doctor · Ốm và đi khám",
+     "items": [
+      {
+       "w": "clinic",
+       "type": "Vocab",
+       "ipa": "/ˈklɪnɪk/",
+       "stress": "CLIN-ic",
+       "band": "4–5",
+       "grammar": "at + the clinic",
+       "ex": "The university clinic is free for students.",
+       "pos": "noun"
+      },
+      {
+       "w": "a private clinic",
+       "type": "Collocation",
+       "ipa": "/ə ˌpraɪvət ˈklɪnɪk/",
+       "stress": "a PRI-vate CLIN-ic",
+       "band": "4–5",
+       "grammar": "đếm được",
+       "ex": "My aunt works at a private clinic downtown.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "clinic = phòng khám (nhỏ hơn hospital) · a private clinic = phòng khám tư"
+    },
+    {
+     "mean": "khám sức khỏe định kỳ",
+     "cat": "Getting sick & seeing a doctor · Ốm và đi khám",
+     "items": [
+      {
+       "w": "checkup",
+       "type": "Vocab",
+       "ipa": "/ˈtʃekʌp/",
+       "stress": "CHECK-up",
+       "band": "4–5",
+       "grammar": "have / get + a checkup",
+       "ex": "New staff need a checkup before they start work.",
+       "pos": "noun"
+      },
+      {
+       "w": "a medical checkup",
+       "type": "Collocation",
+       "ipa": "/ə ˌmedɪkl ˈtʃekʌp/",
+       "stress": "a MED-i-cal CHECK-up",
+       "band": "5.5–6.5",
+       "grammar": "have + a medical checkup",
+       "ex": "I have a medical checkup once a year.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "checkup (Mỹ) = check-up (Anh) · have / get a checkup · a medical checkup = khám tổng quát"
+    },
+    {
+     "mean": "đặt lịch hẹn",
+     "cat": "Getting sick & seeing a doctor · Ốm và đi khám",
+     "items": [
+      {
+       "w": "make an appointment",
+       "type": "Collocation",
+       "ipa": "/ˌmeɪk ən əˈpɔɪntmənt/",
+       "stress": "make‿an ap-POINT-ment",
+       "band": "4–5",
+       "grammar": "+ with + người / for + giờ",
+       "ex": "I made an appointment with the dentist for Friday.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "book an appointment",
+       "type": "Collocation",
+       "ipa": "/ˌbʊk ən əˈpɔɪntmənt/",
+       "stress": "book‿an ap-POINT-ment",
+       "band": "5.5–6.5",
+       "grammar": "book + an appointment + online",
+       "ex": "You can book an appointment online.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "make an appointment (with + người) · book an appointment = đặt trước (trang trọng hơn một chút)"
+    },
+    {
+     "mean": "đơn thuốc",
+     "cat": "Getting sick & seeing a doctor · Ốm và đi khám",
+     "items": [
+      {
+       "w": "prescription",
+       "type": "Vocab",
+       "ipa": "/prɪˈskrɪpʃn/",
+       "stress": "pre-SCRIP-tion",
+       "band": "5.5–6.5",
+       "grammar": "a prescription for + N",
+       "ex": "The doctor gave me a prescription for my cough.",
+       "pos": "noun"
+      },
+      {
+       "w": "over-the-counter",
+       "type": "Collocation",
+       "ipa": "/ˌoʊvər ðə ˈkaʊntər/",
+       "stress": "o-ver the COUN-ter",
+       "band": "7–8",
+       "grammar": "tính từ: over-the-counter medicine",
+       "ex": "You can buy over-the-counter medicine for a cold."
+      }
+     ],
+     "note": "prescription (đếm được) · get a prescription for + bệnh / thuốc · over-the-counter = mua không cần đơn"
+    },
+    {
+     "mean": "bảo hiểm y tế",
+     "cat": "Getting sick & seeing a doctor · Ốm và đi khám",
+     "items": [
+      {
+       "w": "health insurance",
+       "type": "Collocation",
+       "ipa": "/ˈhelθ ɪnˌʃʊrəns/",
+       "stress": "HEALTH in-sur-ance",
+       "band": "5.5–6.5",
+       "grammar": "không đếm được",
+       "ex": "My new job comes with health insurance.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "be covered by",
+       "type": "Collocation",
+       "ipa": "/bi ˈkʌvərd baɪ/",
+       "stress": "be COV-ered by",
+       "band": "5.5–6.5",
+       "grammar": "+ insurance",
+       "ex": "My checkup was covered by my health insurance.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "health insurance (không đếm được) · be covered by = được bảo hiểm chi trả"
+    },
+    {
+     "mean": "xin nghỉ ốm",
+     "cat": "Getting sick & seeing a doctor · Ốm và đi khám",
+     "items": [
+      {
+       "w": "take a sick day",
+       "type": "Collocation",
+       "ipa": "/ˌteɪk ə ˈsɪk ˌdeɪ/",
+       "stress": "take‿a SICK day",
+       "band": "5.5–6.5",
+       "grammar": "QK took a sick day",
+       "ex": "I had a fever, so I took a sick day.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "call in sick",
+       "type": "Phrasal verb",
+       "ipa": "/ˌkɔːl ɪn ˈsɪk/",
+       "stress": "call‿in SICK",
+       "band": "5.5–6.5",
+       "grammar": "QK called in sick",
+       "ex": "She called in sick because of a migraine.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "take a sick day = nghỉ 1 ngày vì ốm · call in sick = gọi báo ốm"
+    },
+    {
+     "mean": "thẻ hội viên phòng gym",
+     "cat": "Health at work & the gym · Sức khỏe dân văn phòng & phòng gym",
+     "items": [
+      {
+       "w": "gym membership",
+       "type": "Collocation",
+       "ipa": "/ˈdʒɪm ˌmembərʃɪp/",
+       "stress": "GYM mem-ber-ship",
+       "band": "4–5",
+       "grammar": "đếm được",
+       "ex": "A gym membership costs about 500,000 dong a month.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "sign up for",
+       "type": "Phrasal verb",
+       "ipa": "/ˌsaɪn ˈʌp fɔːr/",
+       "stress": "sign‿UP for",
+       "band": "4–5",
+       "grammar": "+ a class / a membership",
+       "ex": "I signed up for a yoga class near my office.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "gym membership (đếm được) · sign up for = đăng ký"
+    },
+    {
+     "mean": "huấn luyện viên cá nhân",
+     "cat": "Health at work & the gym · Sức khỏe dân văn phòng & phòng gym",
+     "items": [
+      {
+       "w": "personal trainer",
+       "type": "Collocation",
+       "ipa": "/ˌpɝːsənl ˈtreɪnər/",
+       "stress": "PER-son-al TRAIN-er",
+       "band": "5.5–6.5",
+       "grammar": "đếm được",
+       "ex": "My personal trainer showed me how to lift safely.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "coach",
+       "type": "Vocab",
+       "ipa": "/koʊtʃ/",
+       "stress": "COACH",
+       "band": "4–5",
+       "grammar": "a health / football coach",
+       "ex": "Our running coach plans every session.",
+       "pos": "noun"
+      }
+     ],
+     "note": "personal trainer = PT · coach = huấn luyện viên (đội, chương trình)"
+    },
+    {
+     "mean": "lớp yoga",
+     "cat": "Health at work & the gym · Sức khỏe dân văn phòng & phòng gym",
+     "items": [
+      {
+       "w": "yoga class",
+       "type": "Collocation",
+       "ipa": "/ˈjoʊɡə ˌklæs/",
+       "stress": "YO-ga class",
+       "band": "3–3.5",
+       "grammar": "take / go to + a yoga class",
+       "ex": "I take a yoga class on Sunday mornings.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "do yoga",
+       "type": "Collocation",
+       "ipa": "/ˌduː ˈjoʊɡə/",
+       "stress": "do YO-ga",
+       "band": "3–3.5",
+       "grammar": "do + yoga (không play yoga)",
+       "ex": "I do yoga for ten minutes after I wake up.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "take / go to a yoga class · yoga (không đếm được): do yoga"
+    },
+    {
+     "mean": "ngồi hàng giờ liền",
+     "cat": "Health at work & the gym · Sức khỏe dân văn phòng & phòng gym",
+     "items": [
+      {
+       "w": "sit for hours",
+       "type": "Collocation",
+       "ipa": "/ˌsɪt fər ˈaʊərz/",
+       "stress": "sit for HOURS",
+       "band": "4–5",
+       "grammar": "QK sat",
+       "ex": "I sit for hours in front of my laptop.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "be glued to the screen",
+       "type": "Idiom",
+       "ipa": "/bi ˈɡluːd tə ðə ˈskriːn/",
+       "stress": "be GLUED to the SCREEN",
+       "band": "7–8",
+       "grammar": "thân mật",
+       "ex": "I was glued to the screen all weekend.",
+       "pos": "idm."
+      }
+     ],
+     "note": "sit for hours · be glued to the screen = dán mắt vào màn hình (thân mật)"
+    },
+    {
+     "mean": "công việc ngồi bàn giấy",
+     "cat": "Health at work & the gym · Sức khỏe dân văn phòng & phòng gym",
+     "items": [
+      {
+       "w": "desk job",
+       "type": "Collocation",
+       "ipa": "/ˈdesk ˌdʒɑːb/",
+       "stress": "DESK job",
+       "band": "5.5–6.5",
+       "grammar": "đếm được",
+       "ex": "With a desk job, I don't move much during the day.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "an office job",
+       "type": "Collocation",
+       "ipa": "/ən ˈɔːfɪs ˌdʒɑːb/",
+       "stress": "an OF-fice job",
+       "band": "3–3.5",
+       "grammar": "đếm được",
+       "ex": "My sister has an office job in a bank.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "desk job · an office job = việc văn phòng (chung)"
+    },
+    {
+     "mean": "thời gian nhìn màn hình",
+     "cat": "Health at work & the gym · Sức khỏe dân văn phòng & phòng gym",
+     "items": [
+      {
+       "w": "screen time",
+       "type": "Collocation",
+       "ipa": "/ˈskriːn ˌtaɪm/",
+       "stress": "SCREEN time",
+       "band": "5.5–6.5",
+       "grammar": "không đếm được",
+       "ex": "I want to cut my screen time before bed.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "a digital detox",
+       "type": "Collocation",
+       "ipa": "/ə ˌdɪdʒɪtl ˈdiːtɑːks/",
+       "stress": "a DIG-i-tal DE-tox",
+       "band": "7–8",
+       "grammar": "do / go on + a digital detox",
+       "ex": "I did a digital detox last weekend: no phone for two days.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "screen time không đếm được · cut down my screen time · a digital detox = cai thiết bị điện tử"
+    },
+    {
+     "mean": "đau lưng",
+     "cat": "Health at work & the gym · Sức khỏe dân văn phòng & phòng gym",
+     "items": [
+      {
+       "w": "back pain",
+       "type": "Collocation",
+       "ipa": "/ˈbæk ˌpeɪn/",
+       "stress": "BACK pain",
+       "band": "4–5",
+       "grammar": "không đếm được",
+       "ex": "Sitting all day gives me back pain.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "neck pain",
+       "type": "Collocation",
+       "ipa": "/ˈnek ˌpeɪn/",
+       "stress": "NECK pain",
+       "band": "4–5",
+       "grammar": "không đếm được",
+       "ex": "Looking at my phone too much gives me neck pain.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "back pain không đếm được · have back pain / a backache · neck pain = đau cổ"
+    },
+    {
+     "mean": "tư thế sai",
+     "cat": "Health at work & the gym · Sức khỏe dân văn phòng & phòng gym",
+     "items": [
+      {
+       "w": "bad posture",
+       "type": "Collocation",
+       "ipa": "/ˌbæd ˈpɑːstʃər/",
+       "stress": "bad POS-ture",
+       "band": "5.5–6.5",
+       "grammar": "không đếm được",
+       "ex": "Bad posture at my desk hurts my neck.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "sit up straight",
+       "type": "Collocation",
+       "ipa": "/ˌsɪt ʌp ˈstreɪt/",
+       "stress": "sit‿up STRAIGHT",
+       "band": "4–5",
+       "grammar": "QK sat up straight",
+       "ex": "My mom always tells me to sit up straight.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "bad posture (không đếm được) · good posture = tư thế đúng · sit up straight = ngồi thẳng lưng"
+    },
+    {
+     "mean": "kiệt sức vì làm quá sức",
+     "cat": "Health at work & the gym · Sức khỏe dân văn phòng & phòng gym",
+     "items": [
+      {
+       "w": "burn out",
+       "type": "Phrasal verb",
+       "ipa": "/ˌbɝːn ˈaʊt/",
+       "stress": "burn‿OUT",
+       "band": "7–8",
+       "grammar": "không tân ngữ; QK burned out",
+       "ex": "If you work too hard for too long, you'll burn out.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "burnout",
+       "type": "Vocab",
+       "ipa": "/ˈbɝːnaʊt/",
+       "stress": "BURN-out",
+       "band": "7–8",
+       "grammar": "không đếm được",
+       "ex": "Many young workers suffer from burnout.",
+       "pos": "noun"
+      },
+      {
+       "w": "overwork",
+       "type": "Vocab",
+       "ipa": "/ˌoʊvərˈwɝːk/",
+       "stress": "o-ver-WORK",
+       "band": "5.5–6.5",
+       "grammar": "overwork (V) / overwork (N, không đếm được)",
+       "ex": "Don't overwork yourself before the deadline.",
+       "pos": "verb"
+      }
+     ],
+     "note": "burn out (động từ, nhấn OUT) · burnout (danh từ, nhấn BURN) · overwork = làm việc quá sức"
+    },
+    {
+     "mean": "uống đủ nước",
+     "cat": "Health at work & the gym · Sức khỏe dân văn phòng & phòng gym",
+     "items": [
+      {
+       "w": "stay hydrated",
+       "type": "Collocation",
+       "ipa": "/ˌsteɪ ˈhaɪdreɪtɪd/",
+       "stress": "stay HY-drat-ed",
+       "band": "5.5–6.5",
+       "grammar": "stay + hydrated",
+       "ex": "I keep a water bottle on my desk to stay hydrated.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "drink plenty of water",
+       "type": "Collocation",
+       "ipa": "/ˌdrɪŋk ˌplenti əv ˈwɔːtər/",
+       "stress": "drink PLEN-ty of WA-ter",
+       "band": "3–3.5",
+       "grammar": "plenty of + N",
+       "ex": "When you have a cold, drink plenty of water.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "stay hydrated · drink plenty of water = cách nói dễ"
+    },
+    {
+     "mean": "chăm sóc",
+     "cat": "Health at work & the gym · Sức khỏe dân văn phòng & phòng gym",
+     "items": [
+      {
+       "w": "take care of",
+       "type": "Collocation",
+       "ipa": "/ˌteɪk ˈker əv/",
+       "stress": "take CARE of",
+       "band": "4–5",
+       "grammar": "QK took care of",
+       "ex": "You need to take care of yourself during exams.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "look after",
+       "type": "Phrasal verb",
+       "ipa": "/ˌlʊk ˈæftər/",
+       "stress": "look AF-ter",
+       "band": "4–5",
+       "grammar": "không tách: look after my health",
+       "ex": "I look after my little brother when he's sick.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "take care of + N (yourself, your health) · look after = chăm sóc (Anh hay dùng)"
     }
    ]
   }

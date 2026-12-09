@@ -1,0 +1,10 @@
+#id=dt8
+#sub=Session 8 · words from Session 7 (Jobs) + 5 (Transport)
+internship|Vocab|4–5|noun|a short job for students to get real work practice, often in summer or the final year|kỳ thực tập|I'm doing a three-month internship at a bank.
+colleague|Vocab|4–5|noun|a person who works in the same company or team as you|đồng nghiệp|My colleagues helped me a lot in my first week.
+deadline|Vocab|4–5|noun|the last day or time to finish a task|hạn chót|The deadline for my thesis is in May.
+salary|Vocab|4–5|noun|the money you get from your job every month|lương (tháng / năm)|The salary is not high, but I learn a lot.
+apply for|Phrasal verb|4–5|phr. v.|send a form or letter to ask for a job or a place|nộp đơn xin (việc, học bổng)|I applied for five jobs last month.
+land a job|Collocation|7–8|v. phr.|finally get work after trying hard|kiếm được việc (sau khi cố gắng)|She landed a job before she graduated.
+rush hour|Collocation|4–5|n. phr.|the busy time when everyone goes to or leaves work|giờ cao điểm|The buses are full during rush hour.
+crowded|Vocab|4–5|adj.|full of too many people|đông đúc|The market is always crowded on Sundays.
