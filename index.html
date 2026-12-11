@@ -816,7 +816,7 @@ async function onCloud(user, profile) {
   if (!DATA) return;
   cloudNote = "";
   TEACH = null;
-  if (user && await checkTeacher(user)) { route(); return; }
+  if (user && await checkTeacher(user)) { route(); readingGate(); return; }
   if (user && profile && profile._error) {
     cloudNote = profile._error.includes("permission") ? `Gmail ${user.email} chưa được chị cho vào lớp. Em đăng xuất rồi đăng nhập bằng Gmail đã gửi cho chị nha.` : "Chưa tải được tiến độ trên mạng. Kiểm tra mạng rồi tải lại trang.";
   } else if (user && profile) {
