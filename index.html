@@ -552,6 +552,7 @@ details.cmp summary{font-weight:800}
 <header class="top"><div class="wrap">
   <button class="ghost" id="menuBtn" aria-label="Menu" title="Menu" hidden>☰</button>
   <h1><img class="logo" src="stickers/cup-cat.svg" alt=""><span>SpeakBack<small id="who"></small></span></h1>
+  <button class="ghost" id="readingLink" hidden onclick="location.href='reading.html'">📖 Reading Lab</button>
   <button class="ghost" id="switchBtn" hidden>Đổi tên</button>
   <button class="ghost" id="helpBtn" aria-label="Hướng dẫn" title="Hướng dẫn">❓</button>
 </div></header>
@@ -831,8 +832,18 @@ async function onCloud(user, profile) {
     } else { student = null; }
   }
   route();
+  readingGate();
 }
 window.addEventListener("cloud-ready", () => { if (cloudOn()) window.Cloud.onChange(onCloud); });
+/* Reading Lab (reading.html): chỉ hiện cho Gmail trong data/reading.json → members; HS khác không thấy link */
+let READ_MEMBERS = [];
+fetch("data/reading.json", { cache: "no-cache" }).then(r => r.ok ? r.json() : {}).then(j => { READ_MEMBERS = (j.members || []).map(e => e.toLowerCase()); readingGate(); }).catch(() => {});
+function readingGate() {
+  const u = cloudOn() ? window.Cloud.user : null, em = ((u && u.email) || "").toLowerCase();
+  const member = !!em && READ_MEMBERS.includes(em);
+  const link = $("#readingLink"); if (link) link.hidden = !member;
+  if (member && !TEACH && DATA && !studentForEmail(em)) location.replace("reading.html");
+}
 
 /* ---------- views ---------- */
 function setWho() {
