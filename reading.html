@@ -56,13 +56,14 @@ button{cursor:pointer}
 .test{display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:18px;align-items:center;padding:22px 0;border-bottom:1px solid var(--line)}
 .test .n{font-size:56px;font-weight:800;font-stretch:118%;line-height:1;color:var(--red)}
 .test h2{font-size:24px}
+.test .n.ft{font-size:28px;line-height:1.1;white-space:nowrap}
 .test p{margin:4px 0 0;color:var(--mut);font-size:14px}
 .test .meta{font-size:13px;color:var(--mut);margin-top:6px}
 .btn{background:var(--ink);color:var(--bg);border:0;border-radius:6px;padding:12px 20px;font-weight:700;min-height:44px}
 .btn.red{background:var(--red);color:#fff}
 .btn.ghost{background:none;color:var(--ink);border:1px solid var(--ink)}
 .best{font-size:13px;color:var(--mut);text-align:right}
-@media(max-width:600px){.lead{grid-template-columns:1fr}.test{grid-template-columns:48px minmax(0,1fr)}.test .n{font-size:40px}.test .go{grid-column:1/-1}.test .go .btn{width:100%}}
+@media(max-width:600px){.lead{grid-template-columns:1fr}.test{grid-template-columns:48px minmax(0,1fr)}.test .n{font-size:40px}.test .n.ft{font-size:20px}.test .go{grid-column:1/-1}.test .go .btn{width:100%}}
 </style>
 <main id="vHome" class="band">
   <section class="lead">
@@ -230,7 +231,7 @@ function renderHome(){
   $('stats').innerHTML=[[DATA.length,'đề trong kho'],[done.size,'đề đã làm'],[tot?Math.round(cor/tot*100)+'%':'–','đúng ở bài lẻ (mục tiêu ≥ 92%)'],[lastF?band(lastF.correct,40):'–','band full test gần nhất']].map(([b,s])=>`<div><b>${esc(b)}</b><small>${esc(s)}</small></div>`).join('');
   const card=(t,i)=>{const my=mine.filter(a=>a.test===t.id);const last=my[my.length-1];const n=blocksOf(t).reduce((s,b)=>s+b.qs.length,0);
     const res=last?(isFull(t)?`Lần gần nhất: ${last.correct}/40 · band ${band(last.correct,40)}`:`Lần gần nhất: ${last.correct}/${last.total}`):'';
-    return `<article class="test"><div class="n">${esc(t.no)}</div><div><h2>${esc(t.title)}</h2><p>${esc(t.types)} · ${n} câu · ${t.min||20} phút</p><div class="meta">${isFull(t)?esc(t.match):'Làm tiếp trên IMate: '+esc(t.match)}</div></div><div class="go">${res?`<div class="best">${res}</div>`:''}<button class="btn ${last?'ghost':''}" data-t="${i}">${last?'Làm lại':'Bắt đầu'}</button></div></article>`};
+    return `<article class="test"><div class="n${isFull(t)?' ft':''}">${esc(t.no)}</div><div><h2>${esc(t.title)}</h2><p>${esc(t.types)} · ${n} câu · ${t.min||20} phút</p><div class="meta">${isFull(t)?esc(t.match):'Làm tiếp trên IMate: '+esc(t.match)}</div></div><div class="go">${res?`<div class="best">${res}</div>`:''}<button class="btn ${last?'ghost':''}" data-t="${i}">${last?'Làm lại':'Bắt đầu'}</button></div></article>`};
   const F=DATA.map((t,i)=>[t,i]).filter(([t])=>isFull(t)),L=DATA.map((t,i)=>[t,i]).filter(([t])=>!isFull(t));
   $('tests').innerHTML=(F.length?`<h3 class="sec">Full test · 60 phút · có band</h3>${F.map(([t,i])=>card(t,i)).join('')}`:'')+`<h3 class="sec">Bài lẻ theo dạng · 20 phút · để sửa lỗi</h3>${L.map(([t,i])=>card(t,i)).join('')}`;
 }
