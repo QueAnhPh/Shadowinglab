@@ -1,5 +1,6 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="vi" data-theme="light">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("rl-theme")||"light"}catch(_){}</script>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -12,7 +13,7 @@
    PICTURE the split test pane itself; the error log as ruled tally bars
    COLOUR white paper, black ink, signal red for timer and errors, one grey; night #0e0e0e
    TYPE Archivo wide 800 for heads, Source Serif 4 for passages, Archivo for UI · LAYOUT strict left edge, thick top rule */
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#111,#ececec);--mut:light-dark(#6b6b6b,#9a9a9a);--line:light-dark(#dcdcdc,#2c2c2c);--soft:light-dark(#f4f4f4,#181818);--red:#e4002b;--ok:light-dark(#0b7a3b,#4fc27f);--hl:light-dark(#fff2a8,#5a4d00)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#111,#f2f2f2);--mut:light-dark(#5f5f5f,#b4b4b4);--line:light-dark(#dcdcdc,#2c2c2c);--soft:light-dark(#f4f4f4,#1c1c1c);--red:#e4002b;--ok:light-dark(#0b7a3b,#4fc27f);--hl:light-dark(#fff2a8,#5a4d00)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
@@ -31,11 +32,13 @@ button{cursor:pointer}
 .nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
 .nav a{padding:10px 14px;text-decoration:none;color:var(--ink);border-radius:6px;font-weight:600;min-height:44px;display:flex;align-items:center}
 .nav a[aria-current=true]{background:var(--ink);color:var(--bg)}
+.thm{border:1px solid var(--line);background:none;border-radius:6px;padding:6px 12px;min-height:36px;font-weight:600;color:var(--ink)}
 .who{font-size:14px;color:var(--mut);display:flex;gap:8px;align-items:center}
 .who button{border:1px solid var(--line);background:none;border-radius:6px;padding:6px 10px;min-height:36px}
 </style>
 <header class="top">
   <div class="brand">Reading<span>.</span>Lab</div>
+  <button class="thm" id="thm" aria-label="Đổi giao diện sáng/tối">🌙 Tối</button>
   <div class="who" id="who"></div>
   <nav class="nav"><a href="#home" id="nHome">Đề bài</a><a href="#log" id="nLog">Sổ lỗi</a></nav>
 </header>
@@ -290,6 +293,8 @@ async function route(){const h=location.hash.slice(1)||'home';
   else{if(cur&&!cur.done)return go('exam');cur=null;go('home');renderHome()}}
 addEventListener('hashchange',route);
 addEventListener('beforeunload',e=>{if(cur&&!cur.done){e.preventDefault();e.returnValue=''}});
+const T=$('thm');const setT=t=>{document.documentElement.dataset.theme=t;T.textContent=t==='dark'?'☀️ Sáng':'🌙 Tối';try{localStorage.setItem('rl-theme',t)}catch(_){}};
+setT(document.documentElement.dataset.theme==='dark'?'dark':'light');T.onclick=()=>setT(document.documentElement.dataset.theme==='dark'?'light':'dark');
 renderHome();route();initDb();
 }
 </script>
