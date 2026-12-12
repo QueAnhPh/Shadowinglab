@@ -663,6 +663,36 @@
     "dt-w20261210-duc-tue",
     "dt-w20261210-duc-wed"
    ]
+  },
+  {
+   "id": "hw-vananh-week-20261212-s",
+   "skill": "Speaking",
+   "session": 6,
+   "title": "Bài tập tuần · Speaking",
+   "topic": "📅 Tuần 14–18/12 · Shopping (Consumerism)",
+   "deadline": "2026-12-19",
+   "deadlineAt": "16:50",
+   "note": "T2: ôn 1 câu Part 1 · T3: cue card <i>a time you bought something you did not really need</i>, nói từng phần 20–30 giây · T5: nói trọn cue card 1'–1'30\", nhìn ghi chú · Shadowing <i>My electric toothbrush</i> (mở khi giáo viên đăng). Ôn flashcard <b>va6</b> (Shopping) mỗi ngày 3 phút.",
+   "lessons": [
+    "va-w20261212-mon",
+    "va-w20261212-tue",
+    "va-w20261212-thu-s"
+   ]
+  },
+  {
+   "id": "hw-vananh-week-20261212-l",
+   "skill": "Listening",
+   "session": 6,
+   "title": "Bài tập tuần · Listening",
+   "topic": "📅 Tuần 14–18/12 · Shopping (Consumerism)",
+   "deadline": "2026-12-19",
+   "deadlineAt": "16:50",
+   "note": "T4: Part 1 form (10 câu) · T5: short-answer questions (dạng vừa học, 6 câu) · T6: note completion (dạng vừa học, 6 câu).",
+   "lessons": [
+    "va-w20261212-wed",
+    "va-w20261212-thu",
+    "va-w20261212-fri"
+   ]
   }
  ],
  "lessons": [
@@ -14260,6 +14290,1086 @@
      }
     }
    }
+  },
+  {
+   "id": "va-w20261212-sat",
+   "session": 6,
+   "deck": "va6",
+   "topic": "Shopping (Consumerism)",
+   "for": [
+    "vananh"
+   ],
+   "opens": "2026-12-12",
+   "opensAt": "18:50",
+   "type": "deck",
+   "skill": "Speaking",
+   "title": "Ôn flashcard · Shopping (Consumerism)",
+   "subtitle": "Ôn từ vựng vừa học trên lớp: 🃏 học thẻ → 🎮 game đồng nghĩa → 🧩 crossword (không nộp bài)"
+  },
+  {
+   "id": "va-w20261212-mon",
+   "session": 6,
+   "deck": "va6",
+   "topic": "Shopping (Consumerism)",
+   "for": [
+    "vananh"
+   ],
+   "skill": "Speaking",
+   "opens": "2026-12-14",
+   "title": "Part 1 – Money for books & study materials (ôn Part 1)",
+   "subtitle": "Ôn Part 1 (20%): 1 câu · đọc 🧭 phân tích câu hỏi → ghi từ khóa A.R.E. + Feeling → 🎙 ghi âm thử → 📤 nộp bài",
+   "sentences": [
+    {
+     "free": true,
+     "part": "Part 1",
+     "label": "Part 1 · Ôn (Work or studies)",
+     "q": "Do you spend a lot of money on books and study materials?",
+     "hint": "spend a fortune on · value for money · shop around · a bargain · live within my means",
+     "guide": [
+      "<b>Đọc câu hỏi:</b> <i>Do you spend a lot of money on…</i> → câu Yes / No về <b>thói quen</b> → <b>hiện tại đơn</b> (<i>I spend, I buy</i>). <i>books and study materials</i> = sách, đề luyện, vở, bút, khóa học online.",
+      "<b>A – Answer:</b> trả lời rõ trước: <i>Yes, quite a lot, actually.</i> / <i>Not really. I try to live within my means.</i>",
+      "<b>R – Reason:</b> chọn 1 hướng: năm lớp 12 cần nhiều sách ôn thi, sách sinh học / IELTS? hay mua <i>second-hand</i>, mượn thư viện, dùng đề online miễn phí? Khung: <i>That's because…</i>",
+      "<b>E – Example:</b> 1 lần cụ thể, <b>quá khứ đơn</b>: <i>Last month, I bought…</i> · Ai? Ở đâu? Bao nhiêu tiền? (<i>a biology book, half price, at a bookstore near my school</i>).",
+      "<b>F – Feeling:</b> <i>Honestly, it was worth every penny.</i> / <i>I think good books are value for money.</i>",
+      "<b>Từ nên dùng:</b> <i>spend a fortune on, value for money, shop around, a bargain</i>. <b>Lỗi hay gặp:</b> <i>spend money <u>for</u> books</i> → <i>spend money <b>on</b> books</i>; <i>a lot of homeworks</i> → <i>a lot of homework</i> (không đếm được).",
+      "<b>Nói 20–30 giây</b>, ghi <b>từ khóa</b> vào ô A / R / E / F, 🎙 thử tới khi trôi chảy → 📤 nộp (tối đa 3 lần)."
+     ],
+     "demo": {
+      "q": "Do you often buy snacks at school?",
+      "notes": {
+       "A": "not often",
+       "R": "pricey · save up for a laptop",
+       "E": "last week · bubble tea · 40k",
+       "F": "better · bring fruit from home"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "va-w20261212-tue",
+   "session": 6,
+   "deck": "va6",
+   "topic": "Shopping (Consumerism)",
+   "for": [
+    "vananh"
+   ],
+   "skill": "Speaking",
+   "opens": "2026-12-15",
+   "title": "Part 2 – Something I did not need (nói từng gợi ý)",
+   "subtitle": "Cue card trên lớp: ⏱ 1 phút mind map → nói từng phần 20–30 giây theo khung → 📤 nộp",
+   "sentences": [
+    {
+     "free": true,
+     "part": "Part 2",
+     "label": "Part 2 · Cue card · nói từng gợi ý",
+     "q": "Describe a time when you bought something you did not really need.",
+     "cue": [
+      "what it was",
+      "when and where you bought it",
+      "why you bought it"
+     ],
+     "explain": "explain how you felt about it afterwards",
+     "star": true,
+     "hint": "an impulse buy · be tempted to · half price · regret · live within my means",
+     "guide": [
+      "<b>Câu hỏi hỏi gì?</b> <i>Describe <b>a time when</b> you <b>bought</b>…</i> → đề <b>kể trải nghiệm</b> → khung <b>Mở bài · S · T · A · R · F</b>, dùng <b>quá khứ đơn</b> (bought, saw, paid). <i>did not really need</i> → món <b>không cần</b> (mua bốc đồng). Chọn 1 chuyện <b>thật</b>, dễ kể: váy on sale, sổ planner, đồ ăn vặt, ốp điện thoại…",
+      "<b>⏱ 1 phút chuẩn bị (như thi thật):</b> bấm ⏱, ghi <b>từ khóa</b> vào ô Mở bài · S · T · A · R · F (mỗi ô 3–5 từ, không viết câu). Thêm ≥ 3 từ của bộ <b>va6</b>. Hôm nay <b>nói từng phần</b>, mỗi phần 🎙 Ghi âm thử <b>20–30 giây</b>, nghe lại rồi sang phần sau.",
+      "<b>Phần 1 · Mở bài + S (what + when + where):</b> tự hỏi <i>What was it? When? Where? Who were you with?</i> Khung: <i>I'd like to talk about an impulse buy I made…</i> · <i>It happened last…, at a shopping mall near…</i> · <i>At that time, I was…</i>",
+      "<b>Phần 2 · T (vì sao không cần):</b> <i>Did you already have one? Was it too expensive for a student?</i> Khung: <i>To be honest, I didn't need it at all, because…</i>",
+      "<b>Phần 3 · A (why you bought it):</b> chọn 1–2 lý do: <i>half price / on sale?</i> · <i>so cute that I was tempted to…</i> · <i>my friend talked me into it</i>. Khung: <i>However, it was…, so I…</i> · <i>Instead of shopping around, I…</i>",
+      "<b>Phần 4 · R + F (and explain how you felt afterwards):</b> phần ăn điểm nhất, đừng bỏ. Khung: <i>It turned out that…</i> · <i>Honestly, I regret buying it, because…</i> · <i>Since then, I've tried to live within my means.</i> Ngữ điệu: cảm xúc tiếc → giọng <b>phẳng</b>; vui → lên giọng rộng.",
+      "<b>Ghép lại rồi 📤 nộp:</b> nói liền 4 phần nhìn ghi chú (khoảng <b>1 phút</b> là đạt hôm nay). <b>Lỗi hay gặp:</b> <i>regret <u>to buy</u></i> → <i>regret <b>buying</b></i> · quên quá khứ: <i>I <u>buy</u> it last summer</i> → <i>I <b>bought</b></i> · <i>shopp<b>ed</b></i> đọc /t/, <i>tempt<b>ed</b></i> đọc /ɪd/."
+     ],
+     "demo": {
+      "q": "Describe a gift you bought for someone.",
+      "notes": {
+       "open": "birthday gift · my mom",
+       "S": "last March · bookstore · Thu Duc",
+       "T": "little money · student",
+       "A": "shopped around · scarf · on sale",
+       "R": "she wears it every day",
+       "F": "delighted · worth every penny"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "va-w20261212-thu-s",
+   "session": 6,
+   "deck": "va6",
+   "topic": "Shopping (Consumerism)",
+   "for": [
+    "vananh"
+   ],
+   "skill": "Speaking",
+   "opens": "2026-12-17",
+   "title": "Part 2 – Something I did not need (nói trọn 1'–1'30\")",
+   "subtitle": "Ghép cue card Thứ Ba thành 1 bài liền 1'–1'30\", được nhìn ghi chú → 📤 nộp",
+   "sentences": [
+    {
+     "free": true,
+     "part": "Part 2",
+     "label": "Part 2 · Cue card · nói trọn",
+     "q": "Describe a time when you bought something you did not really need.",
+     "cue": [
+      "what it was",
+      "when and where you bought it",
+      "why you bought it"
+     ],
+     "explain": "explain how you felt about it afterwards",
+     "star": true,
+     "hint": "an impulse buy · be tempted to · talk me into · value for money · a rip-off · regret",
+     "guide": [
+      "<b>Xem lại bài Thứ Ba:</b> đọc nhận xét máy chấm, chọn <b>1 lỗi</b> để sửa hôm nay (thì quá khứ? âm cuối -ed?).",
+      "<b>Level up ghi chú:</b> thêm <b>2 từ mới</b> của bộ va6 vào ô A và F (vd. <i>talk me into, value for money, a rip-off, money well spent</i>).",
+      "<b>⏱ 1 phút chuẩn bị:</b> ghi lại từ khóa Mở bài · S · T · A · R · F (được nhìn ghi chú khi nói, như thi thật).",
+      "<b>Từ nối giữa các phần:</b> <i>At that time · To be honest · However · It turned out that · Honestly · So that's why…</i> → bài nghe liền mạch (FC).",
+      "<b>Nói trọn 1 lần, 1'–1'30\":</b> không dừng quá 3 giây; bí thì nói <i>What I mean is…</i> rồi nói tiếp → 📤 nộp (tối đa 3 lần)."
+     ],
+     "demo": {
+      "q": "Describe a gift you bought for someone.",
+      "notes": {
+       "open": "birthday gift · my mom",
+       "S": "last March · bookstore · Thu Duc",
+       "T": "little money · student",
+       "A": "shopped around · scarf · on sale",
+       "R": "she wears it every day",
+       "F": "delighted · worth every penny"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "va-w20261212-wed",
+   "session": 6,
+   "deck": "va6",
+   "topic": "Shopping (Consumerism)",
+   "for": [
+    "vananh"
+   ],
+   "type": "gap",
+   "skill": "Listening",
+   "part": "Part 1",
+   "opens": "2026-12-16",
+   "prep": 30,
+   "title": "Nghe Part 1 – Returning an electric toothbrush (form, 10 câu)",
+   "subtitle": "30 giây đọc đề → nghe 1 lần như thi thật → nộp → xem 🔑 từ khóa ⇄ synonym, phân tích từng câu và transcript",
+   "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+   "heading": "Brightway Electronics – Customer Service Form",
+   "audio": "media/va-w20261212-wed.mp3",
+   "strategy": [
+    "<b>Form completion:</b> đọc đề 30 giây, gạch từ khóa từng dòng, đoán <b>loại thông tin</b> (tên đánh vần · số điện thoại · ngày · giá · danh từ).",
+    "<b>Linear thinking:</b> câu hỏi theo thứ tự audio; mắt ở câu đang nghe + từ khóa câu kế; nghe tới từ khóa câu sau mà chưa có đáp án → bỏ, đi tiếp.",
+    "<b>Bẫy đổi ý:</b> <i>sorry · actually, no · at first · but · I'm afraid</i> → đáp án là thông tin <b>sau</b> tín hiệu.",
+    "<b>ONE WORD AND/OR A NUMBER:</b> viết số bằng chữ số, đánh vần đúng từng chữ cái, không thêm <i>the / a</i>."
+   ],
+   "rows": [
+    "## Customer details",
+    "Name: Linh [[family name]] {1}",
+    "[[Phone number]]: {2}",
+    "## Product",
+    "[[Item]]: electric {3}",
+    "[[Date bought]]: {4} December",
+    "[[Branch]]: {5} (in the shopping mall)",
+    "[[Price paid]]: {6} dong",
+    "## Problem",
+    "The {7} [[stops working]] after about five minutes",
+    "Customer [[wants]] a {8}",
+    "Must [[bring]] the {9}",
+    "[[Day]] to come in: {10}"
+   ],
+   "qs": {
+    "1": {
+     "ans": [
+      "Dang"
+     ],
+     "form": [
+      "Tên riêng (viết hoa)",
+      "Danh từ thường"
+     ],
+     "kw": [
+      [
+       "family name",
+       "N",
+       "my family name"
+      ]
+     ],
+     "why": [
+      "Đọc đề: [[family name]] → <b>họ</b>, thường được <b>đánh vần</b>.",
+      "[[my family name is]] **Dang** → đánh vần <i>Dee, ay, en, gee</i> = D-A-N-G."
+     ]
+    },
+    "2": {
+     "ans": [
+      "0903418762",
+      "0903 418 762"
+     ],
+     "form": [
+      "Số điện thoại",
+      "Chữ"
+     ],
+     "kw": [
+      [
+       "Phone number",
+       "N",
+       "the best phone number to reach you"
+      ]
+     ],
+     "why": [
+      "Đọc đề: [[Phone number]] → dãy số, <i>oh</i> = 0.",
+      "Bẫy nhắc rồi phủ định: số đầu tiên (…726) là [[my mom's number]] → <i>Oh, sorry</i>.",
+      "[[Mine is]] **0903 418 762** → nhân viên đọc lại xác nhận."
+     ]
+    },
+    "3": {
+     "ans": [
+      "toothbrush"
+     ],
+     "form": [
+      "Danh từ (đồ vật)",
+      "Tính từ"
+     ],
+     "kw": [
+      [
+       "Item",
+       "N",
+       "what did you buy"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>electric ___</i> → <b>danh từ</b> đi sau electric.",
+      "**An electric toothbrush**.",
+      "Bẫy có thật nhưng không trả lời: [[whitening toothpaste]] cũng mua, nhưng <i>that's fine</i> → không phải món bị lỗi."
+     ]
+    },
+    "4": {
+     "ans": [
+      "3",
+      "3rd",
+      "third"
+     ],
+     "form": [
+      "Số (ngày)",
+      "Tháng"
+     ],
+     "kw": [
+      [
+       "Date bought",
+       "N",
+       "when did you buy it"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>___ December</i> → <b>ngày</b>.",
+      "Bẫy đổi ý: [[the second of December]] → [[Actually, no]].",
+      "It was a Thursday → **the third** → 3."
+     ]
+    },
+    "5": {
+     "ans": [
+      "Parkview",
+      "Park View"
+     ],
+     "form": [
+      "Tên riêng (viết hoa)",
+      "Danh từ thường"
+     ],
+     "kw": [
+      [
+       "Branch",
+       "N",
+       "which branch did you go to"
+      ]
+     ],
+     "why": [
+      "Đọc đề: [[Branch]] + <i>(in the shopping mall)</i> → <b>tên chi nhánh</b>.",
+      "Bẫy nhắc rồi phủ định: [[a branch right next to my school]] → [[but it was closed]].",
+      "**I went to the Parkview branch, in the shopping mall**."
+     ]
+    },
+    "6": {
+     "ans": [
+      "600,000",
+      "600000",
+      "600.000",
+      "600 000"
+     ],
+     "form": [
+      "Số (giá)",
+      "Danh từ"
+     ],
+     "kw": [
+      [
+       "Price paid",
+       "N",
+       "how much did you pay"
+      ],
+      [
+       "paid",
+       "V",
+       "I paid"
+      ]
+     ],
+     "why": [
+      "Đọc đề: [[Price paid]] → số tiền <b>đã trả</b>, không phải giá gốc.",
+      "Bẫy: [[The normal price is]] 1,200,000 → nhưng <i>on sale, half price</i>.",
+      "**I paid six hundred thousand** → 600,000."
+     ]
+    },
+    "7": {
+     "ans": [
+      "battery"
+     ],
+     "form": [
+      "Danh từ (bộ phận)",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "stops working",
+       "V",
+       "stops working"
+      ],
+      [
+       "problem",
+       "N",
+       "what exactly is the problem"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>The ___ stops working</i> → <b>danh từ</b> (bộ phận của máy).",
+      "Bẫy: [[the brush head is fine]] → không hỏng.",
+      "But **the battery stops working** after about five minutes."
+     ]
+    },
+    "8": {
+     "ans": [
+      "refund"
+     ],
+     "form": [
+      "Danh từ",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "wants",
+       "V",
+       "I'd prefer"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>Customer wants a ___</i> → <b>danh từ</b> sau a.",
+      "Bẫy đổi ý: [[At first I wanted to exchange it]], <i>but</i> nha sĩ khuyên hãng khác.",
+      "wants ⇄ **I'd prefer a refund** → refund."
+     ]
+    },
+    "9": {
+     "ans": [
+      "receipt"
+     ],
+     "form": [
+      "Danh từ (giấy tờ)",
+      "Tính từ"
+     ],
+     "kw": [
+      [
+       "Must bring",
+       "V",
+       "you must bring"
+      ]
+     ],
+     "why": [
+      "Đọc đề: [[Must]] → từ điều kiện, chỉ 1 thứ <b>bắt buộc</b>.",
+      "Bẫy: [[you don't need to bring the box]].",
+      "**you must bring the receipt** → receipt (chữ p câm)."
+     ]
+    },
+    "10": {
+     "ans": [
+      "Wednesday"
+     ],
+     "form": [
+      "Thứ trong tuần",
+      "Giờ"
+     ],
+     "kw": [
+      [
+       "Day to come in",
+       "N",
+       "When can I come in"
+      ]
+     ],
+     "why": [
+      "Đọc đề: [[Day]] → <b>thứ</b>.",
+      "Bẫy: [[Tuesday afternoon]] → [[I'm afraid I have a biology class every Tuesday]].",
+      "**Is Wednesday OK?** → **Wednesday is fine**."
+     ]
+    }
+   },
+   "transcript": [
+    {
+     "sp": "Staff",
+     "t": "Good afternoon, Brightway Electronics, customer service. This is Mark speaking. How can I help you?",
+     "at": 5.63
+    },
+    {
+     "sp": "Linh",
+     "t": "Hi. I bought something from your store recently, and it isn't working properly. Can I return it?",
+     "at": 14.67
+    },
+    {
+     "sp": "Staff",
+     "t": "I'm sorry to hear that. Let me fill in a form for you first. Can I have your name, please?",
+     "at": 22.71
+    },
+    {
+     "sp": "Linh",
+     "t": "Sure. My first name is Linh, and [[my family name]] is **Dang**. That's **Dee, ay, en, gee**.",
+     "at": 31.13,
+     "q": 1
+    },
+    {
+     "sp": "Staff",
+     "t": "**Dee, ay, en, gee**. Thank you. And what's the best [[phone number]] to reach you?",
+     "at": 38.74,
+     "q": 1
+    },
+    {
+     "sp": "Linh",
+     "t": "It's [[oh nine oh three, four one eight, seven two six]]. [[Oh, sorry, that's my mom's number]]. **Mine is oh nine oh three, four one eight, seven six two**.",
+     "at": 45.88,
+     "q": 2
+    },
+    {
+     "sp": "Staff",
+     "t": "**Oh nine oh three, four one eight, seven six two**. Got it. So [[what did you buy]]?",
+     "at": 57.29,
+     "q": 2
+    },
+    {
+     "sp": "Linh",
+     "t": "**An electric toothbrush**. [[I also bought some whitening toothpaste]] on the same day, [[but that's fine]]. It's just the toothbrush.",
+     "at": 65.45,
+     "q": 3
+    },
+    {
+     "sp": "Staff",
+     "t": "OK, an electric toothbrush. And [[when did you buy it]]?",
+     "at": 74.88
+    },
+    {
+     "sp": "Linh",
+     "t": "I think it was [[the second of December]]. [[Actually, no]]. It was a Thursday, so **it must have been the third**.",
+     "at": 80.25,
+     "q": 4
+    },
+    {
+     "sp": "Staff",
+     "t": "**The third of December**. And which [[branch]] did you go to?",
+     "at": 88.61,
+     "q": 4
+    },
+    {
+     "sp": "Linh",
+     "t": "[[There's a branch right next to my school]], [[but it was closed]] for repairs, so **I went to the Parkview branch**, in the shopping mall.",
+     "at": 93.8,
+     "q": 5
+    },
+    {
+     "sp": "Staff",
+     "t": "Parkview, great. And [[how much did you pay]]?",
+     "at": 101.6
+    },
+    {
+     "sp": "Linh",
+     "t": "[[The normal price is one million two hundred thousand dong]], but it was on sale, half price. So **I paid six hundred thousand**.",
+     "at": 106.09,
+     "q": 6
+    },
+    {
+     "sp": "Staff",
+     "t": "Six hundred thousand. So, what exactly is the [[problem]]?",
+     "at": 115.1
+    },
+    {
+     "sp": "Linh",
+     "t": "Well, [[the brush head is fine]], and it looks great. But **the battery stops working** after about five minutes, even when it's fully charged.",
+     "at": 120.77,
+     "q": 7
+    },
+    {
+     "sp": "Staff",
+     "t": "That doesn't sound right. Would you like to [[exchange]] it for a new one?",
+     "at": 129.65
+    },
+    {
+     "sp": "Linh",
+     "t": "[[At first I wanted to exchange it]], but my dentist recommended a different brand, because I wear braces. So **I'd prefer a refund**, please.",
+     "at": 135.36,
+     "q": 8
+    },
+    {
+     "sp": "Staff",
+     "t": "No problem, we can do that. When you come in, [[you don't need to bring the box]]. But **you must bring the receipt**, or we can't give you your money back.",
+     "at": 145.58,
+     "q": 9
+    },
+    {
+     "sp": "Linh",
+     "t": "I still have it. When can I come in?",
+     "at": 156.42
+    },
+    {
+     "sp": "Staff",
+     "t": "How about [[Tuesday afternoon]]?",
+     "at": 160.51
+    },
+    {
+     "sp": "Linh",
+     "t": "[[I'm afraid I have a biology class every Tuesday]]. **Is Wednesday OK?**",
+     "at": 163.46,
+     "q": 10
+    },
+    {
+     "sp": "Staff",
+     "t": "**Wednesday is fine**. We're open until nine p.m.",
+     "at": 169.51,
+     "q": 10
+    },
+    {
+     "sp": "Linh",
+     "t": "Perfect. Thank you so much.",
+     "at": 175.36
+    }
+   ]
+  },
+  {
+   "id": "va-w20261212-thu",
+   "session": 6,
+   "deck": "va6",
+   "topic": "Shopping (Consumerism)",
+   "for": [
+    "vananh"
+   ],
+   "type": "gap",
+   "skill": "Listening",
+   "part": "Part 2",
+   "opens": "2026-12-17",
+   "prep": 30,
+   "title": "Nghe Part 2 – Swap & Shop Market (short-answer, 6 câu)",
+   "subtitle": "Dạng vừa học: short-answer questions · 30 giây đọc đề, gạch từ hỏi → nghe 1 lần → nộp → xem 🔑 + transcript",
+   "instructions": "Answer the questions below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "heading": "Swap and Shop Market · Questions 11–16",
+   "audio": "media/va-w20261212-thu.mp3",
+   "strategy": [
+    "<b>Short-answer questions:</b> đọc <b>giới hạn số từ</b> trước (NO MORE THAN TWO WORDS AND/OR A NUMBER → <i>the parking garage</i> = 3 từ = sai).",
+    "<b>Gạch từ hỏi → đoán loại đáp án:</b> <i>What</i> → vật · <i>Where</i> → nơi chốn · <i>What time</i> → giờ · <i>Who</i> → người.",
+    "<b>Gạch từ khóa + từ điều kiện:</b> <i>most · on Sunday · this year · half price</i> → đáp án phải khớp đúng điều kiện này.",
+    "<b>Linear thinking + bẫy:</b> câu hỏi theo thứ tự audio; đáp án sai thường được nói <b>trước</b> (<i>You might expect… · Please don't… · In the past…</i>), đáp án đến sau <i>However · Instead · But this year</i>. Viết <b>đúng chữ nghe được</b>."
+   ],
+   "rows": [
+    "What do [[most]] stallholders [[sell]]? {11}",
+    "Where should visitors [[park]] their motorbikes? {12}",
+    "What time does the market [[close]] on [[Sunday]]? {13}",
+    "What will visitors [[get]] for every item they [[bring to swap]]? {14}",
+    "What will the [[dental clinic]] stall sell at [[half price]]? {15}",
+    "Where will the [[money]] from the market go [[this year]]? {16}"
+   ],
+   "qs": {
+    "11": {
+     "ans": [
+      "second-hand books",
+      "secondhand books",
+      "second hand books",
+      "books"
+     ],
+     "form": [
+      "Danh từ (vật)",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "most",
+       "Adj",
+       "most of our stallholders"
+      ],
+      [
+       "sell",
+       "V",
+       "actually sell"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>What… sell?</i> → <b>vật</b>; từ điều kiện [[most]].",
+      "Bẫy nhượng bộ → đổi ý: [[You might expect… clothes]], <i>there are a few clothes stalls</i> (chỉ vài, không phải most).",
+      "[[However]], **most of our stallholders actually sell second-hand books**."
+     ]
+    },
+    "12": {
+     "ans": [
+      "parking garage"
+     ],
+     "form": [
+      "Danh từ (nơi chốn)",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "park",
+       "V",
+       "use the parking garage"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>Where… park?</i> → <b>nơi chốn</b>.",
+      "Bẫy nhắc rồi phủ định: [[Please don't park… in the school yard]].",
+      "[[Instead]], **use the parking garage** → 2 từ, không thêm <i>the</i>."
+     ]
+    },
+    "13": {
+     "ans": [
+      "3:30",
+      "3.30",
+      "half past three",
+      "3:30 pm",
+      "3.30 pm",
+      "3:30 p.m.",
+      "3.30 p.m."
+     ],
+     "form": [
+      "Giờ",
+      "Thứ"
+     ],
+     "kw": [
+      [
+       "close",
+       "V",
+       "we close"
+      ],
+      [
+       "on Sunday",
+       "Adv",
+       "On Sunday, though"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>What time… close… on Sunday?</i> → <b>giờ đóng cửa Chủ nhật</b>.",
+      "Bẫy đúng một phần: [[On Saturday… until five p.m.]] (Thứ Bảy, không phải Chủ nhật).",
+      "[[On Sunday, though]], **we close… at half past three** → 3:30."
+     ]
+    },
+    "14": {
+     "ans": [
+      "token",
+      "a token",
+      "tokens"
+     ],
+     "form": [
+      "Danh từ (vật)",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "get",
+       "V",
+       "you'll get"
+      ],
+      [
+       "bring to swap",
+       "V",
+       "bring something to swap"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>What will visitors get…?</i> → <b>vật</b> nhận được.",
+      "[[If you bring something to swap]], **you'll get a token for every item**.",
+      "Bẫy có thật nhưng không trả lời: [[You can't use tokens to buy food]] → <i>food</i> không phải đáp án."
+     ]
+    },
+    "15": {
+     "ans": [
+      "electric toothbrushes",
+      "toothbrushes",
+      "electric toothbrush",
+      "toothbrush"
+     ],
+     "form": [
+      "Danh từ (đồ vật)",
+      "Tính từ"
+     ],
+     "kw": [
+      [
+       "dental clinic",
+       "N",
+       "a local dental clinic"
+      ],
+      [
+       "half price",
+       "N",
+       "will be half price"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>What will… sell at half price?</i> → <b>đồ vật</b>.",
+      "Bẫy nhắc rồi phủ định: [[They won't be selling whitening toothpaste]].",
+      "[[Instead]], **their electric toothbrushes will be half price**."
+     ]
+    },
+    "16": {
+     "ans": [
+      "children's hospital",
+      "childrens hospital",
+      "children’s hospital"
+     ],
+     "form": [
+      "Danh từ (nơi chốn)",
+      "Tính từ"
+     ],
+     "kw": [
+      [
+       "money",
+       "N",
+       "all the money"
+      ],
+      [
+       "this year",
+       "Adv",
+       "But this year"
+      ]
+     ],
+     "why": [
+      "Đọc đề: từ điều kiện [[this year]] → loại thông tin năm trước.",
+      "Bẫy xưa – nay: [[In the past… our school library]].",
+      "[[But this year]], **all the money will go to a children's hospital** → 2 từ, không thêm <i>a</i>."
+     ]
+    }
+   },
+   "transcript": [
+    {
+     "sp": "Amy",
+     "t": "Hi everyone, and thanks for coming. I'm Amy, and I'm one of the student organizers of the Swap and Shop Market, which is happening at our school next weekend.",
+     "at": 4.93
+    },
+    {
+     "sp": "Amy",
+     "t": "For anyone who's new, here's how it works. Students bring things they don't need anymore, and they swap them or sell them at very low prices. [[You might expect most of the stalls to sell clothes]], and there are a few clothes stalls. [[However]], **most of our stallholders actually sell second-hand books**, especially textbooks and novels.",
+     "at": 16.63,
+     "q": 11
+    },
+    {
+     "sp": "Amy",
+     "t": "Now, a few practical things. [[Please don't park your motorbike in the school yard]]. That area is only for stalls. [[Instead]], **use the parking garage** behind the library. It's free all weekend.",
+     "at": 40.33,
+     "q": 12
+    },
+    {
+     "sp": "Amy",
+     "t": "The market opens at eight in the morning on both days. [[On Saturday, it stays open until five p.m.]] [[On Sunday, though]], **we close a little earlier, at half past three**, so that we have time to clean up.",
+     "at": 58.26,
+     "q": 13
+    },
+    {
+     "sp": "Amy",
+     "t": "If you bring something to swap, **you'll get a token for every item**. [[You can't use tokens to buy food]], but you can use them at any stall to get something you need. It's a great way to find a bargain without spending a fortune.",
+     "at": 74.1,
+     "q": 14
+    },
+    {
+     "sp": "Amy",
+     "t": "This year, we also have a stall from a local dental clinic. [[They won't be selling whitening toothpaste this time]], because it can cause sensitive teeth. [[Instead]], **their electric toothbrushes will be half price**, which is a real bargain if you wear braces.",
+     "at": 90.42,
+     "q": 15
+    },
+    {
+     "sp": "Amy",
+     "t": "Finally, where does the money go? [[In the past, we gave everything to our school library]]. [[But this year]], **all the money will go to a children's hospital** in the city, to help pay for their new playroom.",
+     "at": 108.3,
+     "q": 16
+    },
+    {
+     "sp": "Amy",
+     "t": "So, come along, shop around, and remember to live within your means. See you next weekend!",
+     "at": 123.27
+    }
+   ]
+  },
+  {
+   "id": "va-w20261212-fri",
+   "session": 6,
+   "deck": "va6",
+   "topic": "Shopping (Consumerism)",
+   "for": [
+    "vananh"
+   ],
+   "type": "gap",
+   "skill": "Listening",
+   "part": "Part 2",
+   "opens": "2026-12-18",
+   "prep": 30,
+   "title": "Nghe Part 2 – Smart shopping for students (note completion, 6 câu)",
+   "subtitle": "Dạng vừa học: note completion (đề thứ 2) · 30 giây đọc tiêu đề mục → nghe 1 lần → nộp → xem 🔑 + transcript",
+   "instructions": "Complete the notes below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "heading": "Smart Shopping for Students · Questions 11–16",
+   "audio": "media/va-w20261212-fri.mp3",
+   "strategy": [
+    "<b>Note completion:</b> đọc <b>tiêu đề từng mục</b> trước (Before you buy · Online shopping · Sales and budget); nghe tới tiêu đề mới = sang nhóm câu mới.",
+    "<b>Đoán loại từ cho mỗi chỗ trống:</b> <i>___ hours</i> → số · <i>a ___</i> → danh từ đếm được · <i>pay in ___</i> → danh từ.",
+    "<b>Linear thinking:</b> mắt ở dòng đang nghe + từ khóa dòng kế; lỡ dòng nào thì bỏ, đi tiếp.",
+    "<b>Bẫy:</b> <i>Some people say · Many shops… · A lot of people believe</i> → ý <b>sai</b>; đáp án đến sau <i>My rule · But here · In fact</i>. Tối đa 2 từ + 1 số, viết đúng chữ nghe được."
+   ],
+   "rows": [
+    "## Before you buy",
+    "[[Wait]] {11} hours before buying anything [[expensive]]",
+    "Keep a {12} on your [[phone]]",
+    "## Online shopping",
+    "Only trust [[reviews]] that include {13}",
+    "Most [[shopping apps]]: [[return]] within {14} days",
+    "## Sales and budget",
+    "[[Biggest discounts]]: at the end of the {15}",
+    "Set a monthly [[budget]] and pay in {16}"
+   ],
+   "qs": {
+    "11": {
+     "ans": [
+      "48",
+      "forty-eight",
+      "forty eight"
+     ],
+     "form": [
+      "Số",
+      "Danh từ"
+     ],
+     "kw": [
+      [
+       "Wait",
+       "V",
+       "wait"
+      ],
+      [
+       "expensive",
+       "Adj",
+       "anything expensive"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>___ hours</i> → <b>số</b>.",
+      "Bẫy nhắc rồi phủ định: [[Some people say… a whole week]], <i>but that's too long</i>.",
+      "**My rule is to wait forty-eight hours** → 48."
+     ]
+    },
+    "12": {
+     "ans": [
+      "wish list",
+      "wishlist"
+     ],
+     "form": [
+      "Danh từ",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "Keep",
+       "V",
+       "keep"
+      ],
+      [
+       "phone",
+       "N",
+       "on your phone"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>Keep a ___ on your phone</i> → <b>danh từ</b> đếm được.",
+      "**keep a wish list** [[on your phone]] → 2 từ."
+     ]
+    },
+    "13": {
+     "ans": [
+      "photos",
+      "photo",
+      "photographs"
+     ],
+     "form": [
+      "Danh từ (số nhiều)",
+      "Tính từ"
+     ],
+     "kw": [
+      [
+       "reviews",
+       "N",
+       "Read the reviews"
+      ],
+      [
+       "include",
+       "V",
+       "the ones with"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>reviews that include ___</i> → <b>danh từ</b>.",
+      "Bẫy: [[Don't trust the star ratings]].",
+      "include ⇄ **only the ones with photos** → photos."
+     ]
+    },
+    "14": {
+     "ans": [
+      "7",
+      "seven"
+     ],
+     "form": [
+      "Số",
+      "Danh từ"
+     ],
+     "kw": [
+      [
+       "shopping apps",
+       "N",
+       "most shopping apps"
+      ],
+      [
+       "return",
+       "V",
+       "return policy"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>Most shopping apps… ___ days</i> → <b>số</b> + điều kiện [[shopping apps]].",
+      "Bẫy: [[Many shops in other countries… thirty days]] (nơi khác, không phải apps ở đây).",
+      "[[But here]], **most shopping apps only give you seven days** → 7."
+     ]
+    },
+    "15": {
+     "ans": [
+      "season"
+     ],
+     "form": [
+      "Danh từ",
+      "Tính từ"
+     ],
+     "kw": [
+      [
+       "Biggest discounts",
+       "N",
+       "the best deals"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>at the end of the ___</i> → <b>danh từ</b> (thời gian).",
+      "Bẫy: [[A lot of people believe… Black Friday]].",
+      "[[In fact]], biggest discounts ⇄ **the best deals at the end of the season**."
+     ]
+    },
+    "16": {
+     "ans": [
+      "cash"
+     ],
+     "form": [
+      "Danh từ",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "budget",
+       "N",
+       "set a budget"
+      ],
+      [
+       "pay in",
+       "V",
+       "pay in cash"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>pay in ___</i> → <b>danh từ</b> (cách trả tiền).",
+      "**pay in cash**; [[When you pay by card]] → dễ <i>splash out</i>, nên không chọn card."
+     ]
+    }
+   },
+   "transcript": [
+    {
+     "sp": "Counselor",
+     "t": "Good morning, everyone.",
+     "at": 5.09
+    },
+    {
+     "sp": "Counselor",
+     "t": "Today I'd like to give you some practical advice on smart shopping, because many students spend more than they really want to.",
+     "at": 8.04
+    },
+    {
+     "sp": "Counselor",
+     "t": "Let's start with what to do before you buy. My first rule is simple: wait before you pay. [[Some people say you should wait a whole week]], but that's too long for most of us.",
+     "at": 16.37,
+     "q": 11
+    },
+    {
+     "sp": "Counselor",
+     "t": "**My rule is to wait forty-eight hours** before [[buying anything expensive]]. If you still want it after two days, it probably isn't an impulse buy.",
+     "at": 29.16,
+     "q": 11
+    },
+    {
+     "sp": "Counselor",
+     "t": "Another useful habit is to **keep a wish list** [[on your phone]]. Every time you see something you like, add it to the list instead of buying it straight away.",
+     "at": 39.93,
+     "q": 12
+    },
+    {
+     "sp": "Counselor",
+     "t": "Then, once a month, look at the list and decide what you really need.",
+     "at": 50.71
+    },
+    {
+     "sp": "Counselor",
+     "t": "Now, online shopping. [[Don't trust the star ratings]], because they are easy to fake.",
+     "at": 55.82,
+     "q": 13
+    },
+    {
+     "sp": "Counselor",
+     "t": "[[Read the reviews]], but **only the ones with photos**. A photo shows you what the product really looks like when it arrives.",
+     "at": 63.12,
+     "q": 13
+    },
+    {
+     "sp": "Counselor",
+     "t": "You should also check the [[return policy]] before you click buy. [[Many shops in other countries give you thirty days]] to return something.",
+     "at": 72.43,
+     "q": 14
+    },
+    {
+     "sp": "Counselor",
+     "t": "[[But here]], **most shopping apps only give you seven days**, so keep the receipt and check your order quickly.",
+     "at": 82.97,
+     "q": 14
+    },
+    {
+     "sp": "Counselor",
+     "t": "Finally, sales. [[A lot of people believe the biggest discounts are on Black Friday]].",
+     "at": 89.94,
+     "q": 15
+    },
+    {
+     "sp": "Counselor",
+     "t": "[[In fact]], **you'll usually find the best deals at the end of the season**, when shops need space for new products.",
+     "at": 97.78,
+     "q": 15
+    },
+    {
+     "sp": "Counselor",
+     "t": "And my last tip: set a [[budget]] for the month, and **pay in cash**. [[When you pay by card]], it's very easy to splash out without noticing.",
+     "at": 105.19,
+     "q": 16
+    },
+    {
+     "sp": "Counselor",
+     "t": "Cash helps you live within your means, and that's worth every penny.",
+     "at": 115.17
+    }
+   ]
   }
  ],
  "ipa": {
@@ -28919,6 +30029,1269 @@
       }
      ],
      "note": "take care of + N (yourself, your health) · look after = chăm sóc (Anh hay dùng)"
+    }
+   ]
+  },
+  {
+   "id": "va6",
+   "title": "Shopping",
+   "session": 6,
+   "for": [
+    "vananh"
+   ],
+   "cards": [
+    {
+     "mean": "đi dạo xem hàng (không định mua)",
+     "cat": "Shopping habits · Thói quen mua sắm",
+     "items": [
+      {
+       "w": "go window-shopping",
+       "type": "Collocation",
+       "ipa": "/ˌɡoʊ ˈwɪndoʊ ˌʃɑpɪŋ/",
+       "stress": "go WIN-dow shop-ping",
+       "band": "5.5–6.5",
+       "grammar": "go window-shopping at / in + nơi; QK went",
+       "ex": "My friends and I often go window-shopping at the mall after a mock test.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "browse",
+       "type": "Vocab",
+       "ipa": "/braʊz/",
+       "stress": "BROWSE",
+       "band": "5.5–6.5",
+       "grammar": "browse (in) + nơi / online",
+       "ex": "I like to browse in bookstores on Sunday.",
+       "pos": "verb"
+      },
+      {
+       "w": "look around",
+       "type": "Phrasal verb",
+       "ipa": "/ˌlʊk əˈraʊnd/",
+       "stress": "look_a-ROUND",
+       "band": "4–5",
+       "grammar": "look around + nơi",
+       "ex": "We looked around the market for an hour.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "go window-shopping = xem cho vui · browse = xem lướt (cả online) · look around = đi xem quanh"
+    },
+    {
+     "mean": "so giá, tìm hàng trước khi mua",
+     "cat": "Shopping habits · Thói quen mua sắm",
+     "items": [
+      {
+       "w": "shop around",
+       "type": "Phrasal verb",
+       "ipa": "/ˌʃɑp əˈraʊnd/",
+       "stress": "shop_a-ROUND",
+       "band": "5.5–6.5",
+       "grammar": "shop around for + N; QK shopped /t/",
+       "ex": "I always shop around for the best price before I buy anything expensive.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "compare prices",
+       "type": "Collocation",
+       "ipa": "/kəmˌpɛr ˈpraɪsɪz/",
+       "stress": "com-PARE PRI-ces",
+       "band": "5.5–6.5",
+       "grammar": "QK compared /d/",
+       "ex": "I always compare prices on two or three apps.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "read online reviews",
+       "type": "Collocation",
+       "ipa": "/ˌrid ˌɑnlaɪn rɪˈvjuz/",
+       "stress": "read on-line re-VIEWS",
+       "band": "5.5–6.5",
+       "grammar": "read reviews of / about + N",
+       "ex": "I read online reviews before I buy anything.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "hunt for",
+       "type": "Phrasal verb",
+       "ipa": "/ˈhʌnt fɚ/",
+       "stress": "HUNT for",
+       "band": "5.5–6.5",
+       "grammar": "hunt for + bargains / a gift",
+       "ex": "I love hunting for bargains online.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "shop around = đi nhiều nơi · compare prices = so giá · read online reviews = đọc đánh giá · hunt for = săn lùng"
+    },
+    {
+     "mean": "món mua bốc đồng; mua (hàng)",
+     "cat": "Shopping habits · Thói quen mua sắm",
+     "items": [
+      {
+       "w": "an impulse buy",
+       "type": "Collocation",
+       "ipa": "/ən ˈɪmpʌls ˌbaɪ/",
+       "stress": "an IM-pulse buy",
+       "band": "7–8",
+       "grammar": "đếm được; make an impulse buy",
+       "ex": "That phone case was an impulse buy, and I never used it.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "purchase",
+       "type": "Vocab",
+       "ipa": "/ˈpɝtʃəs/",
+       "stress": "PUR-chase",
+       "band": "5.5–6.5",
+       "grammar": "trang trọng hơn buy; danh từ cũng là purchase",
+       "ex": "You can purchase tickets online.",
+       "pos": "verb"
+      },
+      {
+       "w": "make a purchase",
+       "type": "Collocation",
+       "ipa": "/ˌmeɪk ə ˈpɝtʃəs/",
+       "stress": "make_a PUR-chase",
+       "band": "5.5–6.5",
+       "grammar": "trang trọng",
+       "ex": "You can make a purchase online or in the store.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "pick up",
+       "type": "Phrasal verb",
+       "ipa": "/ˌpɪk ˈʌp/",
+       "stress": "pick_UP",
+       "band": "5.5–6.5",
+       "grammar": "tách được: pick it up",
+       "ex": "I picked up some snacks at the convenience store.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "an impulse buy = mua không tính trước · purchase / make a purchase = trang trọng · pick up = mua nhanh, tiện đường"
+    },
+    {
+     "mean": "tự thưởng cho mình",
+     "cat": "Shopping habits · Thói quen mua sắm",
+     "items": [
+      {
+       "w": "treat myself to",
+       "type": "Collocation",
+       "ipa": "/ˌtrit maɪˈsɛlf tu/",
+       "stress": "TREAT my-SELF to",
+       "band": "5.5–6.5",
+       "grammar": "treat myself / yourself + to + N",
+       "ex": "I treated myself to a new novel after my mock test.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "treat myself to + N (luôn có to)"
+    },
+    {
+     "mean": "mua sắm trực tuyến",
+     "cat": "Shopping habits · Thói quen mua sắm",
+     "items": [
+      {
+       "w": "online shopping",
+       "type": "Collocation",
+       "ipa": "/ˌɑnˌlaɪn ˈʃɑpɪŋ/",
+       "stress": "on-line SHOP-ping",
+       "band": "4–5",
+       "grammar": "không đếm được; = shop online",
+       "ex": "Online shopping saves me a lot of time during exam season.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "check out",
+       "type": "Phrasal verb",
+       "ipa": "/ˌtʃɛk ˈaʊt/",
+       "stress": "check_OUT",
+       "band": "5.5–6.5",
+       "grammar": "thanh toán giỏ hàng online",
+       "ex": "I checked out quickly before the sale ended.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "free delivery",
+       "type": "Collocation",
+       "ipa": "/ˌfri dɪˈlɪvəri/",
+       "stress": "free de-LIV-er-y",
+       "band": "5.5–6.5",
+       "grammar": "không đếm được",
+       "ex": "The app offers free delivery on big orders.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "pay by card",
+       "type": "Collocation",
+       "ipa": "/ˌpeɪ baɪ ˈkɑrd/",
+       "stress": "pay by CARD",
+       "band": "4–5",
+       "grammar": "↔ pay in cash",
+       "ex": "Can I pay by card here?",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "online shopping (N, không đếm được) = shop online (V) · check out = thanh toán giỏ hàng · free delivery · pay by card"
+    },
+    {
+     "mean": "người nghiện mua sắm",
+     "cat": "Shopping habits · Thói quen mua sắm",
+     "items": [
+      {
+       "w": "a shopaholic",
+       "type": "Vocab",
+       "ipa": "/ə ˌʃɑpəˈhɔlɪk/",
+       "stress": "a shop-a-HOL-ic",
+       "band": "5.5–6.5",
+       "grammar": "đếm được",
+       "ex": "I'm definitely not a shopaholic; I only buy what I really need.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "a shopaholic: nhấn HOL; giống chocoholic, workaholic"
+    },
+    {
+     "mean": "hàng hiệu",
+     "cat": "Shopping habits · Thói quen mua sắm",
+     "items": [
+      {
+       "w": "a designer brand",
+       "type": "Collocation",
+       "ipa": "/ə dɪˈzaɪnɚ ˌbrænd/",
+       "stress": "a de-SIGN-er brand",
+       "band": "5.5–6.5",
+       "grammar": "đếm được; designer + clothes / bags",
+       "ex": "I can't afford designer brands, so I usually buy local ones.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "a designer brand (N đếm được) · designer clothes / bags (designer đứng trước N)"
+    },
+    {
+     "mean": "món hời, giá rẻ",
+     "cat": "Prices & money · Giá cả, tiền bạc",
+     "items": [
+      {
+       "w": "a bargain",
+       "type": "Vocab",
+       "ipa": "/ə ˈbɑrɡən/",
+       "stress": "a BAR-gain",
+       "band": "5.5–6.5",
+       "grammar": "đếm được; It was a real bargain. / get a bargain",
+       "ex": "These sneakers were a real bargain at only two hundred thousand dong.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "a good deal",
+       "type": "Collocation",
+       "ipa": "/ə ˌɡʊd ˈdil/",
+       "stress": "a good DEAL",
+       "band": "5.5–6.5",
+       "grammar": "get + a good deal on + N",
+       "ex": "I got a good deal on these headphones.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "a great find",
+       "type": "Collocation",
+       "ipa": "/ə ˌɡreɪt ˈfaɪnd/",
+       "stress": "a great FIND",
+       "band": "7–8",
+       "grammar": "find là danh từ",
+       "ex": "This old dictionary was a great find.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "inexpensive",
+       "type": "Vocab",
+       "ipa": "/ˌɪnɪkˈspɛnsɪv/",
+       "stress": "in-ex-PEN-sive",
+       "band": "5.5–6.5",
+       "grammar": "lịch sự hơn cheap",
+       "ex": "The canteen serves inexpensive meals.",
+       "pos": "adj."
+      },
+      {
+       "w": "dirt cheap",
+       "type": "Idiom",
+       "ipa": "/ˌdɝt ˈtʃip/",
+       "stress": "dirt CHEAP",
+       "band": "7–8",
+       "grammar": "thân mật; be dirt cheap",
+       "ex": "Notebooks are dirt cheap at that market.",
+       "pos": "idm."
+      },
+      {
+       "w": "snap up",
+       "type": "Phrasal verb",
+       "ipa": "/ˌsnæp ˈʌp/",
+       "stress": "snap_UP",
+       "band": "7–8",
+       "grammar": "tách được; QK snapped /t/",
+       "ex": "Students snapped up the cheap textbooks in an hour.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "come across",
+       "type": "Phrasal verb",
+       "ipa": "/ˌkʌm əˈkrɔs/",
+       "stress": "come_a-CROSS",
+       "band": "5.5–6.5",
+       "grammar": "không tách: come across + N; QK came",
+       "ex": "I came across a great bookstore near my school.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "a bargain = món hời (đếm được) · a good deal = giá tốt · a great find = món tìm được đáng giá · inexpensive (lịch sự) · dirt cheap (thân mật) · snap up = vồ mua ngay · come across = tình cờ thấy"
+    },
+    {
+     "mean": "đắt cắt cổ",
+     "cat": "Prices & money · Giá cả, tiền bạc",
+     "items": [
+      {
+       "w": "cost an arm and a leg",
+       "type": "Idiom",
+       "ipa": "/ˌkɔst ən ˌɑrm ən ə ˈlɛɡ/",
+       "stress": "cost_an ARM_and_a LEG",
+       "band": "7–8",
+       "grammar": "chủ ngữ là đồ vật; QK cost",
+       "ex": "Braces cost an arm and a leg, so my parents saved for a year.",
+       "pos": "idm."
+      },
+      {
+       "w": "pricey",
+       "type": "Vocab",
+       "ipa": "/ˈpraɪsi/",
+       "stress": "PRI-cey",
+       "band": "5.5–6.5",
+       "grammar": "thân mật = expensive",
+       "ex": "The cafés in the mall are a bit pricey.",
+       "pos": "adj."
+      },
+      {
+       "w": "overpriced",
+       "type": "Vocab",
+       "ipa": "/ˌoʊvɚˈpraɪst/",
+       "stress": "o-ver-PRICED",
+       "band": "7–8",
+       "grammar": "-ed đọc /t/",
+       "ex": "The drinks at the cinema are overpriced.",
+       "pos": "adj."
+      },
+      {
+       "w": "sky-high prices",
+       "type": "Collocation",
+       "ipa": "/ˌskaɪˈhaɪ ˈpraɪsɪz/",
+       "stress": "sky-HIGH PRI-ces",
+       "band": "7–8",
+       "grammar": "số nhiều",
+       "ex": "Airports have sky-high prices for food.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "a price tag",
+       "type": "Collocation",
+       "ipa": "/ə ˈpraɪs ˌtæɡ/",
+       "stress": "a PRICE tag",
+       "band": "5.5–6.5",
+       "grammar": "with a price tag of + tiền",
+       "ex": "The phone comes with a huge price tag.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "break the bank",
+       "type": "Idiom",
+       "ipa": "/ˌbreɪk ðə ˈbæŋk/",
+       "stress": "break the BANK",
+       "band": "7–8",
+       "grammar": "hay dùng phủ định: won't break the bank",
+       "ex": "A good toothbrush won't break the bank.",
+       "pos": "idm."
+      }
+     ],
+     "note": "cost an arm and a leg (chủ ngữ là đồ vật) · break the bank (hay dùng phủ định) · pricey (thân mật) · overpriced = đắt hơn giá trị · sky-high prices · a price tag"
+    },
+    {
+     "mean": "vung tiền, chi nhiều",
+     "cat": "Prices & money · Giá cả, tiền bạc",
+     "items": [
+      {
+       "w": "splash out on",
+       "type": "Phrasal verb",
+       "ipa": "/ˌsplæʃ ˈaʊt ɑn/",
+       "stress": "splash_OUT_on",
+       "band": "7–8",
+       "grammar": "splash out on + N; QK splashed /t/",
+       "ex": "I splashed out on a new backpack after my midterm test.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "splurge",
+       "type": "Vocab",
+       "ipa": "/splɝdʒ/",
+       "stress": "SPLURGE",
+       "band": "7–8",
+       "grammar": "splurge on + N",
+       "ex": "I splurged on concert tickets last month.",
+       "pos": "verb"
+      },
+      {
+       "w": "fork out",
+       "type": "Phrasal verb",
+       "ipa": "/ˌfɔrk ˈaʊt/",
+       "stress": "fork_OUT",
+       "band": "7–8",
+       "grammar": "fork out + tiền + for / on + N",
+       "ex": "My parents forked out a lot for my braces.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "spend a fortune",
+       "type": "Collocation",
+       "ipa": "/ˌspɛnd ə ˈfɔrtʃən/",
+       "stress": "spend_a FOR-tune",
+       "band": "5.5–6.5",
+       "grammar": "spend a fortune on + N; QK spent",
+       "ex": "Some teens spend a fortune on sneakers.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "go on a shopping spree",
+       "type": "Collocation",
+       "ipa": "/ˌɡoʊ ɑn ə ˈʃɑpɪŋ ˌspri/",
+       "stress": "go_on_a SHOP-ping spree",
+       "band": "7–8",
+       "grammar": "QK went",
+       "ex": "After the exam, we went on a shopping spree.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "splash out on = chi cho món mình thích (vui) · fork out = phải chi (không muốn) · splurge (V) · spend a fortune · go on a shopping spree"
+    },
+    {
+     "mean": "tiêu trong khả năng, tiết kiệm",
+     "cat": "Prices & money · Giá cả, tiền bạc",
+     "items": [
+      {
+       "w": "live within my means",
+       "type": "Idiom",
+       "ipa": "/ˌlɪv wɪˌðɪn maɪ ˈminz/",
+       "stress": "live with-IN my MEANS",
+       "band": "7–8",
+       "grammar": "live within + my / your / their + means",
+       "ex": "As a student, I try to live within my means.",
+       "pos": "idm."
+      },
+      {
+       "w": "economize",
+       "type": "Vocab",
+       "ipa": "/ɪˈkɑnəˌmaɪz/",
+       "stress": "e-CON-o-mize",
+       "band": "7–8",
+       "grammar": "Anh: economise; economize on + N",
+       "ex": "We economize on snacks during exam season.",
+       "pos": "verb"
+      },
+      {
+       "w": "save up (for)",
+       "type": "Phrasal verb",
+       "ipa": "/ˌseɪv ˈʌp/",
+       "stress": "save_UP",
+       "band": "4–5",
+       "grammar": "save up for + N",
+       "ex": "I'm saving up for a new laptop.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "put aside",
+       "type": "Phrasal verb",
+       "ipa": "/ˌpʊt əˈsaɪd/",
+       "stress": "put_a-SIDE",
+       "band": "5.5–6.5",
+       "grammar": "tách được: put some money aside",
+       "ex": "I put aside fifty thousand dong every week.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "stick to a budget",
+       "type": "Collocation",
+       "ipa": "/ˌstɪk tu ə ˈbʌdʒɪt/",
+       "stress": "stick to_a BUD-get",
+       "band": "5.5–6.5",
+       "grammar": "QK stuck",
+       "ex": "I try to stick to a budget every month.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "tighten my belt",
+       "type": "Idiom",
+       "ipa": "/ˌtaɪtən maɪ ˈbɛlt/",
+       "stress": "TIGHT-en my BELT",
+       "band": "7–8",
+       "grammar": "tighten my / our + belt",
+       "ex": "We had to tighten our belts after Tet.",
+       "pos": "idm."
+      }
+     ],
+     "note": "live within my means = không tiêu quá số tiền có · economize (trang trọng) · save up for / put aside = để dành · stick to a budget · tighten my belt = thắt lưng buộc bụng"
+    },
+    {
+     "mean": "đáng đồng tiền",
+     "cat": "Prices & money · Giá cả, tiền bạc",
+     "items": [
+      {
+       "w": "value for money",
+       "type": "Collocation",
+       "ipa": "/ˌvælju fɚ ˈmʌni/",
+       "stress": "VAL-ue for MON-ey",
+       "band": "5.5–6.5",
+       "grammar": "không đếm được; good value for money",
+       "ex": "This school bag is good value for money because it lasts for years.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "value for money: không đếm được · good / great value for money"
+    },
+    {
+     "mean": "chọn",
+     "cat": "Prices & money · Giá cả, tiền bạc",
+     "items": [
+      {
+       "w": "go for",
+       "type": "Phrasal verb",
+       "ipa": "/ˈɡoʊ fɚ/",
+       "stress": "GO for",
+       "band": "5.5–6.5",
+       "grammar": "không tách: go for + N",
+       "ex": "In the end, I went for the cheaper one.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "pick",
+       "type": "Vocab",
+       "ipa": "/pɪk/",
+       "stress": "PICK",
+       "band": "4–5",
+       "grammar": "= choose, thân mật",
+       "ex": "Pick any color you like.",
+       "pos": "verb"
+      },
+      {
+       "w": "opt for",
+       "type": "Phrasal verb",
+       "ipa": "/ˈɑpt fɚ/",
+       "stress": "OPT for",
+       "band": "7–8",
+       "grammar": "trang trọng; opt for + N",
+       "ex": "Many students opt for online shopping.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "make up my mind",
+       "type": "Idiom",
+       "ipa": "/ˌmeɪk ʌp maɪ ˈmaɪnd/",
+       "stress": "make_up my MIND",
+       "band": "5.5–6.5",
+       "grammar": "make up my / your + mind",
+       "ex": "I couldn't make up my mind, so I bought nothing.",
+       "pos": "idm."
+      },
+      {
+       "w": "spoiled for choice",
+       "type": "Idiom",
+       "ipa": "/ˌspɔɪld fɚ ˈtʃɔɪs/",
+       "stress": "spoiled for CHOICE",
+       "band": "7–8",
+       "grammar": "be spoiled for choice (Anh: spoilt)",
+       "ex": "In a big mall, you're spoiled for choice.",
+       "pos": "idm."
+      }
+     ],
+     "note": "pick (thân mật) · go for · opt for (trang trọng) · make up my mind = quyết định · spoiled for choice = nhiều quá khó chọn"
+    },
+    {
+     "mean": "đang giảm giá, đợt giảm giá",
+     "cat": "Deals & customer service · Khuyến mãi, chăm sóc khách",
+     "items": [
+      {
+       "w": "on sale",
+       "type": "Collocation",
+       "ipa": "/ɑn ˈseɪl/",
+       "stress": "on SALE",
+       "band": "5.5–6.5",
+       "grammar": "be on sale; Anh: in the sale",
+       "ex": "These shoes are on sale this weekend."
+      },
+      {
+       "w": "a special offer",
+       "type": "Collocation",
+       "ipa": "/ə ˌspɛʃəl ˈɔfɚ/",
+       "stress": "a SPE-cial OF-fer",
+       "band": "5.5–6.5",
+       "grammar": "đếm được",
+       "ex": "There's a special offer on notebooks this week.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "a clearance sale",
+       "type": "Collocation",
+       "ipa": "/ə ˈklɪrəns ˌseɪl/",
+       "stress": "a CLEAR-ance sale",
+       "band": "7–8",
+       "grammar": "đếm được",
+       "ex": "The store is having a clearance sale.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "mark down",
+       "type": "Phrasal verb",
+       "ipa": "/ˌmɑrk ˈdaʊn/",
+       "stress": "mark DOWN",
+       "band": "7–8",
+       "grammar": "thường bị động: be marked down",
+       "ex": "All winter jackets are marked down by thirty percent.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "on sale (Mỹ) = in the sale (Anh) · a special offer · a clearance sale = xả hàng · mark down = hạ giá (bị động)"
+    },
+    {
+     "mean": "nửa giá",
+     "cat": "Deals & customer service · Khuyến mãi, chăm sóc khách",
+     "items": [
+      {
+       "w": "half price",
+       "type": "Collocation",
+       "ipa": "/ˌhæf ˈpraɪs/",
+       "stress": "half PRICE",
+       "band": "5.5–6.5",
+       "grammar": "at half price / be half price",
+       "ex": "I bought this jacket at half price.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "at half price / be half price (không có a)"
+    },
+    {
+     "mean": "sự giảm giá",
+     "cat": "Deals & customer service · Khuyến mãi, chăm sóc khách",
+     "items": [
+      {
+       "w": "a discount",
+       "type": "Vocab",
+       "ipa": "/ə ˈdɪskaʊnt/",
+       "stress": "a DIS-count",
+       "band": "4–5",
+       "grammar": "get a ten percent discount on + N",
+       "ex": "Students get a ten percent discount on books.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "a discount on + N · a 10% discount"
+    },
+    {
+     "mean": "tiền hoàn lại",
+     "cat": "Deals & customer service · Khuyến mãi, chăm sóc khách",
+     "items": [
+      {
+       "w": "a refund",
+       "type": "Vocab",
+       "ipa": "/ə ˈriˌfʌnd/",
+       "stress": "a RE-fund",
+       "band": "5.5–6.5",
+       "grammar": "ask for / get a refund; động từ re-FUND",
+       "ex": "I asked for a refund because the headphones didn't work.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "get my money back",
+       "type": "Collocation",
+       "ipa": "/ˌɡɛt maɪ ˈmʌni ˌbæk/",
+       "stress": "get my MON-ey BACK",
+       "band": "5.5–6.5",
+       "grammar": "QK got",
+       "ex": "The store let me get my money back.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "a refund (N, nhấn RE) · re-FUND (V) · get my money back = được trả tiền lại"
+    },
+    {
+     "mean": "hóa đơn",
+     "cat": "Deals & customer service · Khuyến mãi, chăm sóc khách",
+     "items": [
+      {
+       "w": "a receipt",
+       "type": "Vocab",
+       "ipa": "/ə rɪˈsit/",
+       "stress": "a re-CEIPT",
+       "band": "5.5–6.5",
+       "grammar": "keep the receipt",
+       "ex": "Keep the receipt in case you want to return it.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "receipt: chữ p câm /rɪˈsit/"
+    },
+    {
+     "mean": "đổi / trả hàng",
+     "cat": "Deals & customer service · Khuyến mãi, chăm sóc khách",
+     "items": [
+      {
+       "w": "exchange",
+       "type": "Vocab",
+       "ipa": "/ɪksˈtʃeɪndʒ/",
+       "stress": "ex-CHANGE",
+       "band": "5.5–6.5",
+       "grammar": "exchange + N + for + N",
+       "ex": "Can I exchange this shirt for a bigger size?",
+       "pos": "verb"
+      },
+      {
+       "w": "take back",
+       "type": "Phrasal verb",
+       "ipa": "/ˌteɪk ˈbæk/",
+       "stress": "take BACK",
+       "band": "5.5–6.5",
+       "grammar": "tách được: take it back",
+       "ex": "The shoes were too small, so I took them back.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "exchange A for B = đổi lấy món khác · take back = đem trả lại"
+    },
+    {
+     "mean": "hết hàng; bán chạy",
+     "cat": "Deals & customer service · Khuyến mãi, chăm sóc khách",
+     "items": [
+      {
+       "w": "sold out",
+       "type": "Vocab",
+       "ipa": "/ˌsoʊld ˈaʊt/",
+       "stress": "sold OUT",
+       "band": "5.5–6.5",
+       "grammar": "be sold out",
+       "ex": "The new sneakers were sold out in two hours.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "in demand",
+       "type": "Collocation",
+       "ipa": "/ˌɪn dɪˈmænd/",
+       "stress": "in de-MAND",
+       "band": "7–8",
+       "grammar": "be in demand",
+       "ex": "Electric toothbrushes are in demand right now."
+      },
+      {
+       "w": "catch on",
+       "type": "Phrasal verb",
+       "ipa": "/ˌkætʃ ˈɑn/",
+       "stress": "catch_ON",
+       "band": "7–8",
+       "grammar": "không tân ngữ; QK caught",
+       "ex": "Cashless payment has really caught on in Vietnam.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "sell like hot cakes",
+       "type": "Idiom",
+       "ipa": "/ˌsɛl laɪk ˌhɑt ˈkeɪks/",
+       "stress": "sell like hot CAKES",
+       "band": "7–8",
+       "grammar": "QK sold",
+       "ex": "The new sneakers sold like hot cakes.",
+       "pos": "idm."
+      }
+     ],
+     "note": "sold out = đã bán hết · in demand = nhiều người muốn mua · catch on = trở nên phổ biến · sell like hot cakes = bán đắt như tôm tươi"
+    },
+    {
+     "mean": "thẻ thành viên tích điểm",
+     "cat": "Deals & customer service · Khuyến mãi, chăm sóc khách",
+     "items": [
+      {
+       "w": "a loyalty card",
+       "type": "Collocation",
+       "ipa": "/ə ˈlɔɪəlti ˌkɑrd/",
+       "stress": "a LOY-al-ty card",
+       "band": "7–8",
+       "grammar": "đếm được; use / show + a loyalty card",
+       "ex": "With a loyalty card, you earn points every time you shop.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "a loyalty card: use / show + a loyalty card"
+    },
+    {
+     "mean": "xếp hàng",
+     "cat": "Deals & customer service · Khuyến mãi, chăm sóc khách",
+     "items": [
+      {
+       "w": "wait in line",
+       "type": "Collocation",
+       "ipa": "/ˌweɪt ɪn ˈlaɪn/",
+       "stress": "wait_in LINE",
+       "band": "5.5–6.5",
+       "grammar": "wait in line for + N",
+       "ex": "We waited in line for twenty minutes to pay.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "wait in line (Mỹ) = queue (Anh)"
+    },
+    {
+     "mean": "phàn nàn; dịch vụ khách hàng",
+     "cat": "Deals & customer service · Khuyến mãi, chăm sóc khách",
+     "items": [
+      {
+       "w": "complain about",
+       "type": "Collocation",
+       "ipa": "/kəmˈpleɪn əˌbaʊt/",
+       "stress": "com-PLAIN a-bout",
+       "band": "5.5–6.5",
+       "grammar": "complain (to sb) about + N; danh từ a complaint",
+       "ex": "Some shoppers complained about the long lines.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "customer service",
+       "type": "Collocation",
+       "ipa": "/ˌkʌstəmɚ ˈsɝvɪs/",
+       "stress": "CUS-tom-er SER-vice",
+       "band": "5.5–6.5",
+       "grammar": "không đếm được",
+       "ex": "The customer service at this pharmacy is excellent.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "complain about + N (danh từ a complaint) · customer service = bộ phận / chất lượng phục vụ"
+    },
+    {
+     "mean": "trung tâm mua sắm",
+     "cat": "Shops & places · Cửa hàng, nơi chốn",
+     "items": [
+      {
+       "w": "a shopping mall",
+       "type": "Collocation",
+       "ipa": "/ə ˈʃɑpɪŋ ˌmɔl/",
+       "stress": "a SHOP-ping mall",
+       "band": "4–5",
+       "grammar": "đếm được; at the mall",
+       "ex": "There is a huge shopping mall near my house.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "shopping mall (Mỹ) = shopping centre (Anh)"
+    },
+    {
+     "mean": "chợ ngoài trời; đồ cũ",
+     "cat": "Shops & places · Cửa hàng, nơi chốn",
+     "items": [
+      {
+       "w": "an outdoor market",
+       "type": "Collocation",
+       "ipa": "/ən ˌaʊtˈdɔr ˈmɑrkɪt/",
+       "stress": "an OUT-door MAR-ket",
+       "band": "4–5",
+       "grammar": "đếm được",
+       "ex": "We buy fresh fruit at an outdoor market every Sunday.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "second-hand clothes",
+       "type": "Collocation",
+       "ipa": "/ˌsɛkəndˈhænd ˈkloʊz/",
+       "stress": "sec-ond-HAND CLOTHES",
+       "band": "5.5–6.5",
+       "grammar": "clothes /kloʊz/, luôn số nhiều",
+       "ex": "Second-hand clothes are popular with students.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "an outdoor market · second-hand clothes = quần áo cũ, hay bán ở chợ"
+    },
+    {
+     "mean": "cửa hàng tiện lợi",
+     "cat": "Shops & places · Cửa hàng, nơi chốn",
+     "items": [
+      {
+       "w": "a convenience store",
+       "type": "Collocation",
+       "ipa": "/ə kənˈvinjəns ˌstɔr/",
+       "stress": "a con-VEN-ience store",
+       "band": "5.5–6.5",
+       "grammar": "đếm được",
+       "ex": "I buy a drink at the convenience store before class.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "a convenience store (con-VEN-ience)"
+    },
+    {
+     "mean": "chi nhánh",
+     "cat": "Shops & places · Cửa hàng, nơi chốn",
+     "items": [
+      {
+       "w": "a branch",
+       "type": "Vocab",
+       "ipa": "/ə ˈbræntʃ/",
+       "stress": "a BRANCH",
+       "band": "5.5–6.5",
+       "grammar": "a new branch of + tên",
+       "ex": "A new branch of the bookstore has just opened in Thu Duc.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "a branch of + tên cửa hàng / ngân hàng"
+    },
+    {
+     "mean": "tầng trệt",
+     "cat": "Shops & places · Cửa hàng, nơi chốn",
+     "items": [
+      {
+       "w": "the first floor",
+       "type": "Collocation",
+       "ipa": "/ðə ˈfɝst ˈflɔr/",
+       "stress": "the FIRST FLOOR",
+       "band": "4–5",
+       "grammar": "Mỹ: first floor = tầng trệt; second floor = lầu 1",
+       "ex": "The pharmacy is on the first floor, next to the entrance.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "the first floor (Mỹ) = the ground floor (Anh)"
+    },
+    {
+     "mean": "bãi giữ xe nhiều tầng",
+     "cat": "Shops & places · Cửa hàng, nơi chốn",
+     "items": [
+      {
+       "w": "a parking garage",
+       "type": "Collocation",
+       "ipa": "/ə ˈpɑrkɪŋ ɡəˌrɑʒ/",
+       "stress": "a PARK-ing ga-RAGE",
+       "band": "5.5–6.5",
+       "grammar": "đếm được",
+       "ex": "The mall has a big parking garage for motorbikes.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "a parking garage (Mỹ) = a multi-storey car park (Anh)"
+    },
+    {
+     "mean": "phòng thử đồ; mặc thử",
+     "cat": "Shops & places · Cửa hàng, nơi chốn",
+     "items": [
+      {
+       "w": "a fitting room",
+       "type": "Collocation",
+       "ipa": "/ə ˈfɪɾɪŋ ˌrum/",
+       "stress": "a FIT-ting room",
+       "band": "5.5–6.5",
+       "grammar": "đếm được; in the fitting room",
+       "ex": "You can try the jeans on in the fitting room.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "try on",
+       "type": "Phrasal verb",
+       "ipa": "/ˌtraɪ ˈɑn/",
+       "stress": "try_ON",
+       "band": "4–5",
+       "grammar": "tách được: try it on",
+       "ex": "Can I try these jeans on?",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "a fitting room (Mỹ) = a changing room (Anh) · try on = mặc thử (tách được: try it on)"
+    },
+    {
+     "mean": "quà lưu niệm",
+     "cat": "Shops & places · Cửa hàng, nơi chốn",
+     "items": [
+      {
+       "w": "souvenirs",
+       "type": "Vocab",
+       "ipa": "/ˌsuvəˈnɪrz/",
+       "stress": "sou-ve-NIRS",
+       "band": "5.5–6.5",
+       "grammar": "đếm được; buy souvenirs for + người",
+       "ex": "Tourists buy souvenirs at Ben Thanh Market.",
+       "pos": "noun"
+      }
+     ],
+     "note": "souvenirs: thường số nhiều; buy souvenirs for + người"
+    },
+    {
+     "mean": "giờ mở cửa",
+     "cat": "Shops & places · Cửa hàng, nơi chốn",
+     "items": [
+      {
+       "w": "opening hours",
+       "type": "Collocation",
+       "ipa": "/ˈoʊpənɪŋ ˌaʊɚz/",
+       "stress": "O-pen-ing HOURS",
+       "band": "5.5–6.5",
+       "grammar": "số nhiều",
+       "ex": "Check the opening hours before you go.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "opening hours: luôn số nhiều"
+    },
+    {
+     "mean": "công trình nổi tiếng",
+     "cat": "Shops & places · Cửa hàng, nơi chốn",
+     "items": [
+      {
+       "w": "a landmark",
+       "type": "Vocab",
+       "ipa": "/ə ˈlændˌmɑrk/",
+       "stress": "a LAND-mark",
+       "band": "7–8",
+       "grammar": "đếm được",
+       "ex": "Ben Thanh Market is a famous landmark in Saigon.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "a landmark: dễ nhận ra, ai cũng biết"
+    },
+    {
+     "mean": "bàn chải điện",
+     "cat": "Dental care · Chăm sóc răng",
+     "items": [
+      {
+       "w": "an electric toothbrush",
+       "type": "Collocation",
+       "ipa": "/ən ɪˈlɛktrɪk ˈtuθˌbrʌʃ/",
+       "stress": "an e-LEC-tric TOOTH-brush",
+       "band": "5.5–6.5",
+       "grammar": "đếm được",
+       "ex": "My dentist told me to switch to an electric toothbrush.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "an electric toothbrush (đếm được)"
+    },
+    {
+     "mean": "kem đánh răng làm trắng",
+     "cat": "Dental care · Chăm sóc răng",
+     "items": [
+      {
+       "w": "whitening toothpaste",
+       "type": "Collocation",
+       "ipa": "/ˈwaɪtənɪŋ ˈtuθˌpeɪst/",
+       "stress": "WHIT-en-ing TOOTH-paste",
+       "band": "7–8",
+       "grammar": "không đếm được; a tube of + N",
+       "ex": "Whitening toothpaste is popular, but it can make teeth sensitive.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "whitening toothpaste: không đếm được; a tube of toothpaste"
+    },
+    {
+     "mean": "niềng răng",
+     "cat": "Dental care · Chăm sóc răng",
+     "items": [
+      {
+       "w": "braces",
+       "type": "Vocab",
+       "ipa": "/ˈbreɪsɪz/",
+       "stress": "BRAC-es",
+       "band": "5.5–6.5",
+       "grammar": "luôn số nhiều; wear / get braces",
+       "ex": "Many teenagers wear braces to straighten their teeth.",
+       "pos": "noun"
+      }
+     ],
+     "note": "braces: luôn số nhiều; wear / get braces"
+    },
+    {
+     "mean": "nhà thuốc",
+     "cat": "Dental care · Chăm sóc răng",
+     "items": [
+      {
+       "w": "a pharmacy",
+       "type": "Vocab",
+       "ipa": "/ə ˈfɑrməsi/",
+       "stress": "a PHAR-ma-cy",
+       "band": "5.5–6.5",
+       "grammar": "đếm được; at the pharmacy",
+       "ex": "There is a pharmacy on the first floor of the mall.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "a pharmacy (Mỹ) = a chemist's (Anh)"
+    },
+    {
+     "mean": "răng ê buốt",
+     "cat": "Dental care · Chăm sóc răng",
+     "items": [
+      {
+       "w": "sensitive teeth",
+       "type": "Collocation",
+       "ipa": "/ˌsɛnsətɪv ˈtiθ/",
+       "stress": "SEN-si-tive TEETH",
+       "band": "5.5–6.5",
+       "grammar": "số nhiều; have sensitive teeth",
+       "ex": "If you have sensitive teeth, avoid whitening toothpaste.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "sensitive teeth: số nhiều (tooth → teeth)"
+    },
+    {
+     "mean": "món nhất định phải có",
+     "cat": "Feelings about buying · Cảm xúc khi mua",
+     "items": [
+      {
+       "w": "a must-have",
+       "type": "Vocab",
+       "ipa": "/ə ˈmʌst ˌhæv/",
+       "stress": "a MUST-have",
+       "band": "7–8",
+       "grammar": "đếm được; a must-have for + người",
+       "ex": "An electric toothbrush is a must-have for anyone with braces.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "a must-have (N) · a must-have item"
+    },
+    {
+     "mean": "đáng từng đồng",
+     "cat": "Feelings about buying · Cảm xúc khi mua",
+     "items": [
+      {
+       "w": "worth every penny",
+       "type": "Idiom",
+       "ipa": "/ˌwɝθ ˌɛvri ˈpɛni/",
+       "stress": "worth_EV-ery PEN-ny",
+       "band": "7–8",
+       "grammar": "be worth every penny",
+       "ex": "It was expensive, but it was worth every penny.",
+       "pos": "idm."
+      },
+      {
+       "w": "money well spent",
+       "type": "Collocation",
+       "ipa": "/ˌmʌni ˌwɛl ˈspɛnt/",
+       "stress": "MON-ey well SPENT",
+       "band": "7–8",
+       "grammar": "It was money well spent.",
+       "ex": "My English course was money well spent.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "worth every penny (idiom) · money well spent (collocation): cùng nghĩa, đều dùng sau It was…"
+    },
+    {
+     "mean": "đắt vô lý, \"chặt chém\"",
+     "cat": "Feelings about buying · Cảm xúc khi mua",
+     "items": [
+      {
+       "w": "a rip-off",
+       "type": "Vocab",
+       "ipa": "/ə ˈrɪp ˌɔf/",
+       "stress": "a RIP-off",
+       "band": "7–8",
+       "grammar": "đếm được; It's a total rip-off!",
+       "ex": "Twenty dollars for a phone case is a total rip-off.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "a rip-off: thân mật, không dùng trong văn viết"
+    },
+    {
+     "mean": "hối tiếc",
+     "cat": "Feelings about buying · Cảm xúc khi mua",
+     "items": [
+      {
+       "w": "regret",
+       "type": "Vocab",
+       "ipa": "/rɪˈɡrɛt/",
+       "stress": "re-GRET",
+       "band": "5.5–6.5",
+       "grammar": "regret + V-ing / N; QK regretted /ɪd/",
+       "ex": "I regret buying those cheap headphones.",
+       "pos": "verb"
+      }
+     ],
+     "note": "regret + V-ing (việc đã làm) · QK regretted /ɪd/"
+    },
+    {
+     "mean": "rất hài lòng với",
+     "cat": "Feelings about buying · Cảm xúc khi mua",
+     "items": [
+      {
+       "w": "delighted with",
+       "type": "Collocation",
+       "ipa": "/dɪˈlaɪɾɪd wɪð/",
+       "stress": "de-LIGHT-ed with",
+       "band": "5.5–6.5",
+       "grammar": "be delighted with + N; -ed đọc /ɪd/",
+       "ex": "I was delighted with my new glasses.",
+       "pos": "adj. phr."
+      },
+      {
+       "w": "pleased",
+       "type": "Vocab",
+       "ipa": "/plizd/",
+       "stress": "PLEASED",
+       "band": "4–5",
+       "grammar": "be pleased with + N; -ed /d/",
+       "ex": "I'm pleased with my new glasses.",
+       "pos": "adj."
+      }
+     ],
+     "note": "delighted with = rất vui (mạnh) · pleased with = hài lòng (nhẹ hơn)"
+    },
+    {
+     "mean": "thất vọng về",
+     "cat": "Feelings about buying · Cảm xúc khi mua",
+     "items": [
+      {
+       "w": "disappointed with",
+       "type": "Collocation",
+       "ipa": "/ˌdɪsəˈpɔɪntɪd wɪð/",
+       "stress": "dis-ap-POINT-ed with",
+       "band": "5.5–6.5",
+       "grammar": "be disappointed with + N",
+       "ex": "I was disappointed with the quality of the jacket.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "disappointed with + đồ vật / about + việc"
+    },
+    {
+     "mean": "bị cám dỗ, muốn (làm gì)",
+     "cat": "Feelings about buying · Cảm xúc khi mua",
+     "items": [
+      {
+       "w": "be tempted to",
+       "type": "Collocation",
+       "ipa": "/bi ˈtɛmptɪd tu/",
+       "stress": "be TEMPT-ed to",
+       "band": "7–8",
+       "grammar": "be tempted to + V",
+       "ex": "I was tempted to buy it, but I walked away.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "talk (sb) into",
+       "type": "Phrasal verb",
+       "ipa": "/ˌtɔk ˈɪntu/",
+       "stress": "talk_IN-to",
+       "band": "7–8",
+       "grammar": "talk + sb + into + V-ing",
+       "ex": "My friend talked me into buying a matching bag.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "be tempted to + V = tự mình muốn · talk (sb) into + V-ing = người khác thuyết phục mình"
     }
    ]
   }
