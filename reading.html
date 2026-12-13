@@ -162,16 +162,51 @@ mark.h.c2 sup{background:linear-gradient(135deg,var(--f3,#2e8b57),var(--f2,#7ccf
 .btn.ghost{background:none;color:var(--ink);border:1px solid var(--ink)}
 .best{font-size:13px;color:var(--mut);text-align:right}
 @media(max-width:600px){.lead{grid-template-columns:1fr}.test{grid-template-columns:48px minmax(0,1fr)}.test .n{font-size:40px}.test .n.ft{font-size:20px}.test .go{grid-column:1/-1}.test .go .btn{width:100%}}
+.guide,.struct{margin-top:34px}
+.guide h2,.struct h2{font-size:26px;margin:0 0 12px}
+.gsteps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.gstep{display:grid;grid-template-columns:auto 1fr;gap:10px 12px;align-items:start;padding:16px;border:1px solid var(--line);border-radius:14px;background:color-mix(in srgb,var(--f1,#f80) 7%,var(--bg))}
+.gstep .btn{grid-column:1/-1;justify-self:start;min-height:40px;padding:8px 16px}
+.gstep p{margin:4px 0 0;font-size:14px;color:var(--mut);line-height:1.5}.gstep p b{color:var(--ink)}
+.gnum{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#fff;background:linear-gradient(135deg,var(--f1,#f80),var(--f2,#c40))}
+.gstep.done{opacity:.75}.gstep.done .gnum{background:#2e9d5b}
+.gstep.lock{opacity:.5}.gstep.lock .btn{pointer-events:none}
+.sh p{margin:-6px 0 14px;color:var(--mut);font-size:14px}
+.facts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.facts div{padding:12px;border-radius:12px;border:1px solid var(--line);text-align:center}
+.facts b{display:block;font-size:24px;font-weight:800;color:var(--f1,var(--red))}.facts span{font-size:13px;color:var(--mut)}
+.lvls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}
+.lvl{padding:12px;border:1px solid var(--line);border-radius:12px}.lh{display:flex;justify-content:space-between;gap:8px;font-size:14px}.lh span{color:var(--mut)}
+.lbar,.tbar{height:8px;border-radius:8px;background:color-mix(in srgb,var(--ink) 10%,transparent);margin:8px 0;overflow:hidden}
+.lbar i,.tbar i{display:block;height:100%;border-radius:8px;background:linear-gradient(90deg,var(--f2,#fc6),var(--f1,#f80))}
+.lvl p{margin:0;font-size:14px}
+.sx{border:1px solid var(--line);border-radius:12px;padding:0 14px;margin-top:10px}
+.sx summary{cursor:pointer;padding:12px 0;font-size:16px;list-style-position:inside}
+.sx[open] summary{border-bottom:1px solid var(--line);margin-bottom:10px}
+.tt{display:grid;gap:6px}
+.trow{display:grid;grid-template-columns:28px 190px minmax(0,1fr) 130px;gap:10px;align-items:center;padding:8px;border-radius:10px;color:inherit;text-decoration:none;font-size:14px}
+.trow:hover{background:color-mix(in srgb,var(--f1,#f80) 10%,transparent)}
+.tg{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:13px;color:#fff;background:linear-gradient(135deg,var(--f1,#f80),var(--f2,#c40))}
+.to{font-size:12px;color:var(--mut);text-align:right}
+.note2{font-size:14px;color:var(--mut);margin:10px 0}.note2 b{color:var(--ink)}
+.topics{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.tp{padding:12px;border:1px solid var(--line);border-radius:12px;font-size:14px}.tph{display:flex;justify-content:space-between}.tph span{color:var(--f1,var(--red));font-weight:800}
+.tp p{margin:4px 0;color:var(--mut)}.tp .tv b{color:var(--ink);font-weight:600}
+.wk2{margin:0 0 12px;padding-left:20px;columns:2;font-size:14px}.wk2 li{margin:3px 0;break-inside:avoid}
+.lead ul.lb{margin:8px 0 0;padding-left:20px;line-height:1.7}.lead ul.lb b{color:var(--ink)}
+@media(max-width:700px){.gsteps,.lvls{grid-template-columns:1fr}.facts{grid-template-columns:repeat(2,1fr)}.trow{grid-template-columns:28px 1fr}.trow .tr{grid-column:2}.trow .to{display:none}.wk2{columns:1}}
 </style>
 <main id="vHome" class="band">
   <section class="lead">
     <div>
       <h1 class="chrometext">Phòng luyện <span class="juice">Reading</span></h1>
-      <p>Làm bài như thi trên máy: passage bên trái, câu hỏi bên phải, 20 phút mỗi bài. Nộp bài để xem đáp án và tư duy giải, gắn mã lỗi cho câu sai, rồi làm tiếp đề Actual Test cùng dạng trên IMate.</p>
+      <ul class="lb"><li>Làm như <b>thi trên máy</b>: passage trái, câu hỏi phải, <b>20 phút/bài</b></li><li>Nộp bài → <b>đáp án + tư duy giải</b>, gắn <b>mã lỗi</b> cho câu sai</li><li>Làm tiếp <b>Actual Test cùng dạng</b> trên IMate</li></ul>
     </div>
     <svg class="mascot" id="mascotSvg" viewBox="0 0 300 260" aria-hidden="true"></svg>
     <div class="rule" id="stats"></div>
   </section>
+  <section class="guide" id="guide"></section>
+  <section class="struct" id="struct"></section>
   <div class="tests" id="tests"></div>
   <p class="meta" id="saveNote" style="color:var(--mut);font-size:13px"></p>
 </main>
@@ -299,7 +334,7 @@ let prof='',uid=null,nick='',attempts={},people={},cur=null,tick=null,left=0,sho
    users/{uid}.reading = { <attemptId>: {test, correct, total, at, secs, ans, err} } */
 let MEMBERS=[];const membersReady=fetch('data/reading.json',{cache:'no-cache'}).then(x=>x.ok?x.json():{}).then(j=>{MEMBERS=(j.members||[]).map(e=>e.toLowerCase())}).catch(()=>{});
 function C(){return window.Cloud&&window.Cloud.enabled?window.Cloud:null}
-window.__RL={attempts:()=>attempts[uid]||[]};
+window.__RL={attempts:()=>attempts[uid]||[],uid:()=>uid};
 function onCloud(user,profile){
   uid=user?user.uid:null; prof=user?(user.displayName||user.email||''):''; nick='';
   people={};attempts={};
@@ -354,7 +389,7 @@ const GROUPS2=[
 const blocksOf=t=>t.parts?t.parts.flatMap(p=>p.blocks):t.blocks;
 const isFull=t=>!!t.full;
 function renderHome(){
-  if(!uid){$('stats').innerHTML='';$('tests').innerHTML='<p class="empty" style="color:var(--mut)">Đăng nhập bằng Gmail (nút góc trên) để vào phòng luyện.</p>';return}
+  if(!uid){try{window.__renderGuide&&window.__renderGuide()}catch(_){}$('stats').innerHTML='';$('tests').innerHTML='<p class="empty" style="color:var(--mut)">Đăng nhập bằng Gmail (nút góc trên) để vào phòng luyện.</p>';return}
   const mine=attempts[uid]||[];const done=new Set(mine.map(a=>a.test));
   const fulls=mine.filter(a=>a.total===40),lone=mine.filter(a=>a.total!==40);
   const tot=lone.reduce((s,a)=>s+a.total,0),cor=lone.reduce((s,a)=>s+a.correct,0);
@@ -372,6 +407,7 @@ function renderHome(){
   $('tests').innerHTML=GROUPS2.map(grp).join('')
     +`<section class="grp"><div class="gh"><span class="gn">6</span><div><h3>Full test</h3><p>60 phút · 40 câu · có band</p></div></div>${ix.filter(([t])=>isFull(t)).map(([t,i])=>card(t,i)).join('')}</section>`
     +`<section class="grp"><div class="gh"><span class="gn">+</span><div><h3>Bài tổng hợp (bản in 12/12)</h3><p>Mỗi bài trộn 2–3 dạng · 20 phút</p></div></div>${ix.filter(([t])=>!isFull(t)&&!t.grp).map(([t,i])=>card(t,i)).join('')}</section>`;
+  try{window.__renderGuide&&window.__renderGuide()}catch(_){}
 }
 $('tests').onclick=e=>{const b=e.target.closest('button[data-t]');if(b)start(+b.dataset.t)};
 
@@ -557,7 +593,7 @@ function drawTree(){const box=$('rtree'),side=$('rside');
     s+=`<text x="${ex}" y="${ey-50}" text-anchor="middle" font-family="Unbounded,sans-serif" font-weight="800" font-size="11" fill="${ink}">${b.t}${b.now?' ●':''}</text><text x="${ex}" y="${ey-37}" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="700" font-size="10.5" fill="${ink}" opacity=".65">Tuần ${b.a}${b.e>b.a?'–'+b.e:''} · ${dn}/${b.k.length}</text></g>`});
   box.innerHTML=s+'</svg>';
   const b=P.br[sel];side.innerHTML=`<h4>${b.t}</h4><div class="wk">Tuần ${b.a}${b.e>b.a?'–'+b.e:''} · ${fmt(b.ds)}–${fmt(b.de)}</div>${b.k.map(l=>`<button class="rtask" data-id="${l[0]}" ${l[2]?'data-auto="1"':''}><svg viewBox="-14 -20 28 34">${fruitSVG(kind,10,isDone(l),f2,cols[sel%3])}</svg><span>${l[1]}${l[3]?` <a href="${l[3]}" target="_blank" rel="noopener">mở</a>`:''}${l[2]?'<span class="auto">Tự chín khi nộp bài trên web</span>':''}</span></button>`).join('')}<p class="wk" style="margin-top:12px">Quả bạc = chưa làm · quả có màu = đã xong. Bấm quả để đánh dấu việc làm ngoài web.</p>`;}
-let saveT=null;function save(){clearTimeout(saveT);saveT=setTimeout(()=>{try{window.Cloud&&window.Cloud.user&&window.Cloud.save({roadmap:RM})}catch(_){}},600)}
+let saveT=null;function save(){try{window.__renderGuide&&window.__renderGuide()}catch(_){}clearTimeout(saveT);saveT=setTimeout(()=>{try{window.Cloud&&window.Cloud.user&&window.Cloud.save({roadmap:RM})}catch(_){}},600)}
 $('rtree').onclick=e=>{const g=e.target.closest('.rbr');if(g){sel=+g.dataset.i;drawTree()}};
 $('rside').onclick=e=>{if(e.target.closest('a'))return;const t=e.target.closest('.rtask');if(!t||t.dataset.auto)return;RM.done=RM.done||{};RM.done[t.dataset.id]=RM.done[t.dataset.id]?0:1;save();drawTree()};
 $('rGo').onclick=()=>{const v=$('rExam').value;if(!v){$('rExam').focus();return}RM={...(RM||{}),exam:v,target:$('rTarget').value,done:(RM&&RM.done)||{}};editing=false;sel=null;save();drawTree()};
@@ -565,9 +601,66 @@ $('rCancel').onclick=()=>{editing=false;drawTree()};
 const tog=v=>{$('rdraw').classList.toggle('on',v);$('rscrim').classList.toggle('on',v);if(v)drawTree()};
 $('rfab').onclick=()=>tog(true);$('rclose').onclick=()=>tog(false);$('rscrim').onclick=()=>tog(false);
 new ResizeObserver(()=>{if($('rdraw').classList.contains('on'))drawTree()}).observe($('rtree'));
-window.__setRoadmap=(user,profile)=>{RM=(profile&&profile.roadmap)||null;sel=null;$('rfab').classList.toggle('on',!!user);if($('rdraw').classList.contains('on'))drawTree()};
+window.__setRoadmap=(user,profile)=>{RM=(profile&&profile.roadmap)||null;sel=null;$('rfab').classList.toggle('on',!!user);if($('rdraw').classList.contains('on'))drawTree();try{window.__renderGuide&&window.__renderGuide()}catch(_){}};
+window.__getRoadmap=()=>RM;window.__openRoad=()=>tog(true);
 const d=new Date(Date.now()+70*day);$('rExam').value=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
 applyFruit(cur);
+}
+
+
+{
+/* ===== Onboarding steps + Reading test structure + topic suggestions ===== */
+const $=id=>document.getElementById(id);
+const T0=[['Lịch sử & khảo cổ','excavate · settlement · artefact · decline · flourish · trade route',['Fishbourne Roman Palace','Bodie ghost town','Caral','silk industry','history of the can','Maori fish hooks','clipper races']],
+ ['Động vật & sinh thái','habitat · species · predator · invasive · adapt · extinction',['bees','cane toad','sponging dolphins','dingo debate','baby mammoth','parrots']],
+ ['Tâm lý & sức khỏe','cognitive · perception · risk factor · nutrition · development',['Mondays & the heart','sense of flavour','children\'s comprehension','food deserts','growing up in New Zealand']],
+ ['Công nghệ & xã hội','automation · ethical · sustainable · urban · interaction',['toddlers & robots','dark side of the tech boom','space: robots vs humans','skyscraper farming']],
+ ['Khoa học & khám phá','hypothesis · phenomenon · orbit · emit · breakthrough',['William Gilbert & magnetism','navigation','carbon capture','Uranus']],
+ ['Kinh tế & kinh doanh','volatility · subsidy · supply chain · revenue · invest',['volatility','olive oil','aid to Africa']],
+ ['Văn hóa & nghệ thuật','composer · aesthetic · patron · heritage · movement',['classical music','garden design']]];
+const TOPICS=T0.map(([k,v,ex])=>({k,v,n:ex.length,ex:ex.join(' · ')}));
+const NT=TOPICS.reduce((s,t)=>s+t.n,0),MX=TOPICS[0].n;
+const TYPES=[
+ ['1','TFNG / YNNG','Gạch <b>chủ thể + từ giới hạn</b>; trái bài → <b>FALSE/NO</b>, thiếu thông tin → <b>NOT GIVEN</b>','Theo thứ tự'],
+ ['2','Matching headings','Tóm <b>ý chính cả đoạn</b> 5–7 chữ trước khi nhìn list; cẩn thận câu sau <b>however</b>','Không theo thứ tự'],
+ ['3','Matching information','Tìm <b>loại thông tin</b> (lý do, ví dụ, so sánh); làm câu có keyword cụ thể trước','Không theo thứ tự'],
+ ['3','Matching features','Khoanh <b>mọi lần tên xuất hiện</b>; đi theo tên, không theo câu hỏi','Không theo thứ tự'],
+ ['3','Sentence endings','Khớp cả <b>nghĩa lẫn ngữ pháp</b>; loại ending đúng ngữ pháp nhưng sai ý','Theo thứ tự'],
+ ['4','Multiple choice','Đọc <b>stem</b> trước; gán ✔ ✘ ? cho từng đáp án; cảnh giác <b>đúng một nửa</b>','Theo thứ tự'],
+ ['5','Sentence / summary / note / table / flow-chart','Đoán <b>từ loại</b> trước; chép <b>nguyên dạng</b>; đúng <b>giới hạn từ</b>','Thường theo thứ tự'],
+ ['5','Diagram label','Nhìn <b>mũi tên, nhãn sẵn có</b>; thông tin dồn 1–2 đoạn','Theo vùng'],
+ ['5','Short answer','Lấy <b>cụm ngắn nhất</b> trả lời đúng Wh-; không chép lại câu hỏi','Theo thứ tự']];
+const day=864e5;
+function windowOf(d){const m=d.getMonth()+1;return m<=4?'Tháng 1–4':m<=8?'Tháng 5–8':'Tháng 9–12'}
+function render(){
+  const RM=window.__getRoadmap?window.__getRoadmap():null,signed=!!(window.__RL&&window.__RL.uid&&window.__RL.uid());
+  if(!signed){$('guide').innerHTML='';$('struct').innerHTML='';return}
+  let s2=false;try{s2=localStorage.getItem('rl-struct')==='1'}catch(_){}
+  const s1=!!(RM&&RM.exam),s3=((window.__RL&&window.__RL.attempts())||[]).length>0;
+  const step=(n,done,title,txt,btn,act,lock)=>`<div class="gstep${done?' done':''}${lock?' lock':''}"><span class="gnum">${done?'✓':n}</span><div><b>${title}</b><p>${txt}</p></div>${btn?`<button class="btn${done?' ghost':''}" data-go="${act}">${btn}</button>`:''}</div>`;
+  $('guide').innerHTML=`<h2 class="chrometext">Bắt đầu từ đây</h2><div class="gsteps">
+    ${step(1,s1,'Trồng cây lộ trình','Nhập <b>ngày thi</b> + <b>mục tiêu</b> → cây tự chia tuần cho từng dạng.',s1?'Xem cây':'Trồng cây','tree')}
+    ${step(2,s2,'Đọc cấu trúc đề','<b>3 passage · 40 câu · 60 phút</b>, 11 dạng câu hỏi, chủ đề hay gặp.',s2?'Xem lại':'Đọc ngay','struct',!s1)}
+    ${step(3,s3,'Luyện theo dạng','Bắt đầu từ <b>nhóm 1</b>, nộp bài → quả trên cây <b>tự chín</b>.',s3?'Luyện tiếp':'Vào nhóm 1','practice',!s2)}</div>`;
+  /* structure */
+  const ex=RM&&RM.exam?new Date(RM.exam+'T00:00:00'):null;
+  const weeks=ex?Math.max(1,Math.ceil((ex-new Date())/(7*day))):0;
+  const plan=ex?(()=>{const out=[];for(let w=0;w<Math.min(weeks,20);w++){const a=TOPICS[(w*2)%TOPICS.length],b=TOPICS[(w*2+1)%TOPICS.length];out.push(`<li><b>Tuần ${w+1}</b> · ${a.k} + ${b.k}</li>`)}return out.join('')})():'';
+  $('struct').innerHTML=`<div class="sh"><h2 class="chrometext">Cấu trúc đề <span class="juice">Reading Academic</span></h2><p>Đọc 1 lần trước khi luyện · bấm từng mục để mở</p></div>
+  <div class="facts">${[['60′','không thêm giờ chép'],['3','passage, khó dần'],['40','câu · 1 điểm/câu'],['2,150–2,750','từ cả đề'],['37/40','= band 8.5']].map(([b,t])=>`<div><b>${b}</b><span>${t}</span></div>`).join('')}</div>
+  <div class="lvls">${[['Passage 1','Dễ','Mô tả, thông tin thực tế','~17′','35%'],['Passage 2','Trung bình','Giải thích, quá trình, nhiều chi tiết','~20′','65%'],['Passage 3','Khó nhất','Lập luận, <b>quan điểm tác giả</b>, từ vựng học thuật','~23′','100%']].map(([p,d,t,m,w])=>`<div class="lvl"><div class="lh"><b>${p}</b><span>${d} · ${m}</span></div><div class="lbar"><i style="width:${w}"></i></div><p>${t}</p></div>`).join('')}</div>
+  <details class="sx" open><summary><b>11 dạng câu hỏi</b> · 5 nhóm · quy tắc 1 dòng</summary><div class="tt">${TYPES.map(([g,n,r,o])=>`<a class="trow" href="#home" data-grp="${g}"><span class="tg">${g}</span><b>${n}</b><span class="tr">${r}</span><span class="to">${o}</span></a>`).join('')}</div><p class="note2">Bấm một dạng để tới <b>nhóm luyện</b> tương ứng. <b>Sai chính tả = sai</b>; vượt <b>giới hạn từ</b> = sai.</p></details>
+  <details class="sx"><summary><b>Chủ đề hay gặp</b> · từ đề thi thật gần đây</summary>
+    <div class="topics">${TOPICS.map(t=>`<div class="tp"><div class="tph"><b>${t.k}</b><span>${t.n} bài</span></div><div class="tbar"><i style="width:${t.n/MX*100}%"></i></div><p>${t.ex}</p><p class="tv">Từ vựng: <b>${t.v}</b></p></div>`).join('')}</div>
+    <p class="note2">Phân loại <b>${NT} bài Actual Test 09–12/2026</b> (đề thi thật do thí sinh nhớ lại, tổng hợp trên IMate). IELTS <b>không công bố</b> chủ đề Reading theo quý; lịch đổi đề theo quý (<b>tháng 1–4 · 5–8 · 9–12</b>) là của <b>Speaking</b>.</p></details>
+  <details class="sx"${ex?' open':''}><summary><b>Gợi ý chủ đề cho kỳ thi của bạn</b></summary>${ex?`<p class="note2">Thi <b>${ex.getDate()}/${ex.getMonth()+1}/${ex.getFullYear()}</b> (${windowOf(ex)}) · còn <b>${weeks} tuần</b>. Mỗi tuần đọc thêm <b>2 chủ đề</b>, ưu tiên chủ đề xuất hiện nhiều:</p><ul class="wk2">${plan}</ul>`:`<p class="note2">Trồng <b>cây lộ trình</b> (bước 1) để nhận gợi ý chủ đề theo tuần tới ngày thi.</p>`}</details>`;
+}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b){const g=b.dataset.go;
+  if(g==='tree')window.__openRoad&&window.__openRoad();
+  if(g==='struct'){try{localStorage.setItem('rl-struct','1')}catch(_){}$('struct').scrollIntoView({behavior:'smooth',block:'start'});render()}
+  if(g==='practice'){const x=document.querySelector('.grp');if(x)x.scrollIntoView({behavior:'smooth',block:'start'})}}
+  const r=e.target.closest('.trow');if(r){e.preventDefault();const x=[...document.querySelectorAll('.grp .gn')].find(n=>n.textContent.trim()===r.dataset.grp);if(x)x.closest('.grp').scrollIntoView({behavior:'smooth',block:'start'})}});
+window.__renderGuide=render;
 }
 
 </script>
