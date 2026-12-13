@@ -280,7 +280,7 @@ mark{background:var(--hl);color:inherit}
   <div class="rset" id="rset" style="display:none"><p style="margin:0;color:var(--mut)">Nhập ngày thi và mục tiêu, cây sẽ tự chia số tuần còn lại thành 7 nhánh. Mỗi việc là một quả; làm xong thì quả chín.</p>
     <label>Ngày thi<input type="date" id="rExam"></label>
     <label>Mục tiêu Reading<select id="rTarget"><option>7.5</option><option>8.0</option><option selected>8.5</option><option>9.0</option></select></label>
-    <button class="btn" id="rGo">Trồng cây</button></div>
+    <button class="btn" id="rGo">Trồng cây</button><button class="btn ghost" id="rCancel" style="display:none">Huỷ</button></div>
   <div class="rbody" id="rbody"><div class="rtree" id="rtree"></div><div class="rside" id="rside"></div></div>
 </aside>
 <script type="module" src="cloud.js"></script>
@@ -529,7 +529,7 @@ const BR=[
  {t:'Multiple choice',w:1,k:[['d1','Bộ luyện nhóm 4','g4'],['d2','IMate: 3 đề MCQ',0,IM('MULTIPLE_CHOICE_ONE')],['d3','IMate: 2 đề chọn nhiều',0,IM('MULTIPLE_CHOICE_MANY')]]},
  {t:'Completion',w:1,k:[['e1','Bộ luyện nhóm 5','g5'],['e2','IMate: 2 đề Summary',0,IM('SUMMARY_COMPLETION')],['e3','IMate: 1 đề Diagram',0,IM('DIAGRAM_LABEL_COMPLETION')],['e4','Study4: Collection 4 Test 9',0,S4(7038,4,9)]]},
  {t:'Full test',w:2,k:[['z1','Full Test 1','ft1'],['z2','Cambridge: 1 test trong sách'],['z3','Cambridge: test thứ 2'],['z4','Thi thử tuần cuối']]}];
-let RM=null,sel=null;
+let RM=null,sel=null,editing=false;
 const day=864e5,fmt=d=>`${d.getDate()}/${d.getMonth()+1}`;
 function plan(){const ex=new Date(RM.exam+'T00:00:00'),now=new Date(),start=new Date(now.getFullYear(),now.getMonth(),now.getDate());
   const weeks=Math.max(2,Math.ceil((ex-start)/(7*day)));const tot=BR.reduce((s,b)=>s+b.w,0);let acc=0;
@@ -537,13 +537,13 @@ function plan(){const ex=new Date(RM.exam+'T00:00:00'),now=new Date(),start=new 
     return {...b,a:a+1,e,ds,de,now:now>=ds&&now<=new Date(de.getTime()+day)}})}}
 function isDone(l){const at=(window.__RL&&window.__RL.attempts())||[];return l[2]?at.some(a=>a.test===l[2]):!!(RM.done&&RM.done[l[0]])}
 function drawTree(){const box=$('rtree'),side=$('rside');
-  if(!RM||!RM.exam){$('rmeta').innerHTML='';box.innerHTML='';side.innerHTML='';$('rbody').style.display='none';$('rset').style.display='grid';return}
+  if(!RM||!RM.exam||editing){if(!RM||!RM.exam)$('rmeta').innerHTML='';$('rbody').style.display='none';$('rset').style.display='grid';$('rGo').textContent=RM&&RM.exam?'Lưu ngày thi mới':'Trồng cây';$('rCancel').style.display=RM&&RM.exam?'':'none';return}
   $('rbody').style.display='';$('rset').style.display='none';
   const P=plan(),kind=FR[cur].kind,f1=cv('--f1'),f2=cv('--f2'),f3=cv('--f3'),ink=cv('--ink'),cols=[f1,f2,f3];
   if(sel===null){sel=Math.max(0,P.br.findIndex(b=>b.now))}
   const all=P.br.flatMap(b=>b.k),ripe=all.filter(isDone).length,left=Math.max(0,Math.ceil((P.ex-new Date())/day));
   $('rmeta').innerHTML=`<span class="rchip">Thi ${fmt(P.ex)}/${P.ex.getFullYear()}</span><span class="rchip">Còn ${left} ngày</span><span class="rchip">Mục tiêu ${RM.target}</span><span class="rchip">${ripe}/${all.length} quả chín</span><button class="rchip" id="rEdit" style="border:0;cursor:pointer">Đổi ngày thi</button>`;
-  $('rEdit').onclick=()=>{$('rbody').style.display='none';$('rset').style.display='grid';$('rExam').value=RM.exam;$('rTarget').value=RM.target};
+  $('rEdit').onclick=()=>{editing=true;$('rExam').value=RM.exam;$('rTarget').value=RM.target;drawTree()};
   const W=Math.max(320,Math.min(box.clientWidth||380,430)),cx=W/2,gap=100,H=P.br.length*gap+150;
   let s=`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><defs><linearGradient id="rtk" x1="0" x2="1"><stop offset="0" stop-color="#8e98a4"/><stop offset=".35" stop-color="#f1f4f7"/><stop offset=".6" stop-color="#b3bcc6"/><stop offset="1" stop-color="#7d8792"/></linearGradient></defs>`;
   s+=`<ellipse cx="${cx}" cy="${H-22}" rx="${W*.36}" ry="14" fill="${f3}" opacity=".25"/><path d="M${cx-18} ${H-24}C${cx-10} ${H-200},${cx+14} ${H/2},${cx-4} 50L${cx+6} 50C${cx+24} ${H/2},${cx+4} ${H-200},${cx+18} ${H-24}Z" fill="url(#rtk)" stroke="#fff"/>`;
@@ -560,7 +560,8 @@ function drawTree(){const box=$('rtree'),side=$('rside');
 let saveT=null;function save(){clearTimeout(saveT);saveT=setTimeout(()=>{try{window.Cloud&&window.Cloud.user&&window.Cloud.save({roadmap:RM})}catch(_){}},600)}
 $('rtree').onclick=e=>{const g=e.target.closest('.rbr');if(g){sel=+g.dataset.i;drawTree()}};
 $('rside').onclick=e=>{if(e.target.closest('a'))return;const t=e.target.closest('.rtask');if(!t||t.dataset.auto)return;RM.done=RM.done||{};RM.done[t.dataset.id]=RM.done[t.dataset.id]?0:1;save();drawTree()};
-$('rGo').onclick=()=>{const v=$('rExam').value;if(!v){$('rExam').focus();return}RM={...(RM||{}),exam:v,target:$('rTarget').value,done:(RM&&RM.done)||{}};sel=null;save();drawTree()};
+$('rGo').onclick=()=>{const v=$('rExam').value;if(!v){$('rExam').focus();return}RM={...(RM||{}),exam:v,target:$('rTarget').value,done:(RM&&RM.done)||{}};editing=false;sel=null;save();drawTree()};
+$('rCancel').onclick=()=>{editing=false;drawTree()};
 const tog=v=>{$('rdraw').classList.toggle('on',v);$('rscrim').classList.toggle('on',v);if(v)drawTree()};
 $('rfab').onclick=()=>tog(true);$('rclose').onclick=()=>tog(false);$('rscrim').onclick=()=>tog(false);
 new ResizeObserver(()=>{if($('rdraw').classList.contains('on'))drawTree()}).observe($('rtree'));
