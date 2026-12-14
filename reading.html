@@ -192,7 +192,7 @@ mark.h.c2 sup{background:linear-gradient(135deg,var(--f3,#2e8b57),var(--f2,#7ccf
 .topics{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
 .tp{padding:12px;border:1px solid var(--line);border-radius:12px;font-size:14px}.tph{display:flex;justify-content:space-between}.tph span{color:var(--f1,var(--red));font-weight:800}
 .tp p{margin:4px 0;color:var(--mut)}.tp .tv b{color:var(--ink);font-weight:600}
-.wk2{margin:0 0 12px;padding-left:20px;columns:2;font-size:14px}.wk2 li{margin:3px 0;break-inside:avoid}
+.wk2{margin:0 0 12px;padding-left:22px;columns:2;font-size:14px}.wk2 span{color:var(--mut);font-size:13px}.wk2 li{margin:3px 0;break-inside:avoid}
 .lead ul.lb{margin:8px 0 0;padding-left:20px;line-height:1.7}.lead ul.lb b{color:var(--ink)}
 @media(max-width:700px){.gsteps,.lvls{grid-template-columns:1fr}.facts{grid-template-columns:repeat(2,1fr)}.trow{grid-template-columns:28px 1fr}.trow .tr{grid-column:2}.trow .to{display:none}.wk2{columns:1}}
 </style>
@@ -632,6 +632,19 @@ const TYPES=[
  ['5','Short answer','Lấy <b>cụm ngắn nhất</b> trả lời đúng Wh-; không chép lại câu hỏi','Theo thứ tự']];
 const day=864e5;
 function windowOf(d){const m=d.getMonth()+1;return m<=4?'Tháng 1–4':m<=8?'Tháng 5–8':'Tháng 9–12'}
+const winKey=d=>d.getFullYear()*3+(d.getMonth()<4?0:d.getMonth()<8?1:2);
+/* Speaking pool theo đợt (nguồn: tổng hợp đề thí sinh báo lại — smalltalk2.me, bestmytest, cathoven). Map sang nhóm chủ đề Reading + bài Actual Test gần nhất */
+const SPK={[2026*3+2]:{lbl:'Tháng 9–12/2026',angles:'AI trong đời sống · sức khỏe tinh thần · lựa chọn bền vững · văn hóa số',th:[
+ ['Technology, AI & Communication','Công nghệ & xã hội','toddlers & robots · dark side of the tech boom'],
+ ['Environment & Conservation','Động vật & sinh thái','bees · cane toad · carbon capture'],
+ ['Health & Fitness','Tâm lý & sức khỏe','Mondays & the heart · food deserts'],
+ ['Education & Studies','Tâm lý & sức khỏe','children\'s comprehension · growing up in New Zealand'],
+ ['Work & Careers','Kinh tế & kinh doanh','volatility · olive oil'],
+ ['Social Issues','Kinh tế & kinh doanh','aid to Africa · food deserts'],
+ ['Travel & Tourism','Lịch sử & khảo cổ','Bodie ghost town · Fishbourne Roman Palace'],
+ ['Arts & Culture','Văn hóa & nghệ thuật','classical music · garden design'],
+ ['Hobbies & Leisure','Văn hóa & nghệ thuật','garden design · clipper races'],
+ ['Family & Relationships','Tâm lý & sức khỏe','growing up in New Zealand · children\'s comprehension']]}};
 function render(){
   const RM=window.__getRoadmap?window.__getRoadmap():null,signed=!!(window.__RL&&window.__RL.uid&&window.__RL.uid());
   if(!signed){$('guide').innerHTML='';$('struct').innerHTML='';return}
@@ -645,7 +658,8 @@ function render(){
   /* structure */
   const ex=RM&&RM.exam?new Date(RM.exam+'T00:00:00'):null;
   const weeks=ex?Math.max(1,Math.ceil((ex-new Date())/(7*day))):0;
-  const plan=ex?(()=>{const out=[];for(let w=0;w<Math.min(weeks,20);w++){const a=TOPICS[(w*2)%TOPICS.length],b=TOPICS[(w*2+1)%TOPICS.length];out.push(`<li><b>Tuần ${w+1}</b> · ${a.k} + ${b.k}</li>`)}return out.join('')})():'';
+  const want=ex?winKey(ex):0,keys=Object.keys(SPK).map(Number).sort((a,b)=>a-b),useK=keys.filter(k=>k<=want).pop()||keys[0],SP=SPK[useK],exact=useK===want;
+  const plan=ex?SP.th.slice(0,Math.min(weeks,SP.th.length)).map((t,w)=>`<li><b>Tuần ${w+1}</b> · Speaking <b>${t[0]}</b> → Reading <b>${t[1]}</b><br><span>đọc: ${t[2]}</span></li>`).join(''):'';
   $('struct').innerHTML=`<div class="sh"><h2 class="chrometext">Cấu trúc đề <span class="juice">Reading Academic</span></h2><p>Đọc 1 lần trước khi luyện · bấm từng mục để mở</p></div>
   <div class="facts">${[['60′','không thêm giờ chép'],['3','passage, khó dần'],['40','câu · 1 điểm/câu'],['2,150–2,750','từ cả đề'],['37/40','= band 8.5']].map(([b,t])=>`<div><b>${b}</b><span>${t}</span></div>`).join('')}</div>
   <div class="lvls">${[['Passage 1','Dễ','Mô tả, thông tin thực tế','~17′','35%'],['Passage 2','Trung bình','Giải thích, quá trình, nhiều chi tiết','~20′','65%'],['Passage 3','Khó nhất','Lập luận, <b>quan điểm tác giả</b>, từ vựng học thuật','~23′','100%']].map(([p,d,t,m,w])=>`<div class="lvl"><div class="lh"><b>${p}</b><span>${d} · ${m}</span></div><div class="lbar"><i style="width:${w}"></i></div><p>${t}</p></div>`).join('')}</div>
@@ -653,7 +667,7 @@ function render(){
   <details class="sx"><summary><b>Chủ đề hay gặp</b> · từ đề thi thật gần đây</summary>
     <div class="topics">${TOPICS.map(t=>`<div class="tp"><div class="tph"><b>${t.k}</b><span>${t.n} bài</span></div><div class="tbar"><i style="width:${t.n/MX*100}%"></i></div><p>${t.ex}</p><p class="tv">Từ vựng: <b>${t.v}</b></p></div>`).join('')}</div>
     <p class="note2">Phân loại <b>${NT} bài Actual Test 09–12/2026</b> (đề thi thật do thí sinh nhớ lại, tổng hợp trên IMate). IELTS <b>không công bố</b> chủ đề Reading theo quý; lịch đổi đề theo quý (<b>tháng 1–4 · 5–8 · 9–12</b>) là của <b>Speaking</b>.</p></details>
-  <details class="sx"${ex?' open':''}><summary><b>Gợi ý chủ đề cho kỳ thi của bạn</b></summary>${ex?`<p class="note2">Thi <b>${ex.getDate()}/${ex.getMonth()+1}/${ex.getFullYear()}</b> (${windowOf(ex)}) · còn <b>${weeks} tuần</b>. Mỗi tuần đọc thêm <b>2 chủ đề</b>, ưu tiên chủ đề xuất hiện nhiều:</p><ul class="wk2">${plan}</ul>`:`<p class="note2">Trồng <b>cây lộ trình</b> (bước 1) để nhận gợi ý chủ đề theo tuần tới ngày thi.</p>`}</details>`;
+  <details class="sx"${ex?' open':''}><summary><b>Gợi ý chủ đề theo đợt đề Speaking</b></summary>${ex?`<p class="note2">Thi <b>${ex.getDate()}/${ex.getMonth()+1}/${ex.getFullYear()}</b> → đợt <b>${windowOf(ex)}/${ex.getFullYear()}</b> · còn <b>${weeks} tuần</b>. ${exact?`Dùng bộ Speaking <b>${SP.lbl}</b>.`:`Bộ Speaking đợt này <b>chưa ra</b> (thường ra <b>đầu tháng ${['1','5','9'][want%3]}</b>) → tạm dùng bộ <b>${SP.lbl}</b>, đợt mới thường giữ lại <b>khoảng 50–70%</b>.`}</p><p class="note2">Góc nhìn đang hot: <b>${SP.angles}</b></p><ul class="wk2">${plan}</ul><p class="note2">Mỗi tuần: <b>1 chủ đề Speaking ↔ 1 nhóm Reading</b> → học từ vựng một lần, dùng cho cả 2 kỹ năng.${weeks>SP.th.length?` Hết ${SP.th.length} tuần thì <b>vòng lại</b> từ đầu.`:''}</p>`:`<p class="note2">Trồng <b>cây lộ trình</b> (bước 1) để nhận gợi ý chủ đề theo đợt thi.</p>`}</details>`;
 }
 document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b){const g=b.dataset.go;
   if(g==='tree')window.__openRoad&&window.__openRoad();
