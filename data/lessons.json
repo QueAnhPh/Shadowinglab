@@ -693,6 +693,38 @@
     "va-w20261212-thu",
     "va-w20261212-fri"
    ]
+  },
+  {
+   "id": "hw-vananh-week-20261215-s",
+   "skill": "Speaking",
+   "session": 8,
+   "title": "Bài tập tuần · Speaking",
+   "topic": "📅 16–24/12 · Fame & the Media",
+   "deadline": "2026-12-26",
+   "deadlineAt": "16:50",
+   "note": "T4: cue card <i>a famous person you admire</i>, nói từng phần 20–30 giây · T5: nói trọn 1'15\"–1'30\" · T7: 1 câu Part 1 ôn · T2: cue card mới <i>a TV show or online video you enjoyed</i>, nói từng phần · T4 23/12: nói trọn. Ôn flashcard <b>va8</b> (+ va7) mỗi ngày 3 phút.",
+   "lessons": [
+    "va-w20261215-wed",
+    "va-w20261215-thu",
+    "va-w20261215-sat",
+    "va-w20261215-mon",
+    "va-w20261215-wed2"
+   ]
+  },
+  {
+   "id": "hw-vananh-week-20261215-l",
+   "skill": "Listening",
+   "session": 8,
+   "title": "Bài tập tuần · Listening",
+   "topic": "📅 16–24/12 · Fame & the Media",
+   "deadline": "2026-12-26",
+   "deadlineAt": "16:50",
+   "note": "T6 18/12: flow-chart (dạng vừa học, 6 câu) · T3 22/12: Part 1 form + table (ôn Buổi 7, 10 câu) · T5 24/12: flow-chart đề thứ 2 (6 câu). Đọc tiêu đề + mũi tên trước, nghe 1 lần, xong xem 🔑 từ khóa ⇄ synonym.",
+   "lessons": [
+    "va-w20261215-fri",
+    "va-w20261215-tue2",
+    "va-w20261215-thu2"
+   ]
   }
  ],
  "lessons": [
@@ -15368,6 +15400,1137 @@
      "sp": "Counselor",
      "t": "Cash helps you live within your means, and that's worth every penny.",
      "at": 115.17
+    }
+   ]
+  },
+  {
+   "id": "va-w20261212-mon-b7",
+   "session": 7,
+   "deck": "va7",
+   "topic": "Leisure Time",
+   "for": [
+    "vananh"
+   ],
+   "opens": "2026-12-14",
+   "opensAt": "20:30",
+   "type": "deck",
+   "skill": "Speaking",
+   "title": "Ôn flashcard · Leisure Time",
+   "subtitle": "Ôn từ vựng buổi học bù 14/12: 🃏 học thẻ → 🎮 game đồng nghĩa → 🧩 crossword (không nộp bài)"
+  },
+  {
+   "session": 8,
+   "deck": "va8",
+   "topic": "Fame & the Media",
+   "for": [
+    "vananh"
+   ],
+   "id": "va-w20261215-tue",
+   "opens": "2026-12-15",
+   "opensAt": "20:30",
+   "type": "deck",
+   "skill": "Speaking",
+   "title": "Ôn flashcard · Fame & the Media",
+   "subtitle": "Ôn từ vựng vừa học trên lớp: 🃏 học thẻ → 🎮 game đồng nghĩa → 🧩 crossword (không nộp bài)"
+  },
+  {
+   "session": 8,
+   "deck": "va8",
+   "topic": "Fame & the Media",
+   "for": [
+    "vananh"
+   ],
+   "id": "va-w20261215-wed",
+   "opens": "2026-12-16",
+   "skill": "Speaking",
+   "title": "Part 2 – A famous person I admire (nói từng gợi ý)",
+   "subtitle": "Cue card trên lớp, chọn người khác bài mẫu: ⏱ 1 phút ghi chú → nói từng phần 20–30 giây theo khung → 📤 nộp",
+   "sentences": [
+    {
+     "free": true,
+     "part": "Part 2",
+     "label": "Part 2 · Cue card · nói từng gợi ý",
+     "q": "Describe a famous person you admire.",
+     "cue": [
+      "who this person is",
+      "how you know about this person",
+      "what this person is famous for"
+     ],
+     "explain": "explain why you admire this person",
+     "hint": "look up to · a role model · determined · humble · in the spotlight · in spite of",
+     "guide": [
+      "<b>Câu hỏi hỏi gì?</b> <i>Describe a famous person you <b>admire</b></i> → đề <b>tả người</b> (không phải kể 1 lần) → khung <b>Mở bài · Who · How you know · Famous for · Why + Feeling</b>. Chọn 1 người <b>thật, khác Marie Curie</b> (ca sĩ, vận động viên, nhà khoa học, YouTuber, bác sĩ…) mà em biết đủ 3–4 ý.",
+      "<b>⏱ 1 phút chuẩn bị:</b> bấm ⏱, ghi <b>từ khóa</b> vào 5 ô (mỗi ô ≤ 6 từ, không viết câu), thêm ≥ 3 từ của bộ <b>va8</b>. Hôm nay <b>nói từng phần</b>: mỗi phần 🎙 Ghi âm thử <b>20–30 giây</b>, nghe lại rồi sang phần sau.",
+      "<b>Phần 1 · Mở bài + Who:</b> <i>I'd like to talk about…, a person I've <b>looked up to</b> since…</i> · <i>He / She is a… <b>who</b>…</i> (mệnh đề quan hệ <b>who</b>, đời người đó dùng <b>quá khứ</b>: <i>was born, started</i>).",
+      "<b>Phần 2 · How you know:</b> tự hỏi <i>When? Where? From what?</i> Khung: <i>I first heard about him / her <b>when</b> I was…</i> · <i>I learned more from <b>a documentary</b> / his channel / an article…</i>",
+      "<b>Phần 3 · Famous for:</b> <i>He / She is famous for + N / V-ing…</i> · <i><b>In fact</b>, he / she was the first… to…</i> · thêm 1 chi tiết: giải thưởng, bài hát, kỷ lục, video <b>went viral</b>…",
+      "<b>Phần 4 · Why + Feeling</b> (ăn điểm nhất, đừng bỏ): <i>The main reason I admire him / her is that he / she is incredibly <b>determined</b>…</i> · <i><b>In spite of</b> his / her fame, he / she stays <b>humble</b> / <b>down-to-earth</b>.</i> · <i>Honestly, he / she makes me feel <b>motivated</b> to…</i> (lý do bây giờ dùng <b>hiện tại</b>).",
+      "<b>Lỗi hay gặp:</b> <i><u>Although</u> she is famous <u>but</u>…</i> → bỏ <i>but</i>, hoặc <i><b>In spite of</b> her fame,…</i> · <i>in spite of <u>she is</u>…</i> ✗ · <i>look up to <u>at</u></i> ✗. Mỗi phần nói 20–30 giây, nhìn ghi chú → 📤 nộp (tối đa 3 lần)."
+     ],
+     "demo": {
+      "q": "Describe a person in your family you admire.",
+      "notes": {
+       "open": "grandma · look up to since kid",
+       "who": "retired nurse · 75 · Binh Duong",
+       "how I know": "lived with her · her stories",
+       "famous for": "whole street knows her · helped sick kids free",
+       "explain": "generous · heart of gold · role model → future dentist"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "session": 8,
+   "deck": "va8",
+   "topic": "Fame & the Media",
+   "for": [
+    "vananh"
+   ],
+   "id": "va-w20261215-thu",
+   "opens": "2026-12-17",
+   "skill": "Speaking",
+   "title": "Part 2 – A famous person I admire (nói trọn 1'15\"–1'30\")",
+   "subtitle": "Ghép cue card Thứ Tư thành 1 bài liền 1'15\"–1'30\", được nhìn ghi chú → 📤 nộp",
+   "sentences": [
+    {
+     "free": true,
+     "part": "Part 2",
+     "label": "Part 2 · Cue card · nói trọn",
+     "q": "Describe a famous person you admire.",
+     "cue": [
+      "who this person is",
+      "how you know about this person",
+      "what this person is famous for"
+     ],
+     "explain": "explain why you admire this person",
+     "hint": "a household name · rise to fame · admire sb for · down-to-earth · inspiring · change people's lives",
+     "guide": [
+      "<b>Xem lại bài Thứ Tư:</b> đọc nhận xét máy chấm, chọn <b>1 lỗi</b> để sửa hôm nay (thì quá khứ / hiện tại? <i>although… but</i>? nhấn âm in-SPIR-ing, de-TER-mined?).",
+      "<b>Level up ghi chú:</b> thêm <b>2 từ mới</b> của bộ va8 (vd. <i>a household name, rise to fame, admire sb for, a source of inspiration</i>) + <b>2 mệnh đề quan hệ</b> (<i>who / whose / when</i>).",
+      "<b>⏱ 1 phút chuẩn bị:</b> ghi lại từ khóa 5 ô (được nhìn ghi chú khi nói, như thi thật).",
+      "<b>Từ nối giữa các phần:</b> <i>Basically · I first heard about… when · In fact · The main reason · Also · In spite of · So that's why…</i> → bài nghe liền mạch (FC).",
+      "<b>Nói trọn 1 lần, 1'15\"–1'30\":</b> không dừng quá 3 giây; bí thì nói <i>Let me think… / What I mean is…</i> rồi nói tiếp → 📤 nộp (tối đa 3 lần)."
+     ],
+     "demo": {
+      "q": "Describe a person in your family you admire.",
+      "notes": {
+       "open": "grandma · look up to since kid",
+       "who": "retired nurse · 75 · Binh Duong",
+       "how I know": "lived with her · her stories",
+       "famous for": "whole street knows her · helped sick kids free",
+       "explain": "generous · heart of gold · role model → future dentist"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "session": 8,
+   "deck": "va8",
+   "topic": "Fame & the Media",
+   "for": [
+    "vananh"
+   ],
+   "id": "va-w20261215-sat",
+   "opens": "2026-12-19",
+   "skill": "Speaking",
+   "title": "Part 1 – News & the media (ôn Part 1)",
+   "subtitle": "Ôn Part 1 (20%): 1 câu · đọc 🧭 phân tích câu hỏi → ghi từ khóa A.R.E. + Feeling → 🎙 ghi âm thử → 📤 nộp",
+   "sentences": [
+    {
+     "free": true,
+     "part": "Part 1",
+     "label": "Part 1 · Ôn",
+     "q": "How often do you watch or read the news?",
+     "hint": "keep up with · go viral · media attention · a documentary · on my phone",
+     "guide": [
+      "<b>Đọc câu hỏi:</b> <i>How often</i> → hỏi <b>tần suất</b> → mở đầu bằng <i>every day / a few times a week / hardly ever</i>, dùng <b>hiện tại đơn</b>. <i>watch or read the news</i> = xem TV, đọc báo, lướt tin trên điện thoại đều được.",
+      "<b>A – Answer:</b> <i>Almost every day, actually.</i> / <i>Not very often, to be honest.</i>",
+      "<b>R – Reason:</b> chọn 1 hướng: để <b>keep up with</b> tin giáo dục, kỳ thi, tuyển sinh? hay năm lớp 12 quá bận, ít thời gian? Khung: <i>That's because…</i>",
+      "<b>E – Example:</b> 1 lần cụ thể, <b>quá khứ đơn</b>: <i>Last week, I read about… / a story that went viral about…</i>",
+      "<b>F – Feeling:</b> <i>I think it's important to…</i> / <i>Honestly, too much news makes me stressed.</i>",
+      "<b>Lỗi hay gặp:</b> <i>the news <u>are</u></i> → <i>the news <b>is</b></i> (news không đếm được, động từ số ít) · <i>I <u>watch news</u></i> → <i>I watch <b>the</b> news</i>. Nói <b>20–30 giây</b> → 📤 nộp."
+     ],
+     "demo": {
+      "q": "Do you like watching documentaries?",
+      "notes": {
+       "A": "yes · a lot",
+       "R": "learn science · easy to understand",
+       "E": "last month · doc about teeth · YouTube",
+       "F": "inspiring · motivated"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "session": 8,
+   "deck": "va8",
+   "topic": "Fame & the Media",
+   "for": [
+    "vananh"
+   ],
+   "id": "va-w20261215-mon",
+   "opens": "2026-12-21",
+   "skill": "Speaking",
+   "title": "Part 2 – A TV show or video I enjoyed (nói từng gợi ý)",
+   "subtitle": "Cue card mới: ⏱ 1 phút ghi chú → nói từng phần 20–30 giây theo khung → 📤 nộp",
+   "sentences": [
+    {
+     "free": true,
+     "part": "Part 2",
+     "label": "Part 2 · Cue card mới · nói từng gợi ý",
+     "q": "Describe a TV show or online video that you enjoyed watching.",
+     "cue": [
+      "what it was",
+      "when and where you watched it",
+      "what it was about"
+     ],
+     "explain": "explain why you enjoyed it",
+     "hint": "a documentary · subscribe to · go viral · inspiring · be hooked on",
+     "guide": [
+      "<b>Câu hỏi hỏi gì?</b> <i>Describe a TV show or online video</i> → đề <b>tả vật</b> (1 chương trình / 1 video) → khung <b>Mở bài · What · When / where · About · Why + Feeling</b>. Chọn 1 thứ <b>thật</b>, dễ tả: show âm nhạc, phim tài liệu, video YouTube về sinh học / nha khoa, show nấu ăn…",
+      "<b>⏱ 1 phút chuẩn bị:</b> ghi từ khóa vào 5 ô (≤ 6 từ / ô), thêm ≥ 3 từ của bộ <b>va8</b>. Hôm nay nói <b>từng phần 20–30 giây</b>.",
+      "<b>Phần 1 · Mở bài + What:</b> <i>I'd like to talk about…, a documentary / a talent show / a video on a channel I <b>subscribe to</b>.</i> · <i>It's a… <b>which</b>…</i>",
+      "<b>Phần 2 · When / where:</b> <b>quá khứ đơn</b>: <i>I watched it last…, at home / on my phone, with…</i> · <i>I came across it <b>by accident</b> when I was…</i>",
+      "<b>Phần 3 · What it was about:</b> 2–3 ý chính, không kể hết phim: <i>It was about a… who… · In fact, the video <b>went viral</b> and…</i>",
+      "<b>Phần 4 · Why + Feeling:</b> <i>The main reason I enjoyed it is that it was really <b>inspiring</b> / informative… · Also,… · Honestly, I was <b>hooked on</b> it / it made me feel <b>motivated</b> to…</i>",
+      "<b>Lỗi hay gặp:</b> <i>I <u>watch</u> it last week</i> → <i>I <b>watched</b></i> · <i>It is about a girl <u>she</u> wants to…</i> → <i>a girl <b>who</b> wants to…</i>. Nói từng phần → 📤 nộp."
+     ],
+     "demo": {
+      "q": "Describe a movie that made you think.",
+      "notes": {
+       "open": "movie \"Wonder\" · last summer",
+       "what": "family film · boy with face problem",
+       "when / where": "home · with my sister · Netflix",
+       "about": "new school · bullying · true friends",
+       "explain": "kind · cried · want to help people"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "session": 8,
+   "deck": "va8",
+   "topic": "Fame & the Media",
+   "for": [
+    "vananh"
+   ],
+   "id": "va-w20261215-wed2",
+   "opens": "2026-12-23",
+   "skill": "Speaking",
+   "title": "Part 2 – A TV show or video I enjoyed (nói trọn 1'15\"–1'30\")",
+   "subtitle": "Ghép cue card Thứ Hai thành 1 bài liền 1'15\"–1'30\", được nhìn ghi chú → 📤 nộp",
+   "sentences": [
+    {
+     "free": true,
+     "part": "Part 2",
+     "label": "Part 2 · Cue card · nói trọn",
+     "q": "Describe a TV show or online video that you enjoyed watching.",
+     "cue": [
+      "what it was",
+      "when and where you watched it",
+      "what it was about"
+     ],
+     "explain": "explain why you enjoyed it",
+     "hint": "a documentary · go viral · in the spotlight · a household name · groundbreaking",
+     "guide": [
+      "<b>Xem lại bài Thứ Hai:</b> đọc nhận xét máy chấm, chọn <b>1 lỗi</b> để sửa hôm nay.",
+      "<b>Level up ghi chú:</b> thêm <b>2 từ mới</b> của bộ va8 + 1 câu có <i>which / who</i>.",
+      "<b>⏱ 1 phút chuẩn bị:</b> ghi lại từ khóa 5 ô.",
+      "<b>Từ nối:</b> <i>Basically · I came across it when · In fact · The main reason · Also · So that's why…</i>",
+      "<b>Nói trọn 1 lần, 1'15\"–1'30\":</b> không dừng quá 3 giây → 📤 nộp (tối đa 3 lần)."
+     ],
+     "demo": {
+      "q": "Describe a movie that made you think.",
+      "notes": {
+       "open": "movie \"Wonder\" · last summer",
+       "what": "family film · boy with face problem",
+       "when / where": "home · with my sister · Netflix",
+       "about": "new school · bullying · true friends",
+       "explain": "kind · cried · want to help people"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "session": 8,
+   "deck": "va8",
+   "topic": "Fame & the Media",
+   "for": [
+    "vananh"
+   ],
+   "id": "va-w20261215-fri",
+   "type": "gap",
+   "skill": "Listening",
+   "part": "Part 2",
+   "opens": "2026-12-18",
+   "prep": 45,
+   "title": "Nghe Part 2 – Our first documentary (flow-chart, 6 câu)",
+   "subtitle": "Dạng vừa học: flow-chart completion · 45 giây đọc tiêu đề + mũi tên → nghe 1 lần → nộp → xem 🔑 + transcript",
+   "instructions": "Complete the flow-chart. Write NO MORE THAN TWO WORDS for each answer.",
+   "heading": "Making a School Documentary · Questions 1–6",
+   "audio": "media/va-w20261215-fri.mp3",
+   "strategy": [
+    "<b>Flow-chart:</b> đọc <b>tiêu đề</b> + đi theo <b>mũi tên ↓</b>: mỗi ô = 1 bước, đúng thứ tự audio.",
+    "<b>Đoán loại từ</b> từ chữ trước / sau ô: <i>a ___ from…</i> → danh từ số ít · <i>sending a ___</i> → danh từ.",
+    "<b>Bám từ báo bước:</b> <i>first · next · after that · then · step two · finally</i>; lỡ ô nào thì bỏ, đi tiếp.",
+    "<b>Bẫy:</b> <i>At the beginning we wanted… but · People often think… but in fact · used to… now</i> → ý đầu là <b>sai</b>. Viết đúng chữ người nói, đúng số từ."
+   ],
+   "rows": [
+    "## Making our first documentary",
+    "[[Topic]]: the history of the {1} ↓",
+    "[[Interviewed]] a retired {2} ↓",
+    "[[Planned]] every shot by drawing a {3} ↓",
+    "[[Borrowed]] a {4} from the school media room ↓",
+    "[[Edited]] the footage with a free {5} ↓",
+    "[[Uploaded]] the film to the school {6}"
+   ],
+   "qs": {
+    "1": {
+     "ans": [
+      "toothbrush",
+      "tooth brush"
+     ],
+     "form": [
+      "Danh từ",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "Topic",
+       "N",
+       "choose a topic"
+      ],
+      [
+       "history",
+       "N",
+       "the history of"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>the history of the ___</i> → <b>danh từ</b> (1 vật).",
+      "Bẫy nhắc rồi phủ định: [[At the beginning, we wanted… chocolate]], <i>but… nothing to do with science</i>.",
+      "[[So in the end]], **the history of the toothbrush** → toothbrush."
+     ]
+    },
+    "2": {
+     "ans": [
+      "dentist"
+     ],
+     "form": [
+      "Danh từ (người)",
+      "Tính từ"
+     ],
+     "kw": [
+      [
+       "Interviewed",
+       "V",
+       "interview / talk to us"
+      ],
+      [
+       "retired",
+       "Adj",
+       "a retired dentist"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>a retired ___</i> → <b>danh từ chỉ người</b>.",
+      "Bẫy: [[hoped to interview a professor]] → <i>far too busy</i>.",
+      "[[Luckily]], my neighbor is **a retired dentist** → dentist."
+     ]
+    },
+    "3": {
+     "ans": [
+      "storyboard",
+      "story board"
+     ],
+     "form": [
+      "Danh từ",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "Planned",
+       "V",
+       "planned every shot"
+      ],
+      [
+       "drawing",
+       "V",
+       "drew"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>by drawing a ___</i> → <b>danh từ</b>, thứ <b>vẽ</b> được.",
+      "Bẫy: [[We didn't have time to write a full screenplay]].",
+      "[[so instead]] we drew **a storyboard** → storyboard (từ nhóm C của buổi)."
+     ]
+    },
+    "4": {
+     "ans": [
+      "tripod"
+     ],
+     "form": [
+      "Danh từ",
+      "Tính từ"
+     ],
+     "kw": [
+      [
+       "Borrowed",
+       "V",
+       "borrowed"
+      ],
+      [
+       "media room",
+       "N",
+       "the school media room"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>Borrowed a ___ from the school media room</i> → <b>danh từ</b>.",
+      "Bẫy: [[We didn't use a real camera]] → không phải camera, cũng không phải phone (đồ của mình, không mượn).",
+      "videos were shaky → **borrowed a tripod** → tripod."
+     ]
+    },
+    "5": {
+     "ans": [
+      "app",
+      "application"
+     ],
+     "form": [
+      "Danh từ",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "Edited",
+       "V",
+       "edit the footage"
+      ],
+      [
+       "free",
+       "Adj",
+       "a free app"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>with a free ___</i> → <b>danh từ</b>.",
+      "Bẫy: [[The school computers have a program… really slow]].",
+      "[[So]] we edited everything with **a free app** → app."
+     ]
+    },
+    "6": {
+     "ans": [
+      "website",
+      "web site"
+     ],
+     "form": [
+      "Danh từ",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "Uploaded",
+       "V",
+       "uploaded"
+      ],
+      [
+       "school",
+       "N",
+       "the school website"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>the school ___</i> → <b>danh từ</b> (nơi đăng phim).",
+      "Bẫy xưa – nay / nhượng bộ: [[We planned to put it on YouTube, but our principal said no]].",
+      "[[So]] we **uploaded it to the school website** → website."
+     ]
+    }
+   },
+   "transcript": [
+    {
+     "sp": "Khoa",
+     "t": "Hi everyone. I'm Khoa, the leader of the Science Video Club, and today I'll tell you how we made our very first documentary.",
+     "at": 18.14
+    },
+    {
+     "sp": "Khoa",
+     "t": "First, we had to choose a topic. At the beginning, [[we wanted to film the history of chocolate]], because it sounded fun. But then we realized it had nothing to do with science. So in the end, we chose **the history of the toothbrush**, which was much more interesting than we expected.",
+     "at": 28.89,
+     "q": 1
+    },
+    {
+     "sp": "Khoa",
+     "t": "Next, we needed an expert. We really hoped to [[interview a professor from the medical university]], but he was far too busy. Luckily, my neighbor is **a retired dentist**, and she agreed to talk to us for a whole afternoon.",
+     "at": 50.15,
+     "q": 2
+    },
+    {
+     "sp": "Khoa",
+     "t": "After that, we planned every shot. We didn't have time to [[write a full screenplay]], so instead we **drew a storyboard**, scene by scene, on a big sheet of paper. It looked like a comic book, and it saved us a lot of time.",
+     "at": 67.57,
+     "q": 3
+    },
+    {
+     "sp": "Khoa",
+     "t": "Then came the filming. [[We didn't use a real camera]]. We just used our phones. But our videos were shaky at first, so we **borrowed a tripod** from the school media room, and the problem was solved.",
+     "at": 84.46,
+     "q": 4
+    },
+    {
+     "sp": "Khoa",
+     "t": "When we finished filming, we had to edit the footage. The school computers have a program for that, [[but it was really slow]]. So we edited everything with **a free app** on my phone instead.",
+     "at": 101.75,
+     "q": 5
+    },
+    {
+     "sp": "Khoa",
+     "t": "Finally, we shared our film. [[We planned to put it on YouTube, but our principal said no]], because of student privacy. So we **uploaded it to the school website**, and more than two thousand people have watched it so far.",
+     "at": 116.43,
+     "q": 6
+    }
+   ]
+  },
+  {
+   "session": 8,
+   "deck": "va8",
+   "topic": "Fame & the Media",
+   "for": [
+    "vananh"
+   ],
+   "id": "va-w20261215-thu2",
+   "type": "gap",
+   "skill": "Listening",
+   "part": "Part 2",
+   "opens": "2026-12-24",
+   "prep": 45,
+   "title": "Nghe Part 2 – A talent contest for teens (flow-chart, 6 câu)",
+   "subtitle": "Dạng vừa học: flow-chart completion (đề thứ 2) · 45 giây đọc → nghe 1 lần → nộp → xem 🔑 + transcript",
+   "instructions": "Complete the flow-chart. Write NO MORE THAN TWO WORDS for each answer.",
+   "heading": "Young Voices Talent Contest · Questions 1–6",
+   "audio": "media/va-w20261215-thu2.mp3",
+   "strategy": [
+    "<b>Flow-chart:</b> đọc <b>tiêu đề</b> + đi theo <b>mũi tên ↓</b>: mỗi ô = 1 bước, đúng thứ tự audio.",
+    "<b>Đoán loại từ</b> từ chữ trước / sau ô: <i>a ___ from…</i> → danh từ số ít · <i>sending a ___</i> → danh từ.",
+    "<b>Bám từ báo bước:</b> <i>first · next · after that · then · step two · finally</i>; lỡ ô nào thì bỏ, đi tiếp.",
+    "<b>Bẫy:</b> <i>At the beginning we wanted… but · People often think… but in fact · used to… now</i> → ý đầu là <b>sai</b>. Viết đúng chữ người nói, đúng số từ."
+   ],
+   "rows": [
+    "## How the Young Voices contest works",
+    "Send a [[one-minute]] {1} of yourself singing ↓",
+    "A team of {2} [[chooses]] the best 100 ↓",
+    "[[Live]] {3} in front of three judges ↓",
+    "Top 10 perform every Saturday · viewers [[vote]] by sending a {4} ↓",
+    "[[Winner]] gets a {5} with a recording company ↓",
+    "Plus a {6} for [[one year]]"
+   ],
+   "qs": {
+    "1": {
+     "ans": [
+      "video",
+      "videos"
+     ],
+     "form": [
+      "Danh từ",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "Send",
+       "V",
+       "send in"
+      ],
+      [
+       "one-minute",
+       "Adj",
+       "a one-minute video"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>a one-minute ___ of yourself singing</i> → <b>danh từ</b>.",
+      "Bẫy xưa – nay: [[A few years ago, the contest also accepted audio recordings]], <i>but now it only accepts videos</i>.",
+      "You **send in a one-minute video** → video."
+     ]
+    },
+    "2": {
+     "ans": [
+      "producers",
+      "producer"
+     ],
+     "form": [
+      "Danh từ (người, số nhiều)",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "A team of",
+       "N",
+       "a team of producers"
+      ],
+      [
+       "chooses",
+       "V",
+       "chooses the best one hundred"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>A team of ___ chooses…</i> → <b>danh từ chỉ người, số nhiều</b>.",
+      "Bẫy: [[People often think the judges watch every single video, but that's impossible]].",
+      "[[In fact]], **a team of producers** watches them all → producers."
+     ]
+    },
+    "3": {
+     "ans": [
+      "auditions",
+      "audition"
+     ],
+     "form": [
+      "Danh từ",
+      "Tính từ"
+     ],
+     "kw": [
+      [
+       "Live",
+       "Adj",
+       "live auditions"
+      ],
+      [
+       "three judges",
+       "N",
+       "in front of three judges"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>Live ___ in front of three judges</i> → <b>danh từ</b>.",
+      "[[Step three]] → **invited to live auditions in front of three judges** → auditions."
+     ]
+    },
+    "4": {
+     "ans": [
+      "text message",
+      "text",
+      "message"
+     ],
+     "form": [
+      "Danh từ",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "vote",
+       "V",
+       "viewers vote"
+      ],
+      [
+       "sending",
+       "V",
+       "by sending"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>vote by sending a ___</i> → <b>danh từ</b>.",
+      "Bẫy xưa – nay: [[Online voting was stopped last year]].",
+      "[[so now]] viewers vote by **sending a text message** → text message."
+     ]
+    },
+    "5": {
+     "ans": [
+      "contract"
+     ],
+     "form": [
+      "Danh từ",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "Winner",
+       "N",
+       "the winner"
+      ],
+      [
+       "recording company",
+       "N",
+       "a recording company"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>a ___ with a recording company</i> → <b>danh từ</b>.",
+      "Bẫy xưa – nay: [[In the first year, the prize was a car]].",
+      "[[These days]], the winner receives **a contract with a recording company** → contract."
+     ]
+    },
+    "6": {
+     "ans": [
+      "mentor"
+     ],
+     "form": [
+      "Danh từ (người)",
+      "Tính từ"
+     ],
+     "kw": [
+      [
+       "one year",
+       "N",
+       "for one year"
+      ],
+      [
+       "Plus",
+       "Adv",
+       "also"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>a ___ for one year</i> → <b>danh từ chỉ người</b>.",
+      "Bẫy nhắc rồi phủ định: [[many people think the winner also gets a manager]], <i>but actually</i>…",
+      "**they get a mentor for one year** → mentor."
+     ]
+    }
+   },
+   "transcript": [
+    {
+     "sp": "Presenter",
+     "t": "Good evening, and welcome back to Teen Talk. Tonight, a lot of you have asked how the Young Voices talent contest actually works, so let me take you through it step by step.",
+     "at": 17.99
+    },
+    {
+     "sp": "Presenter",
+     "t": "Step one is simple. You **send in a one-minute video** of yourself singing. A few years ago, [[the contest also accepted audio recordings]], but now it only accepts videos, so make sure you look good on camera!",
+     "at": 30.4,
+     "q": 1
+    },
+    {
+     "sp": "Presenter",
+     "t": "Then, step two. Every year, around twenty thousand teenagers apply. [[People often think the judges watch every single video, but that's impossible]]. In fact, **a team of producers** watches them all and chooses the best one hundred contestants.",
+     "at": 46.45,
+     "q": 2
+    },
+    {
+     "sp": "Presenter",
+     "t": "Step three is the exciting part. Those one hundred singers are invited to **live auditions in front of three judges**. Only ten of them make it through to the television show.",
+     "at": 66.33,
+     "q": 3
+    },
+    {
+     "sp": "Presenter",
+     "t": "After that, the top ten perform every Saturday night, and the audience at home decides who stays. [[Online voting was stopped last year]] because of problems with fake accounts, so now viewers vote by **sending a text message**.",
+     "at": 80.19,
+     "q": 4
+    },
+    {
+     "sp": "Presenter",
+     "t": "And finally, the winner. In the first year, [[the prize was a car]], believe it or not! These days, the winner receives **a contract with a recording company**. And [[many people think the winner also gets a manager]], but actually, **they get a mentor for one year**, a famous singer who helps them plan their career.",
+     "at": 95.92,
+     "q": 5
+    },
+    {
+     "sp": "Presenter",
+     "t": "So, if you've always dreamed of being in the spotlight, why not give it a go?",
+     "at": 117.94
+    }
+   ]
+  },
+  {
+   "session": 8,
+   "deck": "va8",
+   "topic": "Fame & the Media",
+   "for": [
+    "vananh"
+   ],
+   "id": "va-w20261215-tue2",
+   "type": "gap",
+   "skill": "Listening",
+   "part": "Part 1",
+   "opens": "2026-12-22",
+   "prep": 45,
+   "title": "Nghe Part 1 – Booking film festival tickets (form + table, 10 câu)",
+   "subtitle": "Ôn dạng Buổi 7: form + table completion · 45 giây đọc → nghe 1 lần → nộp → xem 🔑 + transcript",
+   "instructions": "Questions 1–5: Write NO MORE THAN TWO WORDS AND/OR A NUMBER. Questions 6–10: Write ONE WORD AND/OR A NUMBER.",
+   "heading": "City Student Film Festival · Questions 1–10",
+   "audio": "media/va-w20261215-tue2.mp3",
+   "strategy": [
+    "<b>Form / table:</b> đọc tiêu đề form, tên cột + tên hàng trước · đoán loại từ mỗi ô (số, tên, nơi chốn).",
+    "<b>Nghe theo hàng</b>, trái → phải, trên → dưới.",
+    "<b>Bẫy xưa – nay + tự sửa:</b> <i>used to… now · actually · oh, wait</i> → lấy thông tin <b>sau</b>.",
+    "<b>Tên đánh vần:</b> viết từng chữ cái; số tiền: chỉ viết số."
+   ],
+   "rows": [
+    "## City Student Film Festival · Booking",
+    "[[Surname]]: Linh {1}",
+    "[[Number of tickets]]: {2}",
+    "[[Pay by]]: {3}",
+    "[[Total]]: $ {4}",
+    "[[Collect tickets]] from the {5}",
+    "## Films · Questions 6–10 (ONE WORD AND/OR A NUMBER)",
+    "Smile Again (documentary) · [[Saturday]], {6} p.m.",
+    "Smile Again · [[Place]]: the {7} hall",
+    "Smile Again · after the film: questions with the film's {8}",
+    "The Last Song · Sunday, 3 p.m. · [[room]] {9}",
+    "[[Bring]] your {10} card"
+   ],
+   "qs": {
+    "1": {
+     "ans": [
+      "Dao"
+     ],
+     "form": [
+      "Tên riêng (đánh vần)",
+      "Số"
+     ],
+     "kw": [
+      [
+       "Surname",
+       "N",
+       "my surname is"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>Surname</i> → tên riêng, thường được <b>đánh vần</b>.",
+      "Nghe chữ cái: **Dee, ay, oh** → D-A-O → Dao."
+     ]
+    },
+    "2": {
+     "ans": [
+      "3",
+      "three"
+     ],
+     "form": [
+      "Số",
+      "Danh từ"
+     ],
+     "kw": [
+      [
+       "Number of tickets",
+       "N",
+       "how many tickets"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>Number of tickets</i> → <b>số</b>.",
+      "Bẫy tự sửa: [[Four, please. Oh, wait. Actually]], <i>my brother can't come</i>.",
+      "**so just three** → 3."
+     ]
+    },
+    "3": {
+     "ans": [
+      "cash"
+     ],
+     "form": [
+      "Danh từ",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "Pay by",
+       "V",
+       "how would you like to pay"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>Pay by ___</i> → cách trả tiền (danh từ).",
+      "Bẫy: [[Normally we take cards, but… our card machine isn't working today]].",
+      "**I'll pay in cash** → cash."
+     ]
+    },
+    "4": {
+     "ans": [
+      "24",
+      "twenty-four",
+      "twenty four"
+     ],
+     "form": [
+      "Số",
+      "Danh từ"
+     ],
+     "kw": [
+      [
+       "Total",
+       "N",
+       "in total"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>Total: $ ___</i> → <b>số</b> (chỉ viết số, đề đã có $).",
+      "Bẫy: [[Adult tickets are ten dollars each]] (không phải giá cho HS).",
+      "eight dollars each × 3 → **twenty-four dollars in total** → 24."
+     ]
+    },
+    "5": {
+     "ans": [
+      "box office"
+     ],
+     "form": [
+      "Danh từ",
+      "Tính từ"
+     ],
+     "kw": [
+      [
+       "Collect tickets",
+       "V",
+       "pick up / collected"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>Collect tickets from the ___</i> → <b>nơi chốn</b>.",
+      "Bẫy nhắc rồi phủ định: [[At the café?]] → <i>The café is next to the entrance, but</i>…",
+      "tickets are collected at **the box office** → box office."
+     ]
+    },
+    "6": {
+     "ans": [
+      "7",
+      "seven"
+     ],
+     "form": [
+      "Số",
+      "Danh từ"
+     ],
+     "kw": [
+      [
+       "Saturday",
+       "N",
+       "on Saturday"
+      ],
+      [
+       "p.m.",
+       "N",
+       "seven p.m."
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>Saturday, ___ p.m.</i> → <b>số</b>.",
+      "Bẫy xưa – nay: [[It used to start at six]], <i>but we've moved it</i>…",
+      "**to seven p.m.** → 7."
+     ]
+    },
+    "7": {
+     "ans": [
+      "main"
+     ],
+     "form": [
+      "Tính từ",
+      "Danh từ"
+     ],
+     "kw": [
+      [
+       "Place",
+       "N",
+       "where is it"
+      ],
+      [
+       "hall",
+       "N",
+       "the main hall"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>the ___ hall</i> → <b>tính từ</b> / tên hội trường, 1 từ.",
+      "It's in **the main hall**, on the ground floor → main."
+     ]
+    },
+    "8": {
+     "ans": [
+      "director"
+     ],
+     "form": [
+      "Danh từ (người)",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "questions",
+       "N",
+       "answer questions"
+      ],
+      [
+       "film's",
+       "N",
+       "the film's director"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>questions with the film's ___</i> → <b>danh từ chỉ người</b>.",
+      "**the film's director** will answer questions → director (từ nhóm C của buổi 8)."
+     ]
+    },
+    "9": {
+     "ans": [
+      "205",
+      "two oh five"
+     ],
+     "form": [
+      "Số",
+      "Danh từ"
+     ],
+     "kw": [
+      [
+       "room",
+       "N",
+       "room two oh five"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>room ___</i> → <b>số phòng</b>.",
+      "Người nói đọc từng số: **two oh five** (oh = 0) → 205."
+     ]
+    },
+    "10": {
+     "ans": [
+      "student"
+     ],
+     "form": [
+      "Danh từ / tính từ",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "Bring",
+       "V",
+       "please bring"
+      ],
+      [
+       "card",
+       "N",
+       "your student card"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>your ___ card</i> → loại thẻ, 1 từ.",
+      "Bẫy: [[Your ID card isn't enough]].",
+      "Please **bring your student card** → student."
+     ]
+    }
+   },
+   "transcript": [
+    {
+     "sp": "Staff",
+     "t": "Good afternoon, City Student Film Festival, how can I help you?",
+     "at": 17.34
+    },
+    {
+     "sp": "Linh",
+     "t": "Hi. I'd like to book some tickets for this weekend, please.",
+     "at": 22.35
+    },
+    {
+     "sp": "Staff",
+     "t": "Sure. Can I have your name, please?",
+     "at": 27.36
+    },
+    {
+     "sp": "Linh",
+     "t": "It's Linh. My [[surname]] is Dao. That's **Dee, ay, oh**.",
+     "at": 31.56,
+     "q": 1
+    },
+    {
+     "sp": "Staff",
+     "t": "Thank you. And how many tickets would you like?",
+     "at": 36.75
+    },
+    {
+     "sp": "Linh",
+     "t": "[[Four, please. Oh, wait. Actually]], my brother can't come, **so just three**.",
+     "at": 40.85,
+     "q": 2
+    },
+    {
+     "sp": "Staff",
+     "t": "No problem, three tickets. And how would you like to pay? [[Normally we take cards, but I'm afraid our card machine isn't working today]].",
+     "at": 47.23,
+     "q": 3
+    },
+    {
+     "sp": "Linh",
+     "t": "Oh, OK. Then I'll **pay in cash**.",
+     "at": 56.99,
+     "q": 3
+    },
+    {
+     "sp": "Staff",
+     "t": "Great. [[Adult tickets are ten dollars each]], but you're all students, right?",
+     "at": 60.67,
+     "q": 4
+    },
+    {
+     "sp": "Linh",
+     "t": "Yes, we are.",
+     "at": 66.51
+    },
+    {
+     "sp": "Staff",
+     "t": "Then it's eight dollars each, so that's **twenty-four dollars in total**.",
+     "at": 68.27,
+     "q": 4
+    },
+    {
+     "sp": "Linh",
+     "t": "Perfect. Where do we pick up the tickets? [[At the cafe?]]",
+     "at": 73.09,
+     "q": 5
+    },
+    {
+     "sp": "Staff",
+     "t": "The cafe is next to the entrance, but tickets are collected at **the box office**, just inside the main door.",
+     "at": 78.28,
+     "q": 5
+    },
+    {
+     "sp": "Linh",
+     "t": "Could you tell me a bit more about the films? We'd like to see the documentary about the dentist.",
+     "at": 101.42
+    },
+    {
+     "sp": "Staff",
+     "t": "Ah, Smile Again. That's on Saturday. [[It used to start at six]], but we've moved it to **seven p.m.**",
+     "at": 107.95,
+     "q": 6
+    },
+    {
+     "sp": "Linh",
+     "t": "Seven. And where is it?",
+     "at": 116.62
+    },
+    {
+     "sp": "Staff",
+     "t": "It's in **the main hall**, on the ground floor. And the good news is that **the film's director** will answer questions after the movie.",
+     "at": 119.66,
+     "q": 7
+    },
+    {
+     "sp": "Linh",
+     "t": "Oh, wonderful. And the other one, The Last Song?",
+     "at": 128.43
+    },
+    {
+     "sp": "Staff",
+     "t": "That's on Sunday at three. It's in **room two oh five**, on the second floor.",
+     "at": 132.65,
+     "q": 9
+    },
+    {
+     "sp": "Linh",
+     "t": "Two oh five. Is there anything we need to bring?",
+     "at": 138.7
+    },
+    {
+     "sp": "Staff",
+     "t": "Yes. Please **bring your student card**. We have to check it at the door, because you're getting the student price. [[Your ID card isn't enough]].",
+     "at": 142.8,
+     "q": 10
+    },
+    {
+     "sp": "Linh",
+     "t": "OK, student card. Thank you so much.",
+     "at": 153.38
+    },
+    {
+     "sp": "Staff",
+     "t": "You're welcome. Enjoy the festival!",
+     "at": 157.17
     }
    ]
   }
@@ -31292,6 +32455,2463 @@
       }
      ],
      "note": "be tempted to + V = tự mình muốn · talk (sb) into + V-ing = người khác thuyết phục mình"
+    }
+   ]
+  },
+  {
+   "id": "va7",
+   "title": "Leisure Time",
+   "session": 7,
+   "for": [
+    "vananh"
+   ],
+   "cards": [
+    {
+     "mean": "thư giãn, xả hơi",
+     "cat": "Free time & relaxing · Thời gian rảnh, thư giãn",
+     "items": [
+      {
+       "w": "unwind",
+       "type": "Vocab",
+       "ipa": "/ʌnˈwaɪnd/",
+       "stress": "un-WIND",
+       "band": "5.5–6.5",
+       "grammar": "QK unwound; unwind by + V-ing",
+       "ex": "I unwind by listening to music after a long day at school.",
+       "pos": "verb"
+      },
+      {
+       "w": "chill out",
+       "type": "Phrasal verb",
+       "ipa": "/ˌtʃɪl ˈaʊt/",
+       "stress": "chill_OUT",
+       "band": "5.5–6.5",
+       "grammar": "không tân ngữ",
+       "ex": "After my mock test, I just chill out at home.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "wind down",
+       "type": "Phrasal verb",
+       "ipa": "/ˌwaɪnd ˈdaʊn/",
+       "stress": "wind DOWN",
+       "band": "7–8",
+       "grammar": "wind đọc /waɪnd/",
+       "ex": "I read a novel to wind down before bed.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "kick back",
+       "type": "Phrasal verb",
+       "ipa": "/ˌkɪk ˈbæk/",
+       "stress": "kick BACK",
+       "band": "7–8",
+       "grammar": "QK kicked /t/",
+       "ex": "On Sunday afternoons, I kick back and watch cartoons.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "take it easy",
+       "type": "Collocation",
+       "ipa": "/ˌteɪk ɪt ˈizi/",
+       "stress": "take_it_EAS-y",
+       "band": "5.5–6.5",
+       "grammar": "QK took",
+       "ex": "I take it easy on Sundays.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "put my feet up",
+       "type": "Idiom",
+       "ipa": "/ˌpʊt maɪ ˈfit ˌʌp/",
+       "stress": "put my FEET up",
+       "band": "7–8",
+       "grammar": "my / your + feet",
+       "ex": "After school, I put my feet up and watch cartoons.",
+       "pos": "idm."
+      }
+     ],
+     "note": "unwind = trung tính · chill out = thân mật · wind down = thả lỏng dần (trước khi ngủ) · kick back = ngả lưng · put my feet up = ngồi gác chân nghỉ",
+     "pic": "media/fc/6c0c65db74.png"
+    },
+    {
+     "mean": "nạp lại năng lượng",
+     "cat": "Free time & relaxing · Thời gian rảnh, thư giãn",
+     "items": [
+      {
+       "w": "recharge my batteries",
+       "type": "Idiom",
+       "ipa": "/riˌtʃɑrdʒ maɪ ˈbætəriz/",
+       "stress": "re-CHARGE my BAT-ter-ies",
+       "band": "7–8",
+       "grammar": "my / your + batteries",
+       "ex": "A short nap on Sunday helps me recharge my batteries.",
+       "pos": "idm."
+      },
+      {
+       "w": "energized",
+       "type": "Vocab",
+       "ipa": "/ˈɛnɚˌdʒaɪzd/",
+       "stress": "EN-er-gized",
+       "band": "5.5–6.5",
+       "grammar": "feel energized",
+       "ex": "I always feel energized after a morning swim.",
+       "pos": "adj."
+      }
+     ],
+     "note": "recharge my batteries = idiom · feel energized = thấy tràn năng lượng (tính từ -ed /d/)",
+     "pic": "media/fc/dc90cfc70e.png"
+    },
+    {
+     "mean": "lúc rảnh, thời gian rảnh",
+     "cat": "Free time & relaxing · Thời gian rảnh, thư giãn",
+     "items": [
+      {
+       "w": "in my spare time",
+       "type": "Collocation",
+       "ipa": "/ɪn maɪ ˈspɛr ˌtaɪm/",
+       "stress": "in my SPARE time",
+       "band": "4–5",
+       "grammar": "= in my free time",
+       "ex": "In my spare time, I like drawing cartoon characters."
+      },
+      {
+       "w": "leisure time",
+       "type": "Collocation",
+       "ipa": "/ˈliʒɚ ˌtaɪm/",
+       "stress": "LEI-sure time",
+       "band": "5.5–6.5",
+       "grammar": "không đếm được",
+       "ex": "Students in grade 12 have very little leisure time.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "downtime",
+       "type": "Vocab",
+       "ipa": "/ˈdaʊnˌtaɪm/",
+       "stress": "DOWN-time",
+       "band": "7–8",
+       "grammar": "không đếm được",
+       "ex": "I need some downtime after a week of tests.",
+       "pos": "noun"
+      },
+      {
+       "w": "a day off",
+       "type": "Collocation",
+       "ipa": "/ə ˌdeɪ ˈɔf/",
+       "stress": "a day_OFF",
+       "band": "4–5",
+       "grammar": "số nhiều: days off",
+       "ex": "On my day off, I sleep until nine.",
+       "pos": "adv. phr."
+      }
+     ],
+     "note": "in my spare time = in my free time · leisure time = danh từ không đếm được · downtime = thời gian nghỉ (thân mật) · a day off = ngày nghỉ",
+     "pic": "media/fc/be7c21d2b1.png"
+    },
+    {
+     "mean": "giết thời gian",
+     "cat": "Free time & relaxing · Thời gian rảnh, thư giãn",
+     "items": [
+      {
+       "w": "kill time",
+       "type": "Idiom",
+       "ipa": "/ˌkɪl ˈtaɪm/",
+       "stress": "kill TIME",
+       "band": "5.5–6.5",
+       "grammar": "kill time + by V-ing",
+       "ex": "I kill time by playing word games while I wait for my tutor.",
+       "pos": "idm."
+      },
+      {
+       "w": "while away",
+       "type": "Phrasal verb",
+       "ipa": "/ˌwaɪl əˈweɪ/",
+       "stress": "while_a-WAY",
+       "band": "7–8",
+       "grammar": "while away + the hours / the afternoon",
+       "ex": "We whiled away the afternoon at a café.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "kill time = lúc phải chờ · while away = để thời gian trôi thong thả (tích cực)",
+     "pic": "media/fc/832c993bf0.png"
+    },
+    {
+     "mean": "giúp quên đi chuyện lo lắng",
+     "cat": "Free time & relaxing · Thời gian rảnh, thư giãn",
+     "items": [
+      {
+       "w": "take my mind off",
+       "type": "Idiom",
+       "ipa": "/ˌteɪk maɪ ˈmaɪnd ɔf/",
+       "stress": "take my MIND_off",
+       "band": "7–8",
+       "grammar": "take my / your + mind off + N",
+       "ex": "Playing badminton takes my mind off my exams.",
+       "pos": "idm."
+      }
+     ],
+     "pic": "media/fc/acacef88de.png"
+    },
+    {
+     "mean": "người lười vận động, nằm ườn",
+     "cat": "Free time & relaxing · Thời gian rảnh, thư giãn",
+     "items": [
+      {
+       "w": "a couch potato",
+       "type": "Idiom",
+       "ipa": "/ə ˈkaʊtʃ pəˌteɪɾoʊ/",
+       "stress": "a COUCH po-ta-to",
+       "band": "7–8",
+       "grammar": "đếm được",
+       "ex": "During exam season, I turn into a couch potato on Sundays.",
+       "pos": "idm."
+      },
+      {
+       "w": "laze around",
+       "type": "Phrasal verb",
+       "ipa": "/ˌleɪz əˈraʊnd/",
+       "stress": "laze_a-ROUND",
+       "band": "7–8",
+       "grammar": "QK lazed /d/",
+       "ex": "I lazed around all day after the exam.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "idle",
+       "type": "Vocab",
+       "ipa": "/ˈaɪdəl/",
+       "stress": "I-dle",
+       "band": "7–8",
+       "grammar": "đọc giống idol",
+       "ex": "I hate staying idle for a whole weekend.",
+       "pos": "adj."
+      },
+      {
+       "w": "a lazy Sunday",
+       "type": "Collocation",
+       "ipa": "/ə ˌleɪzi ˈsʌndeɪ/",
+       "stress": "a la-zy SUN-day",
+       "band": "4–5",
+       "grammar": "đếm được",
+       "ex": "I love a lazy Sunday with a good book.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "a couch potato = danh từ (người) · laze around = động từ · idle = tính từ, trang trọng",
+     "pic": "media/fc/0c5be83008.png"
+    },
+    {
+     "mean": "\"cày\" phim",
+     "cat": "Free time & relaxing · Thời gian rảnh, thư giãn",
+     "items": [
+      {
+       "w": "binge-watch",
+       "type": "Vocab",
+       "ipa": "/ˈbɪndʒ ˌwɑtʃ/",
+       "stress": "BINGE-watch",
+       "band": "7–8",
+       "grammar": "QK binge-watched /t/",
+       "ex": "I binge-watched a whole series after my midterm test.",
+       "pos": "noun"
+      },
+      {
+       "w": "screen time",
+       "type": "Collocation",
+       "ipa": "/ˈskrin ˌtaɪm/",
+       "stress": "SCREEN time",
+       "band": "5.5–6.5",
+       "grammar": "không đếm được",
+       "ex": "I try to limit my screen time at night.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "binge-watch = xem liền nhiều tập · screen time = thời gian dùng màn hình",
+     "pic": "media/fc/da9ee6996d.png"
+    },
+    {
+     "mean": "êm dịu, làm dịu",
+     "cat": "Free time & relaxing · Thời gian rảnh, thư giãn",
+     "items": [
+      {
+       "w": "soothing",
+       "type": "Vocab",
+       "ipa": "/ˈsuðɪŋ/",
+       "stress": "SOOTH-ing",
+       "band": "7–8",
+       "grammar": "soothing music / sounds",
+       "ex": "The sound of the rain is soothing when I study.",
+       "pos": "verb"
+      },
+      {
+       "w": "therapeutic",
+       "type": "Vocab",
+       "ipa": "/ˌθɛrəˈpjuɾɪk/",
+       "stress": "ther-a-PEU-tic",
+       "band": "7–8",
+       "grammar": "find sth therapeutic",
+       "ex": "I find drawing really therapeutic after a stressful day.",
+       "pos": "adj."
+      }
+     ],
+     "note": "soothing = âm thanh, cảm giác · therapeutic = có tác dụng chữa lành (mạnh hơn)",
+     "pic": "media/fc/ad7fc20833.png"
+    },
+    {
+     "mean": "bắt đầu một sở thích mới",
+     "cat": "Hobbies & new skills · Sở thích, học cái mới",
+     "items": [
+      {
+       "w": "take up",
+       "type": "Phrasal verb",
+       "ipa": "/ˌteɪk ˈʌp/",
+       "stress": "take_UP",
+       "band": "5.5–6.5",
+       "grammar": "take up + N / V-ing; QK took",
+       "ex": "After my graduation exam, I want to take up swimming again.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "try out",
+       "type": "Phrasal verb",
+       "ipa": "/ˌtraɪ ˈaʊt/",
+       "stress": "try_OUT",
+       "band": "5.5–6.5",
+       "grammar": "tách được: try it out",
+       "ex": "I'd love to try out archery one day.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "give it a go",
+       "type": "Idiom",
+       "ipa": "/ˌɡɪv ɪt ə ˈɡoʊ/",
+       "stress": "give_it_a GO",
+       "band": "5.5–6.5",
+       "grammar": "= have a go",
+       "ex": "Pottery looks hard, but I want to give it a go.",
+       "pos": "idm."
+      },
+      {
+       "w": "learn a new skill",
+       "type": "Collocation",
+       "ipa": "/ˌlɝn ə ˌnu ˈskɪl/",
+       "stress": "learn_a new SKILL",
+       "band": "4–5",
+       "grammar": "QK learned /d/",
+       "ex": "Summer is a good time to learn a new skill.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "take up = bắt đầu lâu dài · try out = thử 1 lần · give it a go = thử xem sao (thân mật)",
+     "pic": "media/fc/8b828c0166.png"
+    },
+    {
+     "mean": "thú tiêu khiển, sở thích",
+     "cat": "Hobbies & new skills · Sở thích, học cái mới",
+     "items": [
+      {
+       "w": "a pastime",
+       "type": "Vocab",
+       "ipa": "/ə ˈpæsˌtaɪm/",
+       "stress": "a PAS-time",
+       "band": "7–8",
+       "grammar": "đếm được",
+       "ex": "Reading comics is my favorite pastime on weekends.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "an interest",
+       "type": "Vocab",
+       "ipa": "/ən ˈɪntrəst/",
+       "stress": "an IN-terest",
+       "band": "4–5",
+       "grammar": "đếm được; have an interest in + N",
+       "ex": "I have an interest in biology.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "a creative outlet",
+       "type": "Collocation",
+       "ipa": "/ə kriˌeɪɾɪv ˈaʊtˌlɛt/",
+       "stress": "a cre-A-tive OUT-let",
+       "band": "7–8",
+       "grammar": "a creative outlet for + N",
+       "ex": "Music is a creative outlet for my stress.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "a pastime = trang trọng hơn hobby · an interest = sở thích nói chung · a creative outlet = cách giải tỏa bằng sáng tạo",
+     "pic": "media/fc/0fd4e0122f.png"
+    },
+    {
+     "mean": "mê, đam mê",
+     "cat": "Hobbies & new skills · Sở thích, học cái mới",
+     "items": [
+      {
+       "w": "be hooked on",
+       "type": "Idiom",
+       "ipa": "/bi ˈhʊkt ɑn/",
+       "stress": "be HOOKED_on",
+       "band": "7–8",
+       "grammar": "be hooked on + N / V-ing; -ed /t/",
+       "ex": "I'm hooked on a Korean drama at the moment.",
+       "pos": "idm."
+      },
+      {
+       "w": "be passionate about",
+       "type": "Collocation",
+       "ipa": "/bi ˈpæʃənət əˌbaʊt/",
+       "stress": "be PAS-sion-ate a-bout",
+       "band": "7–8",
+       "grammar": "+ N / V-ing",
+       "ex": "I'm passionate about biology and drawing.",
+       "pos": "adj. phr."
+      },
+      {
+       "w": "be crazy about",
+       "type": "Collocation",
+       "ipa": "/bi ˈkreɪzi əˌbaʊt/",
+       "stress": "be CRA-zy a-bout",
+       "band": "5.5–6.5",
+       "grammar": "+ N / V-ing",
+       "ex": "My brother is crazy about football.",
+       "pos": "adj. phr."
+      },
+      {
+       "w": "adore",
+       "type": "Vocab",
+       "ipa": "/əˈdɔr/",
+       "stress": "a-DORE",
+       "band": "5.5–6.5",
+       "grammar": "adore + N / V-ing",
+       "ex": "I adore baking cookies with my mom.",
+       "pos": "verb"
+      }
+     ],
+     "note": "be hooked on = mê tít (thân mật) · be passionate about = đam mê (nghiêm túc) · be crazy about = mê mẩn · be my thing = đúng gu mình",
+     "pic": "media/fc/636bbfb05a.png"
+    },
+    {
+     "mean": "làm gốm, đồ gốm",
+     "cat": "Hobbies & new skills · Sở thích, học cái mới",
+     "items": [
+      {
+       "w": "pottery",
+       "type": "Vocab",
+       "ipa": "/ˈpɑɾəri/",
+       "stress": "POT-ter-y",
+       "band": "5.5–6.5",
+       "grammar": "không đếm được; do / take up pottery",
+       "ex": "I want to try pottery because it trains my hands.",
+       "pos": "noun"
+      }
+     ],
+     "pic": "media/fc/1a9b612345.png"
+    },
+    {
+     "mean": "nhàm chán",
+     "cat": "Hobbies & new skills · Sở thích, học cái mới",
+     "items": [
+      {
+       "w": "dull",
+       "type": "Vocab",
+       "ipa": "/dʌl/",
+       "stress": "DULL",
+       "band": "5.5–6.5",
+       "grammar": "adj",
+       "ex": "Some history lessons are quite dull.",
+       "pos": "adj."
+      },
+      {
+       "w": "tedious",
+       "type": "Vocab",
+       "ipa": "/ˈtidiəs/",
+       "stress": "TE-di-ous",
+       "band": "7–8",
+       "grammar": "adj",
+       "ex": "Copying notes is tedious.",
+       "pos": "adj."
+      },
+      {
+       "w": "drag on",
+       "type": "Phrasal verb",
+       "ipa": "/ˌdræɡ ˈɑn/",
+       "stress": "drag_ON",
+       "band": "7–8",
+       "grammar": "chủ ngữ là sự việc",
+       "ex": "The meeting dragged on for two hours.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "like watching paint dry",
+       "type": "Idiom",
+       "ipa": "/laɪk ˌwɑtʃɪŋ ˈpeɪnt ˌdraɪ/",
+       "stress": "like WATCH-ing PAINT dry",
+       "band": "7–8",
+       "grammar": "be like + V-ing",
+       "ex": "Golf on TV is like watching paint dry.",
+       "pos": "idm."
+      }
+     ],
+     "note": "dull = nhạt · tedious = dài dòng, tẻ nhạt · drag on = kéo dài lê thê · like watching paint dry = chán kinh khủng"
+    },
+    {
+     "mean": "vui, thú vị",
+     "cat": "Hobbies & new skills · Sở thích, học cái mới",
+     "items": [
+      {
+       "w": "enjoyable",
+       "type": "Vocab",
+       "ipa": "/ɪnˈdʒɔɪəbəl/",
+       "stress": "en-JOY-a-ble",
+       "band": "5.5–6.5",
+       "grammar": "adj",
+       "ex": "The school trip was really enjoyable.",
+       "pos": "adj."
+      },
+      {
+       "w": "entertaining",
+       "type": "Vocab",
+       "ipa": "/ˌɛntɚˈteɪnɪŋ/",
+       "stress": "en-ter-TAIN-ing",
+       "band": "5.5–6.5",
+       "grammar": "adj",
+       "ex": "That comedy show is very entertaining.",
+       "pos": "adj."
+      },
+      {
+       "w": "have a blast",
+       "type": "Idiom",
+       "ipa": "/ˌhæv ə ˈblæst/",
+       "stress": "have_a BLAST",
+       "band": "7–8",
+       "grammar": "QK had a blast",
+       "ex": "We had a blast at the music festival.",
+       "pos": "idm."
+      },
+      {
+       "w": "join in",
+       "type": "Phrasal verb",
+       "ipa": "/ˌdʒɔɪn ˈɪn/",
+       "stress": "join_IN",
+       "band": "5.5–6.5",
+       "grammar": "join in + N",
+       "ex": "Everyone joined in the singing.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "enjoyable = mang lại niềm vui · entertaining = giải trí, gây cười · have a blast = chơi cực vui · join in = tham gia cùng cho vui"
+    },
+    {
+     "mean": "một cách tuyệt vời để",
+     "cat": "Hobbies & new skills · Sở thích, học cái mới",
+     "items": [
+      {
+       "w": "a great way to",
+       "type": "Collocation",
+       "ipa": "/ə ˌɡreɪt ˈweɪ tu/",
+       "stress": "a great WAY to",
+       "band": "5.5–6.5",
+       "grammar": "+ V",
+       "ex": "Dancing is a great way to relieve stress.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "+ V nguyên mẫu"
+    },
+    {
+     "mean": "kiệt sức",
+     "cat": "Sports & staying active · Thể thao, vận động",
+     "items": [
+      {
+       "w": "exhausted",
+       "type": "Vocab",
+       "ipa": "/ɪɡˈzɔstɪd/",
+       "stress": "ex-HAUST-ed",
+       "band": "5.5–6.5",
+       "grammar": "-ed /ɪd/",
+       "ex": "I was exhausted after three mock tests in a row.",
+       "pos": "verb"
+      },
+      {
+       "w": "running on empty",
+       "type": "Idiom",
+       "ipa": "/ˌrʌnɪŋ ɑn ˈɛmpti/",
+       "stress": "run-ning_on EMP-ty",
+       "band": "7–8",
+       "grammar": "be running on empty",
+       "ex": "By Friday, I'm usually running on empty.",
+       "pos": "idm."
+      }
+     ],
+     "note": "exhausted = rất mệt · running on empty = cạn năng lượng (idiom)"
+    },
+    {
+     "mean": "vận động, giữ sức khỏe",
+     "cat": "Sports & staying active · Thể thao, vận động",
+     "items": [
+      {
+       "w": "get some fresh air",
+       "type": "Collocation",
+       "ipa": "/ˌɡɛt səm ˌfrɛʃ ˈɛr/",
+       "stress": "get some fresh AIR",
+       "band": "5.5–6.5",
+       "grammar": "fresh air không đếm được",
+       "ex": "I go for a walk in the evening to get some fresh air.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "keep fit",
+       "type": "Collocation",
+       "ipa": "/ˌkip ˈfɪt/",
+       "stress": "keep FIT",
+       "band": "5.5–6.5",
+       "grammar": "QK kept",
+       "ex": "I jog in the park to keep fit.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "stay active",
+       "type": "Collocation",
+       "ipa": "/ˌsteɪ ˈæktɪv/",
+       "stress": "stay AC-tive",
+       "band": "5.5–6.5",
+       "grammar": "stay + adj",
+       "ex": "Walking to school helps me stay active.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "work out",
+       "type": "Phrasal verb",
+       "ipa": "/ˌwɝk ˈaʊt/",
+       "stress": "work_OUT",
+       "band": "5.5–6.5",
+       "grammar": "danh từ: a workout",
+       "ex": "I work out three times a week.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "get some fresh air = ra ngoài hít thở · keep fit = giữ dáng · stay active = duy trì vận động · work out = tập (gym)",
+     "pic": "media/fc/bd881d1e66.png"
+    },
+    {
+     "mean": "khởi động / thả lỏng / đốt năng lượng",
+     "cat": "Sports & staying active · Thể thao, vận động",
+     "items": [
+      {
+       "w": "warm up",
+       "type": "Phrasal verb",
+       "ipa": "/ˌwɔrm ˈʌp/",
+       "stress": "warm_UP",
+       "band": "5.5–6.5",
+       "grammar": "danh từ: a warm-up",
+       "ex": "Always warm up before you play badminton.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "cool down",
+       "type": "Phrasal verb",
+       "ipa": "/ˌkul ˈdaʊn/",
+       "stress": "cool DOWN",
+       "band": "5.5–6.5",
+       "grammar": "danh từ: a cool-down",
+       "ex": "Stretch for five minutes to cool down.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "burn off",
+       "type": "Phrasal verb",
+       "ipa": "/ˌbɝn ˈɔf/",
+       "stress": "burn_OFF",
+       "band": "7–8",
+       "grammar": "burn off + calories / energy",
+       "ex": "Swimming helps me burn off stress and calories.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "warm up = trước khi tập · cool down = sau khi tập · burn off = đốt calo"
+    },
+    {
+     "mean": "môn thể thao có va chạm",
+     "cat": "Sports & staying active · Thể thao, vận động",
+     "items": [
+      {
+       "w": "a contact sport",
+       "type": "Collocation",
+       "ipa": "/ə ˈkɑntækt ˌspɔrt/",
+       "stress": "a CON-tact sport",
+       "band": "5.5–6.5",
+       "grammar": "đếm được",
+       "ex": "Rugby is a contact sport, so players often hurt their teeth.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "a team sport",
+       "type": "Collocation",
+       "ipa": "/ə ˈtim ˌspɔrt/",
+       "stress": "a TEAM sport",
+       "band": "4–5",
+       "grammar": "đếm được",
+       "ex": "Volleyball is my favorite team sport.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "a contact sport = có va chạm cơ thể · a team sport = đồng đội (chưa chắc va chạm)",
+     "pic": "media/fc/53bea3ede8.png"
+    },
+    {
+     "mean": "miếng bảo vệ răng khi chơi thể thao",
+     "cat": "Sports & staying active · Thể thao, vận động",
+     "items": [
+      {
+       "w": "a mouthguard",
+       "type": "Vocab",
+       "ipa": "/ə ˈmaʊθˌɡɑrd/",
+       "stress": "a MOUTH-guard",
+       "band": "5.5–6.5",
+       "grammar": "wear a mouthguard",
+       "ex": "Always wear a mouthguard when you play basketball.",
+       "pos": "n. phr."
+      }
+     ],
+     "pic": "media/fc/95125b075b.png"
+    },
+    {
+     "mean": "chèo thuyền kayak",
+     "cat": "Sports & staying active · Thể thao, vận động",
+     "items": [
+      {
+       "w": "kayaking",
+       "type": "Vocab",
+       "ipa": "/ˈkaɪˌækɪŋ/",
+       "stress": "KAY-ak-ing",
+       "band": "5.5–6.5",
+       "grammar": "go kayaking",
+       "ex": "We went kayaking on the lake last summer.",
+       "pos": "verb"
+      }
+     ],
+     "pic": "media/fc/0eced15c16.png"
+    },
+    {
+     "mean": "môn bắn cung",
+     "cat": "Sports & staying active · Thể thao, vận động",
+     "items": [
+      {
+       "w": "archery",
+       "type": "Vocab",
+       "ipa": "/ˈɑrtʃəri/",
+       "stress": "AR-cher-y",
+       "band": "7–8",
+       "grammar": "không đếm được",
+       "ex": "Archery needs a lot of focus and patience.",
+       "pos": "noun"
+      }
+     ],
+     "pic": "media/fc/40f9ca8fdb.png"
+    },
+    {
+     "mean": "giải đấu",
+     "cat": "Sports & staying active · Thể thao, vận động",
+     "items": [
+      {
+       "w": "a tournament",
+       "type": "Vocab",
+       "ipa": "/ə ˈtʊrnəmənt/",
+       "stress": "a TOUR-na-ment",
+       "band": "5.5–6.5",
+       "grammar": "take part in a tournament",
+       "ex": "Our school holds a badminton tournament every spring.",
+       "pos": "n. phr."
+      }
+     ],
+     "pic": "media/fc/d749d88282.png"
+    },
+    {
+     "mean": "huấn luyện viên, người hướng dẫn",
+     "cat": "Sports & staying active · Thể thao, vận động",
+     "items": [
+      {
+       "w": "an instructor",
+       "type": "Vocab",
+       "ipa": "/ən ɪnˈstrʌktɚ/",
+       "stress": "an in-STRUC-tor",
+       "band": "5.5–6.5",
+       "grammar": "a swimming instructor",
+       "ex": "You can only swim when an instructor is present.",
+       "pos": "n. phr."
+      }
+     ],
+     "pic": "media/fc/9142c73333.png"
+    },
+    {
+     "mean": "đi chơi với bạn",
+     "cat": "Going out & places · Đi chơi, nơi chốn",
+     "items": [
+      {
+       "w": "hang out with",
+       "type": "Phrasal verb",
+       "ipa": "/ˌhæŋ ˈaʊt wɪð/",
+       "stress": "hang_OUT with",
+       "band": "4–5",
+       "grammar": "QK hung out",
+       "ex": "I usually hang out with my classmates at a café after class.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "meet up with",
+       "type": "Phrasal verb",
+       "ipa": "/ˌmit ˈʌp wɪð/",
+       "stress": "meet_UP with",
+       "band": "5.5–6.5",
+       "grammar": "QK met",
+       "ex": "I meet up with my best friend every Saturday.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "get together",
+       "type": "Phrasal verb",
+       "ipa": "/ˌɡɛt təˈɡɛðɚ/",
+       "stress": "get to-GETH-er",
+       "band": "5.5–6.5",
+       "grammar": "danh từ: a get-together",
+       "ex": "My cousins and I get together during Tet.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "socialize",
+       "type": "Vocab",
+       "ipa": "/ˈsoʊʃəˌlaɪz/",
+       "stress": "SO-cial-ize",
+       "band": "5.5–6.5",
+       "grammar": "Anh: socialise",
+       "ex": "I don't have much time to socialize this year.",
+       "pos": "verb"
+      }
+     ],
+     "note": "hang out with = thân mật · meet up with = hẹn gặp · get together = tụ tập · socialize = giao lưu (trang trọng hơn)",
+     "pic": "media/fc/3c2dd5ef3f.png"
+    },
+    {
+     "mean": "buổi tối đi chơi",
+     "cat": "Going out & places · Đi chơi, nơi chốn",
+     "items": [
+      {
+       "w": "a night out",
+       "type": "Collocation",
+       "ipa": "/ə ˌnaɪt ˈaʊt/",
+       "stress": "a night_OUT",
+       "band": "5.5–6.5",
+       "grammar": "đếm được",
+       "ex": "We had a night out after the midterm test.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "paint the town red",
+       "type": "Idiom",
+       "ipa": "/ˌpeɪnt ðə ˌtaʊn ˈrɛd/",
+       "stress": "paint the town RED",
+       "band": "7–8",
+       "grammar": "QK painted",
+       "ex": "After the exam, we're going to paint the town red.",
+       "pos": "idm."
+      },
+      {
+       "w": "head out",
+       "type": "Phrasal verb",
+       "ipa": "/ˌhɛd ˈaʊt/",
+       "stress": "head_OUT",
+       "band": "7–8",
+       "grammar": "head out to / for + nơi",
+       "ex": "We headed out to the night market at eight.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "a night out = 1 buổi đi chơi · paint the town red = đi chơi tưng bừng · head out = ra ngoài"
+    },
+    {
+     "mean": "dành thời gian bên người thân",
+     "cat": "Going out & places · Đi chơi, nơi chốn",
+     "items": [
+      {
+       "w": "spend quality time with",
+       "type": "Collocation",
+       "ipa": "/ˌspɛnd ˈkwɑləɾi ˌtaɪm wɪð/",
+       "stress": "spend QUAL-i-ty time with",
+       "band": "5.5–6.5",
+       "grammar": "QK spent",
+       "ex": "I spend quality time with my grandparents on weekends.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "a social life",
+       "type": "Collocation",
+       "ipa": "/ə ˈsoʊʃəl ˌlaɪf/",
+       "stress": "a SO-cial life",
+       "band": "5.5–6.5",
+       "grammar": "have / have no + social life",
+       "ex": "In senior year, I barely have a social life.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "spend quality time with = thời gian có ý nghĩa · a social life = đời sống bạn bè"
+    },
+    {
+     "mean": "đổi gió",
+     "cat": "Going out & places · Đi chơi, nơi chốn",
+     "items": [
+      {
+       "w": "a change of scenery",
+       "type": "Collocation",
+       "ipa": "/ə ˌtʃeɪndʒ əv ˈsinəri/",
+       "stress": "a CHANGE_of SCE-ner-y",
+       "band": "7–8",
+       "grammar": "đếm được",
+       "ex": "A trip to Da Lat gave me a change of scenery.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "a weekend getaway",
+       "type": "Collocation",
+       "ipa": "/ə ˌwikɛnd ˈɡɛɾəˌweɪ/",
+       "stress": "a week-end GET-a-way",
+       "band": "5.5–6.5",
+       "grammar": "đếm được",
+       "ex": "My family went on a weekend getaway to Vung Tau.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "a sense of freedom",
+       "type": "Collocation",
+       "ipa": "/ə ˌsɛns əv ˈfridəm/",
+       "stress": "a SENSE_of FREE-dom",
+       "band": "7–8",
+       "grammar": "đếm được",
+       "ex": "Cycling gives me a sense of freedom.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "a change of scenery = đổi không khí · a weekend getaway = chuyến đi ngắn cuối tuần · a sense of freedom = cảm giác tự do"
+    },
+    {
+     "mean": "trung tâm thể thao – giải trí",
+     "cat": "Going out & places · Đi chơi, nơi chốn",
+     "items": [
+      {
+       "w": "a leisure center",
+       "type": "Collocation",
+       "ipa": "/ə ˈliʒɚ ˌsɛntɚ/",
+       "stress": "a LEI-sure cen-ter",
+       "band": "5.5–6.5",
+       "grammar": "đếm được",
+       "ex": "The leisure center near my house has a big pool.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "Anh: leisure centre",
+     "pic": "media/fc/a19f5097e1.png"
+    },
+    {
+     "mean": "địa điểm tổ chức sự kiện",
+     "cat": "Going out & places · Đi chơi, nơi chốn",
+     "items": [
+      {
+       "w": "a venue",
+       "type": "Vocab",
+       "ipa": "/ə ˈvɛnju/",
+       "stress": "a VEN-ue",
+       "band": "7–8",
+       "grammar": "a concert venue",
+       "ex": "The concert venue holds ten thousand people.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "an exhibition center",
+       "type": "Collocation",
+       "ipa": "/ən ˌɛksəˈbɪʃən ˌsɛntɚ/",
+       "stress": "an ex-hi-BI-tion cen-ter",
+       "band": "5.5–6.5",
+       "grammar": "chữ h câm",
+       "ex": "We visited a science fair at the exhibition center.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "a venue = nơi tổ chức · an exhibition center = trung tâm triển lãm (Anh: centre)",
+     "pic": "media/fc/c811bcc2eb.png"
+    },
+    {
+     "mean": "khu cắm trại",
+     "cat": "Going out & places · Đi chơi, nơi chốn",
+     "items": [
+      {
+       "w": "a campsite",
+       "type": "Vocab",
+       "ipa": "/ə ˈkæmpˌsaɪt/",
+       "stress": "a CAMP-site",
+       "band": "5.5–6.5",
+       "grammar": "đếm được",
+       "ex": "The campsite is right next to a lake.",
+       "pos": "n. phr."
+      }
+     ],
+     "pic": "media/fc/99bb710504.png"
+    },
+    {
+     "mean": "đài phun nước",
+     "cat": "Going out & places · Đi chơi, nơi chốn",
+     "items": [
+      {
+       "w": "a fountain",
+       "type": "Vocab",
+       "ipa": "/ə ˈfaʊntən/",
+       "stress": "a FOUN-tain",
+       "band": "4–5",
+       "grammar": "đếm được",
+       "ex": "Let's meet by the fountain in the park.",
+       "pos": "n. phr."
+      }
+     ],
+     "pic": "media/fc/e4dd5a31ca.png"
+    },
+    {
+     "mean": "vạch kẻ qua đường",
+     "cat": "Going out & places · Đi chơi, nơi chốn",
+     "items": [
+      {
+       "w": "a crosswalk",
+       "type": "Vocab",
+       "ipa": "/ə ˈkrɔsˌwɔk/",
+       "stress": "a CROSS-walk",
+       "band": "5.5–6.5",
+       "grammar": "đếm được",
+       "ex": "Turn left right after the crosswalk.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "Mỹ: crosswalk · Anh: zebra crossing",
+     "pic": "media/fc/4f71b564ed.png"
+    },
+    {
+     "mean": "đối diện",
+     "cat": "Going out & places · Đi chơi, nơi chốn",
+     "items": [
+      {
+       "w": "opposite",
+       "type": "Vocab",
+       "ipa": "/ˈɑpəzɪt/",
+       "stress": "OP-po-site",
+       "band": "4–5",
+       "grammar": "giới từ",
+       "ex": "The café is opposite the bookstore."
+      }
+     ],
+     "note": "opposite + nơi, không có to",
+     "pic": "media/fc/2495c543b8.png"
+    },
+    {
+     "mean": "ghi danh vào khóa học",
+     "cat": "Booking a class · Đăng ký khóa học",
+     "items": [
+      {
+       "w": "enroll in",
+       "type": "Phrasal verb",
+       "ipa": "/ɪnˈroʊl ɪn/",
+       "stress": "en-ROLL in",
+       "band": "5.5–6.5",
+       "grammar": "QK enrolled /d/",
+       "ex": "I enrolled in a weekend art class.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "join a club",
+       "type": "Collocation",
+       "ipa": "/ˌdʒɔɪn ə ˈklʌb/",
+       "stress": "join_a CLUB",
+       "band": "4–5",
+       "grammar": "join + the + tên club",
+       "ex": "I joined the biology club in grade 10.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "a beginners' course",
+       "type": "Collocation",
+       "ipa": "/ə bɪˈɡɪnɚz ˌkɔrs/",
+       "stress": "a be-GIN-ners' course",
+       "band": "5.5–6.5",
+       "grammar": "= a course for beginners",
+       "ex": "The center offers a beginners' course in swimming.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "enroll in = trang trọng (Anh: enrol) · join a club = vào câu lạc bộ · a beginners' course = khóa cho người mới",
+     "pic": "media/fc/d4d28b569b.png"
+    },
+    {
+     "mean": "hội viên, thẻ hội viên",
+     "cat": "Booking a class · Đăng ký khóa học",
+     "items": [
+      {
+       "w": "a membership",
+       "type": "Vocab",
+       "ipa": "/ə ˈmɛmbɚˌʃɪp/",
+       "stress": "a MEM-ber-ship",
+       "band": "5.5–6.5",
+       "grammar": "a monthly membership",
+       "ex": "A monthly membership at the gym costs three hundred thousand dong.",
+       "pos": "n. phr."
+      }
+     ],
+     "pic": "media/fc/26f25783a0.png"
+    },
+    {
+     "mean": "tiền đặt cọc",
+     "cat": "Booking a class · Đăng ký khóa học",
+     "items": [
+      {
+       "w": "a deposit",
+       "type": "Vocab",
+       "ipa": "/ə dɪˈpɑzɪt/",
+       "stress": "a de-POS-it",
+       "band": "5.5–6.5",
+       "grammar": "pay a deposit of + tiền",
+       "ex": "You need to pay a deposit of thirty-five dollars.",
+       "pos": "n. phr."
+      }
+     ],
+     "pic": "media/fc/9ff00b85a3.png"
+    },
+    {
+     "mean": "hết chỗ, phải chờ",
+     "cat": "Booking a class · Đăng ký khóa học",
+     "items": [
+      {
+       "w": "fully booked",
+       "type": "Collocation",
+       "ipa": "/ˌfʊli ˈbʊkt/",
+       "stress": "FUL-ly BOOKED",
+       "band": "5.5–6.5",
+       "grammar": "-ed /t/",
+       "ex": "Sorry, the painting class is fully booked.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "a waiting list",
+       "type": "Collocation",
+       "ipa": "/ə ˈweɪɾɪŋ ˌlɪst/",
+       "stress": "a WAIT-ing list",
+       "band": "5.5–6.5",
+       "grammar": "put sb on a waiting list",
+       "ex": "I can put your name on the waiting list.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "fully booked = kín chỗ · a waiting list = danh sách chờ",
+     "pic": "media/fc/4802f82d95.png"
+    },
+    {
+     "mean": "thuê dụng cụ",
+     "cat": "Booking a class · Đăng ký khóa học",
+     "items": [
+      {
+       "w": "rent equipment",
+       "type": "Collocation",
+       "ipa": "/ˌrɛnt ɪˈkwɪpmənt/",
+       "stress": "rent e-QUIP-ment",
+       "band": "5.5–6.5",
+       "grammar": "equipment không đếm được",
+       "ex": "You can rent equipment at the front desk.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "Mỹ: rent · Anh: hire",
+     "pic": "media/fc/765a45a178.png"
+    },
+    {
+     "mean": "thông tin trên form đăng ký",
+     "cat": "Booking a class · Đăng ký khóa học",
+     "items": [
+      {
+       "w": "an emergency contact",
+       "type": "Collocation",
+       "ipa": "/ən ɪˈmɝdʒənsi ˌkɑntækt/",
+       "stress": "an e-MER-gen-cy con-tact",
+       "band": "5.5–6.5",
+       "grammar": "đếm được",
+       "ex": "Please write the name of an emergency contact.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "a zip code",
+       "type": "Collocation",
+       "ipa": "/ə ˈzɪp ˌkoʊd/",
+       "stress": "a ZIP code",
+       "band": "4–5",
+       "grammar": "Anh: postcode",
+       "ex": "Write your zip code at the bottom of the form.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "an emergency contact = người liên hệ khẩn cấp · a zip code = mã bưu chính (Anh: postcode)",
+     "pic": "media/fc/98a22aee57.png"
+    },
+    {
+     "mean": "lịch trình dày đặc",
+     "cat": "Booking a class · Đăng ký khóa học",
+     "items": [
+      {
+       "w": "a busy schedule",
+       "type": "Collocation",
+       "ipa": "/ə ˌbɪzi ˈskɛdʒul/",
+       "stress": "a bus-y SCHED-ule",
+       "band": "5.5–6.5",
+       "grammar": "Mỹ /ˈskɛdʒul/",
+       "ex": "With my busy schedule, I rarely go out.",
+       "pos": "n. phr."
+      }
+     ]
+    },
+    {
+     "mean": "đôi tay khéo, chính xác",
+     "cat": "Healthy hands & smiles · Đôi tay khéo, hàm răng khỏe",
+     "items": [
+      {
+       "w": "steady hands",
+       "type": "Collocation",
+       "ipa": "/ˌstɛdi ˈhændz/",
+       "stress": "STEAD-y HANDS",
+       "band": "5.5–6.5",
+       "grammar": "số nhiều",
+       "ex": "Dentists need steady hands to work inside a small mouth.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "fine motor skills",
+       "type": "Collocation",
+       "ipa": "/ˌfaɪn ˈmoʊɾɚ ˌskɪlz/",
+       "stress": "fine MO-tor skills",
+       "band": "7–8",
+       "grammar": "số nhiều",
+       "ex": "Drawing and pottery help develop fine motor skills.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "hand-eye coordination",
+       "type": "Collocation",
+       "ipa": "/ˌhænd ˈaɪ koʊˌɔrdəˈneɪʃən/",
+       "stress": "HAND-EYE co-or-di-NA-tion",
+       "band": "7–8",
+       "grammar": "không đếm được",
+       "ex": "Badminton improves your hand-eye coordination.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "steady hands = tay vững · fine motor skills = cử động nhỏ của ngón tay · hand-eye coordination = phối hợp tay – mắt",
+     "pic": "media/fc/cb70f5d536.png"
+    },
+    {
+     "mean": "mong chờ, nóng lòng",
+     "cat": "Healthy hands & smiles · Đôi tay khéo, hàm răng khỏe",
+     "items": [
+      {
+       "w": "look forward to",
+       "type": "Phrasal verb",
+       "ipa": "/ˌlʊk ˈfɔrwɚd tu/",
+       "stress": "look FOR-ward to",
+       "band": "5.5–6.5",
+       "grammar": "+ N / V-ing",
+       "ex": "I'm looking forward to having more free time after the exam.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "can't wait to",
+       "type": "Collocation",
+       "ipa": "/ˌkænt ˈweɪt tu/",
+       "stress": "can't WAIT to",
+       "band": "4–5",
+       "grammar": "+ V",
+       "ex": "I can't wait to start my pottery class.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "look forward to + V-ing · can't wait to + V",
+     "pic": "media/fc/73882ccc27.png"
+    }
+   ]
+  },
+  {
+   "id": "va8",
+   "title": "Fame & the Media",
+   "session": 8,
+   "for": [
+    "vananh"
+   ],
+   "cards": [
+    {
+     "mean": "người nổi tiếng",
+     "cat": "Famous people · Người nổi tiếng",
+     "items": [
+      {
+       "w": "a celebrity",
+       "type": "Vocab",
+       "ipa": "/ə səˈlɛbrəti/",
+       "stress": "a ce-LEB-ri-ty",
+       "band": "4–5",
+       "grammar": "đếm được; số nhiều celebrities",
+       "ex": "Some celebrities use their fame to help poor children.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "a public figure",
+       "type": "Collocation",
+       "ipa": "/ə ˌpʌblɪk ˈfɪɡjɚ/",
+       "stress": "a pub-lic FIG-ure",
+       "band": "7–8",
+       "grammar": "đếm được",
+       "ex": "A public figure should be careful about what they post.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "a star",
+       "type": "Vocab",
+       "ipa": "/ə ˈstɑr/",
+       "stress": "a STAR",
+       "band": "3–3.5",
+       "grammar": "a movie star / a pop star",
+       "ex": "She became a pop star at sixteen.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "a celebrity = thân mật, báo chí · a public figure = người của công chúng (cả chính trị gia) · a star = ngôi sao (ca sĩ, diễn viên)",
+     "pic": "media/fc/13d280526d.png"
+    },
+    {
+     "mean": "cái tên ai cũng biết",
+     "cat": "Famous people · Người nổi tiếng",
+     "items": [
+      {
+       "w": "a household name",
+       "type": "Idiom",
+       "ipa": "/ə ˈhaʊsˌhoʊld ˌneɪm/",
+       "stress": "a HOUSE-hold NAME",
+       "band": "7–8",
+       "grammar": "become a household name",
+       "ex": "After the show, the singer became a household name in Vietnam.",
+       "pos": "idm."
+      },
+      {
+       "w": "well-known",
+       "type": "Vocab",
+       "ipa": "/ˌwɛl ˈnoʊn/",
+       "stress": "well-KNOWN",
+       "band": "4–5",
+       "grammar": "well-known for + N",
+       "ex": "He is well-known for his funny videos.",
+       "pos": "adv."
+      },
+      {
+       "w": "renowned",
+       "type": "Vocab",
+       "ipa": "/rɪˈnaʊnd/",
+       "stress": "re-NOWNED",
+       "band": "7–8",
+       "grammar": "renowned for + N; -ed đọc /d/",
+       "ex": "The hospital is renowned for its dental care.",
+       "pos": "adj."
+      },
+      {
+       "w": "world-famous",
+       "type": "Collocation",
+       "ipa": "/ˌwɝld ˈfeɪməs/",
+       "stress": "world-FA-mous",
+       "band": "5.5–6.5",
+       "grammar": "đứng trước danh từ",
+       "ex": "Pho is a world-famous Vietnamese dish.",
+       "pos": "adj. phr."
+      }
+     ],
+     "note": "a household name = idiom, ai trong nhà cũng biết · well-known = thông dụng · renowned = trang trọng, nổi tiếng vì giỏi · world-famous = khắp thế giới",
+     "pic": "media/fc/0d9b5823e3.png"
+    },
+    {
+     "mean": "trở nên nổi tiếng (cả quá trình)",
+     "cat": "Famous people · Người nổi tiếng",
+     "items": [
+      {
+       "w": "rise to fame",
+       "type": "Collocation",
+       "ipa": "/ˌraɪz tə ˈfeɪm/",
+       "stress": "rise tə FAME",
+       "band": "7–8",
+       "grammar": "QK rose; danh từ: her rise to fame",
+       "ex": "She rose to fame after one video on YouTube.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "shoot to fame",
+       "type": "Idiom",
+       "ipa": "/ˌʃut tə ˈfeɪm/",
+       "stress": "shoot tə FAME",
+       "band": "7–8",
+       "grammar": "QK shot to fame",
+       "ex": "He shot to fame after winning a talent show.",
+       "pos": "idm."
+      },
+      {
+       "w": "gain fame",
+       "type": "Collocation",
+       "ipa": "/ˌɡeɪn ˈfeɪm/",
+       "stress": "gain FAME",
+       "band": "5.5–6.5",
+       "grammar": "gain fame as / for",
+       "ex": "He gained fame as a young chess player.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "an overnight success",
+       "type": "Collocation",
+       "ipa": "/ən ˌoʊvɚnaɪt səkˈsɛs/",
+       "stress": "an o-ver-night suc-CESS",
+       "band": "7–8",
+       "grammar": "đếm được",
+       "ex": "Her channel was not an overnight success.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "rise to fame = dần dần · shoot to fame = rất nhanh · gain fame = trung tính · an overnight success = thành công sau một đêm",
+     "pic": "media/fc/d7b0d08015.png"
+    },
+    {
+     "mean": "tạo dựng tên tuổi",
+     "cat": "Famous people · Người nổi tiếng",
+     "items": [
+      {
+       "w": "make a name for herself",
+       "type": "Idiom",
+       "ipa": "/ˌmeɪk ə ˈneɪm fɚ hɝˈsɛlf/",
+       "stress": "make_a NAME for her-SELF",
+       "band": "7–8",
+       "grammar": "for myself / himself / herself; QK made",
+       "ex": "She made a name for herself as a young scientist.",
+       "pos": "idm."
+      },
+      {
+       "w": "a big break",
+       "type": "Collocation",
+       "ipa": "/ə ˌbɪɡ ˈbreɪk/",
+       "stress": "a big BREAK",
+       "band": "7–8",
+       "grammar": "get + her / his big break",
+       "ex": "She got her big break on a talent show.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "stand out",
+       "type": "Phrasal verb",
+       "ipa": "/ˌstænd ˈaʊt/",
+       "stress": "stand_OUT",
+       "band": "5.5–6.5",
+       "grammar": "stand out from + the crowd",
+       "ex": "Her voice really stands out from other singers.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "make a name for herself = bằng nỗ lực · get a big break = có cơ hội đổi đời · stand out = nổi bật hơn người khác",
+     "pic": "media/fc/74d8f53a33.png"
+    },
+    {
+     "mean": "được mọi người chú ý",
+     "cat": "Famous people · Người nổi tiếng",
+     "items": [
+      {
+       "w": "in the spotlight",
+       "type": "Idiom",
+       "ipa": "/ɪn ðə ˈspɑtˌlaɪt/",
+       "stress": "in the SPOT-light",
+       "band": "7–8",
+       "grammar": "be / stay in the spotlight",
+       "ex": "Many celebrities hate being in the spotlight all the time.",
+       "pos": "idm."
+      },
+      {
+       "w": "media attention",
+       "type": "Collocation",
+       "ipa": "/ˈmidiə əˌtɛnʃən/",
+       "stress": "ME-di-a at-TEN-tion",
+       "band": "5.5–6.5",
+       "grammar": "không đếm được; attract + N",
+       "ex": "The young scientist attracted a lot of media attention.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "publicity",
+       "type": "Vocab",
+       "ipa": "/pʌˈblɪsəti/",
+       "stress": "pub-LIC-i-ty",
+       "band": "7–8",
+       "grammar": "không đếm được",
+       "ex": "The new movie got a lot of publicity.",
+       "pos": "noun"
+      }
+     ],
+     "note": "in the spotlight = idiom · media attention = sự chú ý của báo chí · publicity = sự quảng bá, tiếng tăm (trang trọng)",
+     "pic": "media/fc/5a0fd8d537.png"
+    },
+    {
+     "mean": "thợ săn ảnh người nổi tiếng",
+     "cat": "Famous people · Người nổi tiếng",
+     "items": [
+      {
+       "w": "the paparazzi",
+       "type": "Vocab",
+       "ipa": "/ðə ˌpɑpəˈrɑtsi/",
+       "stress": "the pa-pa-RAZ-zi",
+       "band": "7–8",
+       "grammar": "luôn số nhiều",
+       "ex": "The paparazzi follow famous people everywhere.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "a private life",
+       "type": "Collocation",
+       "ipa": "/ə ˌpraɪvət ˈlaɪf/",
+       "stress": "a pri-vate LIFE",
+       "band": "5.5–6.5",
+       "grammar": "have no private life",
+       "ex": "Famous people often have no private life.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "the paparazzi luôn số nhiều · a private life = đời tư, thứ paparazzi lấy mất",
+     "pic": "media/fc/cd97fdc62f.png"
+    },
+    {
+     "mean": "tấm gương (để noi theo)",
+     "cat": "Admiring someone · Ngưỡng mộ ai đó",
+     "items": [
+      {
+       "w": "a role model",
+       "type": "Collocation",
+       "ipa": "/ə ˈroʊl ˌmɑdəl/",
+       "stress": "a ROLE mod-el",
+       "band": "5.5–6.5",
+       "grammar": "a role model for + người",
+       "ex": "My older cousin is a role model for me because she studies so hard.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "an idol",
+       "type": "Vocab",
+       "ipa": "/ən ˈaɪdəl/",
+       "stress": "an I-dol",
+       "band": "4–5",
+       "grammar": "đếm được",
+       "ex": "He was my idol when I was a kid.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "a source of inspiration",
+       "type": "Collocation",
+       "ipa": "/ə ˌsɔrs əv ˌɪnspəˈreɪʃən/",
+       "stress": "a SOURCE_of in-spi-RA-tion",
+       "band": "7–8",
+       "grammar": "a source of inspiration for + người",
+       "ex": "My mom is a great source of inspiration for me.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "set a good example",
+       "type": "Collocation",
+       "ipa": "/ˌsɛt ə ˌɡʊd ɪɡˈzæmpəl/",
+       "stress": "set_a good ex-AM-ple",
+       "band": "5.5–6.5",
+       "grammar": "set a good example for + người; QK set",
+       "ex": "Older students should set a good example for younger ones.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "a role model = người để học theo · an idol = thần tượng · a source of inspiration = trang trọng · set a good example = làm gương tốt",
+     "pic": "media/fc/fc9ef9d8e0.png"
+    },
+    {
+     "mean": "kính trọng, ngưỡng mộ",
+     "cat": "Admiring someone · Ngưỡng mộ ai đó",
+     "items": [
+      {
+       "w": "look up to",
+       "type": "Phrasal verb",
+       "ipa": "/ˌlʊk ˈʌp tu/",
+       "stress": "look_UP to",
+       "band": "5.5–6.5",
+       "grammar": "look up to + người; QK looked /t/",
+       "ex": "I've always looked up to my biology teacher.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "respect",
+       "type": "Vocab",
+       "ipa": "/rɪˈspɛkt/",
+       "stress": "re-SPECT",
+       "band": "4–5",
+       "grammar": "respect sb for + N",
+       "ex": "I respect doctors for their hard work.",
+       "pos": "verb"
+      },
+      {
+       "w": "have great respect for",
+       "type": "Collocation",
+       "ipa": "/hæv ˌɡreɪt rɪˈspɛkt fɚ/",
+       "stress": "have great re-SPECT for",
+       "band": "5.5–6.5",
+       "grammar": "+ người",
+       "ex": "I have great respect for nurses.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "idolize",
+       "type": "Vocab",
+       "ipa": "/ˈaɪdəˌlaɪz/",
+       "stress": "I-dol-ize",
+       "band": "7–8",
+       "grammar": "Anh: idolise; QK idolized /d/",
+       "ex": "Many teenagers idolize K-pop singers.",
+       "pos": "verb"
+      }
+     ],
+     "note": "look up to = phrasal verb, dùng nhiều nhất · respect = trung tính · have great respect for = nhấn mạnh · idolize = thần tượng hóa",
+     "pic": "media/fc/a0d10d7c0a.png"
+    },
+    {
+     "mean": "ngưỡng mộ ai vì điều gì",
+     "cat": "Admiring someone · Ngưỡng mộ ai đó",
+     "items": [
+      {
+       "w": "admire sb for",
+       "type": "Collocation",
+       "ipa": "/ədˈmaɪr ... fɚ/",
+       "stress": "ad-MIRE ... for",
+       "band": "5.5–6.5",
+       "grammar": "admire sb for + N / V-ing",
+       "ex": "I admire her for never giving up.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "admire sb for + N / V-ing · admiration = danh từ",
+     "pic": "media/fc/b8a439d4d1.png"
+    },
+    {
+     "mean": "vô cùng kính phục",
+     "cat": "Admiring someone · Ngưỡng mộ ai đó",
+     "items": [
+      {
+       "w": "in awe of",
+       "type": "Idiom",
+       "ipa": "/ɪn ˈɔ əv/",
+       "stress": "in AWE_of",
+       "band": "7–8",
+       "grammar": "be in awe of + người / N",
+       "ex": "I'm in awe of doctors who work through the night.",
+       "pos": "idm."
+      }
+     ],
+     "note": "in awe of = mạnh hơn admire, vừa phục vừa \"choáng\"",
+     "pic": "media/fc/6c3e124ce0.png"
+    },
+    {
+     "mean": "rất hâm mộ",
+     "cat": "Admiring someone · Ngưỡng mộ ai đó",
+     "items": [
+      {
+       "w": "a huge fan of",
+       "type": "Collocation",
+       "ipa": "/ə ˌhjudʒ ˈfæn əv/",
+       "stress": "a huge FAN_of",
+       "band": "4–5",
+       "grammar": "be a huge fan of + người / N",
+       "ex": "I'm a huge fan of Korean dramas.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "a fan base",
+       "type": "Collocation",
+       "ipa": "/ə ˈfæn ˌbeɪs/",
+       "stress": "a FAN base",
+       "band": "7–8",
+       "grammar": "a huge / loyal fan base",
+       "ex": "The band has a loyal fan base in Asia.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "a huge fan of = thân mật · a fan base = lượng fan (danh từ)",
+     "pic": "media/fc/4844297556.png"
+    },
+    {
+     "mean": "choáng ngợp khi gặp người nổi tiếng",
+     "cat": "Admiring someone · Ngưỡng mộ ai đó",
+     "items": [
+      {
+       "w": "starstruck",
+       "type": "Vocab",
+       "ipa": "/ˈstɑrˌstrʌk/",
+       "stress": "STAR-struck",
+       "band": "7–8",
+       "grammar": "feel / be starstruck",
+       "ex": "I was starstruck when I met my favorite singer.",
+       "pos": "adj."
+      }
+     ],
+     "note": "starstruck = tính từ, feel / be starstruck",
+     "pic": "media/fc/d3430c8121.png"
+    },
+    {
+     "mean": "truyền cảm hứng",
+     "cat": "Admiring someone · Ngưỡng mộ ai đó",
+     "items": [
+      {
+       "w": "inspiring",
+       "type": "Vocab",
+       "ipa": "/ɪnˈspaɪrɪŋ/",
+       "stress": "in-SPIR-ing",
+       "band": "5.5–6.5",
+       "grammar": "an inspiring story / person",
+       "ex": "Her life story is really inspiring for young girls.",
+       "pos": "verb"
+      }
+     ],
+     "note": "inspiring = tính từ cho người / câu chuyện · inspire = động từ",
+     "pic": "media/fc/69b0352fdc.png"
+    },
+    {
+     "mean": "có động lực",
+     "cat": "Admiring someone · Ngưỡng mộ ai đó",
+     "items": [
+      {
+       "w": "motivated",
+       "type": "Vocab",
+       "ipa": "/ˈmoʊɾəˌveɪɾɪd/",
+       "stress": "MO-ti-vat-ed",
+       "band": "5.5–6.5",
+       "grammar": "feel motivated to + V; -ed đọc /ɪd/",
+       "ex": "Her story makes me feel motivated to study harder.",
+       "pos": "adj."
+      }
+     ],
+     "note": "motivated = cảm thấy (người) · motivating = gây ra động lực (sự việc), giống -ed / -ing Buổi 3",
+     "pic": "media/fc/01b1179f57.png"
+    },
+    {
+     "mean": "quyết tâm, kiên trì",
+     "cat": "What they are like · Tính cách người nổi tiếng",
+     "items": [
+      {
+       "w": "determined",
+       "type": "Vocab",
+       "ipa": "/dɪˈtɝmɪnd/",
+       "stress": "de-TER-mined",
+       "band": "5.5–6.5",
+       "grammar": "be determined to + V; -ed đọc /d/",
+       "ex": "He was determined to pass the exam, so he studied every night.",
+       "pos": "adj."
+      },
+      {
+       "w": "persistent",
+       "type": "Vocab",
+       "ipa": "/pɚˈsɪstənt/",
+       "stress": "per-SIS-tent",
+       "band": "7–8",
+       "grammar": "persistent in + V-ing",
+       "ex": "She was persistent and applied ten times.",
+       "pos": "adj."
+      },
+      {
+       "w": "stick with it",
+       "type": "Phrasal verb",
+       "ipa": "/ˌstɪk ˈwɪð ɪt/",
+       "stress": "STICK with_it",
+       "band": "5.5–6.5",
+       "grammar": "QK stuck",
+       "ex": "Learning the piano is hard, but if you stick with it, you'll improve.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "against all odds",
+       "type": "Idiom",
+       "ipa": "/əˌɡɛnst ˌɔl ˈɑdz/",
+       "stress": "a-GAINST all ODDS",
+       "band": "7–8",
+       "grammar": "đứng đầu / cuối câu",
+       "ex": "Against all odds, she won a scholarship.",
+       "pos": "idm."
+      }
+     ],
+     "note": "determined = tính từ · persistent = bền bỉ · stick with it = không bỏ cuộc · against all odds = bất chấp khó khăn",
+     "pic": "media/fc/8c35d4ab55.png"
+    },
+    {
+     "mean": "khiêm tốn",
+     "cat": "What they are like · Tính cách người nổi tiếng",
+     "items": [
+      {
+       "w": "humble",
+       "type": "Vocab",
+       "ipa": "/ˈhʌmbəl/",
+       "stress": "HUM-ble",
+       "band": "5.5–6.5",
+       "grammar": "stay humble",
+       "ex": "Even after winning the prize, she stayed humble.",
+       "pos": "adj."
+      }
+     ],
+     "note": "humble = không khoe khoang ↔ show off = khoe khoang (trái nghĩa, để so sánh)",
+     "pic": "media/fc/ac714bdbc9.png"
+    },
+    {
+     "mean": "giản dị, gần gũi",
+     "cat": "What they are like · Tính cách người nổi tiếng",
+     "items": [
+      {
+       "w": "down-to-earth",
+       "type": "Idiom",
+       "ipa": "/ˌdaʊn tu ˈɝθ/",
+       "stress": "down-to-EARTH",
+       "band": "7–8",
+       "grammar": "đứng trước danh từ có gạch nối",
+       "ex": "He is a famous actor, but he's really down-to-earth.",
+       "pos": "idm."
+      },
+      {
+       "w": "live a simple life",
+       "type": "Collocation",
+       "ipa": "/ˌlɪv ə ˌsɪmpəl ˈlaɪf/",
+       "stress": "live_a sim-ple LIFE",
+       "band": "5.5–6.5",
+       "grammar": "QK lived",
+       "ex": "In spite of his money, he lives a simple life.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "down-to-earth = tính cách · live a simple life = lối sống",
+     "pic": "media/fc/ec8bfed5b8.png"
+    },
+    {
+     "mean": "tốt bụng, hào phóng",
+     "cat": "What they are like · Tính cách người nổi tiếng",
+     "items": [
+      {
+       "w": "generous",
+       "type": "Vocab",
+       "ipa": "/ˈdʒɛnərəs/",
+       "stress": "GEN-er-ous",
+       "band": "5.5–6.5",
+       "grammar": "generous with + money / time",
+       "ex": "She is generous with her time and money.",
+       "pos": "adj."
+      },
+      {
+       "w": "have a heart of gold",
+       "type": "Idiom",
+       "ipa": "/hæv ə ˌhɑrt əv ˈɡoʊld/",
+       "stress": "a HEART_of GOLD",
+       "band": "7–8",
+       "grammar": "QK had",
+       "ex": "My grandmother has a heart of gold.",
+       "pos": "idm."
+      }
+     ],
+     "note": "generous = hào phóng (tiền, thời gian) · have a heart of gold = rất tốt bụng"
+    },
+    {
+     "mean": "chăm chỉ, bỏ công sức",
+     "cat": "What they are like · Tính cách người nổi tiếng",
+     "items": [
+      {
+       "w": "put in the effort",
+       "type": "Phrasal verb",
+       "ipa": "/ˌpʊt ɪn ði ˈɛfɚt/",
+       "stress": "put_in the EF-fort",
+       "band": "5.5–6.5",
+       "grammar": "QK put",
+       "ex": "Top students always put in the effort, even on weekends.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "burn the midnight oil",
+       "type": "Idiom",
+       "ipa": "/ˌbɝn ðə ˌmɪdnaɪt ˈɔɪl/",
+       "stress": "burn the mid-night OIL",
+       "band": "7–8",
+       "grammar": "QK burned",
+       "ex": "I burned the midnight oil before my mock test.",
+       "pos": "idm."
+      }
+     ],
+     "note": "put in the effort = trung tính · burn the midnight oil = thức khuya làm / học"
+    },
+    {
+     "mean": "cuộc thi tài năng",
+     "cat": "Fame & online media · Danh tiếng và mạng xã hội",
+     "items": [
+      {
+       "w": "a talent contest",
+       "type": "Collocation",
+       "ipa": "/ə ˈtælənt ˌkɑntɛst/",
+       "stress": "a TAL-ent con-test",
+       "band": "5.5–6.5",
+       "grammar": "enter / win a talent contest",
+       "ex": "She entered a talent contest when she was ten.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "a talent contest = a talent show (trên TV)",
+     "pic": "media/fc/f0c5893fbd.png"
+    },
+    {
+     "mean": "hợp đồng",
+     "cat": "Fame & online media · Danh tiếng và mạng xã hội",
+     "items": [
+      {
+       "w": "a contract",
+       "type": "Vocab",
+       "ipa": "/ə ˈkɑnˌtrækt/",
+       "stress": "a CON-tract",
+       "band": "5.5–6.5",
+       "grammar": "sign a contract with + công ty",
+       "ex": "The band signed a contract with a big company.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "turn down",
+       "type": "Phrasal verb",
+       "ipa": "/ˌtɝn ˈdaʊn/",
+       "stress": "turn DOWN",
+       "band": "5.5–6.5",
+       "grammar": "turn down + an offer; tách được",
+       "ex": "She turned down a big contract to finish her studies.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "a contract · sign a contract with · turn down = từ chối (hợp đồng, lời mời)",
+     "pic": "media/fc/e8438f4309.png"
+    },
+    {
+     "mean": "công ty thu âm",
+     "cat": "Fame & online media · Danh tiếng và mạng xã hội",
+     "items": [
+      {
+       "w": "a recording company",
+       "type": "Collocation",
+       "ipa": "/ə rɪˈkɔrdɪŋ ˌkʌmpəni/",
+       "stress": "a re-CORD-ing com-pa-ny",
+       "band": "5.5–6.5",
+       "grammar": "đếm được",
+       "ex": "A recording company offered him a contract.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "a recording company = a record label",
+     "pic": "media/fc/d2086bb428.png"
+    },
+    {
+     "mean": "lan truyền nhanh trên mạng",
+     "cat": "Fame & online media · Danh tiếng và mạng xã hội",
+     "items": [
+      {
+       "w": "go viral",
+       "type": "Collocation",
+       "ipa": "/ˌɡoʊ ˈvaɪrəl/",
+       "stress": "go VI-ral",
+       "band": "5.5–6.5",
+       "grammar": "QK went viral; không nói become viral",
+       "ex": "Her video about brushing teeth went viral overnight.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "trending",
+       "type": "Vocab",
+       "ipa": "/ˈtrɛndɪŋ/",
+       "stress": "TREND-ing",
+       "band": "5.5–6.5",
+       "grammar": "be trending on + nền tảng",
+       "ex": "The song is trending on TikTok.",
+       "pos": "verb"
+      },
+      {
+       "w": "take off",
+       "type": "Phrasal verb",
+       "ipa": "/ˌteɪk ˈɔf/",
+       "stress": "take_OFF",
+       "band": "7–8",
+       "grammar": "chủ ngữ = career / channel; QK took off",
+       "ex": "Her channel took off after one funny video.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "go viral = 1 bài / video · trending = đang hot · take off = (sự nghiệp, kênh) phát triển vọt",
+     "pic": "media/fc/2ac708a9ee.png"
+    },
+    {
+     "mean": "người theo dõi",
+     "cat": "Fame & online media · Danh tiếng và mạng xã hội",
+     "items": [
+      {
+       "w": "a follower",
+       "type": "Vocab",
+       "ipa": "/ə ˈfɑloʊɚ/",
+       "stress": "a FOL-low-er",
+       "band": "4–5",
+       "grammar": "gain / have + số + followers",
+       "ex": "The dentist has over a million followers on TikTok.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "gain followers",
+       "type": "Collocation",
+       "ipa": "/ˌɡeɪn ˈfɑloʊɚz/",
+       "stress": "gain FOL-low-ers",
+       "band": "5.5–6.5",
+       "grammar": "gain + số + followers",
+       "ex": "She gained ten thousand followers in a month.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "a follower · gain followers = tăng người theo dõi",
+     "pic": "media/fc/893dadfab6.png"
+    },
+    {
+     "mean": "đăng ký theo dõi kênh",
+     "cat": "Fame & online media · Danh tiếng và mạng xã hội",
+     "items": [
+      {
+       "w": "subscribe to",
+       "type": "Phrasal verb",
+       "ipa": "/səbˈskraɪb tu/",
+       "stress": "sub-SCRIBE to",
+       "band": "5.5–6.5",
+       "grammar": "subscribe to + a channel",
+       "ex": "I subscribe to a science channel on YouTube.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "subscribe to + a channel · a subscriber = người đăng ký",
+     "pic": "media/fc/f63cc1497d.png"
+    },
+    {
+     "mean": "tải lên mạng",
+     "cat": "Fame & online media · Danh tiếng và mạng xã hội",
+     "items": [
+      {
+       "w": "upload",
+       "type": "Vocab",
+       "ipa": "/ˈʌpˌloʊd/",
+       "stress": "UP-load",
+       "band": "4–5",
+       "grammar": "upload + a video / photo; QK uploaded /ɪd/",
+       "ex": "She uploads a new video every Friday.",
+       "pos": "verb"
+      }
+     ],
+     "note": "upload ↔ download (tải về)",
+     "pic": "media/fc/24a158c05c.png"
+    },
+    {
+     "mean": "phim tài liệu",
+     "cat": "Fame & online media · Danh tiếng và mạng xã hội",
+     "items": [
+      {
+       "w": "a documentary",
+       "type": "Vocab",
+       "ipa": "/ə ˌdɑkjəˈmɛntəri/",
+       "stress": "a doc-u-MEN-ta-ry",
+       "band": "5.5–6.5",
+       "grammar": "a documentary about + N",
+       "ex": "I watched a documentary about a famous scientist.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "a documentary about + N",
+     "pic": "media/fc/f69531160b.png"
+    },
+    {
+     "mean": "kịch bản phim",
+     "cat": "Making a film or video · Làm phim, quay video",
+     "items": [
+      {
+       "w": "a screenplay",
+       "type": "Vocab",
+       "ipa": "/ə ˈskrinˌpleɪ/",
+       "stress": "a SCREEN-play",
+       "band": "7–8",
+       "grammar": "write a screenplay",
+       "ex": "First, the group wrote a short screenplay.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "a screenplay = kịch bản phim · a script = kịch bản nói chung",
+     "pic": "media/fc/2082f72ca7.png"
+    },
+    {
+     "mean": "bảng phân cảnh (vẽ từng cảnh)",
+     "cat": "Making a film or video · Làm phim, quay video",
+     "items": [
+      {
+       "w": "a storyboard",
+       "type": "Vocab",
+       "ipa": "/ə ˈstɔriˌbɔrd/",
+       "stress": "a STO-ry-board",
+       "band": "7–8",
+       "grammar": "đếm được",
+       "ex": "A storyboard looks like a comic book of your film.",
+       "pos": "adj. phr."
+      }
+     ],
+     "note": "a storyboard = giống truyện tranh của phim",
+     "pic": "media/fc/6ec2e1e5ea.png"
+    },
+    {
+     "mean": "cảnh phim",
+     "cat": "Making a film or video · Làm phim, quay video",
+     "items": [
+      {
+       "w": "a scene",
+       "type": "Vocab",
+       "ipa": "/ə ˈsin/",
+       "stress": "a SCENE",
+       "band": "4–5",
+       "grammar": "film a scene",
+       "ex": "We filmed the last scene at the school gate.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "a scene; chữ c câm",
+     "pic": "media/fc/b8e8311a83.png"
+    },
+    {
+     "mean": "đạo diễn",
+     "cat": "Making a film or video · Làm phim, quay video",
+     "items": [
+      {
+       "w": "a film director",
+       "type": "Collocation",
+       "ipa": "/ə ˈfɪlm dəˌrɛktɚ/",
+       "stress": "a FILM di-rec-tor",
+       "band": "5.5–6.5",
+       "grammar": "đếm được",
+       "ex": "The film director chooses the main actors.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "a film director (Mỹ: a movie director)",
+     "pic": "media/fc/20f06756e0.png"
+    },
+    {
+     "mean": "chọn diễn viên",
+     "cat": "Making a film or video · Làm phim, quay video",
+     "items": [
+      {
+       "w": "cast",
+       "type": "Vocab",
+       "ipa": "/kæst/",
+       "stress": "CAST",
+       "band": "7–8",
+       "grammar": "cast sb as + vai; QK cast",
+       "ex": "They cast a real dentist as the doctor in the film.",
+       "pos": "verb"
+      }
+     ],
+     "note": "cast sb as + vai · casting = việc tuyển diễn viên",
+     "pic": "media/fc/c3015330cd.png"
+    },
+    {
+     "mean": "đạo cụ",
+     "cat": "Making a film or video · Làm phim, quay video",
+     "items": [
+      {
+       "w": "props",
+       "type": "Vocab",
+       "ipa": "/prɑps/",
+       "stress": "PROPS",
+       "band": "7–8",
+       "grammar": "thường số nhiều",
+       "ex": "We borrowed some props from the drama club.",
+       "pos": "noun"
+      }
+     ],
+     "note": "props (số nhiều)",
+     "pic": "media/fc/7f8af1ed6f.png"
+    },
+    {
+     "mean": "trang phục diễn",
+     "cat": "Making a film or video · Làm phim, quay video",
+     "items": [
+      {
+       "w": "a costume",
+       "type": "Vocab",
+       "ipa": "/ə ˈkɑˌstum/",
+       "stress": "a COS-tume",
+       "band": "5.5–6.5",
+       "grammar": "wear a costume",
+       "ex": "She wore a white coat as her costume.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "a costume (đếm được)",
+     "pic": "media/fc/d58bb4d5a2.png"
+    },
+    {
+     "mean": "chân máy quay",
+     "cat": "Making a film or video · Làm phim, quay video",
+     "items": [
+      {
+       "w": "a tripod",
+       "type": "Vocab",
+       "ipa": "/ə ˈtraɪˌpɑd/",
+       "stress": "a TRI-pod",
+       "band": "7–8",
+       "grammar": "đếm được",
+       "ex": "Use a tripod so the video doesn't shake.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "a tripod (3 chân)",
+     "pic": "media/fc/4f0af106a9.png"
+    },
+    {
+     "mean": "dựng, cắt ghép phim",
+     "cat": "Making a film or video · Làm phim, quay video",
+     "items": [
+      {
+       "w": "edit footage",
+       "type": "Collocation",
+       "ipa": "/ˌɛdɪt ˈfʊtɪdʒ/",
+       "stress": "ed-it FOOT-age",
+       "band": "7–8",
+       "grammar": "footage không đếm được",
+       "ex": "I edit the footage on my phone with a free app.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "edit footage · footage không đếm được",
+     "pic": "media/fc/f3ccf4536c.png"
+    },
+    {
+     "mean": "người quay phim",
+     "cat": "Making a film or video · Làm phim, quay video",
+     "items": [
+      {
+       "w": "a camera operator",
+       "type": "Collocation",
+       "ipa": "/ə ˈkæmrə ˌɑpəreɪtɚ/",
+       "stress": "a CAM-er-a op-er-a-tor",
+       "band": "5.5–6.5",
+       "grammar": "đếm được",
+       "ex": "The camera operator stood behind the actors.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "a camera operator (Anh: cameraman)",
+     "pic": "media/fc/0188eeabd3.png"
+    },
+    {
+     "mean": "người tiên phong",
+     "cat": "Science heroes & perfect smiles · Nhà khoa học và nụ cười đẹp",
+     "items": [
+      {
+       "w": "a pioneer",
+       "type": "Vocab",
+       "ipa": "/ə ˌpaɪəˈnɪr/",
+       "stress": "a pi-o-NEER",
+       "band": "7–8",
+       "grammar": "a pioneer in / of + lĩnh vực",
+       "ex": "Marie Curie was a pioneer in the study of radioactivity.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "a pioneer (danh từ) · pioneering (tính từ)",
+     "pic": "media/fc/9ebec11f7d.png"
+    },
+    {
+     "mean": "mang tính đột phá (tính từ)",
+     "cat": "Science heroes & perfect smiles · Nhà khoa học và nụ cười đẹp",
+     "items": [
+      {
+       "w": "groundbreaking",
+       "type": "Vocab",
+       "ipa": "/ˈɡraʊndˌbreɪkɪŋ/",
+       "stress": "GROUND-break-ing",
+       "band": "7–8",
+       "grammar": "groundbreaking research / work",
+       "ex": "Her groundbreaking research changed modern medicine.",
+       "pos": "verb"
+      },
+      {
+       "w": "pioneering",
+       "type": "Vocab",
+       "ipa": "/ˌpaɪəˈnɪrɪŋ/",
+       "stress": "pi-o-NEER-ing",
+       "band": "7–8",
+       "grammar": "pioneering work",
+       "ex": "Her pioneering work helped many patients.",
+       "pos": "noun"
+      }
+     ],
+     "note": "groundbreaking = phổ biến · pioneering = đi đầu",
+     "pic": "media/fc/c26a950183.png"
+    },
+    {
+     "mean": "bước đột phá (danh từ)",
+     "cat": "Science heroes & perfect smiles · Nhà khoa học và nụ cười đẹp",
+     "items": [
+      {
+       "w": "a breakthrough",
+       "type": "Vocab",
+       "ipa": "/ə ˈbreɪkˌθru/",
+       "stress": "a BREAK-through",
+       "band": "7–8",
+       "grammar": "a breakthrough in + lĩnh vực",
+       "ex": "Dental implants were a breakthrough in dentistry.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "a major breakthrough",
+       "type": "Collocation",
+       "ipa": "/ə ˌmeɪdʒɚ ˈbreɪkˌθru/",
+       "stress": "a ma-jor BREAK-through",
+       "band": "7–8",
+       "grammar": "a major breakthrough in + N",
+       "ex": "Penicillin was a major breakthrough in medicine.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "a breakthrough · a major breakthrough = nhấn mạnh",
+     "pic": "media/fc/ac7e6591a4.png"
+    },
+    {
+     "mean": "cống hiến cả đời cho",
+     "cat": "Science heroes & perfect smiles · Nhà khoa học và nụ cười đẹp",
+     "items": [
+      {
+       "w": "dedicate her life to",
+       "type": "Collocation",
+       "ipa": "/ˈdɛdɪˌkeɪt hɝ ˈlaɪf tu/",
+       "stress": "DED-i-cate her LIFE to",
+       "band": "7–8",
+       "grammar": "my / his / her life to + N / V-ing",
+       "ex": "She dedicated her life to helping sick children.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "dedicate her life to + N / V-ing (to là giới từ)",
+     "pic": "media/fc/be8cf07628.png"
+    },
+    {
+     "mean": "làm điều tốt cho mọi người",
+     "cat": "Science heroes & perfect smiles · Nhà khoa học và nụ cười đẹp",
+     "items": [
+      {
+       "w": "change people's lives",
+       "type": "Collocation",
+       "ipa": "/ˌtʃeɪndʒ ˈpipəlz ˌlaɪvz/",
+       "stress": "change PEO-ple's LIVES",
+       "band": "5.5–6.5",
+       "grammar": "QK changed /d/",
+       "ex": "Good doctors can change people's lives.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "give back to",
+       "type": "Phrasal verb",
+       "ipa": "/ˌɡɪv ˈbæk tu/",
+       "stress": "give BACK to",
+       "band": "7–8",
+       "grammar": "give back to + the community",
+       "ex": "Many famous athletes give back to their hometowns.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "a good cause",
+       "type": "Collocation",
+       "ipa": "/ə ˌɡʊd ˈkɔz/",
+       "stress": "a good CAUSE",
+       "band": "5.5–6.5",
+       "grammar": "donate to / raise money for + a good cause",
+       "ex": "The singer gives money to good causes.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "change people's lives = tác động lớn · give back to = đóng góp lại cho cộng đồng · a good cause = việc thiện",
+     "pic": "media/fc/4f08eace9e.png"
+    },
+    {
+     "mean": "xứng đáng",
+     "cat": "Science heroes & perfect smiles · Nhà khoa học và nụ cười đẹp",
+     "items": [
+      {
+       "w": "well-deserved",
+       "type": "Vocab",
+       "ipa": "/ˌwɛl dɪˈzɝvd/",
+       "stress": "well-de-SERVED",
+       "band": "7–8",
+       "grammar": "a well-deserved prize / rest",
+       "ex": "Her Nobel Prize was well-deserved.",
+       "pos": "adv."
+      }
+     ],
+     "note": "well-deserved = đứng trước danh từ (a well-deserved prize)",
+     "pic": "media/fc/ffcadd1f7c.png"
+    },
+    {
+     "mean": "nha sĩ của giới nổi tiếng",
+     "cat": "Science heroes & perfect smiles · Nhà khoa học và nụ cười đẹp",
+     "items": [
+      {
+       "w": "a celebrity dentist",
+       "type": "Collocation",
+       "ipa": "/ə səˈlɛbrəti ˌdɛntɪst/",
+       "stress": "a ce-LEB-ri-ty DEN-tist",
+       "band": "5.5–6.5",
+       "grammar": "đếm được",
+       "ex": "A celebrity dentist can earn a lot of money.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "a celebrity dentist",
+     "pic": "media/fc/7818f22447.png"
+    },
+    {
+     "mean": "mặt dán sứ (răng)",
+     "cat": "Science heroes & perfect smiles · Nhà khoa học và nụ cười đẹp",
+     "items": [
+      {
+       "w": "veneers",
+       "type": "Vocab",
+       "ipa": "/vəˈnɪrz/",
+       "stress": "ve-NEERS",
+       "band": "7–8",
+       "grammar": "thường số nhiều; get veneers",
+       "ex": "Many singers get veneers to have perfect teeth.",
+       "pos": "noun"
+      }
+     ],
+     "note": "veneers thường số nhiều; get veneers",
+     "pic": "media/fc/af03fa9a24.png"
+    },
+    {
+     "mean": "nụ cười trắng đều kiểu ngôi sao",
+     "cat": "Science heroes & perfect smiles · Nhà khoa học và nụ cười đẹp",
+     "items": [
+      {
+       "w": "a Hollywood smile",
+       "type": "Idiom",
+       "ipa": "/ə ˈhɑliˌwʊd ˈsmaɪl/",
+       "stress": "a HOL-ly-wood SMILE",
+       "band": "7–8",
+       "grammar": "đếm được",
+       "ex": "Everyone wants a Hollywood smile these days.",
+       "pos": "idm."
+      }
+     ],
+     "note": "a Hollywood smile",
+     "pic": "media/fc/9b59ed6b7d.png"
     }
    ]
   }
