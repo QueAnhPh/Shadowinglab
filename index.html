@@ -1443,6 +1443,8 @@ function prepGap(d) {
 const gapKey = L => `gap:${student}:${L.id}`;
 const normAns = t => String(t || "").toLowerCase().replace(/[’']/g, "'").replace(/[.,;:!?"]/g, "").replace(/\s+/g, " ").trim();
 function gapOk(q, v) { const x = normAns(v); return !!x && q.ans.some(a => normAns(a) === x); }
+/* Choose TWO: 2 câu cùng đáp án (q.pair = số câu kia), chọn trùng chữ cái thì câu sau tính sai */
+function gapOkL(L, st, n) { const q = L.qs[n], a = st.a || {}, v = a[n] || ""; if (!gapOk(q, v)) return false; const p = q.pair != null ? String(q.pair) : ""; return !(p && +p < +n && normAns(a[p] || "") === normAns(v)); }
 function formOpts(q, n) { return (+n) % 2 ? [q.form[0], q.form[1]] : [q.form[1], q.form[0]]; }
 function hlTranscript(t) {
   return esc(t).replace(/\*\*(.+?)\*\*/g, "<b class=\"ansb\">$1</b>").replace(/\[\[(.+?)\]\]/g, "<mark class=\"kwm\">$1</mark>");
@@ -1450,10 +1452,10 @@ function hlTranscript(t) {
 const MK = ["", "✓", "✗", "?"];
 function mcqHTML(L, n, stem, st, done) {
   const q = L.qs[n], v = (st.a || {})[n] || "", mk = ((st.m || {})[n]) || {};
-  const ok = done ? gapOk(q, v) : null;
+  const ok = done ? gapOkL(L, st, n) : null;
   return `<div class="mcq" data-n="${n}"><p class="stem"><b class="qn">${n}</b> ${stem}</p>${!done && q.hint ? `<span class="ghint">💡 ${esc(q.hint)}</span>` : ""}
     ${Object.entries(q.opts).map(([k, t]) => `<div class="mopt ${mk[k] === "✗" ? "out" : ""}"><button class="mo ${v === k ? "on" : ""} ${done ? (q.ans.includes(k) ? "right" : v === k ? "wrong" : "") : ""}" data-n="${n}" data-v="${k}" ${done ? "disabled" : ""}><b>${k}</b>&nbsp; ${esc(t).replace(/\[\[(.+?)\]\]/g, "<mark class=\"kwm\">$1</mark>")}</button>${done ? "" : `<button class="mk ${mk[k] === "✓" ? "y" : mk[k] === "✗" ? "n" : ""}" data-n="${n}" data-k="${k}" title="Đánh dấu khi nghe: ✓ đúng · ✗ loại · ? chưa chắc">${mk[k] || "·"}</button>`}</div>`).join("")}
-    ${done && !ok ? `<span class="gfix">✔ Đáp án: ${esc(q.ans[0])}</span>` : ""}</div>`;
+    ${done && !ok ? `<span class="gfix">✔ Đáp án: ${esc(q.pair != null ? q.ans.join(" + ") : q.ans[0])}</span>` : ""}</div>`;
 }
 function gapRowsHTML(L, st, done) {
   return L.rows.map(r => {
@@ -1569,7 +1571,7 @@ function gradeGap(L, st) {
   const best = store.get(`best:${student}:${L.id}`, {});
   let score = 0, formsOk = 0;
   Object.keys(L.qs).forEach((n, i) => {
-    const q = L.qs[n], ok = gapOk(q, (st.a || {})[n]);
+    const q = L.qs[n], ok = gapOkL(L, st, n);
     if (ok) score++;
     if (q.form && (st.f || {})[n] === q.form[0]) formsOk++;
     best[i] = Math.max(best[i] || 0, ok ? 100 : 0);
@@ -1590,7 +1592,7 @@ function whyHTML(q) {
 function gapResultHTML(L, st) {
   const nq = Object.keys(L.qs).length, nf = Object.values(L.qs).filter(q => q.form).length;
   const rows = Object.keys(L.qs).map(n => {
-    const q = L.qs[n], v = (st.a || {})[n] || "", ok = gapOk(q, v), fk = q.form && (st.f || {})[n] === q.form[0];
+    const q = L.qs[n], v = (st.a || {})[n] || "", ok = gapOkL(L, st, n), fk = q.form && (st.f || {})[n] === q.form[0];
     const fcell = !q.form ? `<td class="muted">${q.opts ? "trắc nghiệm" : "—"}</td>` : `<td class="${fk ? "good" : "weak"}">${fk ? "✔ " + esc(q.form[0]) : `✘ ${(st.f || {})[n] ? "em chọn " + esc(st.f[n]) : "chưa chọn"} → <b>${esc(q.form[0])}</b>`}</td>`;
     return `<tr><td>${n}</td><td class="${ok ? "good" : "weak"}">${ok ? "✔" : "✘"} ${esc(v || "—")}</td><td><b>${esc(q.ans.join(" / "))}</b></td>${fcell}</tr>${whyHTML(q)}`;
   }).join("");
