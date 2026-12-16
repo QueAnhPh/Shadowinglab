@@ -8,8 +8,8 @@
 <style>
 /* Ô chữ ôn 8 từ cũ, đầu buổi (slide 3). Khung cố định 1280×720 (16:9), tự co giãn vừa màn hình chiếu: không cuộn.
    Template: tools/lesson/crossword.py chèn dữ liệu vào window.CW_DATA → 1 file HTML độc lập (artifact cố định mỗi lớp).
-   Mở trang = chọn sẵn từ số 1. Màu: Vocab xanh dương · Phrasal verb xanh lá · Idiom cam. */
-:root{--bg:#fff;--ink:#16181d;--mute:#5b616b;--card:#f3f4f6;--hi:#ffe45c;--hi2:#fff6bf;--ok:#d7f5df;--bad:#ffd9d6;--rev:#dbe8ff;--v:#2563eb;--p:#0f9d58;--i:#ea6a12}
+   Mở trang = chọn sẵn từ số 1. Màu: Vocab xanh dương · Phrasal verb xanh lá · Collocation tím · Idiom cam. */
+:root{--bg:#fff;--ink:#16181d;--mute:#5b616b;--card:#f3f4f6;--hi:#ffe45c;--hi2:#fff6bf;--ok:#d7f5df;--bad:#ffd9d6;--rev:#dbe8ff;--v:#2563eb;--p:#0f9d58;--i:#ea6a12;--c:#7c3aed}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0;height:100%;background:#16181d;overflow:hidden}
 body{font:18px/1.4 Lexend,system-ui,sans-serif;color:var(--ink)}
@@ -53,7 +53,7 @@ button.main{background:var(--ink);color:#fff}.nav button{min-width:46px;padding:
 <body>
 <div id="stage">
   <header><h1>Crossword: old words</h1><span class="sub" id="sub"></span>
-    <div class="legend"><span><i class="dot" style="background:var(--v)"></i>Vocab</span><span><i class="dot" style="background:var(--p)"></i>Phrasal verb</span><span><i class="dot" style="background:var(--i)"></i>Idiom</span></div></header>
+    <div class="legend"><span><i class="dot" style="background:var(--v)"></i>Vocab</span><span><i class="dot" style="background:var(--p)"></i>Phrasal verb</span><span><i class="dot" style="background:var(--c)"></i>Collocation</span><span><i class="dot" style="background:var(--i)"></i>Idiom</span></div></header>
   <section class="board"><div class="grid" id="grid"></div></section>
   <aside>
     <div class="clue">
@@ -71,7 +71,7 @@ button.main{background:var(--ink);color:#fff}.nav button{min-width:46px;padding:
 <script>window.CW_DATA=/*DATA*/null;</script>
 <script>
 {
-const COL={'Vocab':'var(--v)','Phrasal verb':'var(--p)','Idiom':'var(--i)'};
+const COL={'Vocab':'var(--v)','Phrasal verb':'var(--p)','Collocation':'var(--c)','Idiom':'var(--i)'};
 const $=id=>document.getElementById(id);
 const stage=$('stage');
 function fit(){const k=Math.min(innerWidth/1280,innerHeight/720);stage.style.transform=`translate(-50%,-50%) scale(${k})`}
