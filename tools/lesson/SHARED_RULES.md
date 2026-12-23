@@ -47,7 +47,8 @@ File này là **nguồn chung** cho mọi project / lịch tự động soạn b
   - `vocab`: 10–15 từ **đã học** hợp với đề, đủ 4 loại (Vocab · Phrasal verb · Collocation · Idiom). Ghi đúng từ trong flashcard của HS đó (web tự lấy loại, band, nghĩa; ưu tiên bộ của buổi, thêm bộ cũ hợp đề); từ **không đứng đầu** thẻ nhóm phải ghi nghĩa riêng `"từ = nghĩa"` (nghĩa của thẻ chỉ đúng cho từ đầu); từ chưa có trong flashcard ghi `"từ|loại|band|nghĩa"`. Không ghi keyword của câu trả lời.
   - `tense`: `{"ans": ["past" | "present" | "perfect" | "future"], "also": [thì viết thêm vẫn tính đúng], "why": "HTML ngắn: từ nào trong đề cho biết thì"}`. HS điền tên thì (Anh / Việt, không dấu cũng được) → bấm Kiểm tra; sai lần 1 web nhắc đọc lại đề, sai lần 2 mới hiện đáp án + `why`.
   - `hint` = 5–6 từ chính trong `vocab` (chỉ máy chấm đọc, HS không thấy).
-  - PPT + Word HS: xem 2 skill giáo án. Bài mẫu chỉ mở **sau khi** HS đã tự nói.
+  - **PPT:** 1 slide / cue card = đề (trái) · ô *Which tense does this card want?* để trống (dưới đề) · *Words you have learned* chia 4 loại, có band (phải) · thanh *1:00 think on paper → talk*. Đáp án thì + câu hỏi khi HS bí chỉ ở speaker notes. Slide bài mẫu đặt **sau** slide HS nói; không slide mind map / note mẫu. Khung chung của Part (STAR + F, khung tả người / vật / nơi chốn) vẫn dạy ở slide riêng trước cue card.
+  - **Word HS:** mỗi cue card = đề → bảng *Từ vựng đã học* → ô *Đề này muốn nói bằng thì nào?* → ô *Nháp* trống; không ghi sẵn thì. Bài mẫu gom về cuối phần Speaking, tiêu đề *đọc sau khi đã tự nói*.
 - **Shadowing = listen & repeat** (nghe từng câu mẫu rồi nói lại, kể cả hội thoại theo vai `roles`): luôn là bài **Speaking** (`skill: "Speaking"`, title bắt đầu bằng *Shadowing –*), không xếp vào Listening. Bài Listening chỉ gồm bài nghe làm đề (`type: "gap"`) và nghe chép (`dictation`).
 - Máy chấm: 3 lần/câu, 15 lần/tuần/HS. Không cần lên lịch chấm tay; chỉ chấm tay khi hết lượt (skill `speakback-grading`).
 
