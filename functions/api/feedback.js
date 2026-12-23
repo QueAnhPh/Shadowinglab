@@ -142,7 +142,8 @@ Phần thi: ${part}. Câu hỏi: ${String(C.q || "").slice(0, 600)}
 Từ gợi ý nên dùng: ${String(C.hint || "").slice(0, 400)}
 Thời lượng ghi âm: ${Number(req.seconds) || "?"} giây.${C.cue ? `
 Cue card: ${C.cue.join("; ")}${C.explain ? "; and " + C.explain : ""}` : ""}
-Dàn ý em ghi trước khi nói: ${String(req.notes || "").slice(0, 900) || "(không ghi)"}
+${/2/.test(part) ? "Trước khi nói (dàn ý em tự ghi trên giấy, máy không có)" : "Dàn ý em ghi trước khi nói"}: ${String(req.notes || "").slice(0, 900) || "(không ghi)"}${C.tense ? `
+Thì đề yêu cầu: ${(C.tense.ans || []).join(" + ")} (xem em có giữ đúng thì khi nói không)` : ""}
 Bản chép lời: """${transcript}"""`;
   // gọi qua relay ở Mỹ (service binding CLAUDE → Worker speakback-claude); chưa có binding thì gọi thẳng
   const send = env.CLAUDE ? (u, o) => env.CLAUDE.fetch("https://relay/v1/messages", o) : (u, o) => fetch(u, o);

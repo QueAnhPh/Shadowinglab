@@ -13480,7 +13480,7 @@
    "type": "speak",
    "skill": "Speaking",
    "title": "Part 2 · A healthy habit (từng gợi ý) + Part 1 · Sitting at work",
-   "subtitle": "Cue card STAR + F: 1' chuẩn bị → nói từng đoạn 20–30\" → ghép 1'–1'30 → nộp · thêm 1 câu Part 1",
+   "subtitle": "Cue card: điền thì → tự nghĩ trên giấy 1' → nói từng đoạn 20–30\" → ghép 1'–1'30 → nộp · thêm 1 câu Part 1",
    "sentences": [
     {
      "free": true,
@@ -13493,27 +13493,32 @@
       "why you started it"
      ],
      "explain": "explain how this habit has helped you",
-     "star": true,
      "hint": "get into the habit of, make time for, energetic, stay in shape, relieve stress",
-     "guide": [
-      "<b>Câu hỏi hỏi gì?</b> Từ khóa: <b>a healthy habit</b> (1 thói quen tốt cho sức khỏe) · <b>you have started</b> (đã bắt đầu, <b>bây giờ vẫn làm</b>). Lúc bắt đầu → <b>quá khứ đơn</b> (<i>I started … last …</i>); thói quen bây giờ → <b>hiện tại đơn</b> (<i>Now I … every …</i>). Chọn 1 chuyện thật: ngủ trước 12 giờ, chạy bộ, uống đủ nước, bớt điện thoại trước khi ngủ, đi bộ sau giờ làm…",
-      "<b>1 phút chuẩn bị:</b> bấm ⏱, ghi <b>4 dòng keyword</b> vào ô S · T · A · R + F (mỗi dòng 3–5 từ, không viết cả câu). Hôm nay <b>nói từng đoạn</b>: mỗi đoạn bấm 🎙 Ghi âm thử, nói <b>20–30 giây</b>, nghe lại rồi sang đoạn sau.",
-      "<b>Đoạn 1 · Mở bài + S (what + when):</b> tự hỏi <i>What is it? When did you start? Where were you then?</i> Khung: <i>I'd like to talk about a healthy habit I started …</i> · <i>It happened when I was …</i> · <i>At that time, I …</i>",
-      "<b>Đoạn 2 · T (why):</b> chọn 1 hướng: hay <b>stay up late</b> → <i>exhausted</i>? <b>sit for hours</b> → <i>back pain</i>? căng thẳng vì thi, khóa luận, thực tập? Khung: <i>The problem was that …</i> · <i>I realized I had to …</i>",
-      "<b>Đoạn 3 · A (em làm thế nào):</b> tự hỏi <i>How often? With who? What do you use?</i> Khung: <i>First, I … · Then I … · Now I … every …</i> · <i>I got into the habit of + V-ing …</i>",
-      "<b>Đoạn 4 · R + F (and explain how it has helped you):</b> Khung: <i>As a result, I …</i> · <i>Honestly, I feel much more energetic …</i> · <i>It taught me that …</i> Đây là phần ăn điểm, đừng bỏ.",
-      "<b>Ghép lại rồi nộp:</b> nói liền 4 đoạn nhìn ghi chú, mục tiêu <b>1'–1'30</b>, rồi 📤. <b>Từ nên dùng:</b> get into the habit of, make time for, energetic, stay in shape, relieve stress. <b>Lỗi hay gặp:</b> <i>get into the habit of <b>going</b></i> (V-ing, không <i>to go</i>) · lúc bắt đầu dùng quá khứ: <i>start<b>ed</b></i> đọc /ɪd/ · <i>very exhausted</i> → <i><b>completely</b> exhausted</i>."
+     "vocab": [
+      "energetic",
+      "unwind = thư giãn",
+      "work out",
+      "give up",
+      "wind down = thư giãn trước khi ngủ",
+      "get into the habit of",
+      "make time for",
+      "stay in shape",
+      "get enough sleep",
+      "relieve stress",
+      "lead a healthy lifestyle = sống lành mạnh",
+      "hit the gym = đi tập gym",
+      "break a sweat = tập đổ mồ hôi",
+      "take my mind off = giúp mình quên đi (lo lắng)"
      ],
-     "demo": {
-      "q": "Describe a time when you learned a new skill.",
-      "notes": {
-       "open": "learning to swim · last summer",
-       "S": "summer after 2nd year · pool near home",
-       "T": "couldn't swim · beach trip with friends",
-       "A": "lessons 3 times / week · practiced breathing",
-       "R": "swam 50 m after 1 month",
-       "F": "proud · not afraid of water now"
-      }
+     "tense": {
+      "ans": [
+       "past",
+       "present"
+      ],
+      "why": "<i>when / why you started</i> → việc đã bắt đầu: <b>quá khứ đơn</b> (<i>I started…, I was…</i>). Thói quen bây giờ + nó giúp gì → <b>hiện tại đơn</b> (<i>I go…, it helps me…</i>).",
+      "also": [
+       "perfect"
+      ]
      }
     },
     {
@@ -13546,7 +13551,7 @@
    "type": "speak",
    "skill": "Speaking",
    "title": "Part 2 · A healthy habit (nói trọn) + Part 1 · Gyms",
-   "subtitle": "Shadowing trước → nói trọn cue card Thứ Sáu 1'–1'30 (được nhìn ghi chú) → 1 câu Part 1",
+   "subtitle": "Shadowing trước → nói trọn cue card Thứ Sáu 1'–1'30 (nhìn giấy ghi ý của em) → 1 câu Part 1",
    "sentences": [
     {
      "free": true,
@@ -13559,24 +13564,32 @@
       "why you started it"
      ],
      "explain": "explain how this habit has helped you",
-     "star": true,
      "hint": "get into the habit of, make time for, energetic, stay in shape, relieve stress, completely exhausted",
-     "guide": [
-      "<b>Trước khi nói:</b> làm bài Shadowing <i>A stressful month</i> 2–3 lần, để ý từ nối <i>Then · So · In the end · Honestly</i>.",
-      "<b>Xem lại bài Thứ Sáu:</b> đọc nhận xét máy chấm, chọn <b>1 lỗi</b> để sửa; thêm <b>2 từ mới</b> của bộ dt8 (vd. <i>completely exhausted, mental health, back on my feet</i>).",
-      "<b>1 phút chuẩn bị:</b> bấm ⏱, ghi lại 4 dòng keyword S · T · A · R + F (được nhìn ghi chú khi nói, như thi thật).",
-      "<b>Nói trọn 1 lần, 1'–1'30:</b> không dừng quá 3 giây; bí thì dùng câu nối <i>What I mean is …</i> rồi nói tiếp → 📤 nộp."
+     "vocab": [
+      "energetic",
+      "unwind = thư giãn",
+      "work out",
+      "give up",
+      "wind down = thư giãn trước khi ngủ",
+      "get into the habit of",
+      "make time for",
+      "stay in shape",
+      "get enough sleep",
+      "relieve stress",
+      "lead a healthy lifestyle = sống lành mạnh",
+      "hit the gym = đi tập gym",
+      "break a sweat = tập đổ mồ hôi",
+      "take my mind off = giúp mình quên đi (lo lắng)"
      ],
-     "demo": {
-      "q": "Describe a time when you learned a new skill.",
-      "notes": {
-       "open": "learning to swim · last summer",
-       "S": "summer after 2nd year · pool near home",
-       "T": "couldn't swim · beach trip with friends",
-       "A": "lessons 3 times / week · practiced breathing",
-       "R": "swam 50 m after 1 month",
-       "F": "proud · not afraid of water now"
-      }
+     "tense": {
+      "ans": [
+       "past",
+       "present"
+      ],
+      "why": "<i>when / why you started</i> → việc đã bắt đầu: <b>quá khứ đơn</b> (<i>I started…, I was…</i>). Thói quen bây giờ + nó giúp gì → <b>hiện tại đơn</b> (<i>I go…, it helps me…</i>).",
+      "also": [
+       "perfect"
+      ]
      }
     },
     {
@@ -14416,7 +14429,7 @@
    "skill": "Speaking",
    "opens": "2026-12-15",
    "title": "Part 2 – Something I did not need (nói từng gợi ý)",
-   "subtitle": "Cue card trên lớp: ⏱ 1 phút mind map → nói từng phần 20–30 giây theo khung → 📤 nộp",
+   "subtitle": "Cue card trên lớp: điền thì → ⏱ 1 phút tự nghĩ trên giấy → nói từng phần 20–30 giây → 📤 nộp",
    "sentences": [
     {
      "free": true,
@@ -14429,27 +14442,31 @@
       "why you bought it"
      ],
      "explain": "explain how you felt about it afterwards",
-     "star": true,
      "hint": "an impulse buy · be tempted to · half price · regret · live within my means",
-     "guide": [
-      "<b>Câu hỏi hỏi gì?</b> <i>Describe <b>a time when</b> you <b>bought</b>…</i> → đề <b>kể trải nghiệm</b> → khung <b>Mở bài · S · T · A · R · F</b>, dùng <b>quá khứ đơn</b> (bought, saw, paid). <i>did not really need</i> → món <b>không cần</b> (mua bốc đồng). Chọn 1 chuyện <b>thật</b>, dễ kể: váy on sale, sổ planner, đồ ăn vặt, ốp điện thoại…",
-      "<b>⏱ 1 phút chuẩn bị (như thi thật):</b> bấm ⏱, ghi <b>từ khóa</b> vào ô Mở bài · S · T · A · R · F (mỗi ô 3–5 từ, không viết câu). Thêm ≥ 3 từ của bộ <b>va6</b>. Hôm nay <b>nói từng phần</b>, mỗi phần 🎙 Ghi âm thử <b>20–30 giây</b>, nghe lại rồi sang phần sau.",
-      "<b>Phần 1 · Mở bài + S (what + when + where):</b> tự hỏi <i>What was it? When? Where? Who were you with?</i> Khung: <i>I'd like to talk about an impulse buy I made…</i> · <i>It happened last…, at a shopping mall near…</i> · <i>At that time, I was…</i>",
-      "<b>Phần 2 · T (vì sao không cần):</b> <i>Did you already have one? Was it too expensive for a student?</i> Khung: <i>To be honest, I didn't need it at all, because…</i>",
-      "<b>Phần 3 · A (why you bought it):</b> chọn 1–2 lý do: <i>half price / on sale?</i> · <i>so cute that I was tempted to…</i> · <i>my friend talked me into it</i>. Khung: <i>However, it was…, so I…</i> · <i>Instead of shopping around, I…</i>",
-      "<b>Phần 4 · R + F (and explain how you felt afterwards):</b> phần ăn điểm nhất, đừng bỏ. Khung: <i>It turned out that…</i> · <i>Honestly, I regret buying it, because…</i> · <i>Since then, I've tried to live within my means.</i> Ngữ điệu: cảm xúc tiếc → giọng <b>phẳng</b>; vui → lên giọng rộng.",
-      "<b>Ghép lại rồi 📤 nộp:</b> nói liền 4 phần nhìn ghi chú (khoảng <b>1 phút</b> là đạt hôm nay). <b>Lỗi hay gặp:</b> <i>regret <u>to buy</u></i> → <i>regret <b>buying</b></i> · quên quá khứ: <i>I <u>buy</u> it last summer</i> → <i>I <b>bought</b></i> · <i>shopp<b>ed</b></i> đọc /t/, <i>tempt<b>ed</b></i> đọc /ɪd/."
+     "vocab": [
+      "a bargain",
+      "regret",
+      "overpriced = giá cao quá mức",
+      "come across = tình cờ thấy",
+      "talk (sb) into = thuyết phục (ai) làm gì",
+      "splash out on",
+      "an impulse buy",
+      "be tempted to",
+      "half price",
+      "disappointed with",
+      "value for money",
+      "a rip-off|Idiom|7–8|đắt vô lý, \"chặt chém\"",
+      "cost an arm and a leg",
+      "live within my means"
      ],
-     "demo": {
-      "q": "Describe a gift you bought for someone.",
-      "notes": {
-       "open": "birthday gift · my mom",
-       "S": "last March · bookstore · Thu Duc",
-       "T": "little money · student",
-       "A": "shopped around · scarf · on sale",
-       "R": "she wears it every day",
-       "F": "delighted · worth every penny"
-      }
+     "tense": {
+      "ans": [
+       "past"
+      ],
+      "why": "<i>a time when you <b>bought</b>…</i>, <i>when and where you <b>bought</b> it</i> → chuyện đã xảy ra, kể bằng quá khứ đơn từ đầu đến cuối (<i>I saw…, I paid…, I felt…</i>). Câu bài học cuối bài có thể dùng hiện tại.",
+      "also": [
+       "present"
+      ]
      }
     }
    ]
@@ -14465,7 +14482,7 @@
    "skill": "Speaking",
    "opens": "2026-12-17",
    "title": "Part 2 – Something I did not need (nói trọn 1'–1'30\")",
-   "subtitle": "Ghép cue card Thứ Ba thành 1 bài liền 1'–1'30\", được nhìn ghi chú → 📤 nộp",
+   "subtitle": "Ghép cue card Thứ Ba thành 1 bài liền 1'–1'30\", nhìn giấy ghi ý của em → 📤 nộp",
    "sentences": [
     {
      "free": true,
@@ -14478,25 +14495,31 @@
       "why you bought it"
      ],
      "explain": "explain how you felt about it afterwards",
-     "star": true,
      "hint": "an impulse buy · be tempted to · talk me into · value for money · a rip-off · regret",
-     "guide": [
-      "<b>Xem lại bài Thứ Ba:</b> đọc nhận xét máy chấm, chọn <b>1 lỗi</b> để sửa hôm nay (thì quá khứ? âm cuối -ed?).",
-      "<b>Level up ghi chú:</b> thêm <b>2 từ mới</b> của bộ va6 vào ô A và F (vd. <i>talk me into, value for money, a rip-off, money well spent</i>).",
-      "<b>⏱ 1 phút chuẩn bị:</b> ghi lại từ khóa Mở bài · S · T · A · R · F (được nhìn ghi chú khi nói, như thi thật).",
-      "<b>Từ nối giữa các phần:</b> <i>At that time · To be honest · However · It turned out that · Honestly · So that's why…</i> → bài nghe liền mạch (FC).",
-      "<b>Nói trọn 1 lần, 1'–1'30\":</b> không dừng quá 3 giây; bí thì nói <i>What I mean is…</i> rồi nói tiếp → 📤 nộp (tối đa 3 lần)."
+     "vocab": [
+      "a bargain",
+      "regret",
+      "overpriced = giá cao quá mức",
+      "come across = tình cờ thấy",
+      "talk (sb) into = thuyết phục (ai) làm gì",
+      "splash out on",
+      "an impulse buy",
+      "be tempted to",
+      "half price",
+      "disappointed with",
+      "value for money",
+      "a rip-off|Idiom|7–8|đắt vô lý, \"chặt chém\"",
+      "cost an arm and a leg",
+      "live within my means"
      ],
-     "demo": {
-      "q": "Describe a gift you bought for someone.",
-      "notes": {
-       "open": "birthday gift · my mom",
-       "S": "last March · bookstore · Thu Duc",
-       "T": "little money · student",
-       "A": "shopped around · scarf · on sale",
-       "R": "she wears it every day",
-       "F": "delighted · worth every penny"
-      }
+     "tense": {
+      "ans": [
+       "past"
+      ],
+      "why": "<i>a time when you <b>bought</b>…</i>, <i>when and where you <b>bought</b> it</i> → chuyện đã xảy ra, kể bằng quá khứ đơn từ đầu đến cuối (<i>I saw…, I paid…, I felt…</i>). Câu bài học cuối bài có thể dùng hiện tại.",
+      "also": [
+       "present"
+      ]
      }
     }
    ]
@@ -15471,7 +15494,7 @@
    "opens": "2026-12-16",
    "skill": "Speaking",
    "title": "Part 2 – A famous person I admire (nói từng gợi ý)",
-   "subtitle": "Cue card trên lớp, chọn người khác bài mẫu: ⏱ 1 phút ghi chú → nói từng phần 20–30 giây theo khung → 📤 nộp",
+   "subtitle": "Cue card trên lớp, chọn người khác bài mẫu: điền thì → ⏱ 1 phút tự nghĩ trên giấy → nói từng phần 20–30 giây → 📤 nộp",
    "sentences": [
     {
      "free": true,
@@ -15485,24 +15508,32 @@
      ],
      "explain": "explain why you admire this person",
      "hint": "look up to · a role model · determined · humble · in the spotlight · in spite of",
-     "guide": [
-      "<b>Câu hỏi hỏi gì?</b> <i>Describe a famous person you <b>admire</b></i> → đề <b>tả người</b> (không phải kể 1 lần) → khung <b>Mở bài · Who · How you know · Famous for · Why + Feeling</b>. Chọn 1 người <b>thật, khác Marie Curie</b> (ca sĩ, vận động viên, nhà khoa học, YouTuber, bác sĩ…) mà em biết đủ 3–4 ý.",
-      "<b>⏱ 1 phút chuẩn bị:</b> bấm ⏱, ghi <b>từ khóa</b> vào 5 ô (mỗi ô ≤ 6 từ, không viết câu), thêm ≥ 3 từ của bộ <b>va8</b>. Hôm nay <b>nói từng phần</b>: mỗi phần 🎙 Ghi âm thử <b>20–30 giây</b>, nghe lại rồi sang phần sau.",
-      "<b>Phần 1 · Mở bài + Who:</b> <i>I'd like to talk about…, a person I've <b>looked up to</b> since…</i> · <i>He / She is a… <b>who</b>…</i> (mệnh đề quan hệ <b>who</b>, đời người đó dùng <b>quá khứ</b>: <i>was born, started</i>).",
-      "<b>Phần 2 · How you know:</b> tự hỏi <i>When? Where? From what?</i> Khung: <i>I first heard about him / her <b>when</b> I was…</i> · <i>I learned more from <b>a documentary</b> / his channel / an article…</i>",
-      "<b>Phần 3 · Famous for:</b> <i>He / She is famous for + N / V-ing…</i> · <i><b>In fact</b>, he / she was the first… to…</i> · thêm 1 chi tiết: giải thưởng, bài hát, kỷ lục, video <b>went viral</b>…",
-      "<b>Phần 4 · Why + Feeling</b> (ăn điểm nhất, đừng bỏ): <i>The main reason I admire him / her is that he / she is incredibly <b>determined</b>…</i> · <i><b>In spite of</b> his / her fame, he / she stays <b>humble</b> / <b>down-to-earth</b>.</i> · <i>Honestly, he / she makes me feel <b>motivated</b> to…</i> (lý do bây giờ dùng <b>hiện tại</b>).",
-      "<b>Lỗi hay gặp:</b> <i><u>Although</u> she is famous <u>but</u>…</i> → bỏ <i>but</i>, hoặc <i><b>In spite of</b> her fame,…</i> · <i>in spite of <u>she is</u>…</i> ✗ · <i>look up to <u>at</u></i> ✗. Mỗi phần nói 20–30 giây, nhìn ghi chú → 📤 nộp (tối đa 3 lần)."
+     "vocab": [
+      "determined",
+      "humble",
+      "generous",
+      "inspiring",
+      "look up to",
+      "stick with it = kiên trì, không bỏ cuộc",
+      "give back to = cống hiến lại cho",
+      "a role model",
+      "admire sb for",
+      "rise to fame",
+      "change people's lives",
+      "a household name",
+      "in the spotlight",
+      "down-to-earth",
+      "against all odds = bất chấp mọi khó khăn"
      ],
-     "demo": {
-      "q": "Describe a person in your family you admire.",
-      "notes": {
-       "open": "grandma · look up to since kid",
-       "who": "retired nurse · 75 · Binh Duong",
-       "how I know": "lived with her · her stories",
-       "famous for": "whole street knows her · helped sick kids free",
-       "explain": "generous · heart of gold · role model → future dentist"
-      }
+     "tense": {
+      "ans": [
+       "present"
+      ],
+      "why": "<i>who this person <b>is</b>, how you <b>know</b>, why you <b>admire</b></i> → nói về người đó và cảm nghĩ của em bây giờ: hiện tại đơn. Khi kể 1 chuyện trong đời họ thì chuyển sang <b>quá khứ đơn</b>.",
+      "also": [
+       "past",
+       "perfect"
+      ]
      }
     }
    ]
@@ -15518,7 +15549,7 @@
    "opens": "2026-12-17",
    "skill": "Speaking",
    "title": "Part 2 – A famous person I admire (nói trọn 1'15\"–1'30\")",
-   "subtitle": "Ghép cue card Thứ Tư thành 1 bài liền 1'15\"–1'30\", được nhìn ghi chú → 📤 nộp",
+   "subtitle": "Ghép cue card Thứ Tư thành 1 bài liền 1'15\"–1'30\", nhìn giấy ghi ý của em → 📤 nộp",
    "sentences": [
     {
      "free": true,
@@ -15532,22 +15563,32 @@
      ],
      "explain": "explain why you admire this person",
      "hint": "a household name · rise to fame · admire sb for · down-to-earth · inspiring · change people's lives",
-     "guide": [
-      "<b>Xem lại bài Thứ Tư:</b> đọc nhận xét máy chấm, chọn <b>1 lỗi</b> để sửa hôm nay (thì quá khứ / hiện tại? <i>although… but</i>? nhấn âm in-SPIR-ing, de-TER-mined?).",
-      "<b>Level up ghi chú:</b> thêm <b>2 từ mới</b> của bộ va8 (vd. <i>a household name, rise to fame, admire sb for, a source of inspiration</i>) + <b>2 mệnh đề quan hệ</b> (<i>who / whose / when</i>).",
-      "<b>⏱ 1 phút chuẩn bị:</b> ghi lại từ khóa 5 ô (được nhìn ghi chú khi nói, như thi thật).",
-      "<b>Từ nối giữa các phần:</b> <i>Basically · I first heard about… when · In fact · The main reason · Also · In spite of · So that's why…</i> → bài nghe liền mạch (FC).",
-      "<b>Nói trọn 1 lần, 1'15\"–1'30\":</b> không dừng quá 3 giây; bí thì nói <i>Let me think… / What I mean is…</i> rồi nói tiếp → 📤 nộp (tối đa 3 lần)."
+     "vocab": [
+      "determined",
+      "humble",
+      "generous",
+      "inspiring",
+      "look up to",
+      "stick with it = kiên trì, không bỏ cuộc",
+      "give back to = cống hiến lại cho",
+      "a role model",
+      "admire sb for",
+      "rise to fame",
+      "change people's lives",
+      "a household name",
+      "in the spotlight",
+      "down-to-earth",
+      "against all odds = bất chấp mọi khó khăn"
      ],
-     "demo": {
-      "q": "Describe a person in your family you admire.",
-      "notes": {
-       "open": "grandma · look up to since kid",
-       "who": "retired nurse · 75 · Binh Duong",
-       "how I know": "lived with her · her stories",
-       "famous for": "whole street knows her · helped sick kids free",
-       "explain": "generous · heart of gold · role model → future dentist"
-      }
+     "tense": {
+      "ans": [
+       "present"
+      ],
+      "why": "<i>who this person <b>is</b>, how you <b>know</b>, why you <b>admire</b></i> → nói về người đó và cảm nghĩ của em bây giờ: hiện tại đơn. Khi kể 1 chuyện trong đời họ thì chuyển sang <b>quá khứ đơn</b>.",
+      "also": [
+       "past",
+       "perfect"
+      ]
      }
     }
    ]
@@ -15602,7 +15643,7 @@
    "opens": "2026-12-21",
    "skill": "Speaking",
    "title": "Part 2 – A TV show or video I enjoyed (nói từng gợi ý)",
-   "subtitle": "Cue card mới: ⏱ 1 phút ghi chú → nói từng phần 20–30 giây theo khung → 📤 nộp",
+   "subtitle": "Cue card mới: điền thì → ⏱ 1 phút tự nghĩ trên giấy → nói từng phần 20–30 giây → 📤 nộp",
    "sentences": [
     {
      "free": true,
@@ -15616,24 +15657,29 @@
      ],
      "explain": "explain why you enjoyed it",
      "hint": "a documentary · subscribe to · go viral · inspiring · be hooked on",
-     "guide": [
-      "<b>Câu hỏi hỏi gì?</b> <i>Describe a TV show or online video</i> → đề <b>tả vật</b> (1 chương trình / 1 video) → khung <b>Mở bài · What · When / where · About · Why + Feeling</b>. Chọn 1 thứ <b>thật</b>, dễ tả: show âm nhạc, phim tài liệu, video YouTube về sinh học / nha khoa, show nấu ăn…",
-      "<b>⏱ 1 phút chuẩn bị:</b> ghi từ khóa vào 5 ô (≤ 6 từ / ô), thêm ≥ 3 từ của bộ <b>va8</b>. Hôm nay nói <b>từng phần 20–30 giây</b>.",
-      "<b>Phần 1 · Mở bài + What:</b> <i>I'd like to talk about…, a documentary / a talent show / a video on a channel I <b>subscribe to</b>.</i> · <i>It's a… <b>which</b>…</i>",
-      "<b>Phần 2 · When / where:</b> <b>quá khứ đơn</b>: <i>I watched it last…, at home / on my phone, with…</i> · <i>I came across it <b>by accident</b> when I was…</i>",
-      "<b>Phần 3 · What it was about:</b> 2–3 ý chính, không kể hết phim: <i>It was about a… who… · In fact, the video <b>went viral</b> and…</i>",
-      "<b>Phần 4 · Why + Feeling:</b> <i>The main reason I enjoyed it is that it was really <b>inspiring</b> / informative… · Also,… · Honestly, I was <b>hooked on</b> it / it made me feel <b>motivated</b> to…</i>",
-      "<b>Lỗi hay gặp:</b> <i>I <u>watch</u> it last week</i> → <i>I <b>watched</b></i> · <i>It is about a girl <u>she</u> wants to…</i> → <i>a girl <b>who</b> wants to…</i>. Nói từng phần → 📤 nộp."
+     "vocab": [
+      "a documentary",
+      "inspiring",
+      "motivated",
+      "groundbreaking",
+      "subscribe to",
+      "stand out = nổi bật",
+      "come across = tình cờ thấy",
+      "go viral",
+      "a huge fan of",
+      "an overnight success = nổi tiếng sau một đêm",
+      "a source of inspiration = nguồn cảm hứng",
+      "a household name",
+      "in the spotlight"
      ],
-     "demo": {
-      "q": "Describe a movie that made you think.",
-      "notes": {
-       "open": "movie \"Wonder\" · last summer",
-       "what": "family film · boy with face problem",
-       "when / where": "home · with my sister · Netflix",
-       "about": "new school · bullying · true friends",
-       "explain": "kind · cried · want to help people"
-      }
+     "tense": {
+      "ans": [
+       "past"
+      ],
+      "why": "<i>that you <b>enjoyed</b> watching, when and where you <b>watched</b> it</i> → đã xem rồi: quá khứ đơn (<i>I watched…, it was about…, I loved…</i>). Nội dung phim còn chiếu có thể kể bằng hiện tại đơn (<i>it follows a girl who…</i>).",
+      "also": [
+       "present"
+      ]
      }
     }
    ]
@@ -15649,7 +15695,7 @@
    "opens": "2026-12-23",
    "skill": "Speaking",
    "title": "Part 2 – A TV show or video I enjoyed (nói trọn 1'15\"–1'30\")",
-   "subtitle": "Ghép cue card Thứ Hai thành 1 bài liền 1'15\"–1'30\", được nhìn ghi chú → 📤 nộp",
+   "subtitle": "Ghép cue card Thứ Hai thành 1 bài liền 1'15\"–1'30\", nhìn giấy ghi ý của em → 📤 nộp",
    "sentences": [
     {
      "free": true,
@@ -15663,22 +15709,29 @@
      ],
      "explain": "explain why you enjoyed it",
      "hint": "a documentary · go viral · in the spotlight · a household name · groundbreaking",
-     "guide": [
-      "<b>Xem lại bài Thứ Hai:</b> đọc nhận xét máy chấm, chọn <b>1 lỗi</b> để sửa hôm nay.",
-      "<b>Level up ghi chú:</b> thêm <b>2 từ mới</b> của bộ va8 + 1 câu có <i>which / who</i>.",
-      "<b>⏱ 1 phút chuẩn bị:</b> ghi lại từ khóa 5 ô.",
-      "<b>Từ nối:</b> <i>Basically · I came across it when · In fact · The main reason · Also · So that's why…</i>",
-      "<b>Nói trọn 1 lần, 1'15\"–1'30\":</b> không dừng quá 3 giây → 📤 nộp (tối đa 3 lần)."
+     "vocab": [
+      "a documentary",
+      "inspiring",
+      "motivated",
+      "groundbreaking",
+      "subscribe to",
+      "stand out = nổi bật",
+      "come across = tình cờ thấy",
+      "go viral",
+      "a huge fan of",
+      "an overnight success = nổi tiếng sau một đêm",
+      "a source of inspiration = nguồn cảm hứng",
+      "a household name",
+      "in the spotlight"
      ],
-     "demo": {
-      "q": "Describe a movie that made you think.",
-      "notes": {
-       "open": "movie \"Wonder\" · last summer",
-       "what": "family film · boy with face problem",
-       "when / where": "home · with my sister · Netflix",
-       "about": "new school · bullying · true friends",
-       "explain": "kind · cried · want to help people"
-      }
+     "tense": {
+      "ans": [
+       "past"
+      ],
+      "why": "<i>that you <b>enjoyed</b> watching, when and where you <b>watched</b> it</i> → đã xem rồi: quá khứ đơn (<i>I watched…, it was about…, I loved…</i>). Nội dung phim còn chiếu có thể kể bằng hiện tại đơn (<i>it follows a girl who…</i>).",
+      "also": [
+       "present"
+      ]
      }
     }
    ]
@@ -16588,7 +16641,7 @@
    "type": "speak",
    "skill": "Speaking",
    "title": "Part 2 · Hard to understand (từng gợi ý) + Part 1 · Languages around you",
-   "subtitle": "Cue card STAR + F: 1' chuẩn bị → nói từng đoạn 20–30\" → ghép 1'–1'30 → nộp · thêm 1 câu Part 1",
+   "subtitle": "Cue card: điền thì → tự nghĩ trên giấy 1' → nói từng đoạn 20–30\" → ghép 1'–1'30 → nộp · thêm 1 câu Part 1",
    "sentences": [
     {
      "free": true,
@@ -16601,27 +16654,31 @@
       "why it was difficult to understand them"
      ],
      "explain": "explain what you did and how you felt about it",
-     "star": true,
      "hint": "a strong accent, struggle with, native speaker, have trouble, make myself understood",
-     "guide": [
-      "<b>Câu hỏi hỏi gì?</b> Từ khóa: <b>had difficulty understanding</b> (đã <b>khó nghe hiểu</b> ai đó) · <b>someone who was speaking English</b> (1 người cụ thể nói tiếng Anh). Chuyện đã qua → kể bằng <b>quá khứ đơn</b> (<i>I met · he spoke · I didn't understand</i>). Chọn 1 chuyện thật: khách nước ngoài lúc thực tập, giảng viên / chuyên gia nói giọng lạ, cuộc gọi video, phỏng vấn, du khách hỏi đường…",
-      "<b>1 phút chuẩn bị:</b> bấm ⏱, ghi <b>4 dòng keyword</b> vào ô S · T · A · R + F (mỗi dòng 3–5 từ, không viết cả câu). Hôm nay <b>nói từng đoạn</b>: mỗi đoạn bấm 🎙 Ghi âm thử, nói <b>20–30 giây</b>, nghe lại rồi sang đoạn sau.",
-      "<b>Đoạn 1 · Mở bài + S (who + when, where):</b> tự hỏi <i>Who was it? When was it? Where were you?</i> Khung: <i>I'd like to talk about a time when I couldn't understand …</i> · <i>It happened last … at …</i> · <i>At that time, I was …</i>",
-      "<b>Đoạn 2 · T (why it was difficult):</b> chọn 1–2 lý do: người đó có <b>a strong accent</b>? nói quá nhanh? dùng nhiều từ chuyên ngành? đường truyền kém? Khung: <i>The problem was that he had …</i> · <i>I really struggled with …</i> · <i>I had trouble + V-ing …</i>",
-      "<b>Đoạn 3 · A (what you did):</b> 2–3 việc theo thứ tự: <i>First, I asked him to speak more slowly. · Then I … · After that, I …</i> (nhắc lại ý để kiểm tra, nhờ viết ra, dùng điện thoại tra từ, nhờ đồng nghiệp…). Động từ quá khứ: <i>asked /t/ · looked up /t/ · repeated /ɪd/</i>.",
-      "<b>Đoạn 4 · R + F (how you felt):</b> Khung: <i>In the end, …</i> · <i>Honestly, I felt embarrassed at first, but …</i> · <i>It taught me that …</i> · <i>Now I listen to different accents every day.</i> Phần F là phần ăn điểm, đừng bỏ.",
-      "<b>Ghép lại rồi nộp:</b> nói liền 4 đoạn nhìn ghi chú, mục tiêu <b>1'–1'30</b>, rồi 📤. <b>Từ nên dùng:</b> a strong accent, struggle with, native speaker, have trouble, make myself understood. <b>Lỗi hay gặp:</b> <i>have trouble <b>understanding</b></i> (V-ing, không <i>to understand</i>) · <i>struggle <b>with</b> + N</i> (không bỏ <i>with</i>) · kể bằng hiện tại (<i>he speak</i> → <i>he spoke</i>)."
+     "vocab": [
+      "accent",
+      "fluent",
+      "rusty = lâu không dùng nên kém đi",
+      "speak up",
+      "look up",
+      "a strong accent = giọng nặng, khó nghe",
+      "native speaker",
+      "struggle with",
+      "have trouble = gặp khó khăn (+ V-ing)",
+      "make myself understood = nói cho người khác hiểu",
+      "build confidence",
+      "get used to = dần quen với",
+      "get my point across",
+      "get the hang of"
      ],
-     "demo": {
-      "q": "Describe a time when you got lost in a new place.",
-      "notes": {
-       "open": "getting lost · Da Nang · second year",
-       "S": "summer trip with classmates · old town at night",
-       "T": "phone battery died · couldn't find the hotel",
-       "A": "asked a shop owner · drew a map · walked 20 min",
-       "R": "found the hotel at 11 p.m.",
-       "F": "scared → relieved · always carry a power bank now"
-      }
+     "tense": {
+      "ans": [
+       "past"
+      ],
+      "why": "<i>a time when you <b>had</b> difficulty, when and where it <b>happened</b></i> → chuyện đã xảy ra, kể bằng quá khứ đơn (<i>I met…, he spoke…, I asked…</i>). Câu bài học cuối bài có thể dùng hiện tại.",
+      "also": [
+       "present"
+      ]
      }
     },
     {
@@ -16654,7 +16711,7 @@
    "type": "speak",
    "skill": "Speaking",
    "title": "Part 2 · Hard to understand (nói trọn) + Part 1 · English videos",
-   "subtitle": "Shadowing trước → nói trọn cue card Thứ Sáu 1'–1'30 (được nhìn ghi chú) → 1 câu Part 1",
+   "subtitle": "Shadowing trước → nói trọn cue card Thứ Sáu 1'–1'30 (nhìn giấy ghi ý của em) → 1 câu Part 1",
    "sentences": [
     {
      "free": true,
@@ -16667,24 +16724,31 @@
       "why it was difficult to understand them"
      ],
      "explain": "explain what you did and how you felt about it",
-     "star": true,
      "hint": "a strong accent, struggle with, native speaker, have trouble, make myself understood, get my point across",
-     "guide": [
-      "<b>Trước khi nói:</b> làm bài Shadowing <i>Speaking up in English</i> 2–3 lần (nếu đã mở), để ý từ nối <i>During the call · In the end · Honestly</i> và đuôi -ed /t/ <i>looked up, practiced</i>.",
-      "<b>Xem lại bài Thứ Sáu:</b> đọc nhận xét máy chấm, chọn <b>1 lỗi</b> để sửa; thêm <b>2 từ mới</b> của bộ dt9 (vd. <i>get my point across, get used to, a neutral accent, build confidence</i>).",
-      "<b>1 phút chuẩn bị:</b> bấm ⏱, ghi lại 4 dòng keyword S · T · A · R + F (được nhìn ghi chú khi nói, như thi thật).",
-      "<b>Nói trọn 1 lần, 1'–1'30:</b> không dừng quá 3 giây; bí thì dùng câu nối <i>What I mean is …</i> rồi nói tiếp → 📤 nộp."
+     "vocab": [
+      "accent",
+      "fluent",
+      "rusty = lâu không dùng nên kém đi",
+      "speak up",
+      "look up",
+      "a strong accent = giọng nặng, khó nghe",
+      "native speaker",
+      "struggle with",
+      "have trouble = gặp khó khăn (+ V-ing)",
+      "make myself understood = nói cho người khác hiểu",
+      "build confidence",
+      "get used to = dần quen với",
+      "get my point across",
+      "get the hang of"
      ],
-     "demo": {
-      "q": "Describe a time when you got lost in a new place.",
-      "notes": {
-       "open": "getting lost · Da Nang · second year",
-       "S": "summer trip with classmates · old town at night",
-       "T": "phone battery died · couldn't find the hotel",
-       "A": "asked a shop owner · drew a map · walked 20 min",
-       "R": "found the hotel at 11 p.m.",
-       "F": "scared → relieved · always carry a power bank now"
-      }
+     "tense": {
+      "ans": [
+       "past"
+      ],
+      "why": "<i>a time when you <b>had</b> difficulty, when and where it <b>happened</b></i> → chuyện đã xảy ra, kể bằng quá khứ đơn (<i>I met…, he spoke…, I asked…</i>). Câu bài học cuối bài có thể dùng hiện tại.",
+      "also": [
+       "present"
+      ]
      }
     },
     {

@@ -39,9 +39,15 @@ File này là **nguồn chung** cho mọi project / lịch tự động soạn b
 
 ## 2. Bài nói (thẻ tự trả lời `free: true`, máy chấm khi HS bấm 📤)
 
-- Ghi chú theo Part: Part 1 **A.R.E. + Feeling** (ô A / R / E / F) · Part 2 cue card (ô theo từng gợi ý; đề kể trải nghiệm thêm `"star": true` → ô Mở bài / S / T / A / R / F) · Part 3 A.R.E.A. (A1 / R / E / A2).
-- `demo` = câu hỏi KHÁC cùng dạng + notes chỉ là từ khóa; không đưa bài mẫu trả lời câu hỏi thật.
-- `guide: [HTML ngắn]` (tuỳ chọn) = khung 🧭 phân tích câu hỏi từng bước, cho HS cần hỗ trợ nhiều.
+- Ghi chú theo Part: Part 1 **A.R.E. + Feeling** (ô A / R / E / F) · Part 3 A.R.E.A. (A1 / R / E / A2) · Part 2 **không có ô ghi chú** (xem dưới).
+- `demo` (Part 1, 3) = câu hỏi KHÁC cùng dạng + notes chỉ là từ khóa; không đưa bài mẫu trả lời câu hỏi thật.
+- `guide: [HTML ngắn]` (tuỳ chọn, chỉ Part 1, 3) = khung 🧭 phân tích câu hỏi từng bước, cho HS cần hỗ trợ nhiều.
+- **Part 2 (giáo viên chốt 23/12/2026, mọi lớp, cả web lẫn giáo án): HS tự tư duy trên giấy rồi nói.** Chỉ đưa đúng 3 thứ: **cue card + bộ từ vựng đã học liên quan đề + 1 ô điền thì**. **Không** đưa: phân tích đề, câu hỏi gợi ý, khung câu theo từng gợi ý, keyword / mind map mẫu, ô S · T · A · R · F.
+  - Thẻ web: `{"free": true, "part": "Part 2", "label", "q", "cue": [3–4 gợi ý], "explain", "hint", "vocab": […], "tense": {…}}`; **không** soạn `guide`, `demo`, `star`.
+  - `vocab`: 10–15 từ **đã học** hợp với đề, đủ 4 loại (Vocab · Phrasal verb · Collocation · Idiom). Ghi đúng từ trong flashcard của HS đó (web tự lấy loại, band, nghĩa; ưu tiên bộ của buổi, thêm bộ cũ hợp đề); từ **không đứng đầu** thẻ nhóm phải ghi nghĩa riêng `"từ = nghĩa"` (nghĩa của thẻ chỉ đúng cho từ đầu); từ chưa có trong flashcard ghi `"từ|loại|band|nghĩa"`. Không ghi keyword của câu trả lời.
+  - `tense`: `{"ans": ["past" | "present" | "perfect" | "future"], "also": [thì viết thêm vẫn tính đúng], "why": "HTML ngắn: từ nào trong đề cho biết thì"}`. HS điền tên thì (Anh / Việt, không dấu cũng được) → bấm Kiểm tra; sai lần 1 web nhắc đọc lại đề, sai lần 2 mới hiện đáp án + `why`.
+  - `hint` = 5–6 từ chính trong `vocab` (chỉ máy chấm đọc, HS không thấy).
+  - PPT + Word HS: xem 2 skill giáo án. Bài mẫu chỉ mở **sau khi** HS đã tự nói.
 - **Shadowing = listen & repeat** (nghe từng câu mẫu rồi nói lại, kể cả hội thoại theo vai `roles`): luôn là bài **Speaking** (`skill: "Speaking"`, title bắt đầu bằng *Shadowing –*), không xếp vào Listening. Bài Listening chỉ gồm bài nghe làm đề (`type: "gap"`) và nghe chép (`dictation`).
 - Máy chấm: 3 lần/câu, 15 lần/tuần/HS. Không cần lên lịch chấm tay; chỉ chấm tay khi hết lượt (skill `speakback-grading`).
 
@@ -98,3 +104,4 @@ File này là **nguồn chung** cho mọi project / lịch tự động soạn b
 | 7/11/2026 | Flashcard gộp nhóm đồng nghĩa + 🎮 Game đồng nghĩa; `make_deck.py` đọc định dạng `= nghĩa \| lưu ý` |
 | 7/11/2026 | Flashcard theo topic Speaking của tuần dạy; gói tuần gắn `deck` của topic đó · gộp lại `va1` theo nhóm (`decks/va1.txt`) |
 | 7/11/2026 | Part 1 thêm F (Feeling), Part 2 `star`, `guide`; bài nghe `hint`, `why`, `at` / `q` (transcript chạy), `slowFirst`; `opensAt` |
+| 23/12/2026 | Part 2: bỏ khung 🧭, ghi chú mẫu, ô S/T/A/R/F; thay bằng `vocab` (từ đã học, lấy từ flashcard) + `tense` (ô điền thì); HS tự nghĩ trên giấy |
