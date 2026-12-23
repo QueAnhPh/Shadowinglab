@@ -1,5 +1,5 @@
 #id=dt7
-#sub=Session 7 · words from Session 4 (Food) + 5 (Transport)
+#sub=Session 7 · words from Session 4 + 5
 commute|Vocab|5.5–6.5|noun|the trip you make every day between home and work or school|đi lại hằng ngày (nhà ↔ chỗ làm / trường)|My commute takes about forty minutes.
 homemade|Vocab|4–5|adj.|cooked in your own kitchen, not bought in a shop|nhà làm, tự nấu|I prefer homemade food to takeout.
 convenient|Vocab|5.5–6.5|adj.|easy to use or get to, so it saves you time|tiện lợi|The subway is cheap and convenient.
