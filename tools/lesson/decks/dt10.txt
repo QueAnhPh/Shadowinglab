@@ -1,0 +1,98 @@
+#id=dt10
+#title=Science & Technology
+#session=10
+#topic=Science & Technology
+@Devices & gadgets · Thiết bị và đồ công nghệ
+= ứng dụng trên điện thoại | app = cách nói thường ngày · application = đầy đủ, trang trọng hơn · download an app = tải ứng dụng (QK downloaded /ɪd/)
+app|Vocab|/æp/|APP|3–3.5|an app / a banking app|I use a banking app every day.
+application|Vocab|/ˌæplɪˈkeɪʃn/|ap-pli-CA-tion|4–5|đếm được; cũng nghĩa là đơn xin việc|This application helps me learn new words.
+download an app|Collocation|/ˌdaʊnloʊd ən ˈæp/|DOWN-load‿an APP|3–3.5|QK downloaded /ɪd/|I downloaded an app to plan my study time.
+= thiết bị | device = từ chung cho điện thoại, máy tính bảng… · a smart device = có kết nối mạng · an electronic device = trang trọng, hay gặp trong thông báo
+device|Vocab|/dɪˈvaɪs/|de-VICE|4–5|đếm được: devices|I have three devices: a phone, a laptop and a tablet.
+a smart device|Collocation|/ə ˌsmɑːrt dɪˈvaɪs/|a SMART de-VICE|4–5|số nhiều: smart devices|My parents have three smart devices at home.
+an electronic device|Collocation|/ən ɪˌlekˈtrɑːnɪk dɪˈvaɪs/|an e-lec-TRON-ic de-VICE|5.5–6.5|an + electronic|Please switch off all electronic devices during the test.
+= đồ công nghệ nhỏ, tiện ích | gadget = đồ nhỏ, thú vị · the latest gadgets = đồ công nghệ mới nhất (thường số nhiều)
+gadget|Vocab|/ˈɡædʒɪt/|GAD-get|5.5–6.5|đếm được|My favorite gadget is my wireless earbuds.
+the latest gadgets|Collocation|/ðə ˌleɪtɪst ˈɡædʒɪts/|the LAT-est GAD-gets|5.5–6.5|buy / love + the latest gadgets|My cousin spends all his salary on the latest gadgets.
+= tính năng | feature = điểm nổi bật · function = việc máy làm được, chức năng · a useful feature = a (không an) vì useful bắt đầu bằng âm /j/
+feature|Vocab|/ˈfiːtʃər/|FEA-ture|5.5–6.5|đếm được: a lot of features|This phone has a lot of useful features.
+function|Vocab|/ˈfʌŋkʃn/|FUNC-tion|5.5–6.5|the main function of + N|The main function of this app is to share files.
+a useful feature|Collocation|/ə ˌjuːsfl ˈfiːtʃər/|a USE-ful FEA-ture|4–5|a, không an|Dark mode is a useful feature at night.
+= mẫu mới nhất | the latest model = mẫu vừa ra · come out = ra mắt (QK came out) · state-of-the-art = hiện đại nhất, đứng trước danh từ
+the latest model|Collocation|/ðə ˌleɪtɪst ˈmɑːdl/|the LAT-est MOD-el|5.5–6.5|buy / get + the latest model|My brother always buys the latest model.
+come out|Phrasal verb|/ˌkʌm ˈaʊt/|come‿OUT|4–5|không tách; QK came out|The new phone came out last September.
+state-of-the-art|Collocation|/ˌsteɪt əv ði ˈɑːrt/|state-of-the-ART|7–8|đứng trước danh từ: state-of-the-art equipment|The new office has state-of-the-art meeting rooms.
+= thời lượng pin | battery life = pin dùng được bao lâu · a long battery life = pin lâu · run out = hết pin (run out of + N, QK ran out)
+battery life|Collocation|/ˈbætəri ˌlaɪf/|BAT-ter-y life|4–5|the battery life + on / of + máy|The battery life on my old laptop is only one hour.
+a long battery life|Collocation|/ə ˌlɔːŋ ˈbætəri ˌlaɪf/|a LONG BAT-ter-y life|5.5–6.5|have + a long battery life|I need a laptop with a long battery life.
+run out|Phrasal verb|/ˌrʌn ˈaʊt/|run‿OUT|4–5|run out of + N; QK ran out|My battery ran out in the middle of the meeting.
+= món nhất định phải có | a must-have = danh từ, cần a · essential = tính từ, thiết yếu (essential for + N)
+a must-have|Collocation|/ə ˈmʌst ˌhæv/|a MUST-have|7–8|it's a must-have (không it's must-have)|A good laptop is a must-have for final-year students.
+essential|Vocab|/ɪˈsenʃl/|es-SEN-tial|5.5–6.5|essential for + N|A laptop is essential for my job.
+= màn hình cảm ứng | touch screen = màn hình chạm bằng ngón tay (danh từ ghép, nhấn TOUCH)
+touch screen|Collocation|/ˈtʌtʃ ˌskriːn/|TOUCH screen|4–5|danh từ ghép, nhấn từ đầu|You only need one finger to use the touch screen.
+= nút nguồn | power button = nút bật / tắt máy
+power button|Collocation|/ˈpaʊər ˌbʌtn/|POW-er but-ton|3–3.5|hold / press + the power button|Hold the power button to turn the phone off.
+= sạc pin | charge = sạc (QK charged /d/) · plug in = cắm dây (nhấn IN, tách được: plug it in)
+charge|Vocab|/tʃɑːrdʒ/|CHARGE|4–5|charge + máy; QK charged /d/|I charge my phone every night.
+plug in|Phrasal verb|/ˌplʌɡ ˈɪn/|plug‿IN|4–5|tách được: plug it in|Plug in your laptop before the meeting starts.
+= vuốt màn hình | swipe = kéo ngón tay qua màn hình (swipe left / right / up)
+swipe|Vocab|/swaɪp/|SWIPE|5.5–6.5|swipe + left / right / up|Swipe left to see the next photo.
+= bộ nhớ máy | memory = bộ nhớ (không đếm được khi nói dung lượng) · khác memory = kỷ niệm
+memory|Vocab|/ˈmeməri/|MEM-o-ry|4–5|không đếm được: enough / a lot of memory|My phone doesn't have enough memory for more videos.
+= không dây | wireless = không cần dây cắm (wireless mouse, wireless earbuds)
+wireless|Vocab|/ˈwaɪərləs/|WIRE-less|5.5–6.5|đứng trước danh từ|I use a wireless mouse at work.
+@Technology in my life · Công nghệ trong đời sống
+= dễ dùng | user-friendly = trang trọng hơn, hay dùng khi nhận xét app, web · easy to use = cách nói đơn giản
+user-friendly|Vocab|/ˌjuːzər ˈfrendli/|us-er-FRIEND-ly|5.5–6.5|a user-friendly app / website|The new app is very user-friendly.
+easy to use|Collocation|/ˌiːzi tə ˈjuːz/|EAS-y to USE|3–3.5|be easy to use|My new phone is really easy to use.
+= lỗi thời, cũ | out of date = sau động từ (it's out of date) · outdated = trước danh từ (outdated software) · old-fashioned = kiểu cũ (đồ vật, cách nghĩ)
+out of date|Collocation|/ˌaʊt əv ˈdeɪt/|out of DATE|5.5–6.5|be / look + out of date|My laptop is five years old and really out of date.
+outdated|Vocab|/ˌaʊtˈdeɪtɪd/|out-DAT-ed|5.5–6.5|outdated + N|Our office still uses outdated software.
+old-fashioned|Vocab|/ˌoʊld ˈfæʃnd/|old-FASH-ioned|4–5|an old-fashioned phone|My dad still uses an old-fashioned phone with buttons.
+= rành công nghệ | tech-savvy = thân mật, hay dùng khi nói · good with computers = cách nói đơn giản
+tech-savvy|Vocab|/ˈtek ˌsævi/|TECH-sav-vy|7–8|be tech-savvy|My roommate is very tech-savvy; he fixes everyone's laptops.
+good with computers|Collocation|/ˌɡʊd wɪð kəmˈpjuːtərz/|GOOD with com-PU-ters|3–3.5|be good with + N|My sister is good with computers.
+= phụ thuộc vào | rely on = dựa vào, tin cậy · depend on = phụ thuộc (gần nghĩa, dùng thay được)
+rely on|Phrasal verb|/rɪˈlaɪ ɑːn/|re-LY on|5.5–6.5|rely on + N (không rely in)|I rely on my phone to check my work emails.
+depend on|Phrasal verb|/dɪˈpend ɑːn/|de-PEND on|4–5|depend on + N|Most offices depend on the internet.
+= không thể sống thiếu | can't live without = thân mật · can't imagine life without = nhấn mạnh hơn (+ N / V-ing)
+can't live without|Collocation|/ˌkænt ˈlɪv wɪˌðaʊt/|can't LIVE with-OUT|4–5|+ N|I can't live without my laptop during exam season.
+can't imagine life without|Collocation|/ˌkænt ɪˌmædʒɪn ˈlaɪf wɪˌðaʊt/|can't i-MAG-ine LIFE with-OUT|5.5–6.5|+ N / V-ing|I can't imagine life without online maps.
+= đăng lên mạng xã hội | post on social media = đăng bài, ảnh (post = động từ)
+post on social media|Collocation|/ˌpoʊst ɑːn ˌsoʊʃl ˈmiːdiə/|POST on so-cial ME-di-a|4–5|post + N + on social media|I rarely post on social media these days.
+= xem / nghe trực tuyến | stream = phát qua mạng, không tải về (stream music, movies)
+stream|Vocab|/striːm/|STREAM|5.5–6.5|stream + music / videos|I stream music on my way to work.
+= theo kịp | keep up with = theo kịp cái mới, cái nhanh (nhấn UP)
+keep up with|Phrasal verb|/ˌkiːp ˈʌp wɪð/|keep‿UP with|5.5–6.5|keep up with + N|It's hard to keep up with new technology.
+= nâng cấp, lên đời | upgrade = động từ nhấn GRADE, danh từ nhấn UP (an UPgrade)
+upgrade|Vocab|/ʌpˈɡreɪd/|up-GRADE|5.5–6.5|upgrade to + N; QK upgraded /ɪd/|I'm going to upgrade to a new phone next year.
+= tắt máy, thư giãn | switch off = tắt (đèn, máy) và nghĩa bóng: thôi nghĩ việc
+switch off|Phrasal verb|/ˌswɪtʃ ˈɔːf/|switch‿OFF|4–5|tách được: switch it off|I switch off my phone after ten p.m.
+= giúp cuộc sống dễ hơn | make life easier = make + life + easier (so sánh hơn) · make life easier for + người
+make life easier|Collocation|/ˌmeɪk ˌlaɪf ˈiːziər/|make LIFE EAS-i-er|4–5|make life easier for + sb|Online banking makes life easier for busy people.
+= coi là đương nhiên | take sth for granted = không trân trọng vì đã quen có
+take sth for granted|Idiom|/ˌteɪk ... fər ˈɡræntɪd/|take … for GRANT-ed|7–8|tân ngữ ở giữa: take the internet for granted|We take the internet for granted until it stops working.
+= con dao hai lưỡi | a double-edged sword = có lợi và có hại
+a double-edged sword|Idiom|/ə ˌdʌbl edʒd ˈsɔːrd/|a DOU-ble-edged SWORD|7–8|be + a double-edged sword|Social media is a double-edged sword for students.
+@Technology at work · Công nghệ ở chỗ làm
+= phần mềm | software = không đếm được (không a software / softwares)
+software|Vocab|/ˈsɔːftwer/|SOFT-ware|4–5|không đếm được|We use accounting software at my internship.
+= bảng tính | spreadsheet = file bảng tính kiểu Excel (đếm được)
+spreadsheet|Vocab|/ˈspredʃiːt/|SPREAD-sheet|4–5|update / open + a spreadsheet|My manager asked me to update the sales spreadsheet.
+= tệp đính kèm | attachment = file gửi kèm email (đếm được)
+attachment|Vocab|/əˈtætʃmənt/|at-TACH-ment|4–5|open / send + an attachment|Please check the attachment and reply by Friday.
+= vào họp trực tuyến | join an online meeting = tham gia họp qua mạng (Zoom, Teams…)
+join an online meeting|Collocation|/ˌdʒɔɪn ən ˌɑːnlaɪn ˈmiːtɪŋ/|join‿an ON-line MEET-ing|4–5|join + an online meeting|I join an online meeting with my team every Monday.
+= máy bị treo, sập | crash = nội động từ: my laptop crashed (không was crashed)
+crash|Vocab|/kræʃ/|CRASH|5.5–6.5|QK crashed /t/|My laptop crashed the night before my deadline.
+= tắt máy | shut down = tắt hẳn máy tính hoặc máy tự tắt (nhấn DOWN)
+shut down|Phrasal verb|/ˌʃʌt ˈdaʊn/|shut‿DOWN|4–5|tách được: shut it down|Shut down your computer before you go home.
+= sao lưu dữ liệu | back up = động từ, nhấn UP · a backup = danh từ, nhấn BACK
+back up|Phrasal verb|/ˌbæk ˈʌp/|back‿UP|5.5–6.5|tách được: back it up|Always back up your files before a deadline.
+= lưu trữ đám mây | cloud storage = lưu file trên mạng (Google Drive, iCloud), không đếm được
+cloud storage|Collocation|/ˈklaʊd ˌstɔːrɪdʒ/|CLOUD stor-age|5.5–6.5|in cloud storage|I keep my thesis in cloud storage, so I never lose it.
+= tìm và sửa lỗi máy | troubleshoot = tự dò lỗi và sửa (QK troubleshot)
+troubleshoot|Vocab|/ˈtrʌblʃuːt/|TROU-ble-shoot|7–8|troubleshoot + a problem|I learned to troubleshoot small problems with the printer.
+= hỗ trợ kỹ thuật | tech support = bộ phận IT giúp sửa máy, phần mềm
+tech support|Collocation|/ˈtek səˌpɔːrt/|TECH sup-port|4–5|call / contact + tech support|I called tech support when the software stopped working.

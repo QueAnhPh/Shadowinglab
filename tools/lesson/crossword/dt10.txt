@@ -1,0 +1,10 @@
+#id=dt10
+#sub=Session 10 · words from Session 9 (Language) + 8 (Health)
+fluent|Vocab|5.5–6.5|adj.|able to speak a language easily and well|trôi chảy, lưu loát|I want to be fluent in English before I graduate.
+native speaker|Collocation|4–5|n. phr.|a person who learned a language as a child|người bản xứ|I rarely talk to a native speaker.
+make progress|Collocation|4–5|v. phr.|get better at something step by step|tiến bộ|I want to make progress in speaking this year.
+look up|Phrasal verb|4–5|phr. v.|find a word in a dictionary or online|tra (từ điển)|I look up new words on my phone.
+speak up|Phrasal verb|5.5–6.5|phr. v.|say what you think, not stay quiet|mạnh dạn lên tiếng|Don't be shy; speak up in meetings.
+hold a conversation|Collocation|5.5–6.5|v. phr.|keep talking with someone, back and forth|duy trì cuộc nói chuyện|Now I can hold a conversation with foreign customers.
+stay in shape|Collocation|5.5–6.5|v. phr.|keep your body fit and healthy|giữ dáng, giữ sức khỏe|I walk to work to stay in shape.
+get enough sleep|Collocation|4–5|v. phr.|rest at night for all the hours your body needs|ngủ đủ giấc|Students rarely get enough sleep before exams.
