@@ -1,5 +1,5 @@
 #id=va8
-#sub=Session 8 · words from Session 7 (Leisure Time) + 6 (Shopping)
+#sub=Session 8 · words from Session 7 (Leisure) + 6 (Shopping)
 take up|Phrasal verb|5.5–6.5|phr. v.|start doing a new hobby or activity|bắt đầu (một sở thích mới)|I want to take up swimming this summer.
 unwind|Vocab|5.5–6.5|verb|relax after work, study or stress|thư giãn, xả hơi|I unwind by listening to music.
 kill time|Idiom|5.5–6.5|idm.|do something boring while you wait, so the minutes pass faster|giết thời gian|I kill time by playing word games.
