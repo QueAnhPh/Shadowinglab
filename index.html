@@ -1535,6 +1535,7 @@ function viewGap(L) {
       <div class="n"><span>${esc(L.part || "Listening")} · ${nq} câu</span><span class="best">${done ? `Điểm: ${st.score}/${nq}` : ""}</span></div>
       <p class="ginst">${esc(L.instructions || "Write ONE WORD AND/OR A NUMBER for each answer.")}</p>
       ${L.heading ? `<h3 class="ghead">${esc(L.heading)}</h3>` : ""}
+      ${L.diagram ? `<img class="gdiag" src="${esc(L.diagram)}" alt="Diagram" style="display:block;max-width:100%;height:auto;margin:8px auto 12px;border:1px solid #ddd;border-radius:8px;background:#fff">` : ""}
       <div class="gform">${gapRowsHTML(L, st, done)}</div>
       ${hasForm(L) ? `<p class="muted small">Dưới mỗi ô: chọn <b>dạng từ</b> cần điền (làm trong lúc đọc đề, trước khi nghe).</p>` : ""}
       ${Object.values(L.qs).some(q => q.opts) && !done ? `<p class="muted small">Trắc nghiệm: bấm vào đáp án để chọn. Nút nhỏ bên phải để <b>đánh dấu khi nghe</b>: ✓ khớp · ✗ loại · ? chưa chắc (bấm nhiều lần để đổi).</p>` : ""}

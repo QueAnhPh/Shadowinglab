@@ -752,6 +752,33 @@
     "dt-w20261217-duc-tue",
     "dt-w20261217-duc-wed"
    ]
+  },
+  {
+   "id": "hw-dt-w20261224-duc-s",
+   "skill": "Speaking",
+   "session": 10,
+   "title": "Bài tập tuần · Speaking",
+   "deadline": "2026-12-31",
+   "deadlineAt": "15:30",
+   "note": "Thứ Năm: chỉ ôn flashcard Science & Technology + 🎮 game (không nộp) · Thứ Sáu: 1 cue card Part 2 (1' tự ghi ý trên giấy → nói 1'30–2') + 1 câu Part 1 · Thứ Bảy: Shadowing bài mẫu Part 2 (My laptop crashed) (mở khi giáo viên đăng), shadow 3 lần → nói trọn cue card Thứ Sáu (1'30–2', nhìn giấy ghi ý của em) + 1 câu Part 1.",
+   "lessons": [
+    "dt-w20261224-duc-fri",
+    "dt-w20261224-duc-sat"
+   ]
+  },
+  {
+   "id": "hw-dt-w20261224-duc-l",
+   "skill": "Listening",
+   "session": 10,
+   "title": "Bài tập tuần · Listening",
+   "deadline": "2026-12-31",
+   "deadlineAt": "15:30",
+   "note": "Thứ Hai, Thứ Ba: nghe Part 1 form / note completion (5 câu/ngày) · Thứ Tư: nghe Part 2 diagram labelling (7 câu, nhìn hình). Nghe 1 lần như thi thật.",
+   "lessons": [
+    "dt-w20261224-duc-mon",
+    "dt-w20261224-duc-tue",
+    "dt-w20261224-duc-wed"
+   ]
   }
  ],
  "lessons": [
@@ -17529,6 +17556,906 @@
       "B": "James lo app, không nhắc IELTS.",
       "C": "Bẫy xưa – nay: Linda <i>used to</i> lo IELTS, giờ không còn."
      }
+    }
+   }
+  },
+  {
+   "id": "dt-w20261224-duc-thu",
+   "session": 10,
+   "topic": "Science & Technology",
+   "deck": "dt10",
+   "for": [
+    "duc"
+   ],
+   "opens": "2026-12-24",
+   "opensAt": "17:00",
+   "type": "deck",
+   "skill": "Speaking",
+   "title": "Ôn flashcard · Science & Technology",
+   "subtitle": "Ôn từ vựng vừa học trên lớp: 🃏 học thẻ → 🎮 game đồng nghĩa → 🧩 crossword"
+  },
+  {
+   "id": "dt-w20261224-duc-fri",
+   "session": 10,
+   "topic": "Science & Technology",
+   "deck": "dt10",
+   "for": [
+    "duc"
+   ],
+   "opens": "2026-12-25",
+   "type": "speak",
+   "skill": "Speaking",
+   "title": "Part 2 · A useful app + Part 1 · Paper or screen",
+   "subtitle": "Cue card: 1' tự ghi ý trên giấy → nói 1'30–2' → nộp · thêm 1 câu Part 1",
+   "sentences": [
+    {
+     "free": true,
+     "part": "Part 2",
+     "label": "Part 2 · Cue card",
+     "q": "Describe a useful app that you often use.",
+     "cue": [
+      "what the app is",
+      "how you found out about it",
+      "what you use it for"
+     ],
+     "explain": "explain why you think it is useful",
+     "hint": "user-friendly, a useful feature, rely on, make life easier, download an app",
+     "vocab": [
+      "app",
+      "download an app = tải ứng dụng về máy",
+      "user-friendly",
+      "easy to use = dễ dùng (cách nói đơn giản)",
+      "feature",
+      "a useful feature = một tính năng hữu ích",
+      "rely on",
+      "keep up with",
+      "back up",
+      "make life easier",
+      "can't live without",
+      "a must-have",
+      "cloud storage",
+      "a double-edged sword",
+      "take sth for granted"
+     ],
+     "tense": {
+      "ans": [
+       "present"
+      ],
+      "also": [
+       "past"
+      ],
+      "why": "<i>a useful app that you <b>often use</b> · what you <b>use</b> it for · why you <b>think</b> it is useful</i> → việc thường xuyên, sự thật hiện tại → <b>hiện tại đơn</b> (<i>I use…, it helps me…</i>). Riêng gợi ý <i>how you <b>found out</b></i> là chuyện đã qua → 1–2 câu quá khứ đơn (<i>A friend told me about it last year.</i>)."
+     }
+    },
+    {
+     "free": true,
+     "part": "Part 1",
+     "label": "Part 1 · Work or studies",
+     "q": "When you study or work, do you prefer reading on paper or on a screen?",
+     "hint": "device, attachment, spreadsheet, cloud storage",
+     "demo": {
+      "q": "Do you prefer calling or texting your friends?",
+      "notes": {
+       "A": "texting · most of the time",
+       "R": "quick · reply when I'm free",
+       "E": "class group chat · every night",
+       "F": "comfortable · less stressful"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "dt-w20261224-duc-sat",
+   "session": 10,
+   "topic": "Science & Technology",
+   "deck": "dt10",
+   "for": [
+    "duc"
+   ],
+   "opens": "2026-12-26",
+   "type": "speak",
+   "skill": "Speaking",
+   "title": "Part 2 · A useful app (nói trọn) + Part 1 · Taking photos",
+   "subtitle": "Shadowing trước → nói trọn cue card Thứ Sáu 1'30–2' (nhìn giấy ghi ý của em) → 1 câu Part 1",
+   "sentences": [
+    {
+     "free": true,
+     "part": "Part 2",
+     "label": "Part 2 · Cue card · nói trọn (lần 2)",
+     "q": "Describe a useful app that you often use.",
+     "cue": [
+      "what the app is",
+      "how you found out about it",
+      "what you use it for"
+     ],
+     "explain": "explain why you think it is useful",
+     "hint": "user-friendly, a useful feature, rely on, make life easier, download an app",
+     "vocab": [
+      "app",
+      "download an app = tải ứng dụng về máy",
+      "user-friendly",
+      "easy to use = dễ dùng (cách nói đơn giản)",
+      "feature",
+      "a useful feature = một tính năng hữu ích",
+      "rely on",
+      "keep up with",
+      "back up",
+      "make life easier",
+      "can't live without",
+      "a must-have",
+      "cloud storage",
+      "a double-edged sword",
+      "take sth for granted"
+     ],
+     "tense": {
+      "ans": [
+       "present"
+      ],
+      "also": [
+       "past"
+      ],
+      "why": "<i>a useful app that you <b>often use</b> · what you <b>use</b> it for · why you <b>think</b> it is useful</i> → việc thường xuyên, sự thật hiện tại → <b>hiện tại đơn</b> (<i>I use…, it helps me…</i>). Riêng gợi ý <i>how you <b>found out</b></i> là chuyện đã qua → 1–2 câu quá khứ đơn (<i>A friend told me about it last year.</i>)."
+     }
+    },
+    {
+     "free": true,
+     "part": "Part 1",
+     "label": "Part 1 · Taking photos",
+     "q": "Do you often take photos with your phone?",
+     "hint": "memory, cloud storage, post on social media, back up",
+     "demo": {
+      "q": "Do you often listen to music on your phone?",
+      "notes": {
+       "A": "yes · every day",
+       "R": "relax · stay focused",
+       "E": "stream music · bus to my internship",
+       "F": "calm · happy"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "dt-w20261224-duc-mon",
+   "session": 10,
+   "topic": "Science & Technology",
+   "deck": "dt10",
+   "for": [
+    "duc"
+   ],
+   "opens": "2026-12-28",
+   "title": "Nghe Part 1 · Booking a laptop repair (câu 1–5)",
+   "subtitle": "Form completion · 5 câu · 30 giây đọc đề → nghe 1 lần như thi thật → xem 🔑 từ khóa + giải thích",
+   "prep": 30,
+   "type": "gap",
+   "skill": "Listening",
+   "part": "Part 1",
+   "audio": "media/dt-w20261224-l1a.mp3",
+   "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+   "heading": "Fixit Tech Repair (Questions 1–5)",
+   "rows": [
+    "## Fixit Tech Repair · Repair booking form",
+    "[[Name]]: Ethan {1}",
+    "[[Device]]: laptop, {2} years old",
+    "[[Problem 1]]: the battery does not {3}",
+    "[[Problem 2]]: the {4} is very loud",
+    "[[Appointment]]: {5} morning"
+   ],
+   "transcript": [
+    {
+     "sp": "Megan",
+     "t": "Good morning, Fixit Tech Repair. Megan speaking. How can I help?",
+     "at": 18.75
+    },
+    {
+     "sp": "Ethan",
+     "t": "Hi. My laptop has a few problems, and I'm writing my thesis on it, so I'd like to book a repair, please.",
+     "at": 25.42
+    },
+    {
+     "sp": "Megan",
+     "t": "Of course. Let me take some details first. What's [[your name]]?",
+     "at": 33.29
+    },
+    {
+     "sp": "Ethan",
+     "t": "It's Ethan **Hollis**. That's **H, O, double L, I, S.**",
+     "at": 39.24,
+     "q": 1
+    },
+    {
+     "sp": "Megan",
+     "t": "Thank you, Ethan. And [[how old]] is the laptop?",
+     "at": 44.27
+    },
+    {
+     "sp": "Ethan",
+     "t": "[[I think I bought it five years ago]]. [[Actually, no]]. I bought it in my first year at university, so it's **four years old**.",
+     "at": 48.87,
+     "q": 2
+    },
+    {
+     "sp": "Megan",
+     "t": "**Four years old.** OK. So what's [[the problem]] with it?",
+     "at": 57.72,
+     "q": 2
+    },
+    {
+     "sp": "Ethan",
+     "t": "Well, the main problem is [[the battery]]. It **doesn't charge** anymore. [[At first, I thought the charger was broken]], [[but]] I tried my roommate's charger, and it was the same.",
+     "at": 63.58,
+     "q": 3
+    },
+    {
+     "sp": "Megan",
+     "t": "So the battery **doesn't charge**. Anything else?",
+     "at": 74.16,
+     "q": 3
+    },
+    {
+     "sp": "Ethan",
+     "t": "Yes. [[The keyboard is fine]], [[but]] the **fan** is [[really loud]], especially when I join online meetings.",
+     "at": 78.58,
+     "q": 4
+    },
+    {
+     "sp": "Megan",
+     "t": "That's quite common with older laptops. A [[loud]] **fan**. So, [[when would you like to bring it in]]? We're open Monday to Saturday.",
+     "at": 85.65,
+     "q": 4
+    },
+    {
+     "sp": "Ethan",
+     "t": "Is [[Friday morning]] possible?",
+     "at": 95.9
+    },
+    {
+     "sp": "Megan",
+     "t": "[[Sorry, Friday is fully booked]]. [[But]] we have some time on **Saturday** morning.",
+     "at": 98.45,
+     "q": 5
+    },
+    {
+     "sp": "Ethan",
+     "t": "**Saturday** morning is perfect. I don't have any classes then.",
+     "at": 104.17,
+     "q": 5
+    }
+   ],
+   "sentences": [
+    {
+     "label": "Câu 1"
+    },
+    {
+     "label": "Câu 2"
+    },
+    {
+     "label": "Câu 3"
+    },
+    {
+     "label": "Câu 4"
+    },
+    {
+     "label": "Câu 5"
+    }
+   ],
+   "strategy": [
+    "<b>Đọc trước 30 giây:</b> đoán loại đáp án từng dòng: <i>Name</i> → họ (có đánh vần) · <i>years old</i> → số · <i>does not ___</i> → động từ · <i>$</i> → số tiền · <i>___ up</i> → động từ đi với up.",
+    "<b>Linear thinking:</b> các dòng đi <b>theo thứ tự audio</b>. Mắt ở dòng đang nghe + từ khóa dòng kế tiếp; nghe tới từ khóa dòng sau mà chưa có đáp án → bỏ, đi tiếp.",
+    "<b>Bẫy đổi ý / xưa – nay:</b> thông tin đầu thường sai. Chờ <i>Actually, no · At first, I thought … but · Sorry, … fully booked · usually … but · used to … Now · You don't need …</i>",
+    "<b>Chính tả + ngữ pháp:</b> tên đánh vần đếm đủ chữ (<i>double L</i> = LL); đề có sẵn <b>$</b>, <b>days</b>, <b>up</b> thì không viết lại; sau <i>does not</i> viết động từ nguyên mẫu. Nộp xong đọc 🔑 từ khóa ⇄ synonym, rồi nghe lại theo transcript chạy."
+   ],
+   "qs": {
+    "1": {
+     "ans": [
+      "Hollis"
+     ],
+     "form": [
+      "Tên riêng (viết hoa)",
+      "Danh từ thường"
+     ],
+     "kw": [
+      [
+       "Name",
+       "N",
+       "What's your name … That's H, O, double L, I, S"
+      ]
+     ],
+     "why": [
+      "Đề cho sẵn <i>Ethan</i> → cần <b>họ</b>; nghe đánh vần ngay sau tên.",
+      "<i>double L</i> = 2 chữ L → H-O-L-L-I-S → **Hollis**, viết hoa chữ đầu."
+     ]
+    },
+    "2": {
+     "ans": [
+      "4",
+      "four"
+     ],
+     "form": [
+      "Số",
+      "Chữ"
+     ],
+     "kw": [
+      [
+       "how old",
+       "Adj",
+       "bought it … so it's four years old"
+      ]
+     ],
+     "why": [
+      "<i>___ years old</i> → nghe <b>số năm</b>.",
+      "[[I think … five years ago]] → [[Actually, no]] → đổi ý.",
+      "Chốt: in my first year at university → **four years old** → 4."
+     ]
+    },
+    "3": {
+     "ans": [
+      "charge"
+     ],
+     "form": [
+      "Động từ (nguyên mẫu)",
+      "Danh từ"
+     ],
+     "kw": [
+      [
+       "battery does not …",
+       "V",
+       "It doesn't charge anymore"
+      ]
+     ],
+     "why": [
+      "Sau <i>does not</i> → cần <b>động từ nguyên mẫu</b>.",
+      "Ethan nghĩ đồ sạc hỏng ([[At first, I thought the charger was broken]]) [[but]] đổi đồ sạc vẫn vậy → lỗi ở pin.",
+      "Chốt: the battery **doesn't charge** → charge (không viết <i>charger</i>: đó là danh từ)."
+     ]
+    },
+    "4": {
+     "ans": [
+      "fan"
+     ],
+     "form": [
+      "Danh từ (bộ phận máy)",
+      "Tính từ"
+     ],
+     "kw": [
+      [
+       "very loud",
+       "Adj",
+       "really loud"
+      ]
+     ],
+     "why": [
+      "<i>the ___ is very loud</i> → cần <b>danh từ</b> chỉ bộ phận kêu to.",
+      "[[The keyboard is fine]] → loại keyboard (bẫy nhắc rồi phủ định).",
+      "[[but]] the **fan** is [[really loud]] (= very loud) → fan."
+     ]
+    },
+    "5": {
+     "ans": [
+      "Saturday"
+     ],
+     "form": [
+      "Thứ trong tuần (viết hoa)",
+      "Giờ"
+     ],
+     "kw": [
+      [
+       "Appointment",
+       "N",
+       "when would you like to bring it in"
+      ]
+     ],
+     "why": [
+      "<i>___ morning</i> → cần <b>thứ</b>.",
+      "Ethan hỏi Friday → [[Sorry, Friday is fully booked]] → loại.",
+      "[[But]] we have some time on **Saturday** morning → Saturday (viết hoa)."
+     ]
+    }
+   }
+  },
+  {
+   "id": "dt-w20261224-duc-tue",
+   "session": 10,
+   "topic": "Science & Technology",
+   "deck": "dt10",
+   "for": [
+    "duc"
+   ],
+   "opens": "2026-12-29",
+   "title": "Nghe Part 1 · Booking a laptop repair (câu 6–10)",
+   "subtitle": "Note completion · 5 câu · 30 giây đọc đề → nghe 1 lần như thi thật → xem 🔑 từ khóa + giải thích",
+   "prep": 30,
+   "type": "gap",
+   "skill": "Listening",
+   "part": "Part 1",
+   "audio": "media/dt-w20261224-l1b.mp3",
+   "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+   "heading": "Fixit Tech Repair (Questions 6–10)",
+   "rows": [
+    "## Fixit Tech Repair · Notes",
+    "[[New battery]] (other brand): ${6}",
+    "[[Repair time]]: {7} days",
+    "[[Bring]]: the laptop + your {8} (written on paper)",
+    "[[Before you come]]: {9} up all your files",
+    "[[Location]]: Green Street, next to the {10}"
+   ],
+   "transcript": [
+    {
+     "sp": "Ethan",
+     "t": "How much will the repair [[cost]]?",
+     "at": 17.92
+    },
+    {
+     "sp": "Megan",
+     "t": "Checking the laptop is free. If you need a [[new battery]], [[the original one from the company costs ninety dollars]]. [[But]] we also have a good one from [[another brand]], and that's **sixty-five dollars**. Most students choose that one.",
+     "at": 20.64,
+     "q": 6
+    },
+    {
+     "sp": "Ethan",
+     "t": "**Sixty-five dollars** sounds better. I'll take that one.",
+     "at": 36.8,
+     "q": 6
+    },
+    {
+     "sp": "Ethan",
+     "t": "And [[how long]] will the repair take?",
+     "at": 41.93
+    },
+    {
+     "sp": "Megan",
+     "t": "It [[usually takes a week]], because we have to order the parts. [[But]] we have this battery in the store right now, so it'll only take **two days**.",
+     "at": 44.74,
+     "q": 7
+    },
+    {
+     "sp": "Ethan",
+     "t": "**Two days.** Great. Do I need to [[bring]] the charger?",
+     "at": 54.3,
+     "q": 7
+    },
+    {
+     "sp": "Megan",
+     "t": "[[No, you don't need the charger]]. We have lots of them here. [[But]] please [[write down]] your **password** [[on a piece of paper]], so we can test everything.",
+     "at": 60.25,
+     "q": 8
+    },
+    {
+     "sp": "Ethan",
+     "t": "My **password**. OK. Is there anything I should do [[before I come in]]?",
+     "at": 71.03,
+     "q": 8
+    },
+    {
+     "sp": "Megan",
+     "t": "Yes. Please **back up** [[all your files]]. We don't usually lose anything, but it's better to be safe.",
+     "at": 78.18,
+     "q": 9
+    },
+    {
+     "sp": "Ethan",
+     "t": "Good idea. I'll put everything in cloud storage tonight. And [[where exactly is the shop]]?",
+     "at": 86.82,
+     "q": 9
+    },
+    {
+     "sp": "Megan",
+     "t": "[[We used to be opposite the post office]], [[but]] we moved last month. [[Now]] we're on Green Street, [[next to]] the **bank**.",
+     "at": 94.37,
+     "q": 10
+    },
+    {
+     "sp": "Ethan",
+     "t": "[[Next to]] the **bank**. Thanks, Megan. See you on Saturday.",
+     "at": 102.76,
+     "q": 10
+    },
+    {
+     "sp": "Megan",
+     "t": "See you then, Ethan. Have a good day.",
+     "at": 108.93
+    }
+   ],
+   "sentences": [
+    {
+     "label": "Câu 6"
+    },
+    {
+     "label": "Câu 7"
+    },
+    {
+     "label": "Câu 8"
+    },
+    {
+     "label": "Câu 9"
+    },
+    {
+     "label": "Câu 10"
+    }
+   ],
+   "strategy": [
+    "<b>Đọc trước 30 giây:</b> đoán loại đáp án từng dòng: <i>Name</i> → họ (có đánh vần) · <i>years old</i> → số · <i>does not ___</i> → động từ · <i>$</i> → số tiền · <i>___ up</i> → động từ đi với up.",
+    "<b>Linear thinking:</b> các dòng đi <b>theo thứ tự audio</b>. Mắt ở dòng đang nghe + từ khóa dòng kế tiếp; nghe tới từ khóa dòng sau mà chưa có đáp án → bỏ, đi tiếp.",
+    "<b>Bẫy đổi ý / xưa – nay:</b> thông tin đầu thường sai. Chờ <i>Actually, no · At first, I thought … but · Sorry, … fully booked · usually … but · used to … Now · You don't need …</i>",
+    "<b>Chính tả + ngữ pháp:</b> tên đánh vần đếm đủ chữ (<i>double L</i> = LL); đề có sẵn <b>$</b>, <b>days</b>, <b>up</b> thì không viết lại; sau <i>does not</i> viết động từ nguyên mẫu. Nộp xong đọc 🔑 từ khóa ⇄ synonym, rồi nghe lại theo transcript chạy."
+   ],
+   "qs": {
+    "6": {
+     "ans": [
+      "65",
+      "65.00",
+      "sixty-five"
+     ],
+     "form": [
+      "Số (tiền)",
+      "Chữ"
+     ],
+     "kw": [
+      [
+       "New battery (other brand)",
+       "N",
+       "a good one from another brand"
+      ]
+     ],
+     "why": [
+      "Đề có sẵn <b>$</b> và <i>other brand</i> → giá pin <b>hãng khác</b>.",
+      "ninety dollars = pin [[the original one from the company]] → bẫy.",
+      "[[But]] … [[another brand]] … **sixty-five dollars** → 65."
+     ]
+    },
+    "7": {
+     "ans": [
+      "2",
+      "two"
+     ],
+     "form": [
+      "Số",
+      "Chữ chỉ đơn vị"
+     ],
+     "kw": [
+      [
+       "Repair time",
+       "N",
+       "how long will the repair take"
+      ]
+     ],
+     "why": [
+      "<i>___ days</i> → nghe <b>số ngày</b>.",
+      "[[usually takes a week]] → bẫy (thường lệ).",
+      "[[But]] có sẵn pin → only **two days** → 2."
+     ]
+    },
+    "8": {
+     "ans": [
+      "password"
+     ],
+     "form": [
+      "Danh từ",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "written on paper",
+       "V",
+       "write down … on a piece of paper"
+      ]
+     ],
+     "why": [
+      "Ethan hỏi charger → [[No, you don't need the charger]] → bẫy nhắc rồi phủ định.",
+      "[[But]] please [[write down]] your **password** [[on a piece of paper]] → password."
+     ]
+    },
+    "9": {
+     "ans": [
+      "back"
+     ],
+     "form": [
+      "Động từ (đi với up)",
+      "Danh từ"
+     ],
+     "kw": [
+      [
+       "Before you come",
+       "V",
+       "before I come in"
+      ]
+     ],
+     "why": [
+      "Đề có sẵn chữ <i>up</i> → cần động từ tạo phrasal verb: <i>___ up all your files</i>.",
+      "Please **back up** [[all your files]] → chỉ viết **back** (từ bộ dt10: back up = sao lưu)."
+     ]
+    },
+    "10": {
+     "ans": [
+      "bank",
+      "the bank"
+     ],
+     "form": [
+      "Danh từ (nơi chốn)",
+      "Tên đường"
+     ],
+     "kw": [
+      [
+       "Location … next to",
+       "N",
+       "where exactly is the shop"
+      ]
+     ],
+     "why": [
+      "Đề có sẵn <i>Green Street, next to the ___</i> → nghe <b>nơi chốn</b> sau <i>next to</i>.",
+      "[[We used to be opposite the post office]] → bẫy xưa – nay.",
+      "[[Now]] … [[next to]] the **bank** → bank."
+     ]
+    }
+   }
+  },
+  {
+   "id": "dt-w20261224-duc-wed",
+   "session": 10,
+   "topic": "Science & Technology",
+   "deck": "dt10",
+   "for": [
+    "duc"
+   ],
+   "opens": "2026-12-30",
+   "title": "Nghe Part 2 · The library printing machine (diagram labelling)",
+   "subtitle": "Diagram labelling · 7 câu · 30 giây nhìn hình + đọc đề → nghe 1 lần → xem 🔑 từ khóa + giải thích",
+   "prep": 30,
+   "type": "gap",
+   "skill": "Listening",
+   "part": "Part 2",
+   "audio": "media/dt-w20261224-l2.mp3",
+   "diagram": "media/dt-w20261224-l2-diagram.png",
+   "instructions": "Label the diagram below. Write ONE WORD AND/OR A NUMBER for each answer.",
+   "heading": "Riverside University Library · Self-service printing machine · Questions 11–17",
+   "rows": [
+    "## Questions 11–17 · Self-service printing machine (xem hình)",
+    "[[top]]: a {11} light = the machine is [[ready]]",
+    "[[touch screen]]: log in with your student {12}",
+    "[[card reader]]: pay with your {13} card",
+    "[[USB port]]: files in {14} format only",
+    "[[paper tray]]: holds {15} sheets",
+    "[[small door]]: where you collect your {16}",
+    "[[price list]]: [[color]] printing costs {17} cents a page"
+   ],
+   "transcript": [
+    {
+     "sp": "Ryan",
+     "t": "Good afternoon, everyone, and welcome to the library tour. I'm Ryan, and I look after the computers and printers here. A lot of final-year students print their thesis and their job applications in the library, so today I'll show you our new self-service printing machine. Please look at the diagram on your handout.",
+     "at": 24.51
+    },
+    {
+     "sp": "Ryan",
+     "t": "Let's start at [[the very top]] of the machine. There's a small [[light]] here. [[On our old printers, the light was green]] when the machine was ready. [[On this new one]], it's **blue**. So when you see a **blue light**, you can start.",
+     "at": 48.37,
+     "q": 11
+    },
+    {
+     "sp": "Ryan",
+     "t": "[[Just below the light]] is the [[touch screen]]. [[A lot of students think they need to type their email and password]] here. [[In fact]], you only need your **student number**. It's printed on the back of your card.",
+     "at": 66.74,
+     "q": 12
+    },
+    {
+     "sp": "Ryan",
+     "t": "[[On the right of the screen]], you'll see the [[card reader]]. Tap your **library card** here to pay. [[Please don't try to use your bank card]]. The machine doesn't accept bank cards, only **library cards**.",
+     "at": 82.6,
+     "q": 13
+    },
+    {
+     "sp": "Ryan",
+     "t": "[[Under the card reader]] is the [[USB port]]. You can plug in a memory stick and print from it. [[Last year, you could print Word files]], [[but now]] the machine [[only]] reads **PDF** files, so please save your documents as **PDF** first.",
+     "at": 98.9,
+     "q": 14
+    },
+    {
+     "sp": "Ryan",
+     "t": "Now, [[the middle]] of the machine. This big drawer at the front is the [[paper tray]]. [[The old printer held two hundred and fifty sheets]], [[but]] this one [[holds]] **five hundred**, so it doesn't run out of paper so often.",
+     "at": 116.72,
+     "q": 15
+    },
+    {
+     "sp": "Ryan",
+     "t": "[[At the bottom]] of the machine, [[on the left]], there's a [[small door]]. [[Some students think it's for the ink]]. [[Actually]], that's where you **collect your pages**. The ink is inside the machine, and only staff can open it.",
+     "at": 132.05,
+     "q": 16
+    },
+    {
+     "sp": "Ryan",
+     "t": "And finally, [[on the left side]] of the machine, there's a [[price list]]. [[Printing in black and white costs five cents a page]]. [[Color printing]] costs **twenty cents** a page.",
+     "at": 148.91,
+     "q": 17
+    },
+    {
+     "sp": "Ryan",
+     "t": "If you have any problems, the help desk is just behind you. OK, let's go upstairs and look at the study rooms.",
+     "at": 162.24
+    }
+   ],
+   "sentences": [
+    {
+     "label": "Câu 11"
+    },
+    {
+     "label": "Câu 12"
+    },
+    {
+     "label": "Câu 13"
+    },
+    {
+     "label": "Câu 14"
+    },
+    {
+     "label": "Câu 15"
+    },
+    {
+     "label": "Câu 16"
+    },
+    {
+     "label": "Câu 17"
+    }
+   ],
+   "strategy": [
+    "<b>30 giây nhìn hình trước:</b> máy có những bộ phận nào, số 11–17 nằm ở đâu (trên cùng → giữa → dưới → cạnh trái). Nhãn đi <b>theo thứ tự bài nói</b>.",
+    "<b>Bắt từ chỉ vị trí:</b> <i>at the very top · just below · on the right of · under · in the middle · at the bottom, on the left · on the left side</i> → nghe tới đâu, mắt chuyển sang nhãn đó.",
+    "<b>Đoán loại từ:</b> <i>a ___ light</i> → màu · <i>holds ___ sheets</i> → số · <i>___ format</i> → tên định dạng · <i>collect your ___</i> → danh từ số nhiều.",
+    "<b>Bẫy hay gặp:</b> xưa – nay (<i>On our old printers … On this new one · Last year … but now</i>) · \"nhiều người nghĩ\" (<i>A lot of students think … In fact · Some students think … Actually</i>) · có thật nhưng không đúng câu hỏi (giá in đen trắng). Nộp xong xem giải thích + transcript chạy."
+   ],
+   "qs": {
+    "11": {
+     "ans": [
+      "blue"
+     ],
+     "form": [
+      "Màu (tính từ)",
+      "Danh từ"
+     ],
+     "kw": [
+      [
+       "top … ready",
+       "Adj",
+       "the very top … when the machine was ready"
+      ]
+     ],
+     "why": [
+      "Nhãn 11 ở <b>trên cùng</b> → chờ <i>at the top</i>; <i>a ___ light</i> → cần <b>màu</b>.",
+      "[[On our old printers, the light was green]] → bẫy xưa – nay.",
+      "[[On this new one]], it's **blue** → blue."
+     ]
+    },
+    "12": {
+     "ans": [
+      "number",
+      "ID number",
+      "ID"
+     ],
+     "form": [
+      "Danh từ",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "log in",
+       "V",
+       "type … here · you only need"
+      ]
+     ],
+     "why": [
+      "Nghe <i>[[Just below the light]] … touch screen</i> → sang nhãn 12.",
+      "[[A lot of students think … email and password]] → bẫy \"nhiều người nghĩ\".",
+      "[[In fact]], you only need your **student number** → number."
+     ]
+    },
+    "13": {
+     "ans": [
+      "library"
+     ],
+     "form": [
+      "Danh từ làm tính từ (loại thẻ)",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "pay with",
+       "V",
+       "Tap your library card here to pay"
+      ]
+     ],
+     "why": [
+      "<i>[[On the right of the screen]]</i> → nhãn 13 card reader.",
+      "Tap your **library card** here to pay → library.",
+      "[[Please don't try to use your bank card]] → loại bank (nhắc rồi phủ định)."
+     ]
+    },
+    "14": {
+     "ans": [
+      "PDF",
+      "pdf"
+     ],
+     "form": [
+      "Tên định dạng file",
+      "Số"
+     ],
+     "kw": [
+      [
+       "only",
+       "Adv",
+       "only reads PDF files"
+      ]
+     ],
+     "why": [
+      "<i>[[Under the card reader]]</i> → nhãn 14 USB port.",
+      "[[Last year, you could print Word files]] → bẫy xưa – nay.",
+      "[[but now]] … [[only]] reads **PDF** files → PDF."
+     ]
+    },
+    "15": {
+     "ans": [
+      "500",
+      "five hundred"
+     ],
+     "form": [
+      "Số",
+      "Chữ"
+     ],
+     "kw": [
+      [
+       "holds … sheets",
+       "V",
+       "this one holds five hundred"
+      ]
+     ],
+     "why": [
+      "<i>[[the middle]] … paper tray</i> → nhãn 15, cần <b>số tờ</b>.",
+      "[[The old printer held two hundred and fifty]] → bẫy xưa – nay.",
+      "[[but]] this one [[holds]] **five hundred** → 500."
+     ]
+    },
+    "16": {
+     "ans": [
+      "pages",
+      "printed pages",
+      "documents"
+     ],
+     "form": [
+      "Danh từ số nhiều",
+      "Danh từ số ít"
+     ],
+     "kw": [
+      [
+       "collect",
+       "V",
+       "that's where you collect your pages"
+      ]
+     ],
+     "why": [
+      "<i>[[At the bottom]] … [[on the left]] … small door</i> → nhãn 16.",
+      "[[Some students think it's for the ink]] → bẫy \"nhiều người nghĩ\".",
+      "[[Actually]], that's where you **collect your pages** → pages (số nhiều, có <i>s</i>)."
+     ]
+    },
+    "17": {
+     "ans": [
+      "20",
+      "twenty"
+     ],
+     "form": [
+      "Số (tiền)",
+      "Chữ"
+     ],
+     "kw": [
+      [
+       "color printing",
+       "N",
+       "Color printing costs …"
+      ]
+     ],
+     "why": [
+      "<i>[[on the left side]] … price list</i> → nhãn 17; đề hỏi giá in <b>màu</b>.",
+      "[[black and white … five cents]] → có thật nhưng không trả lời câu hỏi → bẫy.",
+      "[[Color printing]] costs **twenty cents** → 20."
+     ]
     }
    }
   }
@@ -36868,6 +37795,817 @@
       }
      ],
      "note": "language center (Mỹ) = language centre (Anh)"
+    }
+   ]
+  },
+  {
+   "id": "dt10",
+   "title": "Science & Technology",
+   "session": 10,
+   "for": [
+    "duc"
+   ],
+   "cards": [
+    {
+     "mean": "ứng dụng trên điện thoại",
+     "cat": "Devices & gadgets · Thiết bị và đồ công nghệ",
+     "items": [
+      {
+       "w": "app",
+       "type": "Vocab",
+       "ipa": "/æp/",
+       "stress": "APP",
+       "band": "3–3.5",
+       "grammar": "an app / a banking app",
+       "ex": "I use a banking app every day.",
+       "pos": "noun"
+      },
+      {
+       "w": "application",
+       "type": "Vocab",
+       "ipa": "/ˌæplɪˈkeɪʃn/",
+       "stress": "ap-pli-CA-tion",
+       "band": "4–5",
+       "grammar": "đếm được; cũng nghĩa là đơn xin việc",
+       "ex": "This application helps me learn new words.",
+       "pos": "noun"
+      },
+      {
+       "w": "download an app",
+       "type": "Collocation",
+       "ipa": "/ˌdaʊnloʊd ən ˈæp/",
+       "stress": "DOWN-load‿an APP",
+       "band": "3–3.5",
+       "grammar": "QK downloaded /ɪd/",
+       "ex": "I downloaded an app to plan my study time.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "app = cách nói thường ngày · application = đầy đủ, trang trọng hơn · download an app = tải ứng dụng (QK downloaded /ɪd/)"
+    },
+    {
+     "mean": "thiết bị",
+     "cat": "Devices & gadgets · Thiết bị và đồ công nghệ",
+     "items": [
+      {
+       "w": "device",
+       "type": "Vocab",
+       "ipa": "/dɪˈvaɪs/",
+       "stress": "de-VICE",
+       "band": "4–5",
+       "grammar": "đếm được: devices",
+       "ex": "I have three devices: a phone, a laptop and a tablet.",
+       "pos": "noun"
+      },
+      {
+       "w": "a smart device",
+       "type": "Collocation",
+       "ipa": "/ə ˌsmɑːrt dɪˈvaɪs/",
+       "stress": "a SMART de-VICE",
+       "band": "4–5",
+       "grammar": "số nhiều: smart devices",
+       "ex": "My parents have three smart devices at home.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "an electronic device",
+       "type": "Collocation",
+       "ipa": "/ən ɪˌlekˈtrɑːnɪk dɪˈvaɪs/",
+       "stress": "an e-lec-TRON-ic de-VICE",
+       "band": "5.5–6.5",
+       "grammar": "an + electronic",
+       "ex": "Please switch off all electronic devices during the test.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "device = từ chung cho điện thoại, máy tính bảng… · a smart device = có kết nối mạng · an electronic device = trang trọng, hay gặp trong thông báo"
+    },
+    {
+     "mean": "đồ công nghệ nhỏ, tiện ích",
+     "cat": "Devices & gadgets · Thiết bị và đồ công nghệ",
+     "items": [
+      {
+       "w": "gadget",
+       "type": "Vocab",
+       "ipa": "/ˈɡædʒɪt/",
+       "stress": "GAD-get",
+       "band": "5.5–6.5",
+       "grammar": "đếm được",
+       "ex": "My favorite gadget is my wireless earbuds.",
+       "pos": "noun"
+      },
+      {
+       "w": "the latest gadgets",
+       "type": "Collocation",
+       "ipa": "/ðə ˌleɪtɪst ˈɡædʒɪts/",
+       "stress": "the LAT-est GAD-gets",
+       "band": "5.5–6.5",
+       "grammar": "buy / love + the latest gadgets",
+       "ex": "My cousin spends all his salary on the latest gadgets.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "gadget = đồ nhỏ, thú vị · the latest gadgets = đồ công nghệ mới nhất (thường số nhiều)"
+    },
+    {
+     "mean": "tính năng",
+     "cat": "Devices & gadgets · Thiết bị và đồ công nghệ",
+     "items": [
+      {
+       "w": "feature",
+       "type": "Vocab",
+       "ipa": "/ˈfiːtʃər/",
+       "stress": "FEA-ture",
+       "band": "5.5–6.5",
+       "grammar": "đếm được: a lot of features",
+       "ex": "This phone has a lot of useful features.",
+       "pos": "noun"
+      },
+      {
+       "w": "function",
+       "type": "Vocab",
+       "ipa": "/ˈfʌŋkʃn/",
+       "stress": "FUNC-tion",
+       "band": "5.5–6.5",
+       "grammar": "the main function of + N",
+       "ex": "The main function of this app is to share files.",
+       "pos": "noun"
+      },
+      {
+       "w": "a useful feature",
+       "type": "Collocation",
+       "ipa": "/ə ˌjuːsfl ˈfiːtʃər/",
+       "stress": "a USE-ful FEA-ture",
+       "band": "4–5",
+       "grammar": "a, không an",
+       "ex": "Dark mode is a useful feature at night.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "feature = điểm nổi bật · function = việc máy làm được, chức năng · a useful feature = a (không an) vì useful bắt đầu bằng âm /j/"
+    },
+    {
+     "mean": "mẫu mới nhất",
+     "cat": "Devices & gadgets · Thiết bị và đồ công nghệ",
+     "items": [
+      {
+       "w": "the latest model",
+       "type": "Collocation",
+       "ipa": "/ðə ˌleɪtɪst ˈmɑːdl/",
+       "stress": "the LAT-est MOD-el",
+       "band": "5.5–6.5",
+       "grammar": "buy / get + the latest model",
+       "ex": "My brother always buys the latest model.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "come out",
+       "type": "Phrasal verb",
+       "ipa": "/ˌkʌm ˈaʊt/",
+       "stress": "come‿OUT",
+       "band": "4–5",
+       "grammar": "không tách; QK came out",
+       "ex": "The new phone came out last September.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "state-of-the-art",
+       "type": "Collocation",
+       "ipa": "/ˌsteɪt əv ði ˈɑːrt/",
+       "stress": "state-of-the-ART",
+       "band": "7–8",
+       "grammar": "đứng trước danh từ: state-of-the-art equipment",
+       "ex": "The new office has state-of-the-art meeting rooms.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "the latest model = mẫu vừa ra · come out = ra mắt (QK came out) · state-of-the-art = hiện đại nhất, đứng trước danh từ"
+    },
+    {
+     "mean": "thời lượng pin",
+     "cat": "Devices & gadgets · Thiết bị và đồ công nghệ",
+     "items": [
+      {
+       "w": "battery life",
+       "type": "Collocation",
+       "ipa": "/ˈbætəri ˌlaɪf/",
+       "stress": "BAT-ter-y life",
+       "band": "4–5",
+       "grammar": "the battery life + on / of + máy",
+       "ex": "The battery life on my old laptop is only one hour.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "a long battery life",
+       "type": "Collocation",
+       "ipa": "/ə ˌlɔːŋ ˈbætəri ˌlaɪf/",
+       "stress": "a LONG BAT-ter-y life",
+       "band": "5.5–6.5",
+       "grammar": "have + a long battery life",
+       "ex": "I need a laptop with a long battery life.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "run out",
+       "type": "Phrasal verb",
+       "ipa": "/ˌrʌn ˈaʊt/",
+       "stress": "run‿OUT",
+       "band": "4–5",
+       "grammar": "run out of + N; QK ran out",
+       "ex": "My battery ran out in the middle of the meeting.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "battery life = pin dùng được bao lâu · a long battery life = pin lâu · run out = hết pin (run out of + N, QK ran out)"
+    },
+    {
+     "mean": "món nhất định phải có",
+     "cat": "Devices & gadgets · Thiết bị và đồ công nghệ",
+     "items": [
+      {
+       "w": "a must-have",
+       "type": "Collocation",
+       "ipa": "/ə ˈmʌst ˌhæv/",
+       "stress": "a MUST-have",
+       "band": "7–8",
+       "grammar": "it's a must-have (không it's must-have)",
+       "ex": "A good laptop is a must-have for final-year students.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "essential",
+       "type": "Vocab",
+       "ipa": "/ɪˈsenʃl/",
+       "stress": "es-SEN-tial",
+       "band": "5.5–6.5",
+       "grammar": "essential for + N",
+       "ex": "A laptop is essential for my job.",
+       "pos": "adj."
+      }
+     ],
+     "note": "a must-have = danh từ, cần a · essential = tính từ, thiết yếu (essential for + N)"
+    },
+    {
+     "mean": "màn hình cảm ứng",
+     "cat": "Devices & gadgets · Thiết bị và đồ công nghệ",
+     "items": [
+      {
+       "w": "touch screen",
+       "type": "Collocation",
+       "ipa": "/ˈtʌtʃ ˌskriːn/",
+       "stress": "TOUCH screen",
+       "band": "4–5",
+       "grammar": "danh từ ghép, nhấn từ đầu",
+       "ex": "You only need one finger to use the touch screen.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "touch screen = màn hình chạm bằng ngón tay (danh từ ghép, nhấn TOUCH)"
+    },
+    {
+     "mean": "nút nguồn",
+     "cat": "Devices & gadgets · Thiết bị và đồ công nghệ",
+     "items": [
+      {
+       "w": "power button",
+       "type": "Collocation",
+       "ipa": "/ˈpaʊər ˌbʌtn/",
+       "stress": "POW-er but-ton",
+       "band": "3–3.5",
+       "grammar": "hold / press + the power button",
+       "ex": "Hold the power button to turn the phone off.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "power button = nút bật / tắt máy"
+    },
+    {
+     "mean": "sạc pin",
+     "cat": "Devices & gadgets · Thiết bị và đồ công nghệ",
+     "items": [
+      {
+       "w": "charge",
+       "type": "Vocab",
+       "ipa": "/tʃɑːrdʒ/",
+       "stress": "CHARGE",
+       "band": "4–5",
+       "grammar": "charge + máy; QK charged /d/",
+       "ex": "I charge my phone every night.",
+       "pos": "verb"
+      },
+      {
+       "w": "plug in",
+       "type": "Phrasal verb",
+       "ipa": "/ˌplʌɡ ˈɪn/",
+       "stress": "plug‿IN",
+       "band": "4–5",
+       "grammar": "tách được: plug it in",
+       "ex": "Plug in your laptop before the meeting starts.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "charge = sạc (QK charged /d/) · plug in = cắm dây (nhấn IN, tách được: plug it in)"
+    },
+    {
+     "mean": "vuốt màn hình",
+     "cat": "Devices & gadgets · Thiết bị và đồ công nghệ",
+     "items": [
+      {
+       "w": "swipe",
+       "type": "Vocab",
+       "ipa": "/swaɪp/",
+       "stress": "SWIPE",
+       "band": "5.5–6.5",
+       "grammar": "swipe + left / right / up",
+       "ex": "Swipe left to see the next photo.",
+       "pos": "noun"
+      }
+     ],
+     "note": "swipe = kéo ngón tay qua màn hình (swipe left / right / up)"
+    },
+    {
+     "mean": "bộ nhớ máy",
+     "cat": "Devices & gadgets · Thiết bị và đồ công nghệ",
+     "items": [
+      {
+       "w": "memory",
+       "type": "Vocab",
+       "ipa": "/ˈmeməri/",
+       "stress": "MEM-o-ry",
+       "band": "4–5",
+       "grammar": "không đếm được: enough / a lot of memory",
+       "ex": "My phone doesn't have enough memory for more videos.",
+       "pos": "noun"
+      }
+     ],
+     "note": "memory = bộ nhớ (không đếm được khi nói dung lượng) · khác memory = kỷ niệm"
+    },
+    {
+     "mean": "không dây",
+     "cat": "Devices & gadgets · Thiết bị và đồ công nghệ",
+     "items": [
+      {
+       "w": "wireless",
+       "type": "Vocab",
+       "ipa": "/ˈwaɪərləs/",
+       "stress": "WIRE-less",
+       "band": "5.5–6.5",
+       "grammar": "đứng trước danh từ",
+       "ex": "I use a wireless mouse at work.",
+       "pos": "adj."
+      }
+     ],
+     "note": "wireless = không cần dây cắm (wireless mouse, wireless earbuds)"
+    },
+    {
+     "mean": "dễ dùng",
+     "cat": "Technology in my life · Công nghệ trong đời sống",
+     "items": [
+      {
+       "w": "user-friendly",
+       "type": "Vocab",
+       "ipa": "/ˌjuːzər ˈfrendli/",
+       "stress": "us-er-FRIEND-ly",
+       "band": "5.5–6.5",
+       "grammar": "a user-friendly app / website",
+       "ex": "The new app is very user-friendly.",
+       "pos": "noun"
+      },
+      {
+       "w": "easy to use",
+       "type": "Collocation",
+       "ipa": "/ˌiːzi tə ˈjuːz/",
+       "stress": "EAS-y to USE",
+       "band": "3–3.5",
+       "grammar": "be easy to use",
+       "ex": "My new phone is really easy to use.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "user-friendly = trang trọng hơn, hay dùng khi nhận xét app, web · easy to use = cách nói đơn giản"
+    },
+    {
+     "mean": "lỗi thời, cũ",
+     "cat": "Technology in my life · Công nghệ trong đời sống",
+     "items": [
+      {
+       "w": "out of date",
+       "type": "Collocation",
+       "ipa": "/ˌaʊt əv ˈdeɪt/",
+       "stress": "out of DATE",
+       "band": "5.5–6.5",
+       "grammar": "be / look + out of date",
+       "ex": "My laptop is five years old and really out of date."
+      },
+      {
+       "w": "outdated",
+       "type": "Vocab",
+       "ipa": "/ˌaʊtˈdeɪtɪd/",
+       "stress": "out-DAT-ed",
+       "band": "5.5–6.5",
+       "grammar": "outdated + N",
+       "ex": "Our office still uses outdated software.",
+       "pos": "adj."
+      },
+      {
+       "w": "old-fashioned",
+       "type": "Vocab",
+       "ipa": "/ˌoʊld ˈfæʃnd/",
+       "stress": "old-FASH-ioned",
+       "band": "4–5",
+       "grammar": "an old-fashioned phone",
+       "ex": "My dad still uses an old-fashioned phone with buttons.",
+       "pos": "adj."
+      }
+     ],
+     "note": "out of date = sau động từ (it's out of date) · outdated = trước danh từ (outdated software) · old-fashioned = kiểu cũ (đồ vật, cách nghĩ)"
+    },
+    {
+     "mean": "rành công nghệ",
+     "cat": "Technology in my life · Công nghệ trong đời sống",
+     "items": [
+      {
+       "w": "tech-savvy",
+       "type": "Vocab",
+       "ipa": "/ˈtek ˌsævi/",
+       "stress": "TECH-sav-vy",
+       "band": "7–8",
+       "grammar": "be tech-savvy",
+       "ex": "My roommate is very tech-savvy; he fixes everyone's laptops.",
+       "pos": "noun"
+      },
+      {
+       "w": "good with computers",
+       "type": "Collocation",
+       "ipa": "/ˌɡʊd wɪð kəmˈpjuːtərz/",
+       "stress": "GOOD with com-PU-ters",
+       "band": "3–3.5",
+       "grammar": "be good with + N",
+       "ex": "My sister is good with computers.",
+       "pos": "adj. phr."
+      }
+     ],
+     "note": "tech-savvy = thân mật, hay dùng khi nói · good with computers = cách nói đơn giản"
+    },
+    {
+     "mean": "phụ thuộc vào",
+     "cat": "Technology in my life · Công nghệ trong đời sống",
+     "items": [
+      {
+       "w": "rely on",
+       "type": "Phrasal verb",
+       "ipa": "/rɪˈlaɪ ɑːn/",
+       "stress": "re-LY on",
+       "band": "5.5–6.5",
+       "grammar": "rely on + N (không rely in)",
+       "ex": "I rely on my phone to check my work emails.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "depend on",
+       "type": "Phrasal verb",
+       "ipa": "/dɪˈpend ɑːn/",
+       "stress": "de-PEND on",
+       "band": "4–5",
+       "grammar": "depend on + N",
+       "ex": "Most offices depend on the internet.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "rely on = dựa vào, tin cậy · depend on = phụ thuộc (gần nghĩa, dùng thay được)"
+    },
+    {
+     "mean": "không thể sống thiếu",
+     "cat": "Technology in my life · Công nghệ trong đời sống",
+     "items": [
+      {
+       "w": "can't live without",
+       "type": "Collocation",
+       "ipa": "/ˌkænt ˈlɪv wɪˌðaʊt/",
+       "stress": "can't LIVE with-OUT",
+       "band": "4–5",
+       "grammar": "+ N",
+       "ex": "I can't live without my laptop during exam season.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "can't imagine life without",
+       "type": "Collocation",
+       "ipa": "/ˌkænt ɪˌmædʒɪn ˈlaɪf wɪˌðaʊt/",
+       "stress": "can't i-MAG-ine LIFE with-OUT",
+       "band": "5.5–6.5",
+       "grammar": "+ N / V-ing",
+       "ex": "I can't imagine life without online maps.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "can't live without = thân mật · can't imagine life without = nhấn mạnh hơn (+ N / V-ing)"
+    },
+    {
+     "mean": "đăng lên mạng xã hội",
+     "cat": "Technology in my life · Công nghệ trong đời sống",
+     "items": [
+      {
+       "w": "post on social media",
+       "type": "Collocation",
+       "ipa": "/ˌpoʊst ɑːn ˌsoʊʃl ˈmiːdiə/",
+       "stress": "POST on so-cial ME-di-a",
+       "band": "4–5",
+       "grammar": "post + N + on social media",
+       "ex": "I rarely post on social media these days.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "post on social media = đăng bài, ảnh (post = động từ)"
+    },
+    {
+     "mean": "xem / nghe trực tuyến",
+     "cat": "Technology in my life · Công nghệ trong đời sống",
+     "items": [
+      {
+       "w": "stream",
+       "type": "Vocab",
+       "ipa": "/striːm/",
+       "stress": "STREAM",
+       "band": "5.5–6.5",
+       "grammar": "stream + music / videos",
+       "ex": "I stream music on my way to work.",
+       "pos": "verb"
+      }
+     ],
+     "note": "stream = phát qua mạng, không tải về (stream music, movies)"
+    },
+    {
+     "mean": "theo kịp",
+     "cat": "Technology in my life · Công nghệ trong đời sống",
+     "items": [
+      {
+       "w": "keep up with",
+       "type": "Phrasal verb",
+       "ipa": "/ˌkiːp ˈʌp wɪð/",
+       "stress": "keep‿UP with",
+       "band": "5.5–6.5",
+       "grammar": "keep up with + N",
+       "ex": "It's hard to keep up with new technology.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "keep up with = theo kịp cái mới, cái nhanh (nhấn UP)"
+    },
+    {
+     "mean": "nâng cấp, lên đời",
+     "cat": "Technology in my life · Công nghệ trong đời sống",
+     "items": [
+      {
+       "w": "upgrade",
+       "type": "Vocab",
+       "ipa": "/ʌpˈɡreɪd/",
+       "stress": "up-GRADE",
+       "band": "5.5–6.5",
+       "grammar": "upgrade to + N; QK upgraded /ɪd/",
+       "ex": "I'm going to upgrade to a new phone next year.",
+       "pos": "verb"
+      }
+     ],
+     "note": "upgrade = động từ nhấn GRADE, danh từ nhấn UP (an UPgrade)"
+    },
+    {
+     "mean": "tắt máy, thư giãn",
+     "cat": "Technology in my life · Công nghệ trong đời sống",
+     "items": [
+      {
+       "w": "switch off",
+       "type": "Phrasal verb",
+       "ipa": "/ˌswɪtʃ ˈɔːf/",
+       "stress": "switch‿OFF",
+       "band": "4–5",
+       "grammar": "tách được: switch it off",
+       "ex": "I switch off my phone after ten p.m.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "switch off = tắt (đèn, máy) và nghĩa bóng: thôi nghĩ việc"
+    },
+    {
+     "mean": "giúp cuộc sống dễ hơn",
+     "cat": "Technology in my life · Công nghệ trong đời sống",
+     "items": [
+      {
+       "w": "make life easier",
+       "type": "Collocation",
+       "ipa": "/ˌmeɪk ˌlaɪf ˈiːziər/",
+       "stress": "make LIFE EAS-i-er",
+       "band": "4–5",
+       "grammar": "make life easier for + sb",
+       "ex": "Online banking makes life easier for busy people.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "make life easier = make + life + easier (so sánh hơn) · make life easier for + người"
+    },
+    {
+     "mean": "coi là đương nhiên",
+     "cat": "Technology in my life · Công nghệ trong đời sống",
+     "items": [
+      {
+       "w": "take sth for granted",
+       "type": "Idiom",
+       "ipa": "/ˌteɪk ... fər ˈɡræntɪd/",
+       "stress": "take … for GRANT-ed",
+       "band": "7–8",
+       "grammar": "tân ngữ ở giữa: take the internet for granted",
+       "ex": "We take the internet for granted until it stops working.",
+       "pos": "idm."
+      }
+     ],
+     "note": "take sth for granted = không trân trọng vì đã quen có"
+    },
+    {
+     "mean": "con dao hai lưỡi",
+     "cat": "Technology in my life · Công nghệ trong đời sống",
+     "items": [
+      {
+       "w": "a double-edged sword",
+       "type": "Idiom",
+       "ipa": "/ə ˌdʌbl edʒd ˈsɔːrd/",
+       "stress": "a DOU-ble-edged SWORD",
+       "band": "7–8",
+       "grammar": "be + a double-edged sword",
+       "ex": "Social media is a double-edged sword for students.",
+       "pos": "idm."
+      }
+     ],
+     "note": "a double-edged sword = có lợi và có hại"
+    },
+    {
+     "mean": "phần mềm",
+     "cat": "Technology at work · Công nghệ ở chỗ làm",
+     "items": [
+      {
+       "w": "software",
+       "type": "Vocab",
+       "ipa": "/ˈsɔːftwer/",
+       "stress": "SOFT-ware",
+       "band": "4–5",
+       "grammar": "không đếm được",
+       "ex": "We use accounting software at my internship.",
+       "pos": "noun"
+      }
+     ],
+     "note": "software = không đếm được (không a software / softwares)"
+    },
+    {
+     "mean": "bảng tính",
+     "cat": "Technology at work · Công nghệ ở chỗ làm",
+     "items": [
+      {
+       "w": "spreadsheet",
+       "type": "Vocab",
+       "ipa": "/ˈspredʃiːt/",
+       "stress": "SPREAD-sheet",
+       "band": "4–5",
+       "grammar": "update / open + a spreadsheet",
+       "ex": "My manager asked me to update the sales spreadsheet.",
+       "pos": "noun"
+      }
+     ],
+     "note": "spreadsheet = file bảng tính kiểu Excel (đếm được)"
+    },
+    {
+     "mean": "tệp đính kèm",
+     "cat": "Technology at work · Công nghệ ở chỗ làm",
+     "items": [
+      {
+       "w": "attachment",
+       "type": "Vocab",
+       "ipa": "/əˈtætʃmənt/",
+       "stress": "at-TACH-ment",
+       "band": "4–5",
+       "grammar": "open / send + an attachment",
+       "ex": "Please check the attachment and reply by Friday.",
+       "pos": "noun"
+      }
+     ],
+     "note": "attachment = file gửi kèm email (đếm được)"
+    },
+    {
+     "mean": "vào họp trực tuyến",
+     "cat": "Technology at work · Công nghệ ở chỗ làm",
+     "items": [
+      {
+       "w": "join an online meeting",
+       "type": "Collocation",
+       "ipa": "/ˌdʒɔɪn ən ˌɑːnlaɪn ˈmiːtɪŋ/",
+       "stress": "join‿an ON-line MEET-ing",
+       "band": "4–5",
+       "grammar": "join + an online meeting",
+       "ex": "I join an online meeting with my team every Monday.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "join an online meeting = tham gia họp qua mạng (Zoom, Teams…)"
+    },
+    {
+     "mean": "máy bị treo, sập",
+     "cat": "Technology at work · Công nghệ ở chỗ làm",
+     "items": [
+      {
+       "w": "crash",
+       "type": "Vocab",
+       "ipa": "/kræʃ/",
+       "stress": "CRASH",
+       "band": "5.5–6.5",
+       "grammar": "QK crashed /t/",
+       "ex": "My laptop crashed the night before my deadline.",
+       "pos": "verb"
+      }
+     ],
+     "note": "crash = nội động từ: my laptop crashed (không was crashed)"
+    },
+    {
+     "mean": "tắt máy",
+     "cat": "Technology at work · Công nghệ ở chỗ làm",
+     "items": [
+      {
+       "w": "shut down",
+       "type": "Phrasal verb",
+       "ipa": "/ˌʃʌt ˈdaʊn/",
+       "stress": "shut‿DOWN",
+       "band": "4–5",
+       "grammar": "tách được: shut it down",
+       "ex": "Shut down your computer before you go home.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "shut down = tắt hẳn máy tính hoặc máy tự tắt (nhấn DOWN)"
+    },
+    {
+     "mean": "sao lưu dữ liệu",
+     "cat": "Technology at work · Công nghệ ở chỗ làm",
+     "items": [
+      {
+       "w": "back up",
+       "type": "Phrasal verb",
+       "ipa": "/ˌbæk ˈʌp/",
+       "stress": "back‿UP",
+       "band": "5.5–6.5",
+       "grammar": "tách được: back it up",
+       "ex": "Always back up your files before a deadline.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "back up = động từ, nhấn UP · a backup = danh từ, nhấn BACK"
+    },
+    {
+     "mean": "lưu trữ đám mây",
+     "cat": "Technology at work · Công nghệ ở chỗ làm",
+     "items": [
+      {
+       "w": "cloud storage",
+       "type": "Collocation",
+       "ipa": "/ˈklaʊd ˌstɔːrɪdʒ/",
+       "stress": "CLOUD stor-age",
+       "band": "5.5–6.5",
+       "grammar": "in cloud storage",
+       "ex": "I keep my thesis in cloud storage, so I never lose it.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "cloud storage = lưu file trên mạng (Google Drive, iCloud), không đếm được"
+    },
+    {
+     "mean": "tìm và sửa lỗi máy",
+     "cat": "Technology at work · Công nghệ ở chỗ làm",
+     "items": [
+      {
+       "w": "troubleshoot",
+       "type": "Vocab",
+       "ipa": "/ˈtrʌblʃuːt/",
+       "stress": "TROU-ble-shoot",
+       "band": "7–8",
+       "grammar": "troubleshoot + a problem",
+       "ex": "I learned to troubleshoot small problems with the printer.",
+       "pos": "verb"
+      }
+     ],
+     "note": "troubleshoot = tự dò lỗi và sửa (QK troubleshot)"
+    },
+    {
+     "mean": "hỗ trợ kỹ thuật",
+     "cat": "Technology at work · Công nghệ ở chỗ làm",
+     "items": [
+      {
+       "w": "tech support",
+       "type": "Collocation",
+       "ipa": "/ˈtek səˌpɔːrt/",
+       "stress": "TECH sup-port",
+       "band": "4–5",
+       "grammar": "call / contact + tech support",
+       "ex": "I called tech support when the software stopped working.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "tech support = bộ phận IT giúp sửa máy, phần mềm"
     }
    ]
   }
