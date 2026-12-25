@@ -173,6 +173,12 @@ function convert(md) {
       out.push(new Paragraph({ numbering: { reference: 'bul', level: 0 }, keepNext: j < lines.length && lines[j].startsWith('|'), children: runs(l.slice(2)) }));
     } else if (l === '[[BINGO]]') {
       out.push(...bingo());
+    } else if (/^\[\[IMG:[^\]]+\]\]$/.test(l)) {
+      // [[IMG:file.png]] = hình (map, plan, diagram…) trong thư mục buổi, rộng 600 px, giữ tỉ lệ
+      const f = require('path').join(DIR, l.slice(6, -2));
+      const buf = fs.readFileSync(f);
+      const W = buf.readUInt32BE(16), H = buf.readUInt32BE(20);
+      out.push(new Paragraph({ alignment: AlignmentType.CENTER, keepNext: true, children: [new ImageRun({ type: 'png', data: buf, transformation: { width: 600, height: Math.round(600 * H / W) } })] }));
     } else if (l === '[[PICTURE]]') {
       out.push(new Paragraph({ alignment: AlignmentType.CENTER, children: [new ImageRun({ type: 'png', data: fs.readFileSync(PIC), transformation: { width: 640, height: 427 } })] }));
     } else if (l.startsWith('<div class="script"')) {
