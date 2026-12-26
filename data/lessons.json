@@ -779,6 +779,36 @@
     "dt-w20261224-duc-tue",
     "dt-w20261224-duc-wed"
    ]
+  },
+  {
+   "id": "hw-vananh-week-20261226-s",
+   "skill": "Speaking",
+   "session": 9,
+   "title": "Bài tập tuần · Speaking",
+   "topic": "📅 28/12–1/1 · Natural World",
+   "deadline": "2027-01-02",
+   "deadlineAt": "16:50",
+   "note": "T2: 1 câu Part 1 ôn (Work or studies) · T3: cue card a wild animal you find interesting (con vật khác bài mẫu), nói từng gợi ý 20–30 giây · T5: nói trọn 1'15\"–1'30\". Ôn flashcard va9 (+ va8) mỗi ngày 3 phút.",
+   "lessons": [
+    "va-w20261226-mon",
+    "va-w20261226-tue",
+    "va-w20261226-thu-s"
+   ]
+  },
+  {
+   "id": "hw-vananh-week-20261226-l",
+   "skill": "Listening",
+   "session": 9,
+   "title": "Bài tập tuần · Listening",
+   "topic": "📅 28/12–1/1 · Natural World",
+   "deadline": "2027-01-02",
+   "deadlineAt": "16:50",
+   "note": "T4: Part 1 form (10 câu) · T5: summary Sea turtles (dạng vừa học, 6 câu) · T6 1/1: summary đề thứ 2 Golden apple snails (6 câu, Tết Dương lịch làm bù được tới hạn). Đọc lướt cả đoạn, đoán loại từ, nghe 1 lần, xong xem 🔑 từ khóa ⇄ synonym.",
+   "lessons": [
+    "va-w20261226-wed",
+    "va-w20261226-thu",
+    "va-w20261226-fri"
+   ]
   }
  ],
  "lessons": [
@@ -18458,6 +18488,1137 @@
      ]
     }
    }
+  },
+  {
+   "session": 9,
+   "deck": "va9",
+   "topic": "Natural World",
+   "for": [
+    "vananh"
+   ],
+   "id": "va-w20261226-sat",
+   "opens": "2026-12-26",
+   "opensAt": "18:50",
+   "type": "deck",
+   "skill": "Speaking",
+   "title": "Ôn flashcard · Natural World",
+   "subtitle": "Ôn từ vựng vừa học trên lớp: 🃏 học thẻ → 🎮 game đồng nghĩa → 🧩 crossword (không nộp bài)"
+  },
+  {
+   "session": 9,
+   "deck": "va9",
+   "topic": "Natural World",
+   "for": [
+    "vananh"
+   ],
+   "id": "va-w20261226-mon",
+   "opens": "2026-12-28",
+   "skill": "Speaking",
+   "title": "Part 1 – Studying alone or with friends (ôn Part 1)",
+   "subtitle": "Ôn Part 1 (20%): 1 câu · đọc 🧭 phân tích câu hỏi → ghi từ khóa A.R.E. + Feeling → 🎙 ghi âm thử → 📤 nộp",
+   "sentences": [
+    {
+     "free": true,
+     "part": "Part 1",
+     "label": "Part 1 · Ôn · Work or studies",
+     "q": "Do you prefer studying alone or with your friends?",
+     "hint": "focus on · keep up with · a study group · cram for · stressed out",
+     "guide": [
+      "<b>Đọc câu hỏi:</b> <i>Do you prefer A or B</i> → câu hỏi <b>chọn 1 trong 2</b>: chọn rõ 1 bên (hoặc <i>it depends on the subject</i>), dùng <b>hiện tại đơn</b> vì nói thói quen.",
+      "<b>A – Answer:</b> <i>I prefer studying with my friends, actually.</i> / <i>To be honest, I prefer studying on my own.</i> / <i>It depends on the subject.</i>",
+      "<b>R – Reason:</b> chọn 1 hướng: học nhóm giải bài khó nhanh hơn? học một mình dễ <b>focus on</b> hơn? năm lớp 12 cần <b>keep up with</b> lịch ôn thi? Khung: <i>That's mainly because…</i>",
+      "<b>E – Example:</b> 1 lần cụ thể, <b>quá khứ đơn</b>: <i>Last month, before my chemistry test, my friends and I… / I stayed at home and…</i>",
+      "<b>F – Feeling:</b> <i>It made me feel less stressed out.</i> / <i>I felt much more confident.</i>",
+      "<b>Lỗi hay gặp:</b> <i>I prefer <u>study</u></i> → <i>I prefer <b>studying</b></i> (prefer + V-ing) · <i>study <u>with my friend</u></i> (1 người) ≠ <i>with my <b>friends</b></i> (nhiều người). Nói <b>20–30 giây</b> → 📤 nộp."
+     ],
+     "demo": {
+      "q": "Do you prefer reading paper books or e-books?",
+      "notes": {
+       "A": "paper books",
+       "R": "easy to focus · no phone",
+       "E": "last summer · read 3 novels · library",
+       "F": "relaxed · less screen time"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "session": 9,
+   "deck": "va9",
+   "topic": "Natural World",
+   "for": [
+    "vananh"
+   ],
+   "id": "va-w20261226-tue",
+   "opens": "2026-12-29",
+   "skill": "Speaking",
+   "title": "Part 2 – A wild animal I find interesting (nói từng gợi ý)",
+   "subtitle": "Cue card trên lớp, chọn con vật KHÁC bài mẫu (không chọn voi): điền thì → ⏱ 1 phút tự nghĩ trên giấy → nói từng gợi ý 20–30 giây → 📤 nộp",
+   "sentences": [
+    {
+     "free": true,
+     "part": "Part 2",
+     "label": "Part 2 · Cue card · nói từng gợi ý",
+     "q": "Describe a wild animal you find interesting.",
+     "cue": [
+      "what the animal is",
+      "where it lives",
+      "what it looks like"
+     ],
+     "explain": "explain why you find it interesting",
+     "hint": "fascinating · in the wild · a natural habitat · an endangered species · can't get enough of",
+     "vocab": [
+      "fascinating",
+      "adorable",
+      "a gentle giant",
+      "be into = mê, thích (thân mật)",
+      "get up close to",
+      "come across = tình cờ gặp",
+      "roam around = đi lang thang khắp",
+      "in the wild",
+      "a natural habitat",
+      "an endangered species",
+      "speechless",
+      "heartbroken",
+      "can't get enough of",
+      "on the verge of extinction",
+      "keep an eye on = để mắt tới, theo dõi"
+     ],
+     "tense": {
+      "ans": [
+       "present"
+      ],
+      "also": [
+       "past",
+       "perfect"
+      ],
+      "why": "<i>what the animal <b>is</b>, where it <b>lives</b>, what it <b>looks</b> like, why you <b>find</b> it interesting</i> → nói sự thật về con vật và cảm nghĩ bây giờ: <b>hiện tại đơn</b>. Kể lần em được thấy nó thì chuyển sang <b>quá khứ đơn</b> (<i>Last summer, I saw…</i>); <i>I've been fascinated by… since…</i> là hiện tại hoàn thành."
+     }
+    }
+   ]
+  },
+  {
+   "session": 9,
+   "deck": "va9",
+   "topic": "Natural World",
+   "for": [
+    "vananh"
+   ],
+   "id": "va-w20261226-wed",
+   "type": "gap",
+   "skill": "Listening",
+   "part": "Part 1",
+   "opens": "2026-12-30",
+   "prep": 45,
+   "title": "Nghe Part 1 – Booking a school field trip to a national park (form, 10 câu)",
+   "subtitle": "Part 1 · form completion · 45 giây đọc đề → nghe 1 lần → nộp → xem 🔑 + transcript",
+   "instructions": "Complete the form. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "heading": "Cat Tien National Park · School Field Trip Booking · Questions 1–10",
+   "strategy": [
+    "<b>Form:</b> đọc tiêu đề + tên từng dòng trước · đoán loại từ mỗi ô (tên, số, ngày, giờ, nơi chốn).",
+    "<b>Nghe theo thứ tự dòng</b>, trên → dưới; lỡ ô nào thì bỏ, mắt chuyển sang dòng kế.",
+    "<b>Bẫy tự sửa + xưa – nay:</b> <i>actually · sorry, I mean · usually… but · used to… now</i> → lấy thông tin <b>sau</b>.",
+    "<b>Tên đánh vần:</b> viết từng chữ cái · số tiền, giờ: chỉ viết số · đọc lại đúng số từ cho phép."
+   ],
+   "rows": [
+    "## Cat Tien National Park · School Field Trip Booking",
+    "[[School]]: Lotus High School",
+    "[[Contact teacher]]: Ms. Mai {1}",
+    "[[Number of students]]: {2}",
+    "[[Date of visit]]: Saturday, {3} January",
+    "[[Arrival time]] at the park: {4} a.m.",
+    "## Program",
+    "[[Morning]]: forest walk with a {5}",
+    "[[Afternoon]]: talk by a wildlife vet about animal {6}",
+    "[[Lunch]]: {7} thousand dong per student",
+    "Each student must [[bring]] a {8}",
+    "[[Deposit]]: pay by {9}",
+    "[[Meeting point]]: the {10} gate"
+   ],
+   "qs": {
+    "1": {
+     "ans": [
+      "Hoang"
+     ],
+     "form": [
+      "Tên riêng (đánh vần)",
+      "Số"
+     ],
+     "kw": [
+      [
+       "Contact teacher",
+       "N",
+       "my name is / my surname"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>Ms. Mai ___</i> → <b>họ</b>, thường được <b>đánh vần</b>.",
+      "Nghe chữ cái: **aitch, oh, ay, en, gee** → H-O-A-N-G → Hoang."
+     ]
+    },
+    "2": {
+     "ans": [
+      "36",
+      "thirty-six",
+      "thirty six"
+     ],
+     "form": [
+      "Số",
+      "Danh từ"
+     ],
+     "kw": [
+      [
+       "Number of students",
+       "N",
+       "how many students"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>Number of students</i> → <b>số</b>.",
+      "Bẫy tự sửa: [[forty… oh, sorry]], <i>forty is with the teachers</i>.",
+      "**thirty-six students** → 36 (giáo viên không tính)."
+     ]
+    },
+    "3": {
+     "ans": [
+      "16",
+      "16th",
+      "sixteenth",
+      "the 16th"
+     ],
+     "form": [
+      "Số (ngày)",
+      "Tháng"
+     ],
+     "kw": [
+      [
+       "Date of visit",
+       "N",
+       "which day"
+      ],
+      [
+       "January",
+       "N",
+       "in January"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>Saturday, ___ January</i> → <b>ngày</b> (số).",
+      "Bẫy: [[the ninth is fully booked]].",
+      "[[so]] **Saturday the sixteenth** → 16."
+     ]
+    },
+    "4": {
+     "ans": [
+      "8:30",
+      "8.30",
+      "half past eight",
+      "eight thirty"
+     ],
+     "form": [
+      "Giờ (số)",
+      "Danh từ"
+     ],
+     "kw": [
+      [
+       "Arrival time",
+       "N",
+       "get to the park / arrive"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>___ a.m.</i> → <b>giờ</b>.",
+      "Bẫy xưa – nay: [[Most schools used to arrive at seven]], <i>but the forest walk now starts later</i>.",
+      "please **arrive by eight thirty** → 8:30."
+     ]
+    },
+    "5": {
+     "ans": [
+      "park ranger",
+      "ranger"
+     ],
+     "form": [
+      "Danh từ (người)",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "Morning",
+       "N",
+       "in the morning"
+      ],
+      [
+       "forest walk",
+       "N",
+       "a walk through the forest"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>forest walk with a ___</i> → <b>danh từ chỉ người</b>.",
+      "Bẫy nhắc rồi phủ định: [[some students think a teacher leads the walk]], <i>but</i>…",
+      "**a park ranger** takes them → park ranger."
+     ]
+    },
+    "6": {
+     "ans": [
+      "teeth"
+     ],
+     "form": [
+      "Danh từ (số nhiều)",
+      "Tính từ"
+     ],
+     "kw": [
+      [
+       "Afternoon",
+       "N",
+       "after lunch"
+      ],
+      [
+       "wildlife vet",
+       "N",
+       "an animal doctor"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>talk… about animal ___</i> → <b>danh từ</b>.",
+      "Bẫy xưa – nay: [[Last year the talk was about what animals eat]].",
+      "[[this year]] the vet talks about **animal teeth** → teeth."
+     ]
+    },
+    "7": {
+     "ans": [
+      "95",
+      "ninety-five",
+      "ninety five"
+     ],
+     "form": [
+      "Số",
+      "Danh từ"
+     ],
+     "kw": [
+      [
+       "Lunch",
+       "N",
+       "a meal"
+      ],
+      [
+       "per student",
+       "N",
+       "for each student"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>___ thousand dong per student</i> → <b>số</b>.",
+      "Bẫy: [[For adults it's a hundred and twenty]] (giá người lớn).",
+      "for students it's **ninety-five thousand** → 95."
+     ]
+    },
+    "8": {
+     "ans": [
+      "raincoat",
+      "rain coat"
+     ],
+     "form": [
+      "Danh từ",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "bring",
+       "V",
+       "must take / pack"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>must bring a ___</i> → <b>danh từ số ít</b>.",
+      "Bẫy: [[You don't need a hat]], <i>the forest is shady</i>.",
+      "But it often rains, so **everyone must bring a raincoat** → raincoat."
+     ]
+    },
+    "9": {
+     "ans": [
+      "bank transfer",
+      "transfer"
+     ],
+     "form": [
+      "Danh từ",
+      "Tính từ"
+     ],
+     "kw": [
+      [
+       "Deposit",
+       "N",
+       "pay the deposit"
+      ],
+      [
+       "pay by",
+       "V",
+       "how to pay"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>pay by ___</i> → <b>cách trả tiền</b>.",
+      "Bẫy: [[We can't take cards over the phone]].",
+      "please pay **by bank transfer** → bank transfer."
+     ]
+    },
+    "10": {
+     "ans": [
+      "north"
+     ],
+     "form": [
+      "Tính từ / hướng",
+      "Danh từ (người)"
+     ],
+     "kw": [
+      [
+       "Meeting point",
+       "N",
+       "where to meet"
+      ],
+      [
+       "gate",
+       "N",
+       "the north gate"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>the ___ gate</i> → tên / <b>hướng</b> của cổng, 1 từ.",
+      "Bẫy nhắc rồi phủ định: [[the main gate is being repaired]].",
+      "[[so]] meet us at **the north gate** → north."
+     ]
+    }
+   },
+   "transcript": [
+    {
+     "sp": "Staff",
+     "t": "Good morning, Cat Tien National Park, education office. How can I help you?",
+     "at": 11.67
+    },
+    {
+     "sp": "Teacher",
+     "t": "Hi. I'm a biology teacher at Lotus High School, and I'd like to book a field trip for my twelfth-grade class.",
+     "at": 18.26
+    },
+    {
+     "sp": "Staff",
+     "t": "Great. Can I have your name, please?",
+     "at": 26.35
+    },
+    {
+     "sp": "Teacher",
+     "t": "Yes, it's Mai, and my [[surname]] is Hoang. That's **aitch, oh, ay, en, gee**.",
+     "at": 30.77,
+     "q": 1
+    },
+    {
+     "sp": "Staff",
+     "t": "Thank you, Ms. Hoang. And [[how many students]] will be coming?",
+     "at": 36.95,
+     "q": 2
+    },
+    {
+     "sp": "Teacher",
+     "t": "[[Forty. Oh, sorry]], forty is with the teachers. There'll be **thirty-six students**.",
+     "at": 42.83,
+     "q": 2
+    },
+    {
+     "sp": "Staff",
+     "t": "OK. And which day were you thinking of?",
+     "at": 50.2,
+     "q": 3
+    },
+    {
+     "sp": "Teacher",
+     "t": "We were hoping for Saturday the ninth of January.",
+     "at": 54.51,
+     "q": 3
+    },
+    {
+     "sp": "Staff",
+     "t": "Let me check. I'm afraid [[the ninth is fully booked]]. We have space the following week, **Saturday the sixteenth**.",
+     "at": 58.54,
+     "q": 3
+    },
+    {
+     "sp": "Teacher",
+     "t": "That's fine. What time should we get there?",
+     "at": 67.01,
+     "q": 4
+    },
+    {
+     "sp": "Staff",
+     "t": "[[Most schools used to arrive at seven]], but the forest walk now starts later, so please **arrive by eight thirty**.",
+     "at": 71.43,
+     "q": 4
+    },
+    {
+     "sp": "Teacher",
+     "t": "Perfect. And who leads the walk in the morning? [[Some students think a teacher does it]].",
+     "at": 78.23,
+     "q": 5
+    },
+    {
+     "sp": "Staff",
+     "t": "No, you don't need to do that. **A park ranger** takes the group through the forest and helps them spot birds and monkeys.",
+     "at": 85.74,
+     "q": 5
+    },
+    {
+     "sp": "Teacher",
+     "t": "Wonderful. What happens in the afternoon?",
+     "at": 94.13,
+     "q": 6
+    },
+    {
+     "sp": "Staff",
+     "t": "After lunch, there's a talk by our wildlife vet. [[Last year the talk was about what animals eat]], but this year she's talking about **animal teeth**. Your students will love it.",
+     "at": 98.6,
+     "q": 6
+    },
+    {
+     "sp": "Teacher",
+     "t": "Oh, that's perfect. Many of them want to study dentistry! How much is lunch?",
+     "at": 110.55,
+     "q": 7
+    },
+    {
+     "sp": "Staff",
+     "t": "[[For adults it's a hundred and twenty thousand dong]], but for students it's **ninety-five thousand**.",
+     "at": 117.97,
+     "q": 7
+    },
+    {
+     "sp": "Teacher",
+     "t": "OK. Do they need to bring a hat?",
+     "at": 124.15,
+     "q": 8
+    },
+    {
+     "sp": "Staff",
+     "t": "[[You don't need a hat]], the forest is quite shady. But it often rains in the afternoon, so **everyone must bring a raincoat**.",
+     "at": 128.4,
+     "q": 8
+    },
+    {
+     "sp": "Teacher",
+     "t": "Got it. And how do I pay the deposit? Can I use my card now?",
+     "at": 136.77,
+     "q": 9
+    },
+    {
+     "sp": "Staff",
+     "t": "Sorry, [[we can't take cards over the phone]]. Please pay **by bank transfer**, and I'll email you the details.",
+     "at": 143.57,
+     "q": 9
+    },
+    {
+     "sp": "Teacher",
+     "t": "No problem. And where should we meet you? At the main gate?",
+     "at": 151.07,
+     "q": 10
+    },
+    {
+     "sp": "Staff",
+     "t": "Usually, yes, but [[the main gate is being repaired]] this month, so please meet us at **the north gate**.",
+     "at": 157.34,
+     "q": 10
+    },
+    {
+     "sp": "Teacher",
+     "t": "The north gate. Thank you so much for your help.",
+     "at": 163.72
+    },
+    {
+     "sp": "Staff",
+     "t": "You're welcome. See you in January!",
+     "at": 168.27
+    }
+   ],
+   "audio": "media/va-w20261226-wed.mp3"
+  },
+  {
+   "session": 9,
+   "deck": "va9",
+   "topic": "Natural World",
+   "for": [
+    "vananh"
+   ],
+   "id": "va-w20261226-thu",
+   "type": "gap",
+   "skill": "Listening",
+   "part": "Part 4",
+   "opens": "2026-12-31",
+   "prep": 45,
+   "title": "Nghe Part 4 – Sea turtles of Con Dao (summary, 6 câu)",
+   "subtitle": "Dạng vừa học: summary completion · 45 giây đọc lướt cả đoạn → nghe 1 lần → nộp → xem 🔑 + transcript",
+   "instructions": "Complete the summary. Write ONE WORD AND/OR A NUMBER for each answer.",
+   "heading": "A talk on sea turtles · Questions 31–36",
+   "strategy": [
+    "<b>Summary:</b> đọc <b>tiêu đề + giới hạn từ</b>, rồi đọc lướt <b>cả đoạn</b> trước khi nghe.",
+    "<b>Đoán loại từ</b> theo ngữ pháp quanh ô: <i>about ___ eggs</i> → số · <i>the ___ of the sand</i> → danh từ · <i>small ___</i> → danh từ số nhiều.",
+    "<b>Nghe paraphrase:</b> câu trong đề viết lại lời người nói, hiếm khi trùng chữ; bám từ khóa câu kế, lỡ thì bỏ đi tiếp.",
+    "<b>Bẫy:</b> <i>people think… but in fact · some books say… but · in the past… today</i> → ý đầu là <b>sai</b>.",
+    "<b>Điền xong đọc lại cả câu:</b> đúng số ít / nhiều, đúng chính tả."
+   ],
+   "rows": [
+    "## Sea turtles of Con Dao",
+    "Every year, female green turtles [[return]] to the beach where they were {31}, and they [[lay eggs]] at night.",
+    "A female lays [[about]] {32} eggs each time.",
+    "The {33} of the sand [[decides]] whether the babies become male or female.",
+    "[[Rangers]] move the eggs to a safe area and [[keep an eye on]] them with small {34}.",
+    "Baby turtles [[find the sea]] by following the {35}.",
+    "[[Today]], the biggest threat to sea turtles is {36}, which they often mistake for jellyfish."
+   ],
+   "qs": {
+    "31": {
+     "ans": [
+      "born",
+      "hatched"
+     ],
+     "form": [
+      "Động từ (V3, bị động)",
+      "Danh từ"
+     ],
+     "kw": [
+      [
+       "return",
+       "V",
+       "come back"
+      ],
+      [
+       "the beach where they were",
+       "N",
+       "the same beach where they were born"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>where they were ___</i> → sau <i>were</i> là <b>V3</b> (bị động).",
+      "Return = **come back to the same beach where they were born** → born."
+     ]
+    },
+    "32": {
+     "ans": [
+      "100",
+      "a hundred",
+      "one hundred",
+      "hundred"
+     ],
+     "form": [
+      "Số",
+      "Danh từ"
+     ],
+     "kw": [
+      [
+       "about",
+       "Adv",
+       "on average"
+      ],
+      [
+       "lays",
+       "V",
+       "lays / produces"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>about ___ eggs</i> → <b>số</b>.",
+      "Bẫy số bị sửa: [[Some websites say two hundred]], <i>but our records show</i>…",
+      "**on average, about a hundred** → 100."
+     ]
+    },
+    "33": {
+     "ans": [
+      "temperature"
+     ],
+     "form": [
+      "Danh từ",
+      "Tính từ"
+     ],
+     "kw": [
+      [
+       "decides",
+       "V",
+       "controls"
+      ],
+      [
+       "male or female",
+       "Adj",
+       "boys or girls"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>The ___ of the sand decides…</i> → <b>danh từ</b>.",
+      "Bẫy: [[many people believe it's decided by the mother]], <i>but actually</i>…",
+      "**the temperature of the sand** controls it → temperature."
+     ]
+    },
+    "34": {
+     "ans": [
+      "cameras",
+      "camera"
+     ],
+     "form": [
+      "Danh từ (số nhiều)",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "Rangers",
+       "N",
+       "park rangers"
+      ],
+      [
+       "keep an eye on",
+       "V",
+       "monitor / watch"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>with small ___</i> → <b>danh từ số nhiều</b>.",
+      "keep an eye on = **monitor the nests with small cameras** → cameras."
+     ]
+    },
+    "35": {
+     "ans": [
+      "moonlight",
+      "moon"
+     ],
+     "form": [
+      "Danh từ",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "find the sea",
+       "V",
+       "get to the water"
+      ],
+      [
+       "following",
+       "V",
+       "follow / head towards"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>by following the ___</i> → <b>danh từ</b>.",
+      "Bẫy nhắc rồi phủ định: [[You might expect them to follow the sound of the waves]], <i>but in fact</i>…",
+      "they head towards **the moonlight** on the water → moonlight."
+     ]
+    },
+    "36": {
+     "ans": [
+      "plastic"
+     ],
+     "form": [
+      "Danh từ (không đếm được)",
+      "Tính từ"
+     ],
+     "kw": [
+      [
+       "Today",
+       "Adv",
+       "these days"
+      ],
+      [
+       "the biggest threat",
+       "N",
+       "the most serious danger"
+      ],
+      [
+       "mistake for jellyfish",
+       "V",
+       "think they are jellyfish"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>the biggest threat… is ___</i> → <b>danh từ</b>.",
+      "Bẫy xưa – nay: [[In the past, illegal hunting was the main problem]].",
+      "[[These days]], the most serious danger is **plastic** → plastic."
+     ]
+    }
+   },
+   "transcript": [
+    {
+     "sp": "Speaker",
+     "t": "Good morning, everyone. Today I'm going to talk about one of my favorite creatures, the green sea turtle, and the work we do to protect them on the islands of Con Dao.",
+     "at": 10.76
+    },
+    {
+     "sp": "Speaker",
+     "t": "Green turtles spend almost their whole lives at sea. But every year, the females [[come back]] to **the same beach where they were born**, sometimes after traveling thousands of kilometers. They [[lay their eggs]] at night, when it's cooler and safer.",
+     "at": 22.12,
+     "q": 31
+    },
+    {
+     "sp": "Speaker",
+     "t": "So how many eggs does a turtle lay? [[Some websites say two hundred]], but our records show that, **on average, it's about a hundred** eggs each time.",
+     "at": 38.22,
+     "q": 32
+    },
+    {
+     "sp": "Speaker",
+     "t": "Here's something really fascinating. [[Many people believe the mother decides]] whether her babies are male or female, but actually, it's **the temperature of the sand** that [[controls]] this. Warm sand produces more females, cooler sand produces more males.",
+     "at": 48.52,
+     "q": 33
+    },
+    {
+     "sp": "Speaker",
+     "t": "Because so many eggs are lost, [[our rangers]] move them to a safe area near the beach. Then they [[monitor]] the nests **with small cameras**, day and night.",
+     "at": 65.88,
+     "q": 34
+    },
+    {
+     "sp": "Speaker",
+     "t": "After about two months, the babies hatch and race to the water. [[You might expect them to follow the sound of the waves]], but in fact, they head towards **the moonlight** shining on the sea. That's why bright lights from hotels can confuse them.",
+     "at": 76.67,
+     "q": 35
+    },
+    {
+     "sp": "Speaker",
+     "t": "Finally, let's look at the dangers. [[In the past, illegal hunting was the main problem]]. These days, [[the most serious danger]] is **plastic**. Turtles feed on jellyfish, and a floating plastic bag looks exactly like one.",
+     "at": 92.1,
+     "q": 36
+    },
+    {
+     "sp": "Speaker",
+     "t": "So, the next time you go to the beach, please take your rubbish home with you.",
+     "at": 109.05
+    }
+   ],
+   "audio": "media/va-w20261226-thu.mp3"
+  },
+  {
+   "session": 9,
+   "deck": "va9",
+   "topic": "Natural World",
+   "for": [
+    "vananh"
+   ],
+   "id": "va-w20261226-thu-s",
+   "opens": "2026-12-31",
+   "skill": "Speaking",
+   "title": "Part 2 – A wild animal I find interesting (nói trọn 1'30\")",
+   "subtitle": "Ghép cue card Thứ Ba thành 1 bài liền 1'15\"–1'30\", nhìn giấy ghi ý của em → 📤 nộp",
+   "sentences": [
+    {
+     "free": true,
+     "part": "Part 2",
+     "label": "Part 2 · Cue card · nói trọn",
+     "q": "Describe a wild animal you find interesting.",
+     "cue": [
+      "what the animal is",
+      "where it lives",
+      "what it looks like"
+     ],
+     "explain": "explain why you find it interesting",
+     "hint": "fascinating · get up close to · an endangered species · speechless · can't get enough of",
+     "vocab": [
+      "fascinating",
+      "adorable",
+      "a gentle giant",
+      "be into = mê, thích (thân mật)",
+      "get up close to",
+      "come across = tình cờ gặp",
+      "roam around = đi lang thang khắp",
+      "in the wild",
+      "a natural habitat",
+      "an endangered species",
+      "speechless",
+      "heartbroken",
+      "can't get enough of",
+      "on the verge of extinction",
+      "keep an eye on = để mắt tới, theo dõi"
+     ],
+     "tense": {
+      "ans": [
+       "present"
+      ],
+      "also": [
+       "past",
+       "perfect"
+      ],
+      "why": "<i>what the animal <b>is</b>, where it <b>lives</b>, what it <b>looks</b> like, why you <b>find</b> it interesting</i> → nói sự thật về con vật và cảm nghĩ bây giờ: <b>hiện tại đơn</b>. Kể lần em được thấy nó thì chuyển sang <b>quá khứ đơn</b> (<i>Last summer, I saw…</i>); <i>I've been fascinated by… since…</i> là hiện tại hoàn thành."
+     }
+    }
+   ]
+  },
+  {
+   "session": 9,
+   "deck": "va9",
+   "topic": "Natural World",
+   "for": [
+    "vananh"
+   ],
+   "id": "va-w20261226-fri",
+   "type": "gap",
+   "skill": "Listening",
+   "part": "Part 3",
+   "opens": "2027-01-01",
+   "prep": 45,
+   "title": "Nghe Part 3 – A biology project on golden apple snails (summary, 6 câu)",
+   "subtitle": "Dạng vừa học: summary completion (đề thứ 2) · Tết Dương lịch làm bù được tới hạn · 45 giây đọc → nghe 1 lần → nộp",
+   "instructions": "Complete the summary. Write NO MORE THAN TWO WORDS for each answer.",
+   "heading": "Biology project: an invasive species · Questions 21–26",
+   "strategy": [
+    "<b>Summary (Part 3):</b> 2 học sinh + 1 giáo viên trao đổi; đáp án thường là ý <b>cả nhóm chốt</b>, không phải ý đầu tiên.",
+    "<b>Đọc lướt cả đoạn</b>, gạch từ khóa quanh ô, đoán loại từ (nơi chốn, danh từ số nhiều, màu…).",
+    "<b>Bẫy đổi ý:</b> <i>I thought… but · at first we planned… · we used to… now</i> → lấy ý <b>sau</b>.",
+    "Tối đa <b>2 từ</b>: viết đúng chữ người nói, đúng chính tả, đọc lại cả câu."
+   ],
+   "rows": [
+    "## Golden apple snails in Vietnam",
+    "Golden apple snails were [[originally]] brought from {21}.",
+    "Farmers [[hoped]] to sell them to {22}.",
+    "The snails [[mainly damage]] young {23}.",
+    "A female [[lays]] bright {24} eggs on plants above the water.",
+    "Many farmers now [[control]] the snails by putting {25} into their fields.",
+    "The students will [[present]] their findings as a {26}."
+   ],
+   "qs": {
+    "21": {
+     "ans": [
+      "South America"
+     ],
+     "form": [
+      "Danh từ (nơi chốn)",
+      "Tính từ"
+     ],
+     "kw": [
+      [
+       "originally",
+       "Adv",
+       "first came from"
+      ],
+      [
+       "brought from",
+       "V",
+       "came from"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>brought from ___</i> → <b>nơi chốn</b>, viết hoa.",
+      "Bẫy nhắc rồi phủ định: [[I thought they came from China]].",
+      "Tutor sửa: they **originally came from South America** → South America."
+     ]
+    },
+    "22": {
+     "ans": [
+      "restaurants"
+     ],
+     "form": [
+      "Danh từ (số nhiều)",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "hoped",
+       "V",
+       "the plan was"
+      ],
+      [
+       "sell",
+       "V",
+       "sell them to"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>sell them to ___</i> → <b>danh từ</b> (người / nơi mua).",
+      "Bẫy: [[not to sell abroad]], <i>that was never the plan</i>.",
+      "[[the plan was]] to **sell them to restaurants** → restaurants."
+     ]
+    },
+    "23": {
+     "ans": [
+      "rice plants",
+      "rice"
+     ],
+     "form": [
+      "Danh từ (số nhiều)",
+      "Tính từ"
+     ],
+     "kw": [
+      [
+       "mainly damage",
+       "V",
+       "the real problem is they eat"
+      ],
+      [
+       "young",
+       "Adj",
+       "baby / young"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>damage young ___</i> → <b>danh từ</b>.",
+      "Bẫy đúng một phần: [[they eat weeds too]], <i>but that's not the real problem</i>.",
+      "[[the real problem]] is they **eat young rice plants** → rice plants."
+     ]
+    },
+    "24": {
+     "ans": [
+      "pink"
+     ],
+     "form": [
+      "Tính từ (màu)",
+      "Danh từ"
+     ],
+     "kw": [
+      [
+       "lays",
+       "V",
+       "the eggs"
+      ],
+      [
+       "bright",
+       "Adj",
+       "really bright"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>bright ___ eggs</i> → <b>tính từ chỉ màu</b>.",
+      "Bẫy tự sửa: [[I wrote red in my notes]]… <i>no, look at the photo</i>.",
+      "they're **bright pink** → pink."
+     ]
+    },
+    "25": {
+     "ans": [
+      "ducks"
+     ],
+     "form": [
+      "Danh từ (số nhiều)",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "control",
+       "V",
+       "get rid of"
+      ],
+      [
+       "putting into their fields",
+       "V",
+       "let… into the rice fields"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>by putting ___ into their fields</i> → <b>danh từ số nhiều</b>.",
+      "Bẫy xưa – nay: [[Farmers used to spray chemicals]], <i>but they killed the fish</i>.",
+      "[[now]] many farmers **let ducks into the rice fields** → ducks."
+     ]
+    },
+    "26": {
+     "ans": [
+      "poster"
+     ],
+     "form": [
+      "Danh từ (số ít)",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "present",
+       "V",
+       "show our findings"
+      ],
+      [
+       "findings",
+       "N",
+       "what we found"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>as a ___</i> → <b>danh từ số ít</b>.",
+      "Bẫy đổi ý: [[At first we planned a video]], <i>but the tutor said it would take too long</i>.",
+      "[[so]] they'll **make a poster** → poster."
+     ]
+    }
+   },
+   "transcript": [
+    {
+     "sp": "Tutor",
+     "t": "So, Linh, Nam, how's your project on invasive species going?",
+     "at": 13.52
+    },
+    {
+     "sp": "Linh",
+     "t": "Pretty well, thanks. We chose golden apple snails, because they're a huge problem in rice fields in the Mekong Delta. [[I thought they came from China]], actually.",
+     "at": 17.85,
+     "q": 21
+    },
+    {
+     "sp": "Tutor",
+     "t": "Many people think that, because they came to Vietnam through Asia. But they **originally came from South America**.",
+     "at": 29.4,
+     "q": 21
+    },
+    {
+     "sp": "Nam",
+     "t": "Right. And the interesting thing is why they were brought here. [[They weren't brought to sell abroad]], that was never the plan. [[The plan was]] to **sell them to restaurants** as a cheap food.",
+     "at": 36.74,
+     "q": 22
+    },
+    {
+     "sp": "Tutor",
+     "t": "Exactly. And what happened next?",
+     "at": 50.37
+    },
+    {
+     "sp": "Linh",
+     "t": "Some escaped into the canals and rice fields, and they breed really quickly. [[They eat weeds too]], but that's not the real problem. [[The real problem]] is that they **eat young rice plants**, so farmers lose a lot of money.",
+     "at": 54.18,
+     "q": 23
+    },
+    {
+     "sp": "Nam",
+     "t": "We also wanted to describe the eggs. [[I wrote red in my notes]].",
+     "at": 68.21,
+     "q": 24
+    },
+    {
+     "sp": "Linh",
+     "t": "No, look at the photo, Nam. They're **bright pink**, and the female lays them on plants above the water.",
+     "at": 73.86,
+     "q": 24
+    },
+    {
+     "sp": "Tutor",
+     "t": "Good. Now, what about solutions?",
+     "at": 81.46,
+     "q": 25
+    },
+    {
+     "sp": "Nam",
+     "t": "Well, [[farmers used to spray chemicals]], but that killed the fish and was bad for people's health. So [[now]] many farmers **let ducks into the rice fields**. The ducks eat the snails, and the farmers can sell the ducks later.",
+     "at": 85.34,
+     "q": 25
+    },
+    {
+     "sp": "Tutor",
+     "t": "That's a nice example of working with nature. And how will you show your findings?",
+     "at": 100.55,
+     "q": 26
+    },
+    {
+     "sp": "Linh",
+     "t": "[[At first we planned a video]], but you said it would take too long.",
+     "at": 106.35,
+     "q": 26
+    },
+    {
+     "sp": "Nam",
+     "t": "Yes, so we've decided to **make a poster** with photos and a short map.",
+     "at": 110.58,
+     "q": 26
+    },
+    {
+     "sp": "Tutor",
+     "t": "Great. I'm looking forward to seeing it.",
+     "at": 115.86
+    }
+   ],
+   "audio": "media/va-w20261226-fri.mp3"
   }
  ],
  "ipa": {
@@ -38606,6 +39767,1402 @@
       }
      ],
      "note": "tech support = bộ phận IT giúp sửa máy, phần mềm"
+    }
+   ]
+  },
+  {
+   "id": "va9",
+   "title": "Natural World",
+   "session": 9,
+   "for": [
+    "vananh"
+   ],
+   "cards": [
+    {
+     "mean": "động vật hoang dã",
+     "cat": "Wild animals I love · Động vật hoang dã em thích",
+     "items": [
+      {
+       "w": "wildlife",
+       "type": "Vocab",
+       "ipa": "/ˈwaɪldˌlaɪf/",
+       "stress": "WILD-life",
+       "band": "5.5–6.5",
+       "grammar": "không đếm được",
+       "ex": "Vietnam has amazing wildlife, from elephants to rare monkeys.",
+       "pos": "noun"
+      },
+      {
+       "w": "wild animals",
+       "type": "Collocation",
+       "ipa": "/ˌwaɪld ˈænəməlz/",
+       "stress": "wild AN-i-mals",
+       "band": "4–5",
+       "grammar": "đếm được, số nhiều",
+       "ex": "We saw many wild animals in the national park.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "a creature",
+       "type": "Vocab",
+       "ipa": "/ə ˈkritʃɚ/",
+       "stress": "a CREA-ture",
+       "band": "5.5–6.5",
+       "grammar": "đếm được; a strange / sea creature",
+       "ex": "The box jellyfish is a strange sea creature.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "wildlife = không đếm được, mọi con vật sống tự do · wild animals = đếm được · a creature = sinh vật (cả con nhỏ, lạ)"
+    },
+    {
+     "mean": "ngoài tự nhiên (không bị nuôi nhốt)",
+     "cat": "Wild animals I love · Động vật hoang dã em thích",
+     "items": [
+      {
+       "w": "in the wild",
+       "type": "Collocation",
+       "ipa": "/ɪn ðə ˈwaɪld/",
+       "stress": "in the WILD",
+       "band": "5.5–6.5",
+       "grammar": "đứng cuối câu",
+       "ex": "I've never seen a tiger in the wild."
+      },
+      {
+       "w": "in captivity",
+       "type": "Collocation",
+       "ipa": "/ɪn kæpˈtɪvəɾi/",
+       "stress": "in cap-TIV-i-ty",
+       "band": "7–8",
+       "grammar": "ngược nghĩa in the wild",
+       "ex": "Animals in captivity often feel stressed."
+      },
+      {
+       "w": "the great outdoors",
+       "type": "Idiom",
+       "ipa": "/ðə ˌɡreɪt aʊtˈdɔrz/",
+       "stress": "the great out-DOORS",
+       "band": "7–8",
+       "grammar": "luôn có the",
+       "ex": "I love spending weekends in the great outdoors.",
+       "pos": "idm."
+      }
+     ],
+     "note": "in the wild ↔ in captivity (bị nuôi nhốt) · the great outdoors = thiên nhiên ngoài trời nói chung, không chỉ cho con vật"
+    },
+    {
+     "mean": "cực kỳ thú vị, cuốn hút",
+     "cat": "Wild animals I love · Động vật hoang dã em thích",
+     "items": [
+      {
+       "w": "fascinating",
+       "type": "Vocab",
+       "ipa": "/ˈfæsəˌneɪɾɪŋ/",
+       "stress": "FAS-ci-nat-ing",
+       "band": "5.5–6.5",
+       "grammar": "người: be fascinated by + N",
+       "ex": "Sharks are fascinating animals.",
+       "pos": "adj."
+      },
+      {
+       "w": "captivating",
+       "type": "Vocab",
+       "ipa": "/ˈkæptəˌveɪɾɪŋ/",
+       "stress": "CAP-ti-vat-ing",
+       "band": "7–8",
+       "grammar": "a captivating documentary",
+       "ex": "The documentary about whales was captivating.",
+       "pos": "verb"
+      },
+      {
+       "w": "catch my eye",
+       "type": "Idiom",
+       "ipa": "/ˌkætʃ maɪ ˈaɪ/",
+       "stress": "catch my EYE",
+       "band": "5.5–6.5",
+       "grammar": "QK caught",
+       "ex": "A tiny red bird caught my eye.",
+       "pos": "idm."
+      }
+     ],
+     "note": "fascinating = vật / việc (người: be fascinated by) · captivating = trang trọng hơn · catch my eye = vừa nhìn đã chú ý"
+    },
+    {
+     "mean": "đáng yêu",
+     "cat": "Wild animals I love · Động vật hoang dã em thích",
+     "items": [
+      {
+       "w": "adorable",
+       "type": "Vocab",
+       "ipa": "/əˈdɔrəbəl/",
+       "stress": "a-DOR-a-ble",
+       "band": "5.5–6.5",
+       "grammar": "absolutely adorable",
+       "ex": "My neighbor's puppy is absolutely adorable.",
+       "pos": "adj."
+      },
+      {
+       "w": "lovable",
+       "type": "Vocab",
+       "ipa": "/ˈlʌvəbəl/",
+       "stress": "LOV-a-ble",
+       "band": "5.5–6.5",
+       "grammar": "a lovable pet",
+       "ex": "Our old dog was lazy but lovable.",
+       "pos": "adj."
+      },
+      {
+       "w": "cute",
+       "type": "Vocab",
+       "ipa": "/kjut/",
+       "stress": "CUTE",
+       "band": "3–3.5",
+       "grammar": "really cute",
+       "ex": "The baby monkey was so cute.",
+       "pos": "adj."
+      }
+     ],
+     "note": "adorable = mạnh hơn cute · lovable = dễ thương, dễ mến (tính cách) · cute = thông dụng, thân mật"
+    },
+    {
+     "mean": "đẹp ngoạn mục",
+     "cat": "Wild animals I love · Động vật hoang dã em thích",
+     "items": [
+      {
+       "w": "breathtaking",
+       "type": "Vocab",
+       "ipa": "/ˈbrɛθˌteɪkɪŋ/",
+       "stress": "BREATH-tak-ing",
+       "band": "7–8",
+       "grammar": "a breathtaking view",
+       "ex": "The view from the national park was breathtaking.",
+       "pos": "verb"
+      },
+      {
+       "w": "stunning",
+       "type": "Vocab",
+       "ipa": "/ˈstʌnɪŋ/",
+       "stress": "STUN-ning",
+       "band": "5.5–6.5",
+       "grammar": "a stunning view",
+       "ex": "The hill gave us a stunning view of the forest.",
+       "pos": "adj."
+      },
+      {
+       "w": "take my breath away",
+       "type": "Idiom",
+       "ipa": "/ˌteɪk maɪ ˈbrɛθ əˌweɪ/",
+       "stress": "take my BREATH_a-way",
+       "band": "7–8",
+       "grammar": "QK took",
+       "ex": "The waterfall took my breath away.",
+       "pos": "idm."
+      }
+     ],
+     "note": "breathtaking = cảnh rất rộng, đẹp · stunning = đẹp tuyệt (thông dụng) · take my breath away = idiom, đẹp đến nghẹt thở"
+    },
+    {
+     "mean": "mê mãi không chán",
+     "cat": "Wild animals I love · Động vật hoang dã em thích",
+     "items": [
+      {
+       "w": "can't get enough of",
+       "type": "Idiom",
+       "ipa": "/ˌkænt ɡɛt ɪˈnʌf əv/",
+       "stress": "can't get e-NOUGH_of",
+       "band": "7–8",
+       "grammar": "+ N / V-ing; can't đọc /kænt/",
+       "ex": "I can't get enough of nature documentaries.",
+       "pos": "idm."
+      },
+      {
+       "w": "be into",
+       "type": "Phrasal verb",
+       "ipa": "/bi ˈɪntu/",
+       "stress": "be IN-to",
+       "band": "5.5–6.5",
+       "grammar": "be into + N / V-ing",
+       "ex": "I'm really into marine biology.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "adore",
+       "type": "Vocab",
+       "ipa": "/əˈdɔr/",
+       "stress": "a-DORE",
+       "band": "5.5–6.5",
+       "grammar": "adore + N / V-ing",
+       "ex": "My little sister adores dolphins.",
+       "pos": "verb"
+      }
+     ],
+     "note": "can't get enough of = idiom, mạnh nhất · be into = thân mật · adore = rất yêu"
+    },
+    {
+     "mean": "người yêu động vật",
+     "cat": "Wild animals I love · Động vật hoang dã em thích",
+     "items": [
+      {
+       "w": "an animal lover",
+       "type": "Collocation",
+       "ipa": "/ən ˈænəməl ˌlʌvɚ/",
+       "stress": "an AN-i-mal lov-er",
+       "band": "4–5",
+       "grammar": "a real animal lover",
+       "ex": "As an animal lover, I hate seeing dogs in small cages.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "animal rights",
+       "type": "Collocation",
+       "ipa": "/ˈænəməl ˌraɪts/",
+       "stress": "AN-i-mal rights",
+       "band": "5.5–6.5",
+       "grammar": "luôn số nhiều",
+       "ex": "She cares a lot about animal rights.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "an animal lover = người · animal rights = quyền động vật (luôn số nhiều)"
+    },
+    {
+     "mean": "đến thật gần",
+     "cat": "Wild animals I love · Động vật hoang dã em thích",
+     "items": [
+      {
+       "w": "get up close to",
+       "type": "Phrasal verb",
+       "ipa": "/ˌɡɛt ʌp ˈkloʊs tu/",
+       "stress": "get_up CLOSE to",
+       "band": "7–8",
+       "grammar": "close đọc /s/; QK got",
+       "ex": "At the sanctuary, we got up close to the elephants.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "come across",
+       "type": "Phrasal verb",
+       "ipa": "/ˌkʌm əˈkrɔs/",
+       "stress": "come_a-CROSS",
+       "band": "5.5–6.5",
+       "grammar": "come across + N; QK came",
+       "ex": "We came across a monkey on the trail.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "spot",
+       "type": "Vocab",
+       "ipa": "/spɑt/",
+       "stress": "SPOT",
+       "band": "5.5–6.5",
+       "grammar": "QK spotted /ɪd/",
+       "ex": "I spotted a turtle near the boat.",
+       "pos": "verb"
+      }
+     ],
+     "note": "get up close to = chủ động lại gần · come across = tình cờ gặp · spot = nhìn thấy (khó thấy)"
+    },
+    {
+     "mean": "gã khổng lồ hiền lành",
+     "cat": "Wild animals I love · Động vật hoang dã em thích",
+     "items": [
+      {
+       "w": "a gentle giant",
+       "type": "Idiom",
+       "ipa": "/ə ˌdʒɛntəl ˈdʒaɪənt/",
+       "stress": "a gen-tle GI-ant",
+       "band": "7–8",
+       "grammar": "đếm được",
+       "ex": "Elephants are gentle giants.",
+       "pos": "idm."
+      },
+      {
+       "w": "enormous",
+       "type": "Vocab",
+       "ipa": "/ɪˈnɔrməs/",
+       "stress": "e-NOR-mous",
+       "band": "5.5–6.5",
+       "grammar": "an enormous animal",
+       "ex": "Blue whales are enormous.",
+       "pos": "adj."
+      },
+      {
+       "w": "massive",
+       "type": "Vocab",
+       "ipa": "/ˈmæsɪv/",
+       "stress": "MAS-sive",
+       "band": "5.5–6.5",
+       "grammar": "thân mật hơn enormous",
+       "ex": "The crocodile had a massive head.",
+       "pos": "adj."
+      }
+     ],
+     "note": "a gentle giant = idiom cho con vật to mà hiền · enormous / massive = rất to"
+    },
+    {
+     "mean": "thú săn mồi",
+     "cat": "Animal bodies & teeth · Cơ thể và răng động vật",
+     "items": [
+      {
+       "w": "a predator",
+       "type": "Vocab",
+       "ipa": "/ə ˈprɛdəɾɚ/",
+       "stress": "a PRED-a-tor",
+       "band": "5.5–6.5",
+       "grammar": "a top predator",
+       "ex": "The shark is a top predator in the ocean.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "a deadly predator",
+       "type": "Collocation",
+       "ipa": "/ə ˌdɛdli ˈprɛdəɾɚ/",
+       "stress": "a dead-ly PRED-a-tor",
+       "band": "7–8",
+       "grammar": "đếm được",
+       "ex": "The great white shark is a deadly predator.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "hunt for",
+       "type": "Phrasal verb",
+       "ipa": "/ˈhʌnt fɚ/",
+       "stress": "HUNT for",
+       "band": "5.5–6.5",
+       "grammar": "hunt for + N",
+       "ex": "Owls hunt for mice at night.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "a predator = con đi săn · a deadly predator = rất nguy hiểm · prey = con bị săn (thường không thêm -s)"
+    },
+    {
+     "mean": "con mồi",
+     "cat": "Animal bodies & teeth · Cơ thể và răng động vật",
+     "items": [
+      {
+       "w": "prey",
+       "type": "Vocab",
+       "ipa": "/preɪ/",
+       "stress": "PREY",
+       "band": "5.5–6.5",
+       "grammar": "thường không thêm -s",
+       "ex": "Small fish are easy prey for sharks.",
+       "pos": "noun"
+      },
+      {
+       "w": "feed on",
+       "type": "Phrasal verb",
+       "ipa": "/ˈfid ɑn/",
+       "stress": "FEED on",
+       "band": "5.5–6.5",
+       "grammar": "feed on + N",
+       "ex": "Sea turtles feed on jellyfish.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "prey không đếm được (easy prey) · feed on = ăn (thức ăn chính của con vật)"
+    },
+    {
+     "mean": "động vật có vú",
+     "cat": "Animal bodies & teeth · Cơ thể và răng động vật",
+     "items": [
+      {
+       "w": "a mammal",
+       "type": "Vocab",
+       "ipa": "/ə ˈmæməl/",
+       "stress": "a MAM-mal",
+       "band": "5.5–6.5",
+       "grammar": "đếm được",
+       "ex": "Dolphins are mammals, not fish.",
+       "pos": "adj. phr."
+      }
+     ],
+     "note": "a mammal = đẻ con, nuôi bằng sữa (cá heo cũng là mammal)"
+    },
+    {
+     "mean": "loài bò sát",
+     "cat": "Animal bodies & teeth · Cơ thể và răng động vật",
+     "items": [
+      {
+       "w": "a reptile",
+       "type": "Vocab",
+       "ipa": "/ə ˈrɛpˌtaɪl/",
+       "stress": "a REP-tile",
+       "band": "5.5–6.5",
+       "grammar": "đếm được",
+       "ex": "Crocodiles are the largest reptiles alive today.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "a reptile = da có vảy, máu lạnh (cá sấu, rắn, rùa)"
+    },
+    {
+     "mean": "động vật ăn cỏ",
+     "cat": "Animal bodies & teeth · Cơ thể và răng động vật",
+     "items": [
+      {
+       "w": "a herbivore",
+       "type": "Vocab",
+       "ipa": "/ə ˈhɝbəˌvɔr/",
+       "stress": "a HER-bi-vore",
+       "band": "7–8",
+       "grammar": "số nhiều herbivores",
+       "ex": "Gorillas are herbivores: they eat leaves and fruit.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "a herbivore ↔ a carnivore (ăn thịt): không gộp vì ngược nghĩa"
+    },
+    {
+     "mean": "động vật ăn thịt",
+     "cat": "Animal bodies & teeth · Cơ thể và răng động vật",
+     "items": [
+      {
+       "w": "a carnivore",
+       "type": "Vocab",
+       "ipa": "/ə ˈkɑrnəˌvɔr/",
+       "stress": "a CAR-ni-vore",
+       "band": "7–8",
+       "grammar": "số nhiều carnivores",
+       "ex": "Lions and tigers are carnivores.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "a carnivore ↔ a herbivore · tính từ: carnivorous"
+    },
+    {
+     "mean": "ngà (voi)",
+     "cat": "Animal bodies & teeth · Cơ thể và răng động vật",
+     "items": [
+      {
+       "w": "a tusk",
+       "type": "Vocab",
+       "ipa": "/ə ˈtʌsk/",
+       "stress": "a TUSK",
+       "band": "5.5–6.5",
+       "grammar": "thường số nhiều tusks",
+       "ex": "An elephant's tusks are actually very long teeth.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "a horn",
+       "type": "Vocab",
+       "ipa": "/ə ˈhɔrn/",
+       "stress": "a HORN",
+       "band": "4–5",
+       "grammar": "đếm được",
+       "ex": "People kill rhinos for their horns.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "a tusk = răng cửa dài mọc ra ngoài · a horn = sừng (tê giác), không phải răng"
+    },
+    {
+     "mean": "hàm",
+     "cat": "Animal bodies & teeth · Cơ thể và răng động vật",
+     "items": [
+      {
+       "w": "a jaw",
+       "type": "Vocab",
+       "ipa": "/ə ˈdʒɔ/",
+       "stress": "a JAW",
+       "band": "5.5–6.5",
+       "grammar": "upper / lower jaw",
+       "ex": "A crocodile has very powerful jaws.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "a jaw = xương hàm · bite force = lực cắn của hàm"
+    },
+    {
+     "mean": "lực cắn",
+     "cat": "Animal bodies & teeth · Cơ thể và răng động vật",
+     "items": [
+      {
+       "w": "bite force",
+       "type": "Collocation",
+       "ipa": "/ˈbaɪt ˌfɔrs/",
+       "stress": "BITE force",
+       "band": "7–8",
+       "grammar": "không đếm được",
+       "ex": "A crocodile's bite force can crush bones.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "a powerful bite",
+       "type": "Collocation",
+       "ipa": "/ə ˌpaʊɚfəl ˈbaɪt/",
+       "stress": "a pow-er-ful BITE",
+       "band": "5.5–6.5",
+       "grammar": "đếm được",
+       "ex": "Saltwater crocodiles have a powerful bite.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "bite force không đếm được · a powerful bite = cách nói thường"
+    },
+    {
+     "mean": "có độc",
+     "cat": "Animal bodies & teeth · Cơ thể và răng động vật",
+     "items": [
+      {
+       "w": "poisonous",
+       "type": "Vocab",
+       "ipa": "/ˈpɔɪzənəs/",
+       "stress": "POI-son-ous",
+       "band": "5.5–6.5",
+       "grammar": "a poisonous snake",
+       "ex": "Some jellyfish are very poisonous.",
+       "pos": "adj."
+      },
+      {
+       "w": "venomous",
+       "type": "Vocab",
+       "ipa": "/ˈvɛnəməs/",
+       "stress": "VEN-om-ous",
+       "band": "7–8",
+       "grammar": "a venomous snake",
+       "ex": "The king cobra is a venomous snake.",
+       "pos": "adj."
+      },
+      {
+       "w": "deadly",
+       "type": "Vocab",
+       "ipa": "/ˈdɛdli/",
+       "stress": "DEAD-ly",
+       "band": "5.5–6.5",
+       "grammar": "a deadly sting",
+       "ex": "A box jellyfish sting can be deadly.",
+       "pos": "adj."
+      }
+     ],
+     "note": "poisonous = độc khi ăn / chạm · venomous = độc qua vết cắn, chích · deadly = gây chết người"
+    },
+    {
+     "mean": "móng vuốt",
+     "cat": "Animal bodies & teeth · Cơ thể và răng động vật",
+     "items": [
+      {
+       "w": "a claw",
+       "type": "Vocab",
+       "ipa": "/ə ˈklɔ/",
+       "stress": "a CLAW",
+       "band": "5.5–6.5",
+       "grammar": "sharp claws",
+       "ex": "Eagles catch fish with their sharp claws.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "a claw = vuốt (chim, mèo, cua) · razor-sharp = sắc như dao cạo"
+    },
+    {
+     "mean": "sắc như dao cạo",
+     "cat": "Animal bodies & teeth · Cơ thể và răng động vật",
+     "items": [
+      {
+       "w": "razor-sharp",
+       "type": "Vocab",
+       "ipa": "/ˈreɪzɚ ˌʃɑrp/",
+       "stress": "RA-zor-sharp",
+       "band": "7–8",
+       "grammar": "razor-sharp teeth / claws",
+       "ex": "A crocodile has razor-sharp teeth.",
+       "pos": "noun"
+      }
+     ],
+     "note": "razor-sharp đứng trước danh từ (razor-sharp teeth / claws)"
+    },
+    {
+     "mean": "răng cửa",
+     "cat": "Animal bodies & teeth · Cơ thể và răng động vật",
+     "items": [
+      {
+       "w": "incisors",
+       "type": "Vocab",
+       "ipa": "/ɪnˈsaɪzɚz/",
+       "stress": "in-CI-sors",
+       "band": "7–8",
+       "grammar": "thường số nhiều",
+       "ex": "A beaver's incisors never stop growing.",
+       "pos": "noun"
+      },
+      {
+       "w": "front teeth",
+       "type": "Collocation",
+       "ipa": "/ˌfrʌnt ˈtiθ/",
+       "stress": "front TEETH",
+       "band": "4–5",
+       "grammar": "số nhiều",
+       "ex": "Beavers have bright orange front teeth.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "incisors = răng cửa (cắn) · canines = răng nanh (xé) · molars = răng hàm (nghiền): 3 thẻ riêng"
+    },
+    {
+     "mean": "răng nanh",
+     "cat": "Animal bodies & teeth · Cơ thể và răng động vật",
+     "items": [
+      {
+       "w": "canines",
+       "type": "Vocab",
+       "ipa": "/ˈkeɪˌnaɪnz/",
+       "stress": "CA-nines",
+       "band": "7–8",
+       "grammar": "= canine teeth",
+       "ex": "Dogs use their canines to hold food.",
+       "pos": "noun"
+      },
+      {
+       "w": "fangs",
+       "type": "Vocab",
+       "ipa": "/fæŋz/",
+       "stress": "FANGS",
+       "band": "5.5–6.5",
+       "grammar": "thường số nhiều",
+       "ex": "A snake injects venom through its fangs.",
+       "pos": "noun"
+      }
+     ],
+     "note": "canines = canine teeth · fangs = nanh (rắn, chó sói, dài và nhọn)"
+    },
+    {
+     "mean": "răng hàm",
+     "cat": "Animal bodies & teeth · Cơ thể và răng động vật",
+     "items": [
+      {
+       "w": "molars",
+       "type": "Vocab",
+       "ipa": "/ˈmoʊlɚz/",
+       "stress": "MO-lars",
+       "band": "7–8",
+       "grammar": "thường số nhiều",
+       "ex": "Elephants grind grass with their huge molars.",
+       "pos": "noun"
+      },
+      {
+       "w": "wisdom teeth",
+       "type": "Collocation",
+       "ipa": "/ˈwɪzdəm ˌtiθ/",
+       "stress": "WIS-dom teeth",
+       "band": "5.5–6.5",
+       "grammar": "have + wisdom teeth + removed",
+       "ex": "My brother had his wisdom teeth removed.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "molars = răng hàm · wisdom teeth = răng khôn (răng hàm cuối)"
+    },
+    {
+     "mean": "mọc lại",
+     "cat": "Animal bodies & teeth · Cơ thể và răng động vật",
+     "items": [
+      {
+       "w": "regrow",
+       "type": "Vocab",
+       "ipa": "/riˈɡroʊ/",
+       "stress": "re-GROW",
+       "band": "5.5–6.5",
+       "grammar": "QK regrew",
+       "ex": "Sharks can regrow their teeth again and again.",
+       "pos": "verb"
+      },
+      {
+       "w": "grow back",
+       "type": "Phrasal verb",
+       "ipa": "/ˌɡroʊ ˈbæk/",
+       "stress": "grow BACK",
+       "band": "5.5–6.5",
+       "grammar": "không tân ngữ",
+       "ex": "A lizard's tail can grow back.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "replace",
+       "type": "Vocab",
+       "ipa": "/rɪˈpleɪs/",
+       "stress": "re-PLACE",
+       "band": "4–5",
+       "grammar": "replace + N",
+       "ex": "A crocodile can replace each tooth about fifty times.",
+       "pos": "verb"
+      }
+     ],
+     "note": "regrow = trang trọng hơn · grow back = thông dụng (không tân ngữ) · replace = thay bằng cái mới"
+    },
+    {
+     "mean": "gặm",
+     "cat": "Animal bodies & teeth · Cơ thể và răng động vật",
+     "items": [
+      {
+       "w": "gnaw on",
+       "type": "Phrasal verb",
+       "ipa": "/ˈnɔ ɑn/",
+       "stress": "GNAW on",
+       "band": "7–8",
+       "grammar": "g câm; gnaw on + N",
+       "ex": "Puppies love to gnaw on old shoes.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "chew",
+       "type": "Vocab",
+       "ipa": "/tʃu/",
+       "stress": "CHEW",
+       "band": "4–5",
+       "grammar": "chew on + N",
+       "ex": "Cows chew grass for hours.",
+       "pos": "verb"
+      },
+      {
+       "w": "wear down",
+       "type": "Phrasal verb",
+       "ipa": "/ˌwɛr ˈdaʊn/",
+       "stress": "wear DOWN",
+       "band": "7–8",
+       "grammar": "tách được",
+       "ex": "Chewing hard food can wear down your teeth.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "gnaw on = gặm lâu, liên tục (g câm) · chew = nhai · wear down = mài mòn dần"
+    },
+    {
+     "mean": "môi trường sống tự nhiên",
+     "cat": "Where animals live · Nơi động vật sống",
+     "items": [
+      {
+       "w": "a natural habitat",
+       "type": "Collocation",
+       "ipa": "/ə ˈnætʃərəl ˈhæbəˌtæt/",
+       "stress": "a NAT-u-ral HAB-i-tat",
+       "band": "5.5–6.5",
+       "grammar": "đếm được",
+       "ex": "Animals are happier in their natural habitat than in a zoo.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "habitat loss",
+       "type": "Collocation",
+       "ipa": "/ˈhæbəˌtæt ˌlɔs/",
+       "stress": "HAB-i-tat loss",
+       "band": "7–8",
+       "grammar": "không đếm được",
+       "ex": "Habitat loss is the biggest threat to tigers.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "roam around",
+       "type": "Phrasal verb",
+       "ipa": "/ˌroʊm əˈraʊnd/",
+       "stress": "roam_a-ROUND",
+       "band": "7–8",
+       "grammar": "roam around + nơi",
+       "ex": "Elephants roam around the national park.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "a natural habitat = nơi con vật sống tự nhiên · habitat loss = mất môi trường sống"
+    },
+    {
+     "mean": "vườn quốc gia",
+     "cat": "Where animals live · Nơi động vật sống",
+     "items": [
+      {
+       "w": "a national park",
+       "type": "Collocation",
+       "ipa": "/ə ˈnæʃənəl ˈpɑrk/",
+       "stress": "a NA-tion-al PARK",
+       "band": "4–5",
+       "grammar": "tên riêng viết hoa",
+       "ex": "Cat Tien National Park is home to many rare animals.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "a nature reserve",
+       "type": "Collocation",
+       "ipa": "/ə ˈneɪtʃɚ rɪˌzɝv/",
+       "stress": "a NA-ture re-serve",
+       "band": "5.5–6.5",
+       "grammar": "đếm được",
+       "ex": "Can Gio is a famous nature reserve near Saigon.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "a field trip",
+       "type": "Collocation",
+       "ipa": "/ə ˈfild ˌtrɪp/",
+       "stress": "a FIELD trip",
+       "band": "4–5",
+       "grammar": "go on a field trip",
+       "ex": "Our class went on a field trip to the zoo.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "a national park = do nhà nước quản lý · a nature reserve = khu bảo tồn thiên nhiên (cả rừng, biển)"
+    },
+    {
+     "mean": "khu cứu hộ, bảo tồn động vật",
+     "cat": "Where animals live · Nơi động vật sống",
+     "items": [
+      {
+       "w": "a wildlife sanctuary",
+       "type": "Collocation",
+       "ipa": "/ə ˈwaɪldˌlaɪf ˈsæŋktʃuˌɛri/",
+       "stress": "a WILD-life SANC-tu-ar-y",
+       "band": "7–8",
+       "grammar": "đếm được",
+       "ex": "The bears at the wildlife sanctuary were rescued from farms.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "a rescue center",
+       "type": "Collocation",
+       "ipa": "/ə ˈrɛskju ˌsɛntɚ/",
+       "stress": "a RES-cue cen-ter",
+       "band": "5.5–6.5",
+       "grammar": "Anh: centre",
+       "ex": "The bears now live at a rescue center.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "an animal shelter",
+       "type": "Collocation",
+       "ipa": "/ən ˈænəməl ˌʃɛltɚ/",
+       "stress": "an AN-i-mal shel-ter",
+       "band": "5.5–6.5",
+       "grammar": "đếm được",
+       "ex": "We adopted our cat from an animal shelter.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "a wildlife sanctuary = nơi con vật được bảo vệ, sống gần tự nhiên · a rescue center = cứu và chữa con vật bị thương · an animal shelter = trạm cứu hộ chó mèo"
+    },
+    {
+     "mean": "bản địa",
+     "cat": "Where animals live · Nơi động vật sống",
+     "items": [
+      {
+       "w": "native",
+       "type": "Vocab",
+       "ipa": "/ˈneɪɾɪv/",
+       "stress": "NA-tive",
+       "band": "5.5–6.5",
+       "grammar": "native to + nơi",
+       "ex": "This bird is native to Vietnam.",
+       "pos": "adj."
+      }
+     ],
+     "note": "native = vốn sống ở đây (native to + nơi) ↔ invasive = từ nơi khác tới và gây hại"
+    },
+    {
+     "mean": "loài xâm lấn",
+     "cat": "Where animals live · Nơi động vật sống",
+     "items": [
+      {
+       "w": "an invasive species",
+       "type": "Collocation",
+       "ipa": "/ən ɪnˈveɪsɪv ˈspiʃiz/",
+       "stress": "an in-VA-sive SPE-cies",
+       "band": "7–8",
+       "grammar": "đếm được",
+       "ex": "Golden apple snails are an invasive species in Vietnam's rice fields.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "the balance of nature",
+       "type": "Collocation",
+       "ipa": "/ðə ˈbæləns əv ˈneɪtʃɚ/",
+       "stress": "the BAL-ance_of NA-ture",
+       "band": "7–8",
+       "grammar": "luôn có the",
+       "ex": "Invasive species upset the balance of nature.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "an invasive species = đếm được, species số ít = số nhiều · upset the balance of nature = làm mất cân bằng tự nhiên"
+    },
+    {
+     "mean": "chuỗi thức ăn",
+     "cat": "Where animals live · Nơi động vật sống",
+     "items": [
+      {
+       "w": "the food chain",
+       "type": "Collocation",
+       "ipa": "/ðə ˈfud ˌtʃeɪn/",
+       "stress": "the FOOD chain",
+       "band": "5.5–6.5",
+       "grammar": "at the top of the food chain",
+       "ex": "Sharks are at the top of the food chain.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "the food chain = luôn có the · at the top of the food chain = đứng đầu"
+    },
+    {
+     "mean": "sinh sản",
+     "cat": "Where animals live · Nơi động vật sống",
+     "items": [
+      {
+       "w": "breed",
+       "type": "Vocab",
+       "ipa": "/brid/",
+       "stress": "BREED",
+       "band": "5.5–6.5",
+       "grammar": "QK bred",
+       "ex": "Rabbits breed very quickly.",
+       "pos": "verb"
+      },
+      {
+       "w": "lay eggs",
+       "type": "Collocation",
+       "ipa": "/ˌleɪ ˈɛɡz/",
+       "stress": "lay EGGS",
+       "band": "4–5",
+       "grammar": "QK laid",
+       "ex": "Sea turtles lay eggs on the beach at night.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "a breeding program",
+       "type": "Collocation",
+       "ipa": "/ə ˈbridɪŋ ˌproʊɡræm/",
+       "stress": "a BREED-ing pro-gram",
+       "band": "7–8",
+       "grammar": "Anh: programme",
+       "ex": "The zoo has a breeding program for rare deer.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "breed = sinh sản (cả nhân giống) · lay eggs = đẻ trứng · a breeding program = chương trình nhân giống"
+    },
+    {
+     "mean": "theo dõi (lâu dài)",
+     "cat": "Where animals live · Nơi động vật sống",
+     "items": [
+      {
+       "w": "monitor",
+       "type": "Vocab",
+       "ipa": "/ˈmɑnəɾɚ/",
+       "stress": "MON-i-tor",
+       "band": "5.5–6.5",
+       "grammar": "QK monitored /d/",
+       "ex": "Scientists monitor the turtles with small cameras.",
+       "pos": "verb"
+      },
+      {
+       "w": "keep an eye on",
+       "type": "Idiom",
+       "ipa": "/ˌkip ən ˈaɪ ɑn/",
+       "stress": "keep_an EYE_on",
+       "band": "5.5–6.5",
+       "grammar": "keep an eye on + N",
+       "ex": "Rangers keep an eye on the elephants every day.",
+       "pos": "idm."
+      }
+     ],
+     "note": "monitor = theo dõi bằng máy, số liệu · keep an eye on = để mắt tới (thân mật)"
+    },
+    {
+     "mean": "loài có nguy cơ tuyệt chủng",
+     "cat": "Protecting wildlife · Bảo vệ động vật hoang dã",
+     "items": [
+      {
+       "w": "an endangered species",
+       "type": "Collocation",
+       "ipa": "/ən ɪnˈdeɪndʒɚd ˈspiʃiz/",
+       "stress": "an en-DAN-gered SPE-cies",
+       "band": "5.5–6.5",
+       "grammar": "species số ít = số nhiều",
+       "ex": "The Asian elephant is an endangered species.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "at risk of extinction",
+       "type": "Collocation",
+       "ipa": "/æt ˌrɪsk əv ɪkˈstɪŋkʃən/",
+       "stress": "at RISK_of ex-TINC-tion",
+       "band": "7–8",
+       "grammar": "be at risk of + N",
+       "ex": "Many sea turtles are at risk of extinction."
+      },
+      {
+       "w": "become extinct",
+       "type": "Collocation",
+       "ipa": "/bɪˌkʌm ɪkˈstɪŋkt/",
+       "stress": "be-come ex-TINCT",
+       "band": "5.5–6.5",
+       "grammar": "QK became",
+       "ex": "The Javan rhino became extinct in Vietnam in 2010.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "an endangered species = đếm được · at risk of extinction = có nguy cơ · become extinct = đã tuyệt chủng"
+    },
+    {
+     "mean": "bên bờ tuyệt chủng",
+     "cat": "Protecting wildlife · Bảo vệ động vật hoang dã",
+     "items": [
+      {
+       "w": "on the verge of extinction",
+       "type": "Idiom",
+       "ipa": "/ɑn ðə ˈvɝdʒ əv ɪkˈstɪŋkʃən/",
+       "stress": "on the VERGE of ex-TINC-tion",
+       "band": "7–8",
+       "grammar": "be on the verge of + N / V-ing",
+       "ex": "Some kinds of rhinos are on the verge of extinction.",
+       "pos": "idm."
+      },
+      {
+       "w": "die out",
+       "type": "Phrasal verb",
+       "ipa": "/ˌdaɪ ˈaʊt/",
+       "stress": "die_OUT",
+       "band": "5.5–6.5",
+       "grammar": "không tân ngữ",
+       "ex": "Many frogs might die out because of climate change.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "wipe out",
+       "type": "Phrasal verb",
+       "ipa": "/ˌwaɪp ˈaʊt/",
+       "stress": "wipe_OUT",
+       "band": "7–8",
+       "grammar": "tách được",
+       "ex": "Illegal hunting almost wiped out the rhinos.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "on the verge of extinction = rất gần mất hẳn · die out = mất dần · wipe out = bị xóa sổ (thường do con người)"
+    },
+    {
+     "mean": "sự bảo tồn",
+     "cat": "Protecting wildlife · Bảo vệ động vật hoang dã",
+     "items": [
+      {
+       "w": "conservation",
+       "type": "Vocab",
+       "ipa": "/ˌkɑnsɚˈveɪʃən/",
+       "stress": "con-ser-VA-tion",
+       "band": "7–8",
+       "grammar": "không đếm được; wildlife conservation",
+       "ex": "My school runs a project on wildlife conservation.",
+       "pos": "noun"
+      },
+      {
+       "w": "preserve",
+       "type": "Vocab",
+       "ipa": "/prɪˈzɝv/",
+       "stress": "pre-SERVE",
+       "band": "7–8",
+       "grammar": "preserve + N",
+       "ex": "We must preserve the forests for future generations.",
+       "pos": "verb"
+      },
+      {
+       "w": "look after",
+       "type": "Phrasal verb",
+       "ipa": "/ˌlʊk ˈæftɚ/",
+       "stress": "look_AF-ter",
+       "band": "4–5",
+       "grammar": "look after + N",
+       "ex": "Volunteers look after injured turtles.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "conservation = danh từ · conserve / preserve = động từ, trang trọng · look after = chăm sóc (thân mật)"
+    },
+    {
+     "mean": "nạn phá rừng",
+     "cat": "Protecting wildlife · Bảo vệ động vật hoang dã",
+     "items": [
+      {
+       "w": "deforestation",
+       "type": "Vocab",
+       "ipa": "/ˌdiˌfɔrəˈsteɪʃən/",
+       "stress": "de-for-est-A-tion",
+       "band": "7–8",
+       "grammar": "không đếm được",
+       "ex": "Deforestation destroys the homes of many animals.",
+       "pos": "noun"
+      },
+      {
+       "w": "cut down",
+       "type": "Phrasal verb",
+       "ipa": "/ˌkʌt ˈdaʊn/",
+       "stress": "cut DOWN",
+       "band": "4–5",
+       "grammar": "cut down + trees; tách được",
+       "ex": "People cut down forests to build farms.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "deforestation = không đếm được · cut down = chặt (cây)"
+    },
+    {
+     "mean": "biến đổi khí hậu",
+     "cat": "Protecting wildlife · Bảo vệ động vật hoang dã",
+     "items": [
+      {
+       "w": "climate change",
+       "type": "Collocation",
+       "ipa": "/ˈklaɪmət ˌtʃeɪndʒ/",
+       "stress": "CLI-mate change",
+       "band": "5.5–6.5",
+       "grammar": "không có the",
+       "ex": "Climate change is making our summers hotter.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "environmental damage",
+       "type": "Collocation",
+       "ipa": "/ɪnˌvaɪrənˈmɛntəl ˈdæmɪdʒ/",
+       "stress": "en-vi-ron-MEN-tal DAM-age",
+       "band": "7–8",
+       "grammar": "không đếm được",
+       "ex": "Plastic causes serious environmental damage.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "climate change = không có the · environmental damage = thiệt hại môi trường (chung)"
+    },
+    {
+     "mean": "săn bắt trái phép",
+     "cat": "Protecting wildlife · Bảo vệ động vật hoang dã",
+     "items": [
+      {
+       "w": "illegal hunting",
+       "type": "Collocation",
+       "ipa": "/ɪˌliɡəl ˈhʌntɪŋ/",
+       "stress": "il-LE-gal HUNT-ing",
+       "band": "5.5–6.5",
+       "grammar": "không đếm được",
+       "ex": "Illegal hunting has killed many elephants.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "a poacher",
+       "type": "Vocab",
+       "ipa": "/ə ˈpoʊtʃɚ/",
+       "stress": "a POACH-er",
+       "band": "7–8",
+       "grammar": "đếm được",
+       "ex": "Rangers caught two poachers in the forest.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "illegal hunting = không đếm được · a poacher = kẻ săn trộm"
+    },
+    {
+     "mean": "nâng cao nhận thức",
+     "cat": "Protecting wildlife · Bảo vệ động vật hoang dã",
+     "items": [
+      {
+       "w": "raise awareness of",
+       "type": "Collocation",
+       "ipa": "/ˌreɪz əˈwɛrnəs əv/",
+       "stress": "raise a-WARE-ness_of",
+       "band": "7–8",
+       "grammar": "raise awareness of + N",
+       "ex": "The video raised awareness of plastic pollution.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "set up",
+       "type": "Phrasal verb",
+       "ipa": "/ˌsɛt ˈʌp/",
+       "stress": "set_UP",
+       "band": "5.5–6.5",
+       "grammar": "set up + a center / a project",
+       "ex": "They set up a rescue center for bears.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "raise awareness of + N · set up = thành lập (dự án, trung tâm)"
+    },
+    {
+     "mean": "bác sĩ thú y",
+     "cat": "Protecting wildlife · Bảo vệ động vật hoang dã",
+     "items": [
+      {
+       "w": "a vet",
+       "type": "Vocab",
+       "ipa": "/ə ˈvɛt/",
+       "stress": "a VET",
+       "band": "4–5",
+       "grammar": "Mỹ: a veterinarian",
+       "ex": "My cousin wants to become a vet because she loves animals.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "a veterinarian",
+       "type": "Vocab",
+       "ipa": "/ə ˌvɛtərəˈnɛriən/",
+       "stress": "a vet-er-i-NAR-i-an",
+       "band": "5.5–6.5",
+       "grammar": "Mỹ dùng nhiều",
+       "ex": "The veterinarian checked our dog's teeth.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "take in",
+       "type": "Phrasal verb",
+       "ipa": "/ˌteɪk ˈɪn/",
+       "stress": "take_IN",
+       "band": "7–8",
+       "grammar": "take in + an animal; tách được",
+       "ex": "My aunt took in a stray cat last year.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "a vet = thân mật · a veterinarian = Mỹ, trang trọng · take in = nhận nuôi con vật"
+    },
+    {
+     "mean": "tránh xa",
+     "cat": "Protecting wildlife · Bảo vệ động vật hoang dã",
+     "items": [
+      {
+       "w": "keep away from",
+       "type": "Phrasal verb",
+       "ipa": "/ˌkip əˈweɪ frəm/",
+       "stress": "keep_a-WAY from",
+       "band": "5.5–6.5",
+       "grammar": "keep away from + N",
+       "ex": "Keep away from jellyfish on the beach.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "scare away",
+       "type": "Phrasal verb",
+       "ipa": "/ˌskɛr əˈweɪ/",
+       "stress": "scare_a-WAY",
+       "band": "5.5–6.5",
+       "grammar": "scare + N + away",
+       "ex": "Loud tourists scare the birds away.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "keep away from = tránh xa · scare away = làm sợ bỏ chạy"
+    },
+    {
+     "mean": "không nói nên lời",
+     "cat": "Feelings in nature · Cảm xúc khi gần thiên nhiên",
+     "items": [
+      {
+       "w": "speechless",
+       "type": "Vocab",
+       "ipa": "/ˈspitʃləs/",
+       "stress": "SPEECH-less",
+       "band": "5.5–6.5",
+       "grammar": "be left speechless",
+       "ex": "I was speechless when the elephant walked right past us.",
+       "pos": "adj."
+      },
+      {
+       "w": "astonished",
+       "type": "Vocab",
+       "ipa": "/əˈstɑnɪʃt/",
+       "stress": "as-TON-ished",
+       "band": "7–8",
+       "grammar": "-ed đọc /t/",
+       "ex": "I was astonished by how fast the cheetah ran.",
+       "pos": "verb"
+      },
+      {
+       "w": "leave me speechless",
+       "type": "Idiom",
+       "ipa": "/ˌliv mi ˈspitʃləs/",
+       "stress": "leave me SPEECH-less",
+       "band": "7–8",
+       "grammar": "QK left",
+       "ex": "The sunset over the sea left me speechless.",
+       "pos": "idm."
+      }
+     ],
+     "note": "speechless = vì quá bất ngờ, xúc động · astonished = rất ngạc nhiên · leave me speechless = idiom"
+    },
+    {
+     "mean": "đau lòng",
+     "cat": "Feelings in nature · Cảm xúc khi gần thiên nhiên",
+     "items": [
+      {
+       "w": "heartbroken",
+       "type": "Vocab",
+       "ipa": "/ˈhɑrtˌbroʊkən/",
+       "stress": "HEART-bro-ken",
+       "band": "7–8",
+       "grammar": "be heartbroken to + V",
+       "ex": "I was heartbroken to see photos of the burned forest.",
+       "pos": "verb"
+      },
+      {
+       "w": "break my heart",
+       "type": "Idiom",
+       "ipa": "/ˌbreɪk maɪ ˈhɑrt/",
+       "stress": "break my HEART",
+       "band": "5.5–6.5",
+       "grammar": "QK broke",
+       "ex": "It breaks my heart to see animals in small cages.",
+       "pos": "idm."
+      }
+     ],
+     "note": "heartbroken = rất buồn · break my heart = idiom, làm tan nát lòng"
+    },
+    {
+     "mean": "vô cùng xúc động",
+     "cat": "Feelings in nature · Cảm xúc khi gần thiên nhiên",
+     "items": [
+      {
+       "w": "deeply moved",
+       "type": "Collocation",
+       "ipa": "/ˌdipli ˈmuvd/",
+       "stress": "DEEP-ly MOVED",
+       "band": "7–8",
+       "grammar": "be deeply moved by + N",
+       "ex": "I was deeply moved by a documentary about bear rescue.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "touched",
+       "type": "Vocab",
+       "ipa": "/tʌtʃt/",
+       "stress": "TOUCHED",
+       "band": "5.5–6.5",
+       "grammar": "-ed đọc /t/",
+       "ex": "I was touched by the volunteers' kindness.",
+       "pos": "verb"
+      }
+     ],
+     "note": "deeply moved = cảm động sâu sắc · touched = cảm động (nhẹ hơn)"
+    },
+    {
+     "mean": "bị mê hoặc",
+     "cat": "Feelings in nature · Cảm xúc khi gần thiên nhiên",
+     "items": [
+      {
+       "w": "mesmerized",
+       "type": "Vocab",
+       "ipa": "/ˈmɛzməˌraɪzd/",
+       "stress": "MES-mer-ized",
+       "band": "7–8",
+       "grammar": "be mesmerized by + N",
+       "ex": "I was mesmerized by the dolphins jumping near our boat.",
+       "pos": "verb"
+      },
+      {
+       "w": "captivated",
+       "type": "Vocab",
+       "ipa": "/ˈkæptəˌveɪɾɪd/",
+       "stress": "CAP-ti-vat-ed",
+       "band": "7–8",
+       "grammar": "be captivated by + N",
+       "ex": "The children were captivated by the baby elephant.",
+       "pos": "verb"
+      }
+     ],
+     "note": "mesmerized = không rời mắt được (Mỹ -ize) · captivated = bị cuốn hút (gần nghĩa, trang trọng)"
     }
    ]
   }
