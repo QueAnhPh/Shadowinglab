@@ -55,7 +55,7 @@ File này là **nguồn chung** cho mọi project / lịch tự động soạn b
 ## 3. Bài nghe (`type: "gap"`)
 
 - Đề tự viết theo format IELTS thật; không chép audio / script sách. Tốc độ thật: Part 1 130–145 · Part 2 140–150 · Part 3 145–160 · Part 4 150–165 từ/phút.
-- `rows` bọc từ khóa câu hỏi bằng `[[...]]`, ô trống `{n}`. `qs[n]`: `ans` (mọi cách viết), `form` = [dạng từ đúng, dạng gây nhiễu], `why` = **giải thích đáp án theo tư duy** (từ khóa → người nói nói lại bằng từ gì → vì sao loại bẫy), `hint` (tuỳ chọn) = gợi ý hiện dưới ô trước khi nghe, không lộ đáp án.
+- `rows` bọc từ khóa câu hỏi bằng `[[...]]`, ô trống `{n}`. **Table completion:** dòng bắt đầu bằng `|` = 1 hàng bảng (`| cột 1 | cột 2 |`), hàng `|` đầu tiên của khối = tiêu đề cột (mẫu `dt-w20261231-duc-mon`). `qs[n]`: `ans` (mọi cách viết), `form` = [dạng từ đúng, dạng gây nhiễu], `why` = **giải thích đáp án theo tư duy** (từ khóa → người nói nói lại bằng từ gì → vì sao loại bẫy), `hint` (tuỳ chọn) = gợi ý hiện dưới ô trước khi nghe, không lộ đáp án.
 - `transcript`: mỗi lượt `{"sp", "t", "at": giây bắt đầu trong audio, "q": số câu}`; trong `t` khúc đáp án `**...**`, từ khóa / paraphrase / từ báo đổi ý `[[...]]`. Sau khi nộp web chạy transcript theo audio (dòng đang nói sáng lên, nhãn Câu N, bấm dòng để nghe lại) + nghe lại 0.75×.
 - `strategy` dạy **linear thinking**: câu hỏi theo thứ tự audio, bám từ khóa câu kế tiếp, lỡ câu nào thì bỏ đi tiếp.
 - `slowFirst: true` (tuỳ chọn) = cho nghe chậm 0.75× 1 lần để làm quen trước lượt làm thật.
@@ -106,4 +106,5 @@ File này là **nguồn chung** cho mọi project / lịch tự động soạn b
 | 7/11/2026 | Flashcard theo topic Speaking của tuần dạy; gói tuần gắn `deck` của topic đó · gộp lại `va1` theo nhóm (`decks/va1.txt`) |
 | 7/11/2026 | Part 1 thêm F (Feeling), Part 2 `star`, `guide`; bài nghe `hint`, `why`, `at` / `q` (transcript chạy), `slowFirst`; `opensAt` |
 | 23/12/2026 | Crossword slide 3 mọi lớp: mỗi buổi 1 artifact riêng, không đè link cũ (mục 6); đã đổi link PPT Đức Buổi 7–9, Vân Anh Buổi 6–8 |
+| 30/12/2026 | Bài nghe `type: "gap"` hiện bảng thật cho table completion: `rows` dạng `| … |` (mục 3) |
 | 23/12/2026 | Part 2: bỏ khung 🧭, ghi chú mẫu, ô S/T/A/R/F; thay bằng `vocab` (từ đã học, lấy từ flashcard) + `tense` (ô điền thì); HS tự nghĩ trên giấy |
