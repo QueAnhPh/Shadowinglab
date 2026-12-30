@@ -809,6 +809,33 @@
     "va-w20261226-thu",
     "va-w20261226-fri"
    ]
+  },
+  {
+   "id": "hw-dt-w20261231-duc-s",
+   "skill": "Speaking",
+   "session": 11,
+   "title": "Bài tập tuần · Speaking",
+   "deadline": "2027-01-07",
+   "deadlineAt": "15:30",
+   "note": "Thứ Năm: chỉ ôn flashcard Relationships + 🎮 game (không nộp) · Thứ Sáu: 1 cue card Part 2 (1' tự ghi ý trên giấy → nói 1'30–2') + 1 câu Part 1 · Thứ Bảy: Shadowing bài mẫu Part 2 (My mentor helped me) (mở khi giáo viên đăng), shadow 3 lần → nói trọn cue card Thứ Sáu (1'30–2', nhìn giấy ghi ý của em) + 1 câu Part 1.",
+   "lessons": [
+    "dt-w20261231-duc-fri",
+    "dt-w20261231-duc-sat"
+   ]
+  },
+  {
+   "id": "hw-dt-w20261231-duc-l",
+   "skill": "Listening",
+   "session": 11,
+   "title": "Bài tập tuần · Listening",
+   "deadline": "2027-01-07",
+   "deadlineAt": "15:30",
+   "note": "Thứ Hai, Thứ Ba: nghe Part 1 table completion (5 câu/ngày) · Thứ Tư: nghe Part 2 table completion (7 câu). Nghe 1 lần như thi thật.",
+   "lessons": [
+    "dt-w20261231-duc-mon",
+    "dt-w20261231-duc-tue",
+    "dt-w20261231-duc-wed"
+   ]
   }
  ],
  "lessons": [
@@ -19619,6 +19646,931 @@
     }
    ],
    "audio": "media/va-w20261226-fri.mp3"
+  },
+  {
+   "id": "dt-w20261231-duc-thu",
+   "session": 11,
+   "topic": "Relationships",
+   "deck": "dt11",
+   "for": [
+    "duc"
+   ],
+   "opens": "2026-12-31",
+   "opensAt": "17:00",
+   "type": "deck",
+   "skill": "Speaking",
+   "title": "Ôn flashcard · Relationships",
+   "subtitle": "Ôn từ vựng vừa học trên lớp: 🃏 học thẻ → 🎮 game đồng nghĩa → 🧩 crossword"
+  },
+  {
+   "id": "dt-w20261231-duc-fri",
+   "session": 11,
+   "topic": "Relationships",
+   "deck": "dt11",
+   "for": [
+    "duc"
+   ],
+   "opens": "2027-01-01",
+   "type": "speak",
+   "skill": "Speaking",
+   "title": "Part 2 · An old friend + Part 1 · People you work with",
+   "subtitle": "Cue card: 1' tự ghi ý trên giấy → nói 1'30–2' → nộp · thêm 1 câu Part 1",
+   "sentences": [
+    {
+     "free": true,
+     "part": "Part 2",
+     "label": "Part 2 · Cue card",
+     "q": "Describe a friend you have known for a long time.",
+     "cue": [
+      "who this friend is",
+      "how and when you met",
+      "what you usually do together"
+     ],
+     "explain": "explain why you are still friends",
+     "hint": "a close friend, have a lot in common, trust, be there for, get together, lose touch",
+     "vocab": [
+      "a close friend = bạn thân",
+      "have a lot in common",
+      "share the same interests = cùng sở thích",
+      "be on the same wavelength = hiểu ý nhau",
+      "bond with",
+      "trust",
+      "count on = trông cậy, nhờ được",
+      "be there for sb",
+      "open up",
+      "a shoulder to cry on",
+      "get together",
+      "lose touch",
+      "drift apart",
+      "fall out",
+      "make up"
+     ],
+     "tense": {
+      "ans": [
+       "present"
+      ],
+      "also": [
+       "past",
+       "perfect"
+      ],
+      "why": "<i>who this friend <b>is</b> · what you <b>usually do</b> together · why you <b>are</b> still friends</i> → thói quen, sự thật hiện tại → <b>hiện tại đơn</b> + trạng từ tần suất (<i>We usually…, once a month</i>). Gợi ý <i>how and when you <b>met</b></i> là chuyện đã qua → quá khứ đơn (<i>We met in grade ten.</i>); <i>have known … for a long time</i> → được dùng hiện tại hoàn thành (<i>I've known him for ten years.</i>)."
+     }
+    },
+    {
+     "free": true,
+     "part": "Part 1",
+     "label": "Part 1 · Work or studies",
+     "q": "Do you get along well with the people you study or work with?",
+     "hint": "get on well with, team player, peer, build rapport, work as a team",
+     "demo": {
+      "q": "Do you get along well with your neighbors?",
+      "notes": {
+       "A": "yes · most of them",
+       "R": "friendly · say hello every day",
+       "E": "old man next door · fixed my bike",
+       "F": "safe · at home"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "dt-w20261231-duc-sat",
+   "session": 11,
+   "topic": "Relationships",
+   "deck": "dt11",
+   "for": [
+    "duc"
+   ],
+   "opens": "2027-01-02",
+   "type": "speak",
+   "skill": "Speaking",
+   "title": "Part 2 · An old friend (nói trọn) + Part 1 · Close friends",
+   "subtitle": "Shadowing trước → nói trọn cue card Thứ Sáu 1'30–2' (nhìn giấy ghi ý của em) → 1 câu Part 1",
+   "sentences": [
+    {
+     "free": true,
+     "part": "Part 2",
+     "label": "Part 2 · Cue card · nói trọn (lần 2)",
+     "q": "Describe a friend you have known for a long time.",
+     "cue": [
+      "who this friend is",
+      "how and when you met",
+      "what you usually do together"
+     ],
+     "explain": "explain why you are still friends",
+     "hint": "a close friend, have a lot in common, trust, be there for, get together, lose touch",
+     "vocab": [
+      "a close friend = bạn thân",
+      "have a lot in common",
+      "share the same interests = cùng sở thích",
+      "be on the same wavelength = hiểu ý nhau",
+      "bond with",
+      "trust",
+      "count on = trông cậy, nhờ được",
+      "be there for sb",
+      "open up",
+      "a shoulder to cry on",
+      "get together",
+      "lose touch",
+      "drift apart",
+      "fall out",
+      "make up"
+     ],
+     "tense": {
+      "ans": [
+       "present"
+      ],
+      "also": [
+       "past",
+       "perfect"
+      ],
+      "why": "<i>who this friend <b>is</b> · what you <b>usually do</b> together · why you <b>are</b> still friends</i> → thói quen, sự thật hiện tại → <b>hiện tại đơn</b> + trạng từ tần suất (<i>We usually…, once a month</i>). Gợi ý <i>how and when you <b>met</b></i> là chuyện đã qua → quá khứ đơn (<i>We met in grade ten.</i>); <i>have known … for a long time</i> → được dùng hiện tại hoàn thành (<i>I've known him for ten years.</i>)."
+     }
+    },
+    {
+     "free": true,
+     "part": "Part 1",
+     "label": "Part 1 · Friends",
+     "q": "Do you prefer having a lot of friends or just a few close friends?",
+     "hint": "a close friend, trust, count on, have a lot in common",
+     "demo": {
+      "q": "Do you prefer big parties or small dinners with friends?",
+      "notes": {
+       "A": "small dinners",
+       "R": "can talk · not too noisy",
+       "E": "hotpot · three roommates · last weekend",
+       "F": "relaxed · close"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "dt-w20261231-duc-mon",
+   "session": 11,
+   "topic": "Relationships",
+   "deck": "dt11",
+   "for": [
+    "duc"
+   ],
+   "opens": "2027-01-04",
+   "title": "Nghe Part 1 · Planning a farewell party (câu 1–5)",
+   "subtitle": "Table completion · 5 câu · 30 giây đọc đề → nghe 1 lần như thi thật → xem 🔑 từ khóa + giải thích",
+   "prep": 30,
+   "type": "gap",
+   "skill": "Listening",
+   "part": "Part 1",
+   "audio": "media/dt-w20261231-l1a.mp3",
+   "instructions": "Complete the table below. Write ONE WORD AND/OR A NUMBER for each answer.",
+   "heading": "Fun Zone Activity Center (Questions 1–5)",
+   "rows": [
+    "## Fun Zone Activity Center · Group activities",
+    "| [[Activity]] | [[Length]] | [[Price]] per person ([[Thursday]]) | [[Notes]] |",
+    "| Bowling | 2 hours | ${1} | [[free]] {2} · drinks not included |",
+    "| Escape room | {3} minutes | $18 | [[up to]] {4} players per room |",
+    "| Karaoke | 3 hours | $12 | private room + [[free]] {5} |"
+   ],
+   "transcript": [
+    {
+     "sp": "Amy",
+     "t": "Good afternoon, Fun Zone Activity Center. This is Amy. How can I help you?",
+     "at": 18.79
+    },
+    {
+     "sp": "Daniel",
+     "t": "Hi. I'm doing an internship at a marketing company, and our mentor is leaving next month. So the interns want to have a farewell party for her. I'd like to know about your group activities.",
+     "at": 26.17
+    },
+    {
+     "sp": "Amy",
+     "t": "Sure. We have three activities for groups: [[bowling]], an [[escape room]] and [[karaoke]].",
+     "at": 40.02
+    },
+    {
+     "sp": "Daniel",
+     "t": "Great. [[How much]] is bowling?",
+     "at": 46.86,
+     "q": 1
+    },
+    {
+     "sp": "Amy",
+     "t": "Bowling is for two hours. [[At the weekend, it's twenty dollars per person]]. [[But]] what day is your party?",
+     "at": 50.62,
+     "q": 1
+    },
+    {
+     "sp": "Daniel",
+     "t": "It's on a [[Thursday]] evening.",
+     "at": 59.0,
+     "q": 1
+    },
+    {
+     "sp": "Amy",
+     "t": "Then it's only **fifteen dollars** [[per person]].",
+     "at": 61.63,
+     "q": 1
+    },
+    {
+     "sp": "Daniel",
+     "t": "**Fifteen dollars.** That's good. Do we have to pay for [[drinks]]?",
+     "at": 65.36,
+     "q": 2
+    },
+    {
+     "sp": "Amy",
+     "t": "[[I'm afraid drinks aren't included]]. [[But]] the **shoes** are [[free]], so you don't need to bring your own.",
+     "at": 71.47,
+     "q": 2
+    },
+    {
+     "sp": "Daniel",
+     "t": "OK, [[free]] **shoes**. And what about the escape room?",
+     "at": 78.19,
+     "q": 2
+    },
+    {
+     "sp": "Amy",
+     "t": "It's eighteen dollars per person. [[A lot of people think the game only takes half an hour]], [[but in fact]], you have **sixty minutes** to get out.",
+     "at": 82.75,
+     "q": 3
+    },
+    {
+     "sp": "Daniel",
+     "t": "**Sixty minutes.** [[How many people]] can play in one room?",
+     "at": 91.83,
+     "q": 4
+    },
+    {
+     "sp": "Amy",
+     "t": "[[Each room is for six people]]. [[Oh, sorry, I'm wrong]]. We made the rooms bigger last year, so [[now]] it's [[up to]] **eight** players.",
+     "at": 96.72,
+     "q": 4
+    },
+    {
+     "sp": "Daniel",
+     "t": "**Eight.** OK. And the karaoke?",
+     "at": 106.01,
+     "q": 4
+    },
+    {
+     "sp": "Amy",
+     "t": "Karaoke is twelve dollars per person for three hours, and you get a [[private room]]. [[Dinner isn't included]], [[but]] there are [[free]] **snacks** in every room.",
+     "at": 111.22,
+     "q": 5
+    }
+   ],
+   "sentences": [
+    {
+     "label": "Câu 1"
+    },
+    {
+     "label": "Câu 2"
+    },
+    {
+     "label": "Câu 3"
+    },
+    {
+     "label": "Câu 4"
+    },
+    {
+     "label": "Câu 5"
+    }
+   ],
+   "strategy": [
+    "<b>Đọc tiêu đề cột trước (30 giây):</b> bảng có cột nào (<i>Activity · Length · Price · Notes</i>) → đoán loại từ từng ô: <i>$___</i> → số tiền · <i>___ minutes</i> → số · <i>free ___</i> → danh từ · <i>Name</i> → họ có đánh vần.",
+    "<b>Đi theo hàng, trái → phải:</b> người nói đi lần lượt từng hàng (bowling → escape room → karaoke). Mắt ở ô đang nghe + từ khóa ô kế tiếp; nghe tới hàng sau mà chưa có đáp án → bỏ, đi tiếp.",
+    "<b>Bắt số bị sửa và bẫy đổi ý:</b> <i>At the weekend … But · A lot of people think … but in fact · sorry, I'm wrong … now · Oh no, wait … I mean · Most groups … But · We don't … But</i> → thông tin sau mới là đáp án.",
+    "<b>Chính tả:</b> tên đánh vần đếm đủ chữ (<i>double-you</i> = W), viết hoa chữ đầu; đề có sẵn <b>$</b>, <b>minutes</b> thì không viết lại. Nộp xong đọc 🔑 từ khóa ⇄ synonym, rồi nghe lại theo transcript chạy."
+   ],
+   "qs": {
+    "1": {
+     "ans": [
+      "15",
+      "15.00",
+      "fifteen"
+     ],
+     "form": [
+      "Số (tiền)",
+      "Chữ"
+     ],
+     "kw": [
+      [
+       "Price per person (Thursday)",
+       "N",
+       "what day is your party · Thursday evening"
+      ]
+     ],
+     "why": [
+      "Cột <b>Price</b>, ô có sẵn <b>$</b> → nghe <b>số tiền</b>; tiêu đề cột ghi <i>Thursday</i>.",
+      "[[At the weekend, it's twenty dollars]] → giá cuối tuần, không đúng ngày → bẫy.",
+      "Tiệc vào [[Thursday]] → only **fifteen dollars** → 15."
+     ]
+    },
+    "2": {
+     "ans": [
+      "shoes",
+      "shoe"
+     ],
+     "form": [
+      "Danh từ (số nhiều)",
+      "Tính từ"
+     ],
+     "kw": [
+      [
+       "free",
+       "Adj",
+       "the shoes are free · you don't need to bring your own"
+      ]
+     ],
+     "why": [
+      "<i>free ___</i> → cần <b>danh từ</b> chỉ thứ được miễn phí.",
+      "[[I'm afraid drinks aren't included]] → đồ uống không miễn phí → loại (bẫy nhắc rồi phủ định).",
+      "[[But]] the **shoes** are [[free]] → shoes."
+     ]
+    },
+    "3": {
+     "ans": [
+      "60",
+      "sixty"
+     ],
+     "form": [
+      "Số",
+      "Chữ"
+     ],
+     "kw": [
+      [
+       "Length … minutes",
+       "N",
+       "you have sixty minutes to get out"
+      ]
+     ],
+     "why": [
+      "Cột <b>Length</b>, ô <i>___ minutes</i> → nghe <b>số phút</b>.",
+      "[[A lot of people think … half an hour]] → bẫy \"nhiều người nghĩ\".",
+      "[[but in fact]] → **sixty minutes** → 60."
+     ]
+    },
+    "4": {
+     "ans": [
+      "8",
+      "eight"
+     ],
+     "form": [
+      "Số",
+      "Chữ"
+     ],
+     "kw": [
+      [
+       "up to … players per room",
+       "N",
+       "How many people can play in one room"
+      ]
+     ],
+     "why": [
+      "<i>up to ___ players</i> → nghe <b>số người tối đa</b>.",
+      "[[Each room is for six people]] → [[Oh, sorry, I'm wrong]] → đổi ý.",
+      "[[now]] it's [[up to]] **eight** players → 8."
+     ]
+    },
+    "5": {
+     "ans": [
+      "snacks",
+      "snack"
+     ],
+     "form": [
+      "Danh từ (số nhiều)",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "free",
+       "Adj",
+       "there are free snacks in every room"
+      ]
+     ],
+     "why": [
+      "Hàng Karaoke, <i>private room + free ___</i> → cần <b>danh từ</b>.",
+      "[[Dinner isn't included]] → bữa tối không miễn phí → loại.",
+      "[[but]] there are [[free]] **snacks** → snacks."
+     ]
+    }
+   }
+  },
+  {
+   "id": "dt-w20261231-duc-tue",
+   "session": 11,
+   "topic": "Relationships",
+   "deck": "dt11",
+   "for": [
+    "duc"
+   ],
+   "opens": "2027-01-05",
+   "title": "Nghe Part 1 · Planning a farewell party (câu 6–10)",
+   "subtitle": "Table completion · 5 câu · 30 giây đọc đề → nghe 1 lần như thi thật → xem 🔑 từ khóa + giải thích",
+   "prep": 30,
+   "type": "gap",
+   "skill": "Listening",
+   "part": "Part 1",
+   "audio": "media/dt-w20261231-l1b.mp3",
+   "instructions": "Complete the table below. Write ONE WORD AND/OR A NUMBER for each answer.",
+   "heading": "Fun Zone Activity Center (Questions 6–10)",
+   "rows": [
+    "## Fun Zone · Booking details",
+    "| [[Booking]] | [[Details]] |",
+    "| [[Name]] | Daniel {6} |",
+    "| [[Date]] | Thursday, January {7} |",
+    "| [[Number of guests]] | {8} |",
+    "| [[Deposit]] | ${9} |",
+    "| [[Extra]] for the mentor | a farewell {10} on the table |"
+   ],
+   "transcript": [
+    {
+     "sp": "Daniel",
+     "t": "I think bowling is the best choice. We all want to talk and have fun together. Can I make a [[booking]]?",
+     "at": 17.92
+    },
+    {
+     "sp": "Amy",
+     "t": "Of course. Can I have your [[name]], please?",
+     "at": 24.99,
+     "q": 6
+    },
+    {
+     "sp": "Daniel",
+     "t": "It's Daniel **Wilton**.",
+     "at": 29.41,
+     "q": 6
+    },
+    {
+     "sp": "Amy",
+     "t": "Could you [[spell your surname]]?",
+     "at": 31.59,
+     "q": 6
+    },
+    {
+     "sp": "Daniel",
+     "t": "Sure. It's **W, I, L, T, O, N.**",
+     "at": 33.93,
+     "q": 6
+    },
+    {
+     "sp": "Amy",
+     "t": "Thanks, Daniel. And what [[date]] would you like?",
+     "at": 38.37,
+     "q": 7
+    },
+    {
+     "sp": "Daniel",
+     "t": "Thursday, [[January the twelfth]]. [[Oh no, wait]]. That's a Tuesday. [[I mean]] Thursday the **twenty-first**.",
+     "at": 42.35,
+     "q": 7
+    },
+    {
+     "sp": "Amy",
+     "t": "The **twenty-first**. No problem. [[How many guests]] will there be?",
+     "at": 50.34,
+     "q": 8
+    },
+    {
+     "sp": "Daniel",
+     "t": "[[There are twelve interns]], and we'll [[also]] invite our two mentors, so **fourteen** people [[in total]].",
+     "at": 56.13,
+     "q": 8
+    },
+    {
+     "sp": "Amy",
+     "t": "**Fourteen.** [[Most groups pay a deposit of twenty dollars]]. [[But]] for groups of [[more than ten people]], the [[deposit]] is **forty dollars**.",
+     "at": 62.23,
+     "q": 9
+    },
+    {
+     "sp": "Daniel",
+     "t": "**Forty dollars.** That's fine. Is there anything [[special]] you can do [[for our mentor]]?",
+     "at": 71.78,
+     "q": 10
+    },
+    {
+     "sp": "Amy",
+     "t": "[[We don't make cakes here, sorry]]. [[But]] we can put a [[farewell]] **card** [[on your table]], and everyone can write a message in it.",
+     "at": 78.51,
+     "q": 10
+    },
+    {
+     "sp": "Daniel",
+     "t": "A **card**. That's a lovely idea. She's always been there for us, so I'm sure she'll love it.",
+     "at": 86.33,
+     "q": 10
+    },
+    {
+     "sp": "Amy",
+     "t": "Great. I'll email you all the details today, Daniel.",
+     "at": 93.27
+    },
+    {
+     "sp": "Daniel",
+     "t": "Thanks so much, Amy. Bye.",
+     "at": 98.2
+    }
+   ],
+   "sentences": [
+    {
+     "label": "Câu 6"
+    },
+    {
+     "label": "Câu 7"
+    },
+    {
+     "label": "Câu 8"
+    },
+    {
+     "label": "Câu 9"
+    },
+    {
+     "label": "Câu 10"
+    }
+   ],
+   "strategy": [
+    "<b>Đọc tiêu đề cột trước (30 giây):</b> bảng có cột nào (<i>Activity · Length · Price · Notes</i>) → đoán loại từ từng ô: <i>$___</i> → số tiền · <i>___ minutes</i> → số · <i>free ___</i> → danh từ · <i>Name</i> → họ có đánh vần.",
+    "<b>Đi theo hàng, trái → phải:</b> người nói đi lần lượt từng hàng (bowling → escape room → karaoke). Mắt ở ô đang nghe + từ khóa ô kế tiếp; nghe tới hàng sau mà chưa có đáp án → bỏ, đi tiếp.",
+    "<b>Bắt số bị sửa và bẫy đổi ý:</b> <i>At the weekend … But · A lot of people think … but in fact · sorry, I'm wrong … now · Oh no, wait … I mean · Most groups … But · We don't … But</i> → thông tin sau mới là đáp án.",
+    "<b>Chính tả:</b> tên đánh vần đếm đủ chữ (<i>double-you</i> = W), viết hoa chữ đầu; đề có sẵn <b>$</b>, <b>minutes</b> thì không viết lại. Nộp xong đọc 🔑 từ khóa ⇄ synonym, rồi nghe lại theo transcript chạy."
+   ],
+   "qs": {
+    "6": {
+     "ans": [
+      "Wilton"
+     ],
+     "form": [
+      "Tên riêng (viết hoa)",
+      "Danh từ thường"
+     ],
+     "kw": [
+      [
+       "Name",
+       "N",
+       "Could you spell your surname"
+      ]
+     ],
+     "why": [
+      "Đề cho sẵn <i>Daniel</i> → cần <b>họ</b>; nghe đánh vần sau <i>spell your surname</i>.",
+      "W (double-you) · I · L · T · O · N → **Wilton**, viết hoa chữ đầu, đếm đủ 6 chữ."
+     ]
+    },
+    "7": {
+     "ans": [
+      "21",
+      "21st",
+      "twenty-first",
+      "the 21st"
+     ],
+     "form": [
+      "Số (ngày)",
+      "Thứ trong tuần"
+     ],
+     "kw": [
+      [
+       "Date",
+       "N",
+       "what date would you like"
+      ]
+     ],
+     "why": [
+      "Ô sau <i>January</i> → cần <b>ngày</b> (số).",
+      "[[January the twelfth]] → [[Oh no, wait]] … [[I mean]] → đổi ý (bẫy số bị sửa).",
+      "Chốt: Thursday the **twenty-first** → 21."
+     ]
+    },
+    "8": {
+     "ans": [
+      "14",
+      "fourteen"
+     ],
+     "form": [
+      "Số",
+      "Chữ"
+     ],
+     "kw": [
+      [
+       "Number of guests",
+       "N",
+       "How many guests … in total"
+      ]
+     ],
+     "why": [
+      "Hàng <b>Number of guests</b> → nghe <b>tổng số khách</b>.",
+      "[[There are twelve interns]] → mới là một phần; [[also]] thêm 2 mentor.",
+      "**fourteen** people [[in total]] → 14."
+     ]
+    },
+    "9": {
+     "ans": [
+      "40",
+      "40.00",
+      "forty"
+     ],
+     "form": [
+      "Số (tiền)",
+      "Chữ"
+     ],
+     "kw": [
+      [
+       "Deposit",
+       "N",
+       "the deposit is forty dollars"
+      ]
+     ],
+     "why": [
+      "Hàng <b>Deposit</b>, có sẵn <b>$</b> → nghe số tiền đặt cọc.",
+      "[[Most groups pay … twenty dollars]] → có thật nhưng không đúng nhóm của Daniel (14 người).",
+      "[[But]] for [[more than ten people]] → **forty dollars** → 40."
+     ]
+    },
+    "10": {
+     "ans": [
+      "card"
+     ],
+     "form": [
+      "Danh từ (số ít)",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "Extra for the mentor",
+       "N",
+       "anything special you can do for our mentor"
+      ]
+     ],
+     "why": [
+      "<i>a farewell ___ on the table</i> → cần <b>danh từ số ít</b> (có <i>a</i>).",
+      "[[We don't make cakes here]] → loại cake (bẫy nhắc rồi phủ định).",
+      "[[But]] … a [[farewell]] **card** [[on your table]] → card."
+     ]
+    }
+   }
+  },
+  {
+   "id": "dt-w20261231-duc-wed",
+   "session": 11,
+   "topic": "Relationships",
+   "deck": "dt11",
+   "for": [
+    "duc"
+   ],
+   "opens": "2027-01-06",
+   "title": "Nghe Part 2 · Career Center workshops (table completion)",
+   "subtitle": "Table completion · 7 câu · 30 giây đọc bảng → nghe 1 lần → xem 🔑 từ khóa + giải thích",
+   "prep": 30,
+   "type": "gap",
+   "skill": "Listening",
+   "part": "Part 2",
+   "audio": "media/dt-w20261231-l2.mp3",
+   "instructions": "Complete the table below. Write ONE WORD AND/OR A NUMBER for each answer.",
+   "heading": "Career Center workshops · Questions 11–17",
+   "rows": [
+    "## Riverside University Career Center · Workshops for final-year students",
+    "| [[Workshop]] | [[Day]] | [[Place]] | [[Notes]] |",
+    "| Writing a résumé | Monday | Room {11} | [[bring]] a {12} |",
+    "| Interview skills | {13} | Room B12 | [[led by]] a former [[hiring]] {14} |",
+    "| [[Networking]] event | Thursday | Main Hall | wear {15} clothes |",
+    "| [[Online profile]] | Friday | Computer Lab {16} | a [[free]] {17} for [[each student]] |"
+   ],
+   "transcript": [
+    {
+     "sp": "Laura",
+     "t": "Hello, everyone, and thanks for coming. I'm Laura, and I work at the Career Center. Next week, we're running four free workshops for final-year students who are looking for a job. Please look at the table on your handout.",
+     "at": 24.96
+    },
+    {
+     "sp": "Laura",
+     "t": "The first workshop is on [[Monday]], and it's about [[writing a résumé]]. [[Last year, it was in room 104]], [[but]] that room is too small, so [[this year]] it's in room **204**, on the second floor.",
+     "at": 42.57,
+     "q": 11
+    },
+    {
+     "sp": "Laura",
+     "t": "[[You don't need to print your résumé]] before you come. [[Instead]], please [[bring]] a **laptop**, because you'll edit your résumé during the workshop.",
+     "at": 56.03,
+     "q": 12
+    },
+    {
+     "sp": "Laura",
+     "t": "The second workshop is about [[interview skills]], in room B12. [[We planned to have it on Tuesday]], [[but]] the trainer isn't free that day, so it's on **Wednesday** afternoon [[instead]].",
+     "at": 66.25,
+     "q": 13
+    },
+    {
+     "sp": "Laura",
+     "t": "It's [[led by]] Mr. Grant. [[He isn't a teacher]]. He [[used to be]] a [[hiring]] **manager** at a big bank, so he knows exactly what employers want to hear.",
+     "at": 79.08,
+     "q": 14
+    },
+    {
+     "sp": "Laura",
+     "t": "On [[Thursday]], we have a [[networking event]] in the [[Main Hall]]. You'll meet people from twenty local companies, so it's a great chance to build rapport with employers. [[You don't have to wear a suit]], [[but]] please [[wear]] **smart** [[clothes]].",
+     "at": 91.79,
+     "q": 15
+    },
+    {
+     "sp": "Laura",
+     "t": "The last workshop, on [[Friday]], is about your [[online profile]]. [[Computer Lab two is closed for repairs]], so we'll use [[Computer Lab]] **three**.",
+     "at": 107.73,
+     "q": 16
+    },
+    {
+     "sp": "Laura",
+     "t": "And here's some good news. A photographer will be there, and [[every student]] can get a [[free]] **photo** for their profile.",
+     "at": 118.6,
+     "q": 17
+    },
+    {
+     "sp": "Laura",
+     "t": "You can sign up for all four workshops on the Career Center website. I hope to see you there.",
+     "at": 127.57
+    }
+   ],
+   "sentences": [
+    {
+     "label": "Câu 11"
+    },
+    {
+     "label": "Câu 12"
+    },
+    {
+     "label": "Câu 13"
+    },
+    {
+     "label": "Câu 14"
+    },
+    {
+     "label": "Câu 15"
+    },
+    {
+     "label": "Câu 16"
+    },
+    {
+     "label": "Câu 17"
+    }
+   ],
+   "strategy": [
+    "<b>30 giây đọc bảng:</b> 4 workshop = 4 hàng, đi theo thứ tự bài nói (Monday → Wednesday → Thursday → Friday). Ô trống ở cột nào thì đoán loại từ: <i>Room ___</i> → số · <i>Day</i> → thứ · <i>wear ___ clothes</i> → tính từ · <i>a free ___</i> → danh từ số ít.",
+    "<b>Nghe từ chuyển hàng:</b> <i>The first workshop · The second workshop · On Thursday · The last workshop</i> → nghe tới đâu, mắt chuyển sang hàng đó.",
+    "<b>Bẫy hay gặp:</b> xưa – nay (<i>Last year … this year · We planned … but … instead</i>) · nhắc rồi phủ định (<i>You don't need to … Instead · He isn't a teacher · You don't have to … but</i>) · từ gần giống (<i>photographer ≠ photo</i>).",
+    "<b>Paraphrase:</b> đề viết <i>former</i> → audio nói <i>used to be</i>; đề <i>each student</i> → audio <i>every student</i>. Nộp xong xem giải thích + transcript chạy."
+   ],
+   "qs": {
+    "11": {
+     "ans": [
+      "204"
+     ],
+     "form": [
+      "Số (phòng)",
+      "Chữ"
+     ],
+     "kw": [
+      [
+       "Room",
+       "N",
+       "this year it's in room 204"
+      ]
+     ],
+     "why": [
+      "Hàng 1, cột <b>Place</b> → nghe <b>số phòng</b>.",
+      "[[Last year, it was in room 104]] → bẫy xưa – nay.",
+      "[[this year]] it's in room **204** → 204."
+     ]
+    },
+    "12": {
+     "ans": [
+      "laptop",
+      "laptop computer"
+     ],
+     "form": [
+      "Danh từ (đồ vật)",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "bring",
+       "V",
+       "please bring a laptop"
+      ]
+     ],
+     "why": [
+      "<i>bring a ___</i> → cần <b>danh từ số ít</b> chỉ đồ mang theo.",
+      "[[You don't need to print your résumé]] → loại bản in (nhắc rồi phủ định).",
+      "[[Instead]], please [[bring]] a **laptop** → laptop."
+     ]
+    },
+    "13": {
+     "ans": [
+      "Wednesday"
+     ],
+     "form": [
+      "Thứ trong tuần (viết hoa)",
+      "Giờ"
+     ],
+     "kw": [
+      [
+       "Day",
+       "N",
+       "it's on Wednesday afternoon instead"
+      ]
+     ],
+     "why": [
+      "Hàng 2, cột <b>Day</b> → nghe <b>thứ</b>.",
+      "[[We planned to have it on Tuesday]] → kế hoạch cũ bị đổi → bẫy.",
+      "[[but]] … **Wednesday** afternoon [[instead]] → Wednesday."
+     ]
+    },
+    "14": {
+     "ans": [
+      "manager"
+     ],
+     "form": [
+      "Danh từ (nghề)",
+      "Tính từ"
+     ],
+     "kw": [
+      [
+       "a former hiring …",
+       "Adj",
+       "used to be a hiring manager"
+      ]
+     ],
+     "why": [
+      "<i>former</i> (cũ, trước đây) = [[used to be]] trong audio → nghe nghề trước đây của người dạy.",
+      "[[He isn't a teacher]] → loại teacher.",
+      "He [[used to be]] a [[hiring]] **manager** → manager."
+     ]
+    },
+    "15": {
+     "ans": [
+      "smart"
+     ],
+     "form": [
+      "Tính từ",
+      "Danh từ"
+     ],
+     "kw": [
+      [
+       "wear … clothes",
+       "V",
+       "please wear smart clothes"
+      ]
+     ],
+     "why": [
+      "<i>wear ___ clothes</i> → cần <b>tính từ</b> tả quần áo.",
+      "[[You don't have to wear a suit]] → không bắt buộc vest → loại suit.",
+      "[[but]] please [[wear]] **smart** [[clothes]] → smart."
+     ]
+    },
+    "16": {
+     "ans": [
+      "3",
+      "three"
+     ],
+     "form": [
+      "Số",
+      "Chữ"
+     ],
+     "kw": [
+      [
+       "Computer Lab …",
+       "N",
+       "we'll use Computer Lab three"
+      ]
+     ],
+     "why": [
+      "Hàng cuối, cột <b>Place</b>: <i>Computer Lab ___</i> → nghe <b>số phòng máy</b>.",
+      "[[Computer Lab two is closed for repairs]] → loại 2.",
+      "so we'll use [[Computer Lab]] **three** → 3."
+     ]
+    },
+    "17": {
+     "ans": [
+      "photo",
+      "photograph",
+      "profile photo"
+     ],
+     "form": [
+      "Danh từ (số ít)",
+      "Danh từ chỉ người"
+     ],
+     "kw": [
+      [
+       "free … for each student",
+       "Adj",
+       "every student can get a free photo"
+      ]
+     ],
+     "why": [
+      "<i>a free ___ for each student</i> → cần <b>danh từ số ít</b> (có <i>a</i>).",
+      "Nghe <i>A photographer</i> → đó là người chụp, không phải thứ HS nhận (bẫy từ).",
+      "[[every student]] can get a [[free]] **photo** → photo."
+     ]
+    }
+   }
   }
  ],
  "ipa": {
@@ -41163,6 +42115,893 @@
       }
      ],
      "note": "mesmerized = không rời mắt được (Mỹ -ize) · captivated = bị cuốn hút (gần nghĩa, trang trọng)"
+    }
+   ]
+  },
+  {
+   "id": "dt11",
+   "title": "Relationships",
+   "session": 11,
+   "for": [
+    "duc"
+   ],
+   "cards": [
+    {
+     "mean": "họ hàng",
+     "cat": "Family & relatives · Gia đình, họ hàng",
+     "items": [
+      {
+       "w": "relative",
+       "type": "Vocab",
+       "ipa": "/ˈrelətɪv/",
+       "stress": "REL-a-tive",
+       "band": "4–5",
+       "grammar": "đếm được: relatives",
+       "ex": "I see all my relatives at Tet every year.",
+       "pos": "noun"
+      },
+      {
+       "w": "family member",
+       "type": "Collocation",
+       "ipa": "/ˈfæməli ˌmembər/",
+       "stress": "FAM-i-ly mem-ber",
+       "band": "3–3.5",
+       "grammar": "đếm được: family members",
+       "ex": "My mom is the busiest family member.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "a distant relative",
+       "type": "Collocation",
+       "ipa": "/ə ˌdɪstənt ˈrelətɪv/",
+       "stress": "a DIS-tant REL-a-tive",
+       "band": "5.5–6.5",
+       "grammar": "số nhiều: distant relatives",
+       "ex": "I met a distant relative at my cousin's wedding.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "relative = người trong họ (đếm được: my relatives) · family member = từ dễ, thành viên gia đình · a distant relative = họ hàng xa",
+     "pic": "media/fc/dc84987673.png"
+    },
+    {
+     "mean": "đại gia đình nhiều thế hệ",
+     "cat": "Family & relatives · Gia đình, họ hàng",
+     "items": [
+      {
+       "w": "extended family",
+       "type": "Collocation",
+       "ipa": "/ɪkˌstendɪd ˈfæməli/",
+       "stress": "ex-TEND-ed FAM-i-ly",
+       "band": "5.5–6.5",
+       "grammar": "my extended family + V số ít (Mỹ)",
+       "ex": "My extended family meets at my grandparents' house every Tet.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "three generations",
+       "type": "Collocation",
+       "ipa": "/ˌθriː ˌdʒenəˈreɪʃnz/",
+       "stress": "THREE gen-er-A-tions",
+       "band": "5.5–6.5",
+       "grammar": "three generations + live together",
+       "ex": "Three generations live in my grandparents' house.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "extended family = ông bà, cô chú, anh chị em họ · three generations = ba thế hệ cùng sống / gặp nhau",
+     "pic": "media/fc/0801c6c4c2.png"
+    },
+    {
+     "mean": "gia đình gắn bó, khăng khít",
+     "cat": "Family & relatives · Gia đình, họ hàng",
+     "items": [
+      {
+       "w": "a close-knit family",
+       "type": "Collocation",
+       "ipa": "/ə ˌkloʊs ˈnɪt ˈfæməli/",
+       "stress": "a CLOSE-knit FAM-i-ly",
+       "band": "7–8",
+       "grammar": "grow up in / come from + a close-knit family",
+       "ex": "I grew up in a close-knit family.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "a tight-knit family",
+       "type": "Collocation",
+       "ipa": "/ə ˌtaɪt ˈnɪt ˈfæməli/",
+       "stress": "a TIGHT-knit FAM-i-ly",
+       "band": "7–8",
+       "grammar": "= a close-knit family",
+       "ex": "I come from a tight-knit family.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "a close-knit family = a tight-knit family, nghĩa như nhau · close đọc /kloʊs/",
+     "pic": "media/fc/c51e67bccb.png"
+    },
+    {
+     "mean": "giống (người lớn trong nhà)",
+     "cat": "Family & relatives · Gia đình, họ hàng",
+     "items": [
+      {
+       "w": "take after",
+       "type": "Phrasal verb",
+       "ipa": "/ˌteɪk ˈæftər/",
+       "stress": "take‿AF-ter",
+       "band": "5.5–6.5",
+       "grammar": "take after + người lớn trong nhà; không tách",
+       "ex": "I take after my mom; we're both quiet and careful.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "look like",
+       "type": "Phrasal verb",
+       "ipa": "/ˈlʊk laɪk/",
+       "stress": "LOOK like",
+       "band": "3–3.5",
+       "grammar": "look like + N",
+       "ex": "Everyone says I look like my dad.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "resemble",
+       "type": "Vocab",
+       "ipa": "/rɪˈzembl/",
+       "stress": "re-SEM-ble",
+       "band": "7–8",
+       "grammar": "resemble sb (không resemble to)",
+       "ex": "People say I resemble my grandfather.",
+       "pos": "verb"
+      },
+      {
+       "w": "like father, like son",
+       "type": "Idiom",
+       "ipa": "/ˌlaɪk ˈfɑːðər ˌlaɪk ˈsʌn/",
+       "stress": "like FA-ther, like SON",
+       "band": "7–8",
+       "grammar": "đứng riêng thành 1 câu",
+       "ex": "My dad and I both love fishing. Like father, like son!",
+       "pos": "idm."
+      }
+     ],
+     "note": "take after = giống về tính cách hoặc ngoại hình (người lớn tuổi hơn trong nhà) · look like = giống về ngoại hình, dễ nhất · resemble = trang trọng, không có giới từ · like father, like son = cha nào con nấy",
+     "pic": "media/fc/de3ff99592.png"
+    },
+    {
+     "mean": "khoảng cách thế hệ",
+     "cat": "Family & relatives · Gia đình, họ hàng",
+     "items": [
+      {
+       "w": "a generation gap",
+       "type": "Collocation",
+       "ipa": "/ə ˌdʒenəˈreɪʃn ˌɡæp/",
+       "stress": "a gen-er-A-tion GAP",
+       "band": "7–8",
+       "grammar": "a generation gap between A and B",
+       "ex": "There's a big generation gap between me and my grandparents.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "different values",
+       "type": "Collocation",
+       "ipa": "/ˌdɪfrənt ˈvæljuːz/",
+       "stress": "DIF-fer-ent VAL-ues",
+       "band": "5.5–6.5",
+       "grammar": "have different values about + N",
+       "ex": "My parents and I have different values about money.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "a generation gap = khác biệt giữa người già và người trẻ · different values = quan niệm sống khác nhau",
+     "pic": "media/fc/5ef0737448.png"
+    },
+    {
+     "mean": "đồng quan điểm",
+     "cat": "Family & relatives · Gia đình, họ hàng",
+     "items": [
+      {
+       "w": "see eye to eye",
+       "type": "Idiom",
+       "ipa": "/ˌsiː ˌaɪ tu ˈaɪ/",
+       "stress": "see EYE to EYE",
+       "band": "7–8",
+       "grammar": "see eye to eye with sb about sth",
+       "ex": "My dad and I don't always see eye to eye about my career.",
+       "pos": "idm."
+      }
+     ],
+     "note": "see eye to eye = idiom, hay dùng ở câu phủ định (don't always see eye to eye)",
+     "pic": "media/fc/422c81291e.png"
+    },
+    {
+     "mean": "cãi nhau (một lúc)",
+     "cat": "Family & relatives · Gia đình, họ hàng",
+     "items": [
+      {
+       "w": "argue",
+       "type": "Vocab",
+       "ipa": "/ˈɑːrɡjuː/",
+       "stress": "AR-gue",
+       "band": "4–5",
+       "grammar": "argue with sb about sth; QK argued /d/",
+       "ex": "I sometimes argue with my brother about small things.",
+       "pos": "verb"
+      }
+     ],
+     "note": "argue = cãi nhau, nói to, chưa chắc giận lâu · argue with + người, about + chuyện",
+     "pic": "media/fc/287939be75.png"
+    },
+    {
+     "mean": "thân với",
+     "cat": "Close relationships · Thân thiết, tin tưởng",
+     "items": [
+      {
+       "w": "be close to",
+       "type": "Collocation",
+       "ipa": "/bi ˈkloʊs tə/",
+       "stress": "be CLOSE to",
+       "band": "4–5",
+       "grammar": "be close to + người",
+       "ex": "I'm really close to my older sister.",
+       "pos": "adj. phr."
+      },
+      {
+       "w": "a close friend",
+       "type": "Collocation",
+       "ipa": "/ə ˌkloʊs ˈfrend/",
+       "stress": "a CLOSE FRIEND",
+       "band": "3–3.5",
+       "grammar": "đếm được: close friends",
+       "ex": "Tuan has been a close friend since high school.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "be close to = thân với ai · a close friend = bạn thân · close đọc /kloʊs/, không phải /kloʊz/",
+     "pic": "media/fc/6a699e352c.png"
+    },
+    {
+     "mean": "gắn bó, kết nối với",
+     "cat": "Close relationships · Thân thiết, tin tưởng",
+     "items": [
+      {
+       "w": "bond with",
+       "type": "Vocab",
+       "ipa": "/bɑːnd wɪð/",
+       "stress": "BOND with",
+       "band": "5.5–6.5",
+       "grammar": "bond with sb over sth",
+       "ex": "My dad and I bond over football on the weekend.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "connect with",
+       "type": "Phrasal verb",
+       "ipa": "/kəˈnekt wɪð/",
+       "stress": "con-NECT with",
+       "band": "5.5–6.5",
+       "grammar": "connect with + người",
+       "ex": "I connect with people who love sports.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "a strong bond",
+       "type": "Collocation",
+       "ipa": "/ə ˌstrɔːŋ ˈbɑːnd/",
+       "stress": "a STRONG BOND",
+       "band": "5.5–6.5",
+       "grammar": "a strong bond between A and B",
+       "ex": "There's a strong bond between my mom and me.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "bond with = động từ, gắn bó qua việc làm chung · connect with = hiểu nhau · a strong bond = danh từ, sự gắn bó bền chặt"
+    },
+    {
+     "mean": "có nhiều điểm chung",
+     "cat": "Close relationships · Thân thiết, tin tưởng",
+     "items": [
+      {
+       "w": "have a lot in common",
+       "type": "Collocation",
+       "ipa": "/hæv ə ˌlɑːt ɪn ˈkɑːmən/",
+       "stress": "have a LOT in COM-mon",
+       "band": "5.5–6.5",
+       "grammar": "have a lot in common with sb",
+       "ex": "My roommate and I have a lot in common.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "similar",
+       "type": "Vocab",
+       "ipa": "/ˈsɪmələr/",
+       "stress": "SIM-i-lar",
+       "band": "4–5",
+       "grammar": "be similar to + N",
+       "ex": "My sister and I are very similar.",
+       "pos": "adj."
+      },
+      {
+       "w": "share the same interests",
+       "type": "Collocation",
+       "ipa": "/ˌʃer ðə ˌseɪm ˈɪntrəsts/",
+       "stress": "SHARE the SAME IN-ter-ests",
+       "band": "5.5–6.5",
+       "grammar": "interests số nhiều",
+       "ex": "My roommate and I share the same interests.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "be on the same wavelength",
+       "type": "Idiom",
+       "ipa": "/bi ɑːn ðə ˌseɪm ˈweɪvleŋkθ/",
+       "stress": "on the SAME WAVE-length",
+       "band": "7–8",
+       "grammar": "thân mật",
+       "ex": "My best friend and I are on the same wavelength.",
+       "pos": "idm."
+      }
+     ],
+     "note": "have a lot in common = cụm chung nhất · share the same interests = cùng sở thích · similar = tính từ, giống nhau · be on the same wavelength = idiom, hiểu ý nhau",
+     "pic": "media/fc/070877d7cb.png"
+    },
+    {
+     "mean": "tin tưởng",
+     "cat": "Close relationships · Thân thiết, tin tưởng",
+     "items": [
+      {
+       "w": "trust",
+       "type": "Vocab",
+       "ipa": "/trʌst/",
+       "stress": "TRUST",
+       "band": "4–5",
+       "grammar": "trust sb with sth",
+       "ex": "I trust my best friend with all my secrets.",
+       "pos": "verb"
+      },
+      {
+       "w": "believe in",
+       "type": "Phrasal verb",
+       "ipa": "/bɪˈliːv ɪn/",
+       "stress": "be-LIEVE in",
+       "band": "4–5",
+       "grammar": "believe in + người / điều",
+       "ex": "My parents always believe in me.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "count on",
+       "type": "Phrasal verb",
+       "ipa": "/ˈkaʊnt ɑːn/",
+       "stress": "COUNT on",
+       "band": "5.5–6.5",
+       "grammar": "count on sb to do sth",
+       "ex": "I can always count on my sister to help me.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "trust = tin ai (trust sb with sth) · believe in = tin vào khả năng của ai · count on = trông cậy, nhờ được",
+     "pic": "media/fc/15140ac904.png"
+    },
+    {
+     "mean": "luôn ủng hộ, động viên",
+     "cat": "Close relationships · Thân thiết, tin tưởng",
+     "items": [
+      {
+       "w": "supportive",
+       "type": "Vocab",
+       "ipa": "/səˈpɔːrtɪv/",
+       "stress": "sup-POR-tive",
+       "band": "5.5–6.5",
+       "grammar": "be supportive of sb / sth",
+       "ex": "My parents are very supportive of my career plans.",
+       "pos": "adj."
+      },
+      {
+       "w": "encouraging",
+       "type": "Vocab",
+       "ipa": "/ɪnˈkɜːrɪdʒɪŋ/",
+       "stress": "en-COUR-ag-ing",
+       "band": "5.5–6.5",
+       "grammar": "be encouraging",
+       "ex": "My teacher was always encouraging.",
+       "pos": "adj."
+      },
+      {
+       "w": "helpful",
+       "type": "Vocab",
+       "ipa": "/ˈhelpfl/",
+       "stress": "HELP-ful",
+       "band": "3–3.5",
+       "grammar": "be helpful to sb",
+       "ex": "My coworkers are really helpful.",
+       "pos": "adj."
+      }
+     ],
+     "note": "supportive = ủng hộ cả tinh thần lẫn việc làm · encouraging = hay động viên bằng lời · helpful = hay giúp đỡ, từ dễ",
+     "pic": "media/fc/19ef1cd7ac.png"
+    },
+    {
+     "mean": "ngưỡng mộ, coi là tấm gương",
+     "cat": "Close relationships · Thân thiết, tin tưởng",
+     "items": [
+      {
+       "w": "look up to",
+       "type": "Phrasal verb",
+       "ipa": "/ˌlʊk ˈʌp tə/",
+       "stress": "look‿UP to",
+       "band": "5.5–6.5",
+       "grammar": "look up to + người (không look up him)",
+       "ex": "I've always looked up to my uncle.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "admire",
+       "type": "Vocab",
+       "ipa": "/ədˈmaɪər/",
+       "stress": "ad-MIRE",
+       "band": "5.5–6.5",
+       "grammar": "admire sb for sth",
+       "ex": "I admire my dad for his hard work.",
+       "pos": "verb"
+      },
+      {
+       "w": "a role model",
+       "type": "Collocation",
+       "ipa": "/ə ˈroʊl ˌmɑːdl/",
+       "stress": "a ROLE mod-el",
+       "band": "5.5–6.5",
+       "grammar": "be a role model for sb",
+       "ex": "My uncle is a role model for me.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "look up to = phrasal verb, không tách · admire = trang trọng hơn (admire sb for sth) · a role model = danh từ, tấm gương",
+     "pic": "media/fc/ca47572f87.png"
+    },
+    {
+     "mean": "luôn ở bên khi cần",
+     "cat": "Close relationships · Thân thiết, tin tưởng",
+     "items": [
+      {
+       "w": "be there for sb",
+       "type": "Collocation",
+       "ipa": "/bi ˈðer fər/",
+       "stress": "be THERE for",
+       "band": "5.5–6.5",
+       "grammar": "be there for + người; QK was / were there for",
+       "ex": "My best friend was there for me when I failed an exam.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "be there for sb = ở bên, giúp khi người kia gặp chuyện",
+     "pic": "media/fc/33a89b2dbc.png"
+    },
+    {
+     "mean": "mở lòng, tâm sự",
+     "cat": "Close relationships · Thân thiết, tin tưởng",
+     "items": [
+      {
+       "w": "open up",
+       "type": "Phrasal verb",
+       "ipa": "/ˌoʊpən ˈʌp/",
+       "stress": "o-pen‿UP",
+       "band": "5.5–6.5",
+       "grammar": "open up to sb",
+       "ex": "It took me a long time to open up to my roommate.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "open up = bắt đầu chia sẻ chuyện riêng · open up to + người",
+     "pic": "media/fc/dbdb2e8662.png"
+    },
+    {
+     "mean": "người để dựa vào lúc buồn",
+     "cat": "Close relationships · Thân thiết, tin tưởng",
+     "items": [
+      {
+       "w": "a shoulder to cry on",
+       "type": "Idiom",
+       "ipa": "/ə ˈʃoʊldər tə ˈkraɪ ɑːn/",
+       "stress": "a SHOUL-der to CRY on",
+       "band": "7–8",
+       "grammar": "be a shoulder to cry on",
+       "ex": "My mom is always a shoulder to cry on.",
+       "pos": "idm."
+      }
+     ],
+     "note": "a shoulder to cry on = idiom, người nghe mình tâm sự khi buồn",
+     "pic": "media/fc/98244622ca.png"
+    },
+    {
+     "mean": "mất liên lạc",
+     "cat": "Keeping in touch & falling out · Giữ liên lạc, giận hờn",
+     "items": [
+      {
+       "w": "lose touch",
+       "type": "Collocation",
+       "ipa": "/ˌluːz ˈtʌtʃ/",
+       "stress": "lose TOUCH",
+       "band": "5.5–6.5",
+       "grammar": "lose touch with sb; QK lost",
+       "ex": "I lost touch with most of my high school friends.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "lose contact with",
+       "type": "Collocation",
+       "ipa": "/ˌluːz ˈkɑːntækt wɪð/",
+       "stress": "lose CON-tact with",
+       "band": "5.5–6.5",
+       "grammar": "QK lost contact with",
+       "ex": "I lost contact with my primary school friends.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "lose touch with = lose contact with, nghĩa như nhau · QK lost",
+     "pic": "media/fc/d5898f01c0.png"
+    },
+    {
+     "mean": "tụ họp",
+     "cat": "Keeping in touch & falling out · Giữ liên lạc, giận hờn",
+     "items": [
+      {
+       "w": "get together",
+       "type": "Phrasal verb",
+       "ipa": "/ˌɡet təˈɡeðər/",
+       "stress": "get to-GETH-er",
+       "band": "4–5",
+       "grammar": "không tách",
+       "ex": "Our whole family gets together for dinner on Sundays.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "get together = gặp nhau thành nhóm · danh từ: a get-together = buổi gặp mặt",
+     "pic": "media/fc/b2e7399849.png"
+    },
+    {
+     "mean": "cãi nhau rồi giận, cạch mặt",
+     "cat": "Keeping in touch & falling out · Giữ liên lạc, giận hờn",
+     "items": [
+      {
+       "w": "fall out",
+       "type": "Phrasal verb",
+       "ipa": "/ˌfɔːl ˈaʊt/",
+       "stress": "fall‿OUT",
+       "band": "7–8",
+       "grammar": "fall out with sb over sth; QK fell out",
+       "ex": "I fell out with a classmate over a group project.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "fall out with = nặng hơn argue, giận một thời gian · QK fell out",
+     "pic": "media/fc/d40346389f.png"
+    },
+    {
+     "mean": "làm lành",
+     "cat": "Keeping in touch & falling out · Giữ liên lạc, giận hờn",
+     "items": [
+      {
+       "w": "make up",
+       "type": "Phrasal verb",
+       "ipa": "/ˌmeɪk ˈʌp/",
+       "stress": "make‿UP",
+       "band": "5.5–6.5",
+       "grammar": "make up with sb; QK made up",
+       "ex": "We argued, but we made up the next day.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "make up = hết giận sau khi cãi nhau · make up with + người",
+     "pic": "media/fc/7502cf864c.png"
+    },
+    {
+     "mean": "dần xa cách",
+     "cat": "Keeping in touch & falling out · Giữ liên lạc, giận hờn",
+     "items": [
+      {
+       "w": "drift apart",
+       "type": "Phrasal verb",
+       "ipa": "/ˌdrɪft əˈpɑːrt/",
+       "stress": "drift a-PART",
+       "band": "7–8",
+       "grammar": "QK drifted apart /ɪd/",
+       "ex": "My old friends and I drifted apart after high school.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "drift apart = xa dần, không cãi nhau, chỉ ít gặp",
+     "pic": "media/fc/a91706d96f.png"
+    },
+    {
+     "mean": "buổi tiệc mừng",
+     "cat": "Parties & events · Tiệc và họp mặt",
+     "items": [
+      {
+       "w": "celebration",
+       "type": "Vocab",
+       "ipa": "/ˌseləˈbreɪʃn/",
+       "stress": "cel-e-BRA-tion",
+       "band": "4–5",
+       "grammar": "have a celebration for + N",
+       "ex": "We had a small celebration for my graduation.",
+       "pos": "noun"
+      }
+     ],
+     "note": "celebration = tiệc mừng một dịp vui · động từ celebrate",
+     "pic": "media/fc/320c30f634.png"
+    },
+    {
+     "mean": "ngày kỷ niệm",
+     "cat": "Parties & events · Tiệc và họp mặt",
+     "items": [
+      {
+       "w": "anniversary",
+       "type": "Vocab",
+       "ipa": "/ˌænɪˈvɜːrsəri/",
+       "stress": "an-ni-VER-sa-ry",
+       "band": "5.5–6.5",
+       "grammar": "my parents' 25th wedding anniversary",
+       "ex": "It's my parents' 25th wedding anniversary next month.",
+       "pos": "noun"
+      }
+     ],
+     "note": "anniversary = kỷ niệm hằng năm (cưới, thành lập) · a wedding anniversary = kỷ niệm ngày cưới",
+     "pic": "media/fc/0457e506d3.png"
+    },
+    {
+     "mean": "buổi họp mặt (gia đình, lớp cũ)",
+     "cat": "Parties & events · Tiệc và họp mặt",
+     "items": [
+      {
+       "w": "reunion",
+       "type": "Vocab",
+       "ipa": "/riˈjuːniən/",
+       "stress": "re-UN-ion",
+       "band": "5.5–6.5",
+       "grammar": "a class / family reunion",
+       "ex": "Our class reunion is in July.",
+       "pos": "noun"
+      }
+     ],
+     "note": "reunion = gặp lại sau thời gian xa · a class reunion · a family reunion",
+     "pic": "media/fc/bcd9278fca.png"
+    },
+    {
+     "mean": "khách mời",
+     "cat": "Parties & events · Tiệc và họp mặt",
+     "items": [
+      {
+       "w": "guest",
+       "type": "Vocab",
+       "ipa": "/ɡest/",
+       "stress": "GUEST",
+       "band": "3–3.5",
+       "grammar": "đếm được",
+       "ex": "We invited thirty guests to the party.",
+       "pos": "noun"
+      }
+     ],
+     "note": "guest = người được mời đến tiệc / nhà",
+     "pic": "media/fc/c995f2bab7.png"
+    },
+    {
+     "mean": "lời mời, thiệp mời",
+     "cat": "Parties & events · Tiệc và họp mặt",
+     "items": [
+      {
+       "w": "invitation",
+       "type": "Vocab",
+       "ipa": "/ˌɪnvɪˈteɪʃn/",
+       "stress": "in-vi-TA-tion",
+       "band": "4–5",
+       "grammar": "send / get an invitation",
+       "ex": "I sent the invitations by email.",
+       "pos": "noun"
+      }
+     ],
+     "note": "invitation = danh từ · động từ invite sb to sth",
+     "pic": "media/fc/3158042ceb.png"
+    },
+    {
+     "mean": "địa điểm tổ chức",
+     "cat": "Parties & events · Tiệc và họp mặt",
+     "items": [
+      {
+       "w": "venue",
+       "type": "Vocab",
+       "ipa": "/ˈvenjuː/",
+       "stress": "VEN-ue",
+       "band": "5.5–6.5",
+       "grammar": "a venue for + N",
+       "ex": "The venue can hold up to forty people.",
+       "pos": "noun"
+      }
+     ],
+     "note": "venue = nơi tổ chức sự kiện (tiệc, hội nghị, ca nhạc)",
+     "pic": "media/fc/db3d8b248b.png"
+    },
+    {
+     "mean": "tiền đặt cọc",
+     "cat": "Parties & events · Tiệc và họp mặt",
+     "items": [
+      {
+       "w": "deposit",
+       "type": "Vocab",
+       "ipa": "/dɪˈpɑːzɪt/",
+       "stress": "de-POS-it",
+       "band": "5.5–6.5",
+       "grammar": "pay a deposit of + số tiền",
+       "ex": "You need to pay a deposit when you book.",
+       "pos": "noun"
+      }
+     ],
+     "note": "deposit = tiền trả trước khi đặt chỗ · pay a deposit",
+     "pic": "media/fc/985373bb75.png"
+    },
+    {
+     "mean": "tiệc chia tay",
+     "cat": "Parties & events · Tiệc và họp mặt",
+     "items": [
+      {
+       "w": "a farewell party",
+       "type": "Collocation",
+       "ipa": "/ə ˌferˈwel ˌpɑːrti/",
+       "stress": "a fare-WELL par-ty",
+       "band": "5.5–6.5",
+       "grammar": "have a farewell party for sb",
+       "ex": "We had a farewell party for our manager.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "a farewell party = tiệc chia tay người nghỉ việc / đi xa",
+     "pic": "media/fc/600b4f581a.png"
+    },
+    {
+     "mean": "bạn cùng phòng",
+     "cat": "At work & university · Ở chỗ làm, chỗ học",
+     "items": [
+      {
+       "w": "roommate",
+       "type": "Vocab",
+       "ipa": "/ˈruːmmeɪt/",
+       "stress": "ROOM-mate",
+       "band": "4–5",
+       "grammar": "đếm được",
+       "ex": "My roommate and I take turns cooking.",
+       "pos": "noun"
+      }
+     ],
+     "note": "roommate (Mỹ) = flatmate (Anh)",
+     "pic": "media/fc/05b085c24c.png"
+    },
+    {
+     "mean": "bạn đồng trang lứa, người cùng cấp",
+     "cat": "At work & university · Ở chỗ làm, chỗ học",
+     "items": [
+      {
+       "w": "peer",
+       "type": "Vocab",
+       "ipa": "/pɪr/",
+       "stress": "PEER",
+       "band": "5.5–6.5",
+       "grammar": "thường số nhiều: my peers",
+       "ex": "I learn a lot from my peers at my internship.",
+       "pos": "noun"
+      }
+     ],
+     "note": "peer = người cùng tuổi / cùng vị trí (thực tập sinh khác, bạn cùng khóa)",
+     "pic": "media/fc/ac619df1fc.png"
+    },
+    {
+     "mean": "người hướng dẫn, cố vấn",
+     "cat": "At work & university · Ở chỗ làm, chỗ học",
+     "items": [
+      {
+       "w": "mentor",
+       "type": "Vocab",
+       "ipa": "/ˈmentɔːr/",
+       "stress": "MEN-tor",
+       "band": "5.5–6.5",
+       "grammar": "my mentor at + nơi làm",
+       "ex": "My mentor at the company checks my reports every week.",
+       "pos": "noun"
+      }
+     ],
+     "note": "mentor = người có kinh nghiệm kèm người mới",
+     "pic": "media/fc/61a3acef1e.png"
+    },
+    {
+     "mean": "người làm việc nhóm tốt",
+     "cat": "At work & university · Ở chỗ làm, chỗ học",
+     "items": [
+      {
+       "w": "team player",
+       "type": "Collocation",
+       "ipa": "/ˈtiːm ˌpleɪər/",
+       "stress": "TEAM play-er",
+       "band": "5.5–6.5",
+       "grammar": "be a team player",
+       "ex": "Employers always look for a team player.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "work as a team",
+       "type": "Collocation",
+       "ipa": "/ˌwɜːrk əz ə ˈtiːm/",
+       "stress": "work‿as‿a TEAM",
+       "band": "4–5",
+       "grammar": "không đổi a team",
+       "ex": "We work as a team to meet every deadline.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "team player = danh từ chỉ người (a team player) · work as a team = cụm động từ, làm việc nhóm",
+     "pic": "media/fc/0ef2a44141.png"
+    },
+    {
+     "mean": "xây dựng mối quan hệ công việc",
+     "cat": "At work & university · Ở chỗ làm, chỗ học",
+     "items": [
+      {
+       "w": "networking",
+       "type": "Vocab",
+       "ipa": "/ˈnetwɜːrkɪŋ/",
+       "stress": "NET-work-ing",
+       "band": "5.5–6.5",
+       "grammar": "không đếm được; a networking event",
+       "ex": "Networking events help graduates find jobs.",
+       "pos": "verb"
+      }
+     ],
+     "note": "networking = gặp gỡ để có quan hệ nghề nghiệp · a networking event",
+     "pic": "media/fc/42099b49eb.png"
+    },
+    {
+     "mean": "tạo thiện cảm, gắn kết",
+     "cat": "At work & university · Ở chỗ làm, chỗ học",
+     "items": [
+      {
+       "w": "build rapport",
+       "type": "Collocation",
+       "ipa": "/ˌbɪld ræˈpɔːr/",
+       "stress": "build rap-PORT",
+       "band": "7–8",
+       "grammar": "build rapport with sb",
+       "ex": "It takes time to build rapport with new coworkers.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "build rapport with = trang trọng, hay dùng ở chỗ làm · rapport đọc t câm /ræˈpɔːr/",
+     "pic": "media/fc/5a9b97d866.png"
+    },
+    {
+     "mean": "có quan hệ tốt",
+     "cat": "At work & university · Ở chỗ làm, chỗ học",
+     "items": [
+      {
+       "w": "be on good terms",
+       "type": "Idiom",
+       "ipa": "/bi ɑːn ˌɡʊd ˈtɜːrmz/",
+       "stress": "be on GOOD TERMS",
+       "band": "7–8",
+       "grammar": "be on good terms with sb",
+       "ex": "I'm on good terms with everyone on my team.",
+       "pos": "idm."
+      },
+      {
+       "w": "get on well with",
+       "type": "Phrasal verb",
+       "ipa": "/ˌɡet ɑːn ˈwel wɪð/",
+       "stress": "get‿on WELL with",
+       "band": "5.5–6.5",
+       "grammar": "Anh – Anh; Mỹ: get along with",
+       "ex": "I get on well with my roommate.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "be on good terms with = idiom, quan hệ êm đẹp · get on well with = Anh – Anh, hợp nhau (Mỹ: get along with)",
+     "pic": "media/fc/4b131e5b05.png"
     }
    ]
   }

@@ -1,0 +1,104 @@
+#id=dt11
+#title=Relationships
+#session=11
+#topic=Relationships
+@Family & relatives · Gia đình, họ hàng
+= họ hàng | relative = người trong họ (đếm được: my relatives) · family member = từ dễ, thành viên gia đình · a distant relative = họ hàng xa
+relative|Vocab|/ˈrelətɪv/|REL-a-tive|4–5|đếm được: relatives|I see all my relatives at Tet every year.
+family member|Collocation|/ˈfæməli ˌmembər/|FAM-i-ly mem-ber|3–3.5|đếm được: family members|My mom is the busiest family member.
+a distant relative|Collocation|/ə ˌdɪstənt ˈrelətɪv/|a DIS-tant REL-a-tive|5.5–6.5|số nhiều: distant relatives|I met a distant relative at my cousin's wedding.
+= đại gia đình nhiều thế hệ | extended family = ông bà, cô chú, anh chị em họ · three generations = ba thế hệ cùng sống / gặp nhau
+extended family|Collocation|/ɪkˌstendɪd ˈfæməli/|ex-TEND-ed FAM-i-ly|5.5–6.5|my extended family + V số ít (Mỹ)|My extended family meets at my grandparents' house every Tet.
+three generations|Collocation|/ˌθriː ˌdʒenəˈreɪʃnz/|THREE gen-er-A-tions|5.5–6.5|three generations + live together|Three generations live in my grandparents' house.
+= gia đình gắn bó, khăng khít | a close-knit family = a tight-knit family, nghĩa như nhau · close đọc /kloʊs/
+a close-knit family|Collocation|/ə ˌkloʊs ˈnɪt ˈfæməli/|a CLOSE-knit FAM-i-ly|7–8|grow up in / come from + a close-knit family|I grew up in a close-knit family.
+a tight-knit family|Collocation|/ə ˌtaɪt ˈnɪt ˈfæməli/|a TIGHT-knit FAM-i-ly|7–8|= a close-knit family|I come from a tight-knit family.
+= giống (người lớn trong nhà) | take after = giống về tính cách hoặc ngoại hình (người lớn tuổi hơn trong nhà) · look like = giống về ngoại hình, dễ nhất · resemble = trang trọng, không có giới từ · like father, like son = cha nào con nấy
+take after|Phrasal verb|/ˌteɪk ˈæftər/|take‿AF-ter|5.5–6.5|take after + người lớn trong nhà; không tách|I take after my mom; we're both quiet and careful.
+look like|Phrasal verb|/ˈlʊk laɪk/|LOOK like|3–3.5|look like + N|Everyone says I look like my dad.
+resemble|Vocab|/rɪˈzembl/|re-SEM-ble|7–8|resemble sb (không resemble to)|People say I resemble my grandfather.
+like father, like son|Idiom|/ˌlaɪk ˈfɑːðər ˌlaɪk ˈsʌn/|like FA-ther, like SON|7–8|đứng riêng thành 1 câu|My dad and I both love fishing. Like father, like son!
+= khoảng cách thế hệ | a generation gap = khác biệt giữa người già và người trẻ · different values = quan niệm sống khác nhau
+a generation gap|Collocation|/ə ˌdʒenəˈreɪʃn ˌɡæp/|a gen-er-A-tion GAP|7–8|a generation gap between A and B|There's a big generation gap between me and my grandparents.
+different values|Collocation|/ˌdɪfrənt ˈvæljuːz/|DIF-fer-ent VAL-ues|5.5–6.5|have different values about + N|My parents and I have different values about money.
+= đồng quan điểm | see eye to eye = idiom, hay dùng ở câu phủ định (don't always see eye to eye)
+see eye to eye|Idiom|/ˌsiː ˌaɪ tu ˈaɪ/|see EYE to EYE|7–8|see eye to eye with sb about sth|My dad and I don't always see eye to eye about my career.
+= cãi nhau (một lúc) | argue = cãi nhau, nói to, chưa chắc giận lâu · argue with + người, about + chuyện
+argue|Vocab|/ˈɑːrɡjuː/|AR-gue|4–5|argue with sb about sth; QK argued /d/|I sometimes argue with my brother about small things.
+@Close relationships · Thân thiết, tin tưởng
+= thân với | be close to = thân với ai · a close friend = bạn thân · close đọc /kloʊs/, không phải /kloʊz/
+be close to|Collocation|/bi ˈkloʊs tə/|be CLOSE to|4–5|be close to + người|I'm really close to my older sister.
+a close friend|Collocation|/ə ˌkloʊs ˈfrend/|a CLOSE FRIEND|3–3.5|đếm được: close friends|Tuan has been a close friend since high school.
+= gắn bó, kết nối với | bond with = động từ, gắn bó qua việc làm chung · connect with = hiểu nhau · a strong bond = danh từ, sự gắn bó bền chặt
+bond with|Vocab|/bɑːnd wɪð/|BOND with|5.5–6.5|bond with sb over sth|My dad and I bond over football on the weekend.
+connect with|Phrasal verb|/kəˈnekt wɪð/|con-NECT with|5.5–6.5|connect with + người|I connect with people who love sports.
+a strong bond|Collocation|/ə ˌstrɔːŋ ˈbɑːnd/|a STRONG BOND|5.5–6.5|a strong bond between A and B|There's a strong bond between my mom and me.
+= có nhiều điểm chung | have a lot in common = cụm chung nhất · share the same interests = cùng sở thích · similar = tính từ, giống nhau · be on the same wavelength = idiom, hiểu ý nhau
+have a lot in common|Collocation|/hæv ə ˌlɑːt ɪn ˈkɑːmən/|have a LOT in COM-mon|5.5–6.5|have a lot in common with sb|My roommate and I have a lot in common.
+similar|Vocab|/ˈsɪmələr/|SIM-i-lar|4–5|be similar to + N|My sister and I are very similar.
+share the same interests|Collocation|/ˌʃer ðə ˌseɪm ˈɪntrəsts/|SHARE the SAME IN-ter-ests|5.5–6.5|interests số nhiều|My roommate and I share the same interests.
+be on the same wavelength|Idiom|/bi ɑːn ðə ˌseɪm ˈweɪvleŋkθ/|on the SAME WAVE-length|7–8|thân mật|My best friend and I are on the same wavelength.
+= tin tưởng | trust = tin ai (trust sb with sth) · believe in = tin vào khả năng của ai · count on = trông cậy, nhờ được
+trust|Vocab|/trʌst/|TRUST|4–5|trust sb with sth|I trust my best friend with all my secrets.
+believe in|Phrasal verb|/bɪˈliːv ɪn/|be-LIEVE in|4–5|believe in + người / điều|My parents always believe in me.
+count on|Phrasal verb|/ˈkaʊnt ɑːn/|COUNT on|5.5–6.5|count on sb to do sth|I can always count on my sister to help me.
+= luôn ủng hộ, động viên | supportive = ủng hộ cả tinh thần lẫn việc làm · encouraging = hay động viên bằng lời · helpful = hay giúp đỡ, từ dễ
+supportive|Vocab|/səˈpɔːrtɪv/|sup-POR-tive|5.5–6.5|be supportive of sb / sth|My parents are very supportive of my career plans.
+encouraging|Vocab|/ɪnˈkɜːrɪdʒɪŋ/|en-COUR-ag-ing|5.5–6.5|be encouraging|My teacher was always encouraging.
+helpful|Vocab|/ˈhelpfl/|HELP-ful|3–3.5|be helpful to sb|My coworkers are really helpful.
+= ngưỡng mộ, coi là tấm gương | look up to = phrasal verb, không tách · admire = trang trọng hơn (admire sb for sth) · a role model = danh từ, tấm gương
+look up to|Phrasal verb|/ˌlʊk ˈʌp tə/|look‿UP to|5.5–6.5|look up to + người (không look up him)|I've always looked up to my uncle.
+admire|Vocab|/ədˈmaɪər/|ad-MIRE|5.5–6.5|admire sb for sth|I admire my dad for his hard work.
+a role model|Collocation|/ə ˈroʊl ˌmɑːdl/|a ROLE mod-el|5.5–6.5|be a role model for sb|My uncle is a role model for me.
+= luôn ở bên khi cần | be there for sb = ở bên, giúp khi người kia gặp chuyện
+be there for sb|Collocation|/bi ˈðer fər/|be THERE for|5.5–6.5|be there for + người; QK was / were there for|My best friend was there for me when I failed an exam.
+= mở lòng, tâm sự | open up = bắt đầu chia sẻ chuyện riêng · open up to + người
+open up|Phrasal verb|/ˌoʊpən ˈʌp/|o-pen‿UP|5.5–6.5|open up to sb|It took me a long time to open up to my roommate.
+= người để dựa vào lúc buồn | a shoulder to cry on = idiom, người nghe mình tâm sự khi buồn
+a shoulder to cry on|Idiom|/ə ˈʃoʊldər tə ˈkraɪ ɑːn/|a SHOUL-der to CRY on|7–8|be a shoulder to cry on|My mom is always a shoulder to cry on.
+@Keeping in touch & falling out · Giữ liên lạc, giận hờn
+= mất liên lạc | lose touch with = lose contact with, nghĩa như nhau · QK lost
+lose touch|Collocation|/ˌluːz ˈtʌtʃ/|lose TOUCH|5.5–6.5|lose touch with sb; QK lost|I lost touch with most of my high school friends.
+lose contact with|Collocation|/ˌluːz ˈkɑːntækt wɪð/|lose CON-tact with|5.5–6.5|QK lost contact with|I lost contact with my primary school friends.
+= tụ họp | get together = gặp nhau thành nhóm · danh từ: a get-together = buổi gặp mặt
+get together|Phrasal verb|/ˌɡet təˈɡeðər/|get to-GETH-er|4–5|không tách|Our whole family gets together for dinner on Sundays.
+= cãi nhau rồi giận, cạch mặt | fall out with = nặng hơn argue, giận một thời gian · QK fell out
+fall out|Phrasal verb|/ˌfɔːl ˈaʊt/|fall‿OUT|7–8|fall out with sb over sth; QK fell out|I fell out with a classmate over a group project.
+= làm lành | make up = hết giận sau khi cãi nhau · make up with + người
+make up|Phrasal verb|/ˌmeɪk ˈʌp/|make‿UP|5.5–6.5|make up with sb; QK made up|We argued, but we made up the next day.
+= dần xa cách | drift apart = xa dần, không cãi nhau, chỉ ít gặp
+drift apart|Phrasal verb|/ˌdrɪft əˈpɑːrt/|drift a-PART|7–8|QK drifted apart /ɪd/|My old friends and I drifted apart after high school.
+@Parties & events · Tiệc và họp mặt
+= buổi tiệc mừng | celebration = tiệc mừng một dịp vui · động từ celebrate
+celebration|Vocab|/ˌseləˈbreɪʃn/|cel-e-BRA-tion|4–5|have a celebration for + N|We had a small celebration for my graduation.
+= ngày kỷ niệm | anniversary = kỷ niệm hằng năm (cưới, thành lập) · a wedding anniversary = kỷ niệm ngày cưới
+anniversary|Vocab|/ˌænɪˈvɜːrsəri/|an-ni-VER-sa-ry|5.5–6.5|my parents' 25th wedding anniversary|It's my parents' 25th wedding anniversary next month.
+= buổi họp mặt (gia đình, lớp cũ) | reunion = gặp lại sau thời gian xa · a class reunion · a family reunion
+reunion|Vocab|/riˈjuːniən/|re-UN-ion|5.5–6.5|a class / family reunion|Our class reunion is in July.
+= khách mời | guest = người được mời đến tiệc / nhà
+guest|Vocab|/ɡest/|GUEST|3–3.5|đếm được|We invited thirty guests to the party.
+= lời mời, thiệp mời | invitation = danh từ · động từ invite sb to sth
+invitation|Vocab|/ˌɪnvɪˈteɪʃn/|in-vi-TA-tion|4–5|send / get an invitation|I sent the invitations by email.
+= địa điểm tổ chức | venue = nơi tổ chức sự kiện (tiệc, hội nghị, ca nhạc)
+venue|Vocab|/ˈvenjuː/|VEN-ue|5.5–6.5|a venue for + N|The venue can hold up to forty people.
+= tiền đặt cọc | deposit = tiền trả trước khi đặt chỗ · pay a deposit
+deposit|Vocab|/dɪˈpɑːzɪt/|de-POS-it|5.5–6.5|pay a deposit of + số tiền|You need to pay a deposit when you book.
+= tiệc chia tay | a farewell party = tiệc chia tay người nghỉ việc / đi xa
+a farewell party|Collocation|/ə ˌferˈwel ˌpɑːrti/|a fare-WELL par-ty|5.5–6.5|have a farewell party for sb|We had a farewell party for our manager.
+@At work & university · Ở chỗ làm, chỗ học
+= bạn cùng phòng | roommate (Mỹ) = flatmate (Anh)
+roommate|Vocab|/ˈruːmmeɪt/|ROOM-mate|4–5|đếm được|My roommate and I take turns cooking.
+= bạn đồng trang lứa, người cùng cấp | peer = người cùng tuổi / cùng vị trí (thực tập sinh khác, bạn cùng khóa)
+peer|Vocab|/pɪr/|PEER|5.5–6.5|thường số nhiều: my peers|I learn a lot from my peers at my internship.
+= người hướng dẫn, cố vấn | mentor = người có kinh nghiệm kèm người mới
+mentor|Vocab|/ˈmentɔːr/|MEN-tor|5.5–6.5|my mentor at + nơi làm|My mentor at the company checks my reports every week.
+= người làm việc nhóm tốt | team player = danh từ chỉ người (a team player) · work as a team = cụm động từ, làm việc nhóm
+team player|Collocation|/ˈtiːm ˌpleɪər/|TEAM play-er|5.5–6.5|be a team player|Employers always look for a team player.
+work as a team|Collocation|/ˌwɜːrk əz ə ˈtiːm/|work‿as‿a TEAM|4–5|không đổi a team|We work as a team to meet every deadline.
+= xây dựng mối quan hệ công việc | networking = gặp gỡ để có quan hệ nghề nghiệp · a networking event
+networking|Vocab|/ˈnetwɜːrkɪŋ/|NET-work-ing|5.5–6.5|không đếm được; a networking event|Networking events help graduates find jobs.
+= tạo thiện cảm, gắn kết | build rapport with = trang trọng, hay dùng ở chỗ làm · rapport đọc t câm /ræˈpɔːr/
+build rapport|Collocation|/ˌbɪld ræˈpɔːr/|build rap-PORT|7–8|build rapport with sb|It takes time to build rapport with new coworkers.
+= có quan hệ tốt | be on good terms with = idiom, quan hệ êm đẹp · get on well with = Anh – Anh, hợp nhau (Mỹ: get along with)
+be on good terms|Idiom|/bi ɑːn ˌɡʊd ˈtɜːrmz/|be on GOOD TERMS|7–8|be on good terms with sb|I'm on good terms with everyone on my team.
+get on well with|Phrasal verb|/ˌɡet ɑːn ˈwel wɪð/|get‿on WELL with|5.5–6.5|Anh – Anh; Mỹ: get along with|I get on well with my roommate.

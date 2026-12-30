@@ -120,6 +120,7 @@ p.small{font-size:13px;margin:6px 0 0}
 .ginst{font-weight:700;margin:4px 0 8px}.ghead{text-align:center;margin:6px 0 10px}
 .gform{border:1px solid var(--line,#ccc);border-radius:10px;padding:10px 12px;line-height:2.3}
 .gsub{margin:10px 0 2px}.grow{margin:4px 0}
+.gtabw{overflow-x:auto;margin:6px 0}.gtab{border-collapse:collapse;width:100%;line-height:1.6}.gtab th,.gtab td{border:1px solid var(--line,#ccc);padding:6px 8px;text-align:left;vertical-align:top}.gtab th{background:rgba(127,127,127,.12)}.gtab .gap{display:inline-block}
 .gap{display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px;vertical-align:middle}
 .gap .qn{display:inline-grid;place-items:center;min-width:24px;height:24px;border-radius:6px;background:var(--ink,#333);color:var(--bg,#fff);font-size:13px}
 .gin{width:130px;font:inherit;padding:2px 6px;border:none;border-bottom:2px solid currentColor;background:transparent;color:inherit}
@@ -1506,8 +1507,29 @@ function mcqHTML(L, n, stem, st, done) {
     ${done && !ok ? `<span class="gfix">✔ Đáp án: ${esc(q.pair != null ? q.ans.join(" + ") : q.ans[0])}</span>` : ""}</div>`;
 }
 function gapRowsHTML(L, st, done) {
-  return L.rows.map(r => {
-    if (r.startsWith("## ")) return `<h4 class="gsub">${esc(r.slice(3))}</h4>`;
+  // Table completion: dòng bắt đầu bằng "|" = 1 hàng bảng (hàng đầu của khối = tiêu đề cột)
+  const out = []; let tb = null;
+  const cell = c => gapLine(L, st, done, c.trim());
+  L.rows.forEach(r => {
+    if (r.startsWith("|")) {
+      const cs = r.replace(/^\|/, "").replace(/\|\s*$/, "").split("|");
+      if (!tb) { tb = `<div class="gtabw"><table class="gtab"><thead><tr>${cs.map(c => `<th>${esc(c.trim()).replace(/\[\[(.+?)\]\]/g, "<mark class=\"kwm\">$1</mark>")}</th>`).join("")}</tr></thead><tbody>`; return; }
+      tb += `<tr>${cs.map(c => `<td>${cell(c)}</td>`).join("")}</tr>`; return;
+    }
+    if (tb) { out.push(tb + "</tbody></table></div>"); tb = null; }
+    out.push(gapRow(L, st, done, r));
+  });
+  if (tb) out.push(tb + "</tbody></table></div>");
+  return out.join("");
+}
+function gapRow(L, st, done, r) {
+  const mm = /^\{(\d+)\}/.exec(r), raw = r.startsWith("## ") || (mm && L.qs[mm[1]] && L.qs[mm[1]].opts);
+  const h = gapLine(L, st, done, r, true);
+  return raw ? h : `<div class="grow">${h}</div>`;
+}
+function gapLine(L, st, done, r, row) {
+  {
+    if (row && r.startsWith("## ")) return `<h4 class="gsub">${esc(r.slice(3))}</h4>`;
     const mm = /^\{(\d+)\}\s*(.*)$/.exec(r);
     if (mm && L.qs[mm[1]] && L.qs[mm[1]].opts) return mcqHTML(L, mm[1], esc(mm[2]).replace(/\[\[(.+?)\]\]/g, "<mark class=\"kwm\">$1</mark>"), st, done);
     const html = esc(r).replace(/\[\[(.+?)\]\]/g, "<mark class=\"kwm\">$1</mark>").replace(/\{(\d+)\}/g, (m, n) => {
@@ -1518,8 +1540,8 @@ function gapRowsHTML(L, st, done) {
       return `<span class="gap"><b class="qn">${n}</b><input class="gin ${done ? (ok ? "ok" : "bad") : ""}" data-n="${n}" value="${esc(v)}" ${done ? "disabled" : ""} autocomplete="off" autocapitalize="off" spellcheck="false">${done && !ok ? `<span class="gfix">✔ ${esc(q.ans[0])}</span>` : ""}${!done && q.hint ? `<span class="ghint">💡 ${esc(q.hint)}</span>` : ""}
         <span class="forms" data-n="${n}">${opts.map(o => `<button class="fo ${f === o ? "on" : ""} ${done ? (o === q.form[0] ? "right" : f === o ? "wrong" : "") : ""}" data-v="${esc(o)}" ${done ? "disabled" : ""}>${esc(o)}</button>`).join("")}</span></span>`;
     });
-    return `<div class="grow">${html}</div>`;
-  }).join("");
+    return html;
+  }
 }
 const hasForm = L => Object.values(L.qs).some(q => q.form);
 function viewGap(L) {
