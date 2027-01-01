@@ -82,7 +82,7 @@ def pptx_pics(files, words):
                 head = t.text_frame.text.split("\n")[0].strip().lower()
                 for w in words:
                     d = w["disp"].lower()
-                    if w["disp"] not in found and (head == d or re.match(re.escape(d) + r"\s+\d", head)):
+                    if w["disp"] not in found and (head == d or re.match(re.escape(d) + r"\s*\d", head)):
                         pc = min(pics, key=lambda q: abs(q.top - t.top) + abs(q.left - t.left))
                         found[w["disp"]] = pc.image.blob
     return found
