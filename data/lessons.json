@@ -836,6 +836,36 @@
     "dt-w20261231-duc-tue",
     "dt-w20261231-duc-wed"
    ]
+  },
+  {
+   "id": "hw-vananh-week-20270102-s",
+   "skill": "Speaking",
+   "session": 10,
+   "title": "Bài tập tuần · Speaking",
+   "topic": "📅 2/1–8/1 · Business & Work",
+   "deadline": "2027-01-09",
+   "deadlineAt": "16:50",
+   "note": "T2: ôn cue card a job you would like to do in the future, nói liền 1'15\"–1'30\" · T3: 2 câu Part 3 (Why · Predict), ghi A · R · E · A rồi nói từng bước 30–40 giây · T5: nói lại 2 câu đó liền một mạch, thêm ≥ 2 từ mới. Ôn flashcard va10 (+ va9) mỗi ngày 3 phút.",
+   "lessons": [
+    "va-w20270102-mon",
+    "va-w20270102-tue",
+    "va-w20270102-thu-s"
+   ]
+  },
+  {
+   "id": "hw-vananh-week-20270102-l",
+   "skill": "Listening",
+   "session": 10,
+   "title": "Bài tập tuần · Listening",
+   "topic": "📅 2/1–8/1 · Business & Work",
+   "deadline": "2027-01-09",
+   "deadlineAt": "16:50",
+   "note": "T4: Part 1 form (10 câu) · T5: plan labelling City Youth Job Fair (dạng vừa học, 6 câu) · T6: map labelling Greenfield Business Park (6 câu). Định hướng lối vào + la bàn trước, nghe 1 lần, ghi chữ cái, xong xem 🔑 + transcript.",
+   "lessons": [
+    "va-w20270102-wed",
+    "va-w20270102-thu",
+    "va-w20270102-fri"
+   ]
   }
  ],
  "lessons": [
@@ -20571,6 +20601,1033 @@
      ]
     }
    }
+  },
+  {
+   "session": 10,
+   "deck": "va10",
+   "topic": "Business & Work",
+   "for": [
+    "vananh"
+   ],
+   "id": "va-w20270102-sat",
+   "opens": "2027-01-02",
+   "opensAt": "18:50",
+   "type": "deck",
+   "skill": "Speaking",
+   "title": "Ôn flashcard · Business & Work",
+   "subtitle": "Ôn từ vựng vừa học trên lớp: 🃏 học thẻ → 🎮 game đồng nghĩa → 🧩 crossword (không nộp bài)"
+  },
+  {
+   "session": 10,
+   "deck": "va10",
+   "topic": "Business & Work",
+   "for": [
+    "vananh"
+   ],
+   "id": "va-w20270102-mon",
+   "opens": "2027-01-04",
+   "skill": "Speaking",
+   "title": "Part 2 – A job you would like to do in the future (ôn cue card, nói 1'30\")",
+   "subtitle": "Ôn Part 2 (20%): cue card đã thử trên lớp, lần này nói dài hơn: điền thì → ⏱ 1 phút tự nghĩ trên giấy → nói liền 1'15\"–1'30\" → 📤 nộp",
+   "sentences": [
+    {
+     "free": true,
+     "part": "Part 2",
+     "label": "Part 2 · Ôn cue card · nói trọn",
+     "q": "Describe a job you would like to do in the future.",
+     "cue": [
+      "what the job is",
+      "how you know about this job",
+      "what you need to do to get this job"
+     ],
+     "explain": "explain why you would like to do this job",
+     "hint": "a dream job · rewarding · be cut out for · look up to · make a difference · a private practice",
+     "vocab": [
+      "a dream job",
+      "rewarding",
+      "a calling",
+      "demanding",
+      "an orthodontist",
+      "be cut out for",
+      "work my way up = đi lên từ vị trí thấp",
+      "look up to",
+      "get my foot in the door",
+      "job satisfaction",
+      "treat patients",
+      "career prospects",
+      "make a difference",
+      "a private practice",
+      "ambitious",
+      "a dream come true = giấc mơ thành hiện thực",
+      "no walk in the park = không hề dễ dàng"
+     ],
+     "tense": {
+      "ans": [
+       "future"
+      ],
+      "also": [
+       "present",
+       "past",
+       "perfect"
+      ],
+      "why": "<i>a job you <b>would like to do</b> in the <b>future</b></i> · <i>what you <b>need to do</b> to get this job</i> → nói về dự định: <b>tương lai</b> (<i>I'd like to / I'm going to / I will</i>). Lý do (<i>I'm good at…, it's rewarding</i>) dùng <b>hiện tại đơn</b>; <i>how you <b>know</b></i> → kể lúc em biết tới nghề này bằng <b>quá khứ đơn</b> (<i>When I was ten, I visited…</i>); <i>I've always wanted to…</i> là hiện tại hoàn thành."
+     }
+    }
+   ]
+  },
+  {
+   "session": 10,
+   "deck": "va10",
+   "topic": "Business & Work",
+   "for": [
+    "vananh"
+   ],
+   "id": "va-w20270102-tue",
+   "opens": "2027-01-05",
+   "skill": "Speaking",
+   "title": "Part 3 – Changing jobs & AI at work (2 câu, nói từng bước)",
+   "subtitle": "Part 3 (80%): đọc 🧭 từng bước → ghi 4 từ khóa A · R · E · A → 🎙 ghi âm thử → 📤 nộp (30–40 giây / câu)",
+   "sentences": [
+    {
+     "free": true,
+     "part": "Part 3",
+     "label": "Part 3 · Why · Work",
+     "q": "Why do some people change their jobs many times?",
+     "hint": "switch careers · move on to · a competitive salary · a toxic workplace · get ahead",
+     "guide": [
+      "<b>Đọc câu hỏi:</b> <i>Why do some people <b>change their jobs</b> many times?</i> → dạng <b>Why</b>: nói về <b>người ta nói chung</b> (some people, young people, workers), không kể riêng em. Dùng <b>hiện tại đơn</b>.",
+      "<b>A – Answer:</b> nêu 1 lý do chính ngay câu đầu. Khung: <i>I'd say the main reason is that… / There are a few reasons, but mostly…</i>",
+      "<b>R – Reason:</b> chọn 1 hướng rồi nói rõ hơn: muốn <b>a competitive salary</b>? gặp <b>a toxic workplace</b>? muốn <b>get ahead</b> nhanh hơn? Khung: <i>This is because… / When people…, they often…</i>",
+      "<b>E – Example:</b> 1 người thật: <i>Who? (my aunt, my cousin…) Where? When?</i> + <b>quá khứ đơn</b>: <i>For example, my cousin worked at a bank for two years, but she <b>moved on to</b>… because…</i>",
+      "<b>A – Alternative:</b> nhìn mặt kia rồi chốt: <i>On the other hand, changing jobs too often can… / So overall, I think…</i>",
+      "<b>Từ nên dùng:</b> <b>switch careers</b> · <b>move on to</b> · <b>a competitive salary</b> · <b>staff turnover</b>. <b>Lỗi hay gặp:</b> <i>people <u>changes</u> job</i> → <i>people <b>change</b> their <b>jobs</b></i> (people số nhiều, jobs có <i>s</i>).",
+      "<b>Thứ Ba nói từng bước:</b> mỗi bước A → R → E → A 1–2 câu, nhìn ghi chú, tổng <b>30–40 giây</b> → 📤 nộp."
+     ],
+     "demo": {
+      "q": "Why do many students choose to study abroad?",
+      "notes": {
+       "A1": "better education · main reason",
+       "R": "degree valued · career prospects · English",
+       "E": "my cousin · Australia · 2024 · good job now",
+       "A2": "expensive · homesick · overall worth it"
+      }
+     }
+    },
+    {
+     "free": true,
+     "part": "Part 3",
+     "label": "Part 3 · Predict · Work",
+     "q": "Do you think machines and AI will replace people in many jobs in the future?",
+     "hint": "automation · job loss · lay off · soft skills · cutting-edge",
+     "guide": [
+      "<b>Đọc câu hỏi:</b> <i>Do you think <b>machines and AI will replace</b> people in many jobs <b>in the future</b>?</i> → dạng <b>Predict</b> (dự đoán): dùng <b>will probably / might + V</b>, nói về xã hội chung.",
+      "<b>A – Answer:</b> chọn rõ phe, có thể <i>yes, but not all jobs</i>. Khung: <i>I'd say yes, <b>automation</b> will probably replace… / I don't think so, at least not…</i>",
+      "<b>R – Reason:</b> vì sao? máy làm nhanh hơn, rẻ hơn, không mệt? công ty tiết kiệm chi phí? Khung: <i>The main reason is that… / Companies will want to…</i>",
+      "<b>E – Example:</b> ví dụ thật ở Việt Nam: <i>supermarkets have self-checkout machines · factories · chatbots in banks</i>. Khung: <i>For example, in Vietnam, many… already…</i>",
+      "<b>A – Alternative:</b> những nghề máy khó thay: <i>However, jobs like dentists or nurses need people, because patients need…</i> → <i>So overall, I think…</i>",
+      "<b>Từ nên dùng:</b> <b>automation</b> · <b>job loss</b> · <b>be laid off</b> · <b>soft skills</b> · <b>cutting-edge</b>. <b>Lỗi hay gặp:</b> <i>AI will <u>replaces</u></i> → <i>AI will <b>replace</b></i> (sau will là V nguyên mẫu) · <i>many <u>job</u></i> → <i>many <b>jobs</b></i>.",
+      "<b>Thứ Ba nói từng bước:</b> mỗi bước 1–2 câu, nhìn ghi chú, tổng <b>30–40 giây</b> → 📤 nộp. Dùng ≥ 1 rút gọn <i>I'd / won't / I'll</i>."
+     ],
+     "demo": {
+      "q": "Will people shop online more than in stores in the future?",
+      "notes": {
+       "A1": "yes, probably",
+       "R": "cheaper · save time · phones",
+       "E": "Shopee · my mom · weekly",
+       "A2": "clothes · want to try · stores won't disappear"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "session": 10,
+   "deck": "va10",
+   "topic": "Business & Work",
+   "for": [
+    "vananh"
+   ],
+   "id": "va-w20270102-wed",
+   "type": "gap",
+   "skill": "Listening",
+   "part": "Part 1",
+   "opens": "2027-01-06",
+   "prep": 45,
+   "title": "Nghe Part 1 – Applying for a tutoring job (form, 10 câu)",
+   "subtitle": "Part 1 · form completion · 45 giây đọc đề → nghe 1 lần → nộp → xem 🔑 + transcript",
+   "instructions": "Complete the form. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "heading": "Sunrise Tutoring Center · Part-time Tutor Application · Questions 1–10",
+   "strategy": [
+    "<b>Form:</b> đọc tiêu đề + tên từng dòng trước · đoán loại từ mỗi ô (tên, số điện thoại, môn học, ngày, giờ, số phòng).",
+    "<b>Nghe theo thứ tự dòng</b>, trên → dưới; mắt ở dòng hiện tại + liếc từ khóa dòng kế. Nghe thấy từ khóa dòng sau mà chưa có đáp án → bỏ, đi tiếp.",
+    "<b>Bẫy tự sửa + xưa – nay:</b> <i>sorry · actually · used to… but since… · by mistake</i> → lấy thông tin <b>sau</b> từ báo đổi ý.",
+    "<b>Tên đánh vần, số:</b> viết từng chữ cái · số điện thoại, tiền, giờ: chỉ viết số · đọc lại đúng số từ cho phép (≤ 2 từ và/hoặc 1 số)."
+   ],
+   "rows": [
+    "## Sunrise Tutoring Center · Part-time Tutor Application",
+    "[[Name]]: Linh {1}",
+    "[[Phone number]]: {2}",
+    "[[Subject]] to teach: {3}",
+    "[[Students]]: grade {4}",
+    "[[Available]]: {5} evenings",
+    "## Pay and interview",
+    "[[Pay]]: {6} dong per hour",
+    "[[Interview date]]: {7} January",
+    "[[Interview time]]: {8} p.m.",
+    "[[Bring]]: a copy of her {9}",
+    "[[Training]]: Saturday morning, Room {10}"
+   ],
+   "audio": "media/va-w20270102-wed.mp3",
+   "qs": {
+    "1": {
+     "ans": [
+      "Dang"
+     ],
+     "form": [
+      "Tên riêng (đánh vần)",
+      "Số"
+     ],
+     "kw": [
+      [
+       "Name · Linh ___",
+       "N",
+       "my surname is … That's dee, ay, en, gee"
+      ]
+     ],
+     "why": [
+      "Đọc đề: <i>Linh ___</i> → thiếu <b>họ</b>, thường được <b>đánh vần</b>.",
+      "Nghe <i>[[my surname]] is Dang</i> rồi chữ cái <b>dee, ay, en, gee</b> → D-A-N-G.",
+      "Chốt: <b>Dang</b> (viết hoa chữ đầu)."
+     ]
+    },
+    "2": {
+     "ans": [
+      "0903 418 265",
+      "0903418265",
+      "0903-418-265",
+      "0903 418265"
+     ],
+     "form": [
+      "Số điện thoại",
+      "Chữ"
+     ],
+     "kw": [
+      [
+       "Phone number",
+       "N",
+       "the best phone number to reach you"
+      ]
+     ],
+     "why": [
+      "Đề hỏi số điện thoại → chuẩn bị viết <b>số</b>.",
+      "Lần 1: <i>… two five six</i> → [[Oh, sorry, I always get that wrong]] = tín hiệu <b>tự sửa</b>.",
+      "Sau đó: <i>The last part is <b>two six five</b>, not two five six</i>; nhân viên đọc lại cả số.",
+      "Chốt: <b>0903 418 265</b> (<i>oh</i> = số 0)."
+     ]
+    },
+    "3": {
+     "ans": [
+      "biology"
+     ],
+     "form": [
+      "Danh từ (môn học)",
+      "Tính từ"
+     ],
+     "kw": [
+      [
+       "Subject to teach",
+       "N",
+       "which subject would you like to teach"
+      ]
+     ],
+     "why": [
+      "Từ khóa <i>subject · teach</i> → chờ tên <b>môn học</b>.",
+      "[[I'm quite good at chemistry, but]] → <i>but</i> báo đổi ý: chemistry là bẫy (<b>nhượng bộ → đổi ý</b>).",
+      "<i>I'd be a better teacher in <b>biology</b></i>. Chốt: <b>biology</b>."
+     ]
+    },
+    "4": {
+     "ans": [
+      "9",
+      "nine"
+     ],
+     "form": [
+      "Số",
+      "Chữ cái"
+     ],
+     "kw": [
+      [
+       "Students: grade ___",
+       "N",
+       "which grade would you prefer"
+      ]
+     ],
+     "why": [
+      "Đề: <i>grade ___</i> → cần <b>số</b> (lớp).",
+      "Lúc đầu: <i>Most of our tutors teach grade ten</i>, Linh đồng ý.",
+      "[[Actually]] … enough tutors for grade ten → <i>What we really need … is someone for <b>grade nine</b></i>.",
+      "Chốt: <b>9</b> (grade 10 là bẫy đổi ý)."
+     ]
+    },
+    "5": {
+     "ans": [
+      "Thursday",
+      "Thursdays",
+      "Thurs",
+      "Thu"
+     ],
+     "form": [
+      "Thứ trong tuần",
+      "Giờ"
+     ],
+     "kw": [
+      [
+       "Available",
+       "Adj",
+       "when are you free · I'm free on"
+      ]
+     ],
+     "why": [
+      "<i>Available</i> = <b>free</b> → chờ tên <b>thứ</b>.",
+      "[[Monday and Wednesday evenings … impossible]] → 2 thứ bị loại (nhắc rồi phủ định).",
+      "<i>But I'm free on <b>Thursday</b></i>; <i>Just Thursday? Yes</i>. Chốt: <b>Thursday</b>."
+     ]
+    },
+    "6": {
+     "ans": [
+      "120,000",
+      "120000",
+      "120 000",
+      "120.000",
+      "one hundred and twenty thousand"
+     ],
+     "form": [
+      "Số (tiền)",
+      "Chữ"
+     ],
+     "kw": [
+      [
+       "Pay … per hour",
+       "N",
+       "the pay · an hour"
+      ]
+     ],
+     "why": [
+      "<i>Pay ___ dong per hour</i> → <b>số tiền</b>.",
+      "[[We used to pay … one hundred thousand]] → bẫy <b>xưa – nay</b>.",
+      "[[but since January]], it's gone up to <b>one hundred and twenty thousand</b>.",
+      "Chốt: <b>120,000</b>."
+     ]
+    },
+    "7": {
+     "ans": [
+      "14",
+      "14th",
+      "fourteenth",
+      "the fourteenth",
+      "14 th"
+     ],
+     "form": [
+      "Số (ngày)",
+      "Thứ trong tuần"
+     ],
+     "kw": [
+      [
+       "Interview date",
+       "N",
+       "an interview with our manager · are you free on"
+      ]
+     ],
+     "why": [
+      "<i>___ January</i> → <b>ngày</b>.",
+      "Gợi ý đầu: <i>the twelfth</i> → Linh: [[I have a mock test that day]] → loại.",
+      "<i>how about Thursday, <b>the fourteenth</b>? — perfect</i>. Chốt: <b>14</b>."
+     ]
+    },
+    "8": {
+     "ans": [
+      "3:30",
+      "3.30",
+      "330",
+      "half past three",
+      "three thirty",
+      "3:30 pm"
+     ],
+     "form": [
+      "Giờ (số)",
+      "Ngày"
+     ],
+     "kw": [
+      [
+       "Interview time",
+       "N",
+       "Is three o'clock OK · could I come at"
+      ]
+     ],
+     "why": [
+      "Đề có sẵn <i>p.m.</i> → chỉ viết <b>giờ</b>.",
+      "[[Is three o'clock OK]] → chưa chốt (người nói hỏi lại).",
+      "Linh: <i>could I come at <b>half past three</b>?</i> — <i>Sure, <b>three thirty</b> it is</i>.",
+      "Chốt: <b>3:30</b> (3:00 là bẫy)."
+     ]
+    },
+    "9": {
+     "ans": [
+      "school report",
+      "report"
+     ],
+     "form": [
+      "Danh từ",
+      "Động từ"
+     ],
+     "kw": [
+      [
+       "Bring: a copy of her ___",
+       "V",
+       "please bring a copy of your"
+      ]
+     ],
+     "why": [
+      "<i>a copy of her ___</i> → <b>danh từ</b> (giấy tờ).",
+      "Linh hỏi <i>A photo?</i> → [[We don't need a photo]] → loại.",
+      "<i>please <b>bring</b> a copy of your <b>school report</b></i>. Chốt: <b>school report</b> (2 từ, đúng giới hạn)."
+     ]
+    },
+    "10": {
+     "ans": [
+      "305",
+      "three oh five"
+     ],
+     "form": [
+      "Số phòng",
+      "Chữ"
+     ],
+     "kw": [
+      [
+       "Training",
+       "N",
+       "on-the-job training · in Room"
+      ]
+     ],
+     "why": [
+      "<i>Training</i> ⇄ <b>on-the-job training</b> → <i>Room ___</i> cần <b>số</b>.",
+      "<i>in Room <b>three oh five</b></i> (<i>oh</i> = 0).",
+      "[[People sometimes go to Room three fifty by mistake]] → 350 là bẫy.",
+      "Chốt: <b>305</b>."
+     ]
+    }
+   },
+   "transcript": [
+    {
+     "sp": "Staff",
+     "t": "Good afternoon, Sunrise Tutoring Center. This is David speaking. How can I help you?",
+     "at": 8.47
+    },
+    {
+     "sp": "Linh",
+     "t": "Hi. I saw your advertisement for part-time tutors, and I'd like to apply. I'm finishing high school this year.",
+     "at": 16.78
+    },
+    {
+     "sp": "Staff",
+     "t": "Great. We're recruiting quite a few new tutors this month, so your timing is perfect. Can I take your name first?",
+     "at": 25.77
+    },
+    {
+     "sp": "Linh",
+     "t": "Sure. My first name is Linh, and [[my surname]] is Dang. That's **dee, ay, en, gee**.",
+     "at": 35.39,
+     "q": 1
+    },
+    {
+     "sp": "Staff",
+     "t": "Dang. Thanks, Linh. And what's the best phone number to reach you?",
+     "at": 42.61
+    },
+    {
+     "sp": "Linh",
+     "t": "It's oh nine oh three, four one eight, two five six. [[Oh, sorry, I always get that wrong.]] The last part is **two six five**, [[not two five six]].",
+     "at": 49.19,
+     "q": 2
+    },
+    {
+     "sp": "Staff",
+     "t": "No problem. So that's **oh nine oh three, four one eight, two six five**.",
+     "at": 60.08,
+     "q": 2
+    },
+    {
+     "sp": "Linh",
+     "t": "That's right.",
+     "at": 66.75
+    },
+    {
+     "sp": "Staff",
+     "t": "Now, [[which subject]] would you like to [[teach]]? Our students mostly need help with math and English.",
+     "at": 68.67
+    },
+    {
+     "sp": "Linh",
+     "t": "Well, [[I'm quite good at chemistry, but]] I think I'd be a better teacher in **biology**. I want to study dentistry, so biology is my strongest subject.",
+     "at": 75.98,
+     "q": 3
+    },
+    {
+     "sp": "Staff",
+     "t": "Biology it is. We have a lot of students who need it. And which grade would you prefer? [[Most of our tutors teach grade ten.]]",
+     "at": 86.21
+    },
+    {
+     "sp": "Linh",
+     "t": "Grade ten sounds fine.",
+     "at": 96.45
+    },
+    {
+     "sp": "Staff",
+     "t": "[[Actually,]] I've just checked, and we already have enough tutors for grade ten. What we really need at the moment is someone for **grade nine**. Would that be OK?",
+     "at": 99.06,
+     "q": 4
+    },
+    {
+     "sp": "Linh",
+     "t": "Yes, that's no problem. Grade nine students are usually easier to deal with anyway.",
+     "at": 110.29
+    },
+    {
+     "sp": "Staff",
+     "t": "Maybe! Now, when are you free? Our classes run in the evenings, from six to eight.",
+     "at": 117.12
+    },
+    {
+     "sp": "Linh",
+     "t": "I have extra classes [[on Monday and Wednesday evenings, so those are impossible]]. But I'm [[free]] on **Thursday**.",
+     "at": 125.01,
+     "q": 5
+    },
+    {
+     "sp": "Staff",
+     "t": "Just Thursday?",
+     "at": 133.12
+    },
+    {
+     "sp": "Linh",
+     "t": "Yes, just Thursday for now. After my exams, I'll have more time.",
+     "at": 135.41
+    },
+    {
+     "sp": "Staff",
+     "t": "OK. One of the good things about this job is the flexible working hours, so we can add more evenings later. Let me tell you about the pay. [[We used to pay new tutors one hundred thousand dong an hour]], [[but since January]], it's gone up to **one hundred and twenty thousand**.",
+     "at": 141.22,
+     "q": 6
+    },
+    {
+     "sp": "Linh",
+     "t": "Oh, that's great. It's a nice way to earn a stable income while I study.",
+     "at": 161.16
+    },
+    {
+     "sp": "Staff",
+     "t": "Exactly. So, the next step is an interview with our manager. Are you free on [[the twelfth of January]]?",
+     "at": 167.2
+    },
+    {
+     "sp": "Linh",
+     "t": "Oh, the twelfth is a Tuesday. [[I have a mock test that day.]]",
+     "at": 176.44,
+     "q": 7
+    },
+    {
+     "sp": "Staff",
+     "t": "Then how about Thursday, **the fourteenth**?",
+     "at": 181.46,
+     "q": 7
+    },
+    {
+     "sp": "Linh",
+     "t": "The fourteenth is perfect.",
+     "at": 185.01
+    },
+    {
+     "sp": "Staff",
+     "t": "[[Is three o'clock OK]], or would you rather come a bit later?",
+     "at": 187.6,
+     "q": 8
+    },
+    {
+     "sp": "Linh",
+     "t": "School finishes at three, so could I come at **half past three**?",
+     "at": 192.21,
+     "q": 8
+    },
+    {
+     "sp": "Staff",
+     "t": "Sure, **three thirty** it is.",
+     "at": 196.53,
+     "q": 8
+    },
+    {
+     "sp": "Linh",
+     "t": "Should I bring anything to the interview? Maybe a photo?",
+     "at": 199.18
+    },
+    {
+     "sp": "Staff",
+     "t": "[[We don't need a photo.]] But please [[bring]] a copy of your **school report**, so the manager can see your grades in biology.",
+     "at": 204.04,
+     "q": 9
+    },
+    {
+     "sp": "Linh",
+     "t": "OK, a copy of my school report. Anything else?",
+     "at": 212.86
+    },
+    {
+     "sp": "Staff",
+     "t": "Just one more thing. All new tutors get [[on-the-job training]] before they start. It's on Saturday morning, in Room **three oh five**. [[People sometimes go to Room three fifty by mistake]], because that's our biggest classroom, but the training is in three oh five.",
+     "at": 217.63,
+     "q": 10
+    },
+    {
+     "sp": "Linh",
+     "t": "Room three oh five. Got it. Thank you so much, David.",
+     "at": 236.32
+    },
+    {
+     "sp": "Staff",
+     "t": "You're welcome, Linh. See you on the fourteenth.",
+     "at": 242.19
+    }
+   ]
+  },
+  {
+   "session": 10,
+   "deck": "va10",
+   "topic": "Business & Work",
+   "for": [
+    "vananh"
+   ],
+   "id": "va-w20270102-thu",
+   "type": "gap",
+   "skill": "Listening",
+   "part": "Part 2",
+   "opens": "2027-01-07",
+   "prep": 45,
+   "title": "Nghe Part 2 – City Youth Job Fair (plan labelling, 6 câu)",
+   "subtitle": "Plan labelling (dạng vừa học) · 45 giây định hướng + đọc tên chỗ → nghe 1 lần → nộp → xem 🔑 + transcript",
+   "instructions": "Label the plan below. Write the correct letter, A–H, next to Questions 11–16.",
+   "heading": "City Youth Job Fair · Questions 11–16",
+   "diagram": "media/va-w20270102-thu-plan.png",
+   "strategy": [
+    "<b>Định hướng trước (45 giây):</b> tìm <i>Main entrance</i> (dưới) · la bàn <b>N</b> (trên) · điểm mốc có sẵn: <i>Stage · Registration desk · Toilets</i>.",
+    "<b>Đọc tên chỗ theo thứ tự câu 11 → 16:</b> audio đi đúng thứ tự này. Mắt ở câu hiện tại + liếc câu kế.",
+    "<b>Lấy bút \"đi\" theo người nói:</b> <i>immediately on your left · along the east wall · in the north-west corner · directly in front of · directly opposite</i>.",
+    "<b>Bỏ chỗ bị sửa:</b> <i>Last year… · You might expect… but they're not · We were going to… but · Please don't confuse it with…</i> → chỗ nhắc trước là bẫy.",
+    "Ghi <b>chữ cái</b> (A–H), không ghi tên chỗ. Nộp xong xem transcript chạy + nghe lại 0.75×."
+   ],
+   "rows": [
+    "## Questions 11–16 · Nhìn plan, ghi chữ cái A–H",
+    "{11} [[résumé desk]] (check your résumé)",
+    "{12} [[healthcare and dentistry]] booths",
+    "{13} [[interview practice]] room",
+    "{14} [[café]]",
+    "{15} [[startup zone]]",
+    "{16} [[bag check]]"
+   ],
+   "audio": "media/va-w20270102-thu.mp3",
+   "qs": {
+    "11": {
+     "ans": [
+      "H"
+     ],
+     "kw": [
+      [
+       "résumé desk",
+       "N",
+       "immediately on your left · between the entrance and the west wall"
+      ]
+     ],
+     "why": [
+      "Định hướng: người nghe đang đứng ở <b>main entrance</b> (dưới cùng), nhìn lên phía stage.",
+      "[[Last year … next to the registration desk]] → bẫy <b>xưa – nay</b>, không chọn chỗ cạnh quầy đăng ký.",
+      "<i>immediately on your left … between the entrance and the west wall</i> → ô sát lối vào, bên trái = <b>H</b>."
+     ]
+    },
+    "12": {
+     "ans": [
+      "G"
+     ],
+     "kw": [
+      [
+       "healthcare and dentistry booths",
+       "N",
+       "on the right-hand side · along the east wall, about halfway down"
+      ]
+     ],
+     "why": [
+      "[[You might expect … near the stage. But they're not]] → loại B, C (cạnh stage): bẫy <b>người nghe hay nhầm</b>.",
+      "<i>right-hand side … east wall</i> → tường bên phải (E trên la bàn).",
+      "<i>about halfway down</i> → giữa tường = <b>G</b>."
+     ]
+    },
+    "13": {
+     "ans": [
+      "A"
+     ],
+     "kw": [
+      [
+       "interview practice room",
+       "N",
+       "in the north-west corner · the top left-hand corner"
+      ]
+     ],
+     "why": [
+      "<i>north-west</i> = trên + trái theo la bàn.",
+      "Người nói nhắc lại cho chắc: <i>the top left-hand corner of the plan</i>.",
+      "Góc trên bên trái = <b>A</b>."
+     ]
+    },
+    "14": {
+     "ans": [
+      "D"
+     ],
+     "kw": [
+      [
+       "café",
+       "N",
+       "in the north-east corner · the top right-hand corner"
+      ]
+     ],
+     "why": [
+      "[[We were going to put the café in the center … But]] → F là bẫy (kế hoạch cũ bị đổi).",
+      "<i>north-east corner, the top right-hand corner</i> → góc trên bên phải.",
+      "[[don't confuse it with the small room just to the right of the stage]] → loại C. Chốt: <b>D</b>."
+     ]
+    },
+    "15": {
+     "ans": [
+      "F"
+     ],
+     "kw": [
+      [
+       "startup zone",
+       "N",
+       "right in the middle · directly in front of the registration desk"
+      ]
+     ],
+     "why": [
+      "Điểm mốc: <b>Registration desk</b> (có sẵn trên plan).",
+      "<i>right in the middle, directly in front of the registration desk</i> → ô giữa hall, ngay trên quầy đăng ký.",
+      "Chốt: <b>F</b>."
+     ]
+    },
+    "16": {
+     "ans": [
+      "E"
+     ],
+     "kw": [
+      [
+       "bag check",
+       "N",
+       "on the left-hand wall · directly opposite the healthcare booths"
+      ]
+     ],
+     "why": [
+      "<i>left-hand wall</i> → tường trái (A, E).",
+      "<i>directly opposite the healthcare booths</i> → đối diện <b>G</b> (câu 12).",
+      "Chốt: <b>E</b>. Câu sau dựa vào câu trước → làm đúng câu 12 mới chắc câu 16."
+     ]
+    }
+   },
+   "transcript": [
+    {
+     "sp": "Jenny",
+     "t": "Good morning, everyone. Welcome to the City Youth Job Fair. My name is Jenny, and I'm one of the organizers. We have more than sixty employers here today. Some are big companies, and some are small startups. So I'd like to explain where everything is.",
+     "at": 8.35
+    },
+    {
+     "sp": "Jenny",
+     "t": "Please look at the plan of the hall. You came in through the [[main entrance, at the bottom of the plan]]. [[The registration desk is right in front of you.]] [[The stage is at the top]], at the far end of the hall.",
+     "at": 29.27
+    },
+    {
+     "sp": "Jenny",
+     "t": "First of all, many of you want someone to look at your résumé. [[Last year, the résumé desk was next to the registration desk.]] It got really crowded. So this year, we've moved it. As you come in through the main entrance, **it's immediately on your left**. **It's between the entrance and the west wall.** Our volunteers there can check your résumé in about ten minutes.",
+     "at": 44.74,
+     "q": 11
+    },
+    {
+     "sp": "Jenny",
+     "t": "Next, I know some of you are interested in healthcare. [[You might expect the hospitals and dental clinics to be near the stage. But they're not.]] You'll find all the healthcare and dentistry booths **on the right-hand side of the hall**. They're **along the east wall, about halfway down**. Several private practices are recruiting interns this year. So it's worth a visit.",
+     "at": 71.95,
+     "q": 12
+    },
+    {
+     "sp": "Jenny",
+     "t": "If you'd like to practice for a job interview, go to the [[interview practice room]]. That's **in the north-west corner**. So it's **the top left-hand corner of the plan**, as you look at it. Real managers will ask you questions. They'll give you feedback on your soft skills, too.",
+     "at": 99.71,
+     "q": 13
+    },
+    {
+     "sp": "Jenny",
+     "t": "Now, the café. [[We were going to put the café in the center of the hall. But there wasn't enough space.]] So it's now **in the north-east corner, the top right-hand corner of the hall**. [[Please don't confuse it with the small room just to the right of the stage.]] That one is for our speakers only.",
+     "at": 120.43,
+     "q": 14
+    },
+    {
+     "sp": "Jenny",
+     "t": "So what's in the center of the hall? That's our [[startup zone]]. It's **right in the middle, directly in front of the registration desk**. You really can't miss it. This is where young entrepreneurs explain how they got their businesses off the ground. Some of them are taking on new staff.",
+     "at": 142.91,
+     "q": 15
+    },
+    {
+     "sp": "Jenny",
+     "t": "Finally, if you have a heavy bag or a motorbike helmet, please leave it at the [[bag check]]. It's **on the left-hand wall, directly opposite the healthcare booths**. It's free, but it closes at four o'clock. OK, that's everything. Enjoy the fair, and good luck!",
+     "at": 165.03,
+     "q": 16
+    }
+   ]
+  },
+  {
+   "session": 10,
+   "deck": "va10",
+   "topic": "Business & Work",
+   "for": [
+    "vananh"
+   ],
+   "id": "va-w20270102-thu-s",
+   "opens": "2027-01-07",
+   "skill": "Speaking",
+   "title": "Part 3 – Changing jobs & AI at work (nói lại 2 câu, nói liền)",
+   "subtitle": "Nói lại 2 câu Part 3 Thứ Ba: nói liền 30–40 giây / câu, thêm ≥ 2 từ mới → 📤 nộp",
+   "sentences": [
+    {
+     "free": true,
+     "part": "Part 3",
+     "label": "Part 3 · Nói lại · nói liền",
+     "q": "Why do some people change their jobs many times?",
+     "hint": "switch careers · staff turnover · office politics · a career change · a stable income",
+     "guide": [
+      "<b>Nói lại câu Thứ Ba, lần này nói liền</b> A → R → E → A, không dừng giữa các bước, <b>30–40 giây</b>.",
+      "<b>Thêm ≥ 2 từ mới</b> chưa dùng hôm Thứ Ba, vd. <b>staff turnover</b> · <b>office politics</b> · <b>a career change</b> · <b>a stable income</b>.",
+      "<b>Bí 3 giây thì mua thời gian</b>, không im lặng: <i>That's an interesting question. · Well, it depends.</i>",
+      "Nghe lại bản Thứ Ba trước khi nói: sửa đúng <b>1 lỗi</b> máy chấm đã chỉ ra."
+     ],
+     "demo": {
+      "q": "Why do many students choose to study abroad?",
+      "notes": {
+       "A1": "better education · main reason",
+       "R": "degree valued · career prospects · English",
+       "E": "my cousin · Australia · 2024 · good job now",
+       "A2": "expensive · homesick · overall worth it"
+      }
+     }
+    },
+    {
+     "free": true,
+     "part": "Part 3",
+     "label": "Part 3 · Nói lại · nói liền",
+     "q": "Do you think machines and AI will replace people in many jobs in the future?",
+     "hint": "automation · the job market · a heavy responsibility · on-the-job training · work remotely",
+     "guide": [
+      "<b>Nói lại câu Thứ Ba, lần này nói liền</b> A → R → E → A, <b>30–40 giây</b>.",
+      "<b>Thêm ≥ 2 từ mới</b> chưa dùng hôm Thứ Ba, vd. <b>the job market</b> · <b>a heavy responsibility</b> · <b>on-the-job training</b> · <b>work remotely</b>.",
+      "Dự đoán bằng <b>will probably / might + V</b>; giữ âm /d/ trong <i>I'd</i>, <i>won't</i> /woʊnt/ ≠ <i>want</i>.",
+      "Nghe lại bản Thứ Ba trước khi nói: sửa đúng <b>1 lỗi</b> máy chấm đã chỉ ra."
+     ],
+     "demo": {
+      "q": "Will people shop online more than in stores in the future?",
+      "notes": {
+       "A1": "yes, probably",
+       "R": "cheaper · save time · phones",
+       "E": "Shopee · my mom · weekly",
+       "A2": "clothes · want to try · stores won't disappear"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "session": 10,
+   "deck": "va10",
+   "topic": "Business & Work",
+   "for": [
+    "vananh"
+   ],
+   "id": "va-w20270102-fri",
+   "type": "gap",
+   "skill": "Listening",
+   "part": "Part 2",
+   "opens": "2027-01-08",
+   "prep": 45,
+   "title": "Nghe Part 2 – Greenfield Business Park (map labelling, 6 câu)",
+   "subtitle": "Map labelling (đề thứ 2) · 45 giây định hướng → nghe 1 lần, lấy bút \"đi\" theo đường → nộp → xem 🔑 + transcript",
+   "instructions": "Label the map below. Write the correct letter, A–H, next to Questions 11–16.",
+   "heading": "Greenfield Business Park · Questions 11–16",
+   "diagram": "media/va-w20270102-fri-map.png",
+   "strategy": [
+    "<b>Định hướng trước:</b> <i>Main gate · You are here</i> (dưới) · la bàn <b>N</b> · tên đường có sẵn: <i>Central Avenue, Park Road, Traffic circle</i>.",
+    "<b>Trái / phải đổi theo hướng đi:</b> đi lên (north) rồi rẽ trái = đi về <b>west</b>; lúc đó <i>on your right</i> = phía <b>trên</b> đường. Đi về <b>east</b> thì <i>on your right</i> = phía <b>dưới</b> đường.",
+    "<b>Lấy bút vẽ đường đi</b> theo từng câu: <i>walk up · turn left onto · the first building on your right · directly opposite · straight across · where the road ends</i>.",
+    "<b>Bẫy map:</b> xưa – nay (<i>There used to be… but it was moved</i>) · chỗ không dùng (<i>Please don't go to…</i>) · người nghe hay nhầm (<i>Some visitors… but that's actually</i>).",
+    "Ghi <b>chữ cái</b> (A–H). Nộp xong nghe lại theo transcript, dò lại đường đi trên map."
+   ],
+   "rows": [
+    "## Questions 11–16 · Nhìn map, ghi chữ cái A–H",
+    "{11} [[bus stop]]",
+    "{12} [[dental laboratory]] (SmileTech)",
+    "{13} [[canteen]]",
+    "{14} [[bike parking]]",
+    "{15} [[training center]]",
+    "{16} [[first aid room]]"
+   ],
+   "audio": "media/va-w20270102-fri.mp3",
+   "qs": {
+    "11": {
+     "ans": [
+      "B"
+     ],
+     "kw": [
+      [
+       "bus stop",
+       "N",
+       "The new stop is inside the park · on your right, on the east side of Central Avenue"
+      ]
+     ],
+     "why": [
+      "[[There used to be a bus stop outside the main gate, on Main Road, but it was moved]] → bẫy <b>xưa – nay</b>, không phải trên Main Road.",
+      "<i>Come through the gate … on your right, on the east side of Central Avenue</i> → ngay sau cổng, bên phải.",
+      "Chốt: <b>B</b>."
+     ]
+    },
+    "12": {
+     "ans": [
+      "C"
+     ],
+     "kw": [
+      [
+       "dental laboratory",
+       "N",
+       "turn left onto Park Road · the first building on your right"
+      ]
+     ],
+     "why": [
+      "Đi lên Central Avenue tới traffic circle → <b>turn left</b> = đi về phía <b>west</b>.",
+      "Đang đi về west: <i>on your right</i> = phía <b>trên</b> (north) của Park Road.",
+      "<i>the first building</i> = gần traffic circle nhất → <b>C</b> (D là cuối đường)."
+     ]
+    },
+    "13": {
+     "ans": [
+      "F"
+     ],
+     "kw": [
+      [
+       "canteen",
+       "N",
+       "take Park Road going east · the first building on your right"
+      ]
+     ],
+     "why": [
+      "[[Please don't go to the food court near the main gate, on the left]] → A là bẫy (chỗ không dùng).",
+      "<i>Park Road going east</i>: đi về east thì <i>on your right</i> = phía <b>dưới</b> (south) của đường.",
+      "<i>the first building on your right</i> → <b>F</b> (G ở phía trên)."
+     ]
+    },
+    "14": {
+     "ans": [
+      "H"
+     ],
+     "kw": [
+      [
+       "bike parking",
+       "N",
+       "on the west side of the park · directly opposite the dental laboratory"
+      ]
+     ],
+     "why": [
+      "<i>on Park Road … west side</i> → nửa trái của Park Road (C, D, H).",
+      "<i>directly opposite the dental laboratory</i> → đối diện <b>C</b> (câu 12) qua đường.",
+      "Chốt: <b>H</b>."
+     ]
+    },
+    "15": {
+     "ans": [
+      "E"
+     ],
+     "kw": [
+      [
+       "training center",
+       "N",
+       "straight across the traffic circle · at the top of Central Avenue"
+      ]
+     ],
+     "why": [
+      "[[Some visitors walk to the big glass building next to the lake … but that's actually our head office]] → G là bẫy <b>người nghe hay nhầm</b>.",
+      "<i>straight across the traffic circle, at the top of Central Avenue</i> → đi thẳng qua vòng xuyến, cuối đường phía trên.",
+      "Chốt: <b>E</b>."
+     ]
+    },
+    "16": {
+     "ans": [
+      "D"
+     ],
+     "kw": [
+      [
+       "first aid room",
+       "N",
+       "at the far west end of Park Road · where the road ends"
+      ]
+     ],
+     "why": [
+      "<i>far west end</i> → đầu trái cùng của Park Road.",
+      "<i>the very last building, where the road ends</i> → tòa nhà ở cuối đường.",
+      "Chốt: <b>D</b>."
+     ]
+    }
+   },
+   "transcript": [
+    {
+     "sp": "Kevin",
+     "t": "Hello, everyone. I'm Kevin, and I'm the visitor manager here at Greenfield Business Park. Welcome to your work experience day. Over two hundred companies work in this park, from cutting-edge tech startups to medical companies, so it's easy to get lost. Please look at the map. [[You're standing at the main gate, at the bottom of the map]], on Main Road. The road in front of you, [[going north, is Central Avenue]], and it leads to a traffic circle in the middle of the park. From the traffic circle, [[Park Road goes west, to the left, and east, to the right]].",
+     "at": 10.87
+    },
+    {
+     "sp": "Kevin",
+     "t": "Let's start with the bus stop, because many of you will go home by bus. [[There used to be a bus stop outside the main gate, on Main Road, but it was moved last month.]] The new stop is inside the park. Come through the gate, and **it's just there on your right, on the east side of Central Avenue**.",
+     "at": 55.26,
+     "q": 11
+    },
+    {
+     "sp": "Kevin",
+     "t": "Most of you are here to visit SmileTech, [[the dental laboratory]]. They make crowns and false teeth for clinics all over the city. To get there, **walk up Central Avenue to the traffic circle and turn left onto Park Road. It's the first building on your right.**",
+     "at": 77.67,
+     "q": 12
+    },
+    {
+     "sp": "Kevin",
+     "t": "You'll be hungry by lunchtime. [[Please don't go to the food court near the main gate, on the left.]] It's closed for repairs until February. Instead, use the canteen. From the traffic circle, **take Park Road going east, and the canteen is the first building on your right**.",
+     "at": 98.25,
+     "q": 13
+    },
+    {
+     "sp": "Kevin",
+     "t": "If you came by bike, the [[bike parking]] is on Park Road too, **on the west side of the park. It's directly opposite the dental laboratory**, so it's very convenient.",
+     "at": 120.8,
+     "q": 14
+    },
+    {
+     "sp": "Kevin",
+     "t": "This afternoon, you'll have a short talk on soft skills at the training center. [[Some visitors walk to the big glass building next to the lake, because it looks like a school, but that's actually our head office.]] The training center is **straight across the traffic circle, at the top of Central Avenue**. You'll see it in front of you as you walk north.",
+     "at": 133.68,
+     "q": 15
+    },
+    {
+     "sp": "Kevin",
+     "t": "And finally, the [[first aid room]]. If anyone feels sick, it's **at the far west end of Park Road, the very last building, where the road ends**. OK, any questions before we go?",
+     "at": 158.51,
+     "q": 16
+    }
+   ]
   }
  ],
  "ipa": {
@@ -43002,6 +44059,1212 @@
      ],
      "note": "be on good terms with = idiom, quan hệ êm đẹp · get on well with = Anh – Anh, hợp nhau (Mỹ: get along with)",
      "pic": "media/fc/4b131e5b05.png"
+    }
+   ]
+  },
+  {
+   "id": "va10",
+   "title": "Business & Work",
+   "session": 10,
+   "for": [
+    "vananh"
+   ],
+   "cards": [
+    {
+     "mean": "tự làm chủ, không làm thuê",
+     "cat": "Working for yourself · Tự làm chủ",
+     "items": [
+      {
+       "w": "be self-employed",
+       "type": "Collocation",
+       "ipa": "/bi ˌsɛlf ɪmˈplɔɪd/",
+       "stress": "be self-em-PLOYED",
+       "band": "5.5–6.5",
+       "grammar": "-ed đọc /d/",
+       "ex": "My uncle is self-employed: he repairs air conditioners.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "be your own boss",
+       "type": "Collocation",
+       "ipa": "/bi jɚ ˌoʊn ˈbɔs/",
+       "stress": "be your own BOSS",
+       "band": "5.5–6.5",
+       "grammar": "be my / his / their own boss",
+       "ex": "I'd love to be my own boss one day.",
+       "pos": "adj. phr."
+      },
+      {
+       "w": "call the shots",
+       "type": "Idiom",
+       "ipa": "/ˌkɔl ðə ˈʃɑts/",
+       "stress": "call the SHOTS",
+       "band": "7–8",
+       "grammar": "QK called",
+       "ex": "In a family business, my grandpa still calls the shots.",
+       "pos": "idm."
+      }
+     ],
+     "note": "be self-employed = tính từ (không nói I self-employ) · be your own boss = thân mật · call the shots = idiom, người ra quyết định"
+    },
+    {
+     "mean": "người khởi nghiệp, doanh nhân",
+     "cat": "Working for yourself · Tự làm chủ",
+     "items": [
+      {
+       "w": "an entrepreneur",
+       "type": "Vocab",
+       "ipa": "/ən ˌɑntrəprəˈnɝ/",
+       "stress": "an en-tre-pre-NEUR",
+       "band": "7–8",
+       "grammar": "đếm được",
+       "ex": "Many young entrepreneurs in Vietnam start online shops.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "a business venture",
+       "type": "Collocation",
+       "ipa": "/ə ˈbɪznəs ˌvɛntʃɚ/",
+       "stress": "a BUS-i-ness ven-ture",
+       "band": "7–8",
+       "grammar": "đếm được",
+       "ex": "Their first business venture failed.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "an entrepreneur = nhấn âm cuối -NEUR · a business venture = dự án kinh doanh (có rủi ro)"
+    },
+    {
+     "mean": "công ty khởi nghiệp",
+     "cat": "Working for yourself · Tự làm chủ",
+     "items": [
+      {
+       "w": "a startup",
+       "type": "Vocab",
+       "ipa": "/ə ˈstɑrtˌʌp/",
+       "stress": "a START-up",
+       "band": "5.5–6.5",
+       "grammar": "Anh: start-up",
+       "ex": "My cousin works for a tech startup in District 1.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "launch",
+       "type": "Vocab",
+       "ipa": "/lɔntʃ/",
+       "stress": "LAUNCH",
+       "band": "5.5–6.5",
+       "grammar": "launch + a business / a product",
+       "ex": "She launched her online shop last summer.",
+       "pos": "verb"
+      },
+      {
+       "w": "establish",
+       "type": "Vocab",
+       "ipa": "/ɪˈstæblɪʃ/",
+       "stress": "es-TAB-lish",
+       "band": "7–8",
+       "grammar": "trang trọng",
+       "ex": "The clinic was established in 2018.",
+       "pos": "verb"
+      },
+      {
+       "w": "get off the ground",
+       "type": "Idiom",
+       "ipa": "/ˌɡɛt ɔf ðə ˈɡraʊnd/",
+       "stress": "get_off the GROUND",
+       "band": "7–8",
+       "grammar": "QK got",
+       "ex": "It took a year to get the business off the ground.",
+       "pos": "idm."
+      }
+     ],
+     "note": "a startup (Mỹ viết liền, Anh: start-up) · launch / establish = thành lập (establish trang trọng) · get off the ground = idiom, bắt đầu chạy được"
+    },
+    {
+     "mean": "doanh nghiệp gia đình",
+     "cat": "Working for yourself · Tự làm chủ",
+     "items": [
+      {
+       "w": "a family business",
+       "type": "Collocation",
+       "ipa": "/ə ˈfæməli ˈbɪznəs/",
+       "stress": "a FAM-i-ly BUS-i-ness",
+       "band": "4–5",
+       "grammar": "run a family business",
+       "ex": "My grandparents run a family business selling rice.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "branch out into",
+       "type": "Phrasal verb",
+       "ipa": "/ˌbræntʃ ˈaʊt ˌɪntu/",
+       "stress": "branch_OUT_in-to",
+       "band": "7–8",
+       "grammar": "branch out into + N",
+       "ex": "The bakery branched out into coffee.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "a family business = do người trong nhà điều hành · branch out into = mở rộng sang lĩnh vực mới"
+    },
+    {
+     "mean": "chấp nhận rủi ro",
+     "cat": "Working for yourself · Tự làm chủ",
+     "items": [
+      {
+       "w": "take a risk",
+       "type": "Collocation",
+       "ipa": "/ˌteɪk ə ˈrɪsk/",
+       "stress": "take a RISK",
+       "band": "5.5–6.5",
+       "grammar": "QK took",
+       "ex": "Starting a business means taking a big risk.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "an uphill battle",
+       "type": "Idiom",
+       "ipa": "/ən ˌʌpˈhɪl ˈbæɾəl/",
+       "stress": "an up-hill BAT-tle",
+       "band": "7–8",
+       "grammar": "đếm được",
+       "ex": "Opening a clinic without savings is an uphill battle.",
+       "pos": "idm."
+      }
+     ],
+     "note": "take a risk = take risks · an uphill battle = idiom, cuộc chiến gian nan"
+    },
+    {
+     "mean": "kế hoạch kinh doanh",
+     "cat": "Working for yourself · Tự làm chủ",
+     "items": [
+      {
+       "w": "a business plan",
+       "type": "Collocation",
+       "ipa": "/ə ˈbɪznəs ˌplæn/",
+       "stress": "a BUS-i-ness plan",
+       "band": "5.5–6.5",
+       "grammar": "draw up a business plan",
+       "ex": "Every startup needs a clear business plan.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "draw up",
+       "type": "Phrasal verb",
+       "ipa": "/ˌdrɔ ˈʌp/",
+       "stress": "draw_UP",
+       "band": "7–8",
+       "grammar": "draw up + a plan; QK drew",
+       "ex": "We drew up a plan before we started.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "fall through",
+       "type": "Phrasal verb",
+       "ipa": "/ˌfɔl ˈθru/",
+       "stress": "fall THROUGH",
+       "band": "7–8",
+       "grammar": "không tân ngữ",
+       "ex": "Our plan to open a café fell through.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "a business plan · draw up = soạn thảo (kế hoạch, hợp đồng) · fall through = (kế hoạch) đổ bể"
+    },
+    {
+     "mean": "tinh thần làm việc chăm chỉ, kỷ luật",
+     "cat": "Working for yourself · Tự làm chủ",
+     "items": [
+      {
+       "w": "a strong work ethic",
+       "type": "Collocation",
+       "ipa": "/ə ˌstrɔŋ ˈwɝk ˌɛθɪk/",
+       "stress": "a strong WORK eth-ic",
+       "band": "7–8",
+       "grammar": "đếm được",
+       "ex": "My dad has a strong work ethic: he is never late.",
+       "pos": "adj. phr."
+      },
+      {
+       "w": "step up",
+       "type": "Phrasal verb",
+       "ipa": "/ˌstɛp ˈʌp/",
+       "stress": "step_UP",
+       "band": "5.5–6.5",
+       "grammar": "step up + to V",
+       "ex": "When the manager was sick, Lan stepped up to help.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "a strong work ethic · step up = đứng ra nhận trách nhiệm"
+    },
+    {
+     "mean": "có hoài bão, tham vọng",
+     "cat": "Working for yourself · Tự làm chủ",
+     "items": [
+      {
+       "w": "ambitious",
+       "type": "Vocab",
+       "ipa": "/æmˈbɪʃəs/",
+       "stress": "am-BI-tious",
+       "band": "5.5–6.5",
+       "grammar": "ambitious + to V",
+       "ex": "She is ambitious: she wants her own clinic by thirty.",
+       "pos": "adj."
+      },
+      {
+       "w": "get ahead",
+       "type": "Phrasal verb",
+       "ipa": "/ˌɡɛt əˈhɛd/",
+       "stress": "get_a-HEAD",
+       "band": "5.5–6.5",
+       "grammar": "get ahead in + N",
+       "ex": "You need soft skills to get ahead in your career.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "ambitious = tính từ · get ahead = tiến lên, thành công hơn người khác"
+    },
+    {
+     "mean": "làm việc từ xa",
+     "cat": "Jobs & the modern workplace · Việc làm thời nay",
+     "items": [
+      {
+       "w": "work remotely",
+       "type": "Collocation",
+       "ipa": "/ˌwɝk rɪˈmoʊtli/",
+       "stress": "work re-MOTE-ly",
+       "band": "5.5–6.5",
+       "grammar": "= work from home",
+       "ex": "My mom works remotely two days a week.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "the gig economy",
+       "type": "Collocation",
+       "ipa": "/ðə ˈɡɪɡ ɪˌkɑnəmi/",
+       "stress": "the GIG e-con-o-my",
+       "band": "7–8",
+       "grammar": "luôn có the",
+       "ex": "Many students earn money in the gig economy.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "work remotely = work from home · the gig economy = việc làm tự do (Grab, freelance)"
+    },
+    {
+     "mean": "giờ làm linh hoạt",
+     "cat": "Jobs & the modern workplace · Việc làm thời nay",
+     "items": [
+      {
+       "w": "flexible working hours",
+       "type": "Collocation",
+       "ipa": "/ˈflɛksəbəl ˈwɝkɪŋ ˌaʊɚz/",
+       "stress": "FLEX-i-ble WORK-ing hours",
+       "band": "5.5–6.5",
+       "grammar": "số nhiều",
+       "ex": "Young people want jobs with flexible working hours.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "paid leave",
+       "type": "Collocation",
+       "ipa": "/ˌpeɪd ˈliv/",
+       "stress": "paid LEAVE",
+       "band": "7–8",
+       "grammar": "không đếm được",
+       "ex": "Workers get twelve days of paid leave a year.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "flexible working hours (Mỹ hay nói flexible hours) · paid leave = nghỉ phép có lương (không đếm được)"
+    },
+    {
+     "mean": "thị trường việc làm",
+     "cat": "Jobs & the modern workplace · Việc làm thời nay",
+     "items": [
+      {
+       "w": "the job market",
+       "type": "Collocation",
+       "ipa": "/ðə ˈdʒɑb ˌmɑrkɪt/",
+       "stress": "the JOB mar-ket",
+       "band": "5.5–6.5",
+       "grammar": "luôn có the",
+       "ex": "The job market is very competitive for new graduates.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "a competitive salary",
+       "type": "Collocation",
+       "ipa": "/ə kəmˈpɛtəɾɪv ˈsæləri/",
+       "stress": "a com-PET-i-tive SAL-a-ry",
+       "band": "7–8",
+       "grammar": "offer a competitive salary",
+       "ex": "Big companies offer a competitive salary.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "the job market luôn có the · a competitive salary = lương cạnh tranh"
+    },
+    {
+     "mean": "tự động hóa",
+     "cat": "Jobs & the modern workplace · Việc làm thời nay",
+     "items": [
+      {
+       "w": "automation",
+       "type": "Vocab",
+       "ipa": "/ˌɔɾəˈmeɪʃən/",
+       "stress": "au-to-MA-tion",
+       "band": "7–8",
+       "grammar": "không đếm được",
+       "ex": "Automation may replace many factory jobs.",
+       "pos": "noun"
+      },
+      {
+       "w": "job loss",
+       "type": "Collocation",
+       "ipa": "/ˈdʒɑb ˌlɔs/",
+       "stress": "JOB loss",
+       "band": "7–8",
+       "grammar": "số nhiều job losses",
+       "ex": "Automation could cause job loss in factories.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "lay off",
+       "type": "Phrasal verb",
+       "ipa": "/ˌleɪ ˈɔf/",
+       "stress": "lay_OFF",
+       "band": "7–8",
+       "grammar": "be laid off",
+       "ex": "Many factory workers were laid off last year.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "automation không đếm được · job loss = mất việc · lay off = cho nghỉ việc (thường bị động)"
+    },
+    {
+     "mean": "kỹ năng mềm",
+     "cat": "Jobs & the modern workplace · Việc làm thời nay",
+     "items": [
+      {
+       "w": "soft skills",
+       "type": "Collocation",
+       "ipa": "/ˈsɔft ˌskɪlz/",
+       "stress": "SOFT skills",
+       "band": "5.5–6.5",
+       "grammar": "số nhiều",
+       "ex": "Teamwork and communication are important soft skills.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "a team player",
+       "type": "Collocation",
+       "ipa": "/ə ˈtim ˌpleɪɚ/",
+       "stress": "a TEAM play-er",
+       "band": "5.5–6.5",
+       "grammar": "đếm được",
+       "ex": "Employers want a team player.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "team-building activities",
+       "type": "Collocation",
+       "ipa": "/ˈtim ˌbɪldɪŋ ækˈtɪvəɾiz/",
+       "stress": "TEAM-build-ing ac-TIV-i-ties",
+       "band": "5.5–6.5",
+       "grammar": "số nhiều",
+       "ex": "Our clinic organizes team-building activities every summer.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "soft skills = số nhiều · a team player = người làm việc nhóm tốt · team-building activities = hoạt động gắn kết"
+    },
+    {
+     "mean": "tuyển dụng",
+     "cat": "Jobs & the modern workplace · Việc làm thời nay",
+     "items": [
+      {
+       "w": "recruit",
+       "type": "Vocab",
+       "ipa": "/rɪˈkrut/",
+       "stress": "re-CRUIT",
+       "band": "5.5–6.5",
+       "grammar": "recruit + staff",
+       "ex": "The hospital recruits new nurses every spring.",
+       "pos": "verb"
+      },
+      {
+       "w": "take on",
+       "type": "Phrasal verb",
+       "ipa": "/ˌteɪk ˈɑn/",
+       "stress": "take_ON",
+       "band": "7–8",
+       "grammar": "take on + staff; tách được",
+       "ex": "The clinic took on two new nurses last month.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "on-the-job training",
+       "type": "Collocation",
+       "ipa": "/ˌɑn ðə ˈdʒɑb ˌtreɪnɪŋ/",
+       "stress": "on-the-JOB train-ing",
+       "band": "5.5–6.5",
+       "grammar": "không đếm được",
+       "ex": "New nurses get on-the-job training.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "recruit = tuyển (trang trọng) · take on = tuyển thêm (thân mật hơn) · on-the-job training = vừa làm vừa học"
+    },
+    {
+     "mean": "đổi nghề",
+     "cat": "Jobs & the modern workplace · Việc làm thời nay",
+     "items": [
+      {
+       "w": "switch careers",
+       "type": "Collocation",
+       "ipa": "/ˌswɪtʃ kəˈrɪrz/",
+       "stress": "switch ca-REERS",
+       "band": "5.5–6.5",
+       "grammar": "số nhiều careers",
+       "ex": "More people switch careers in their thirties.",
+       "pos": "v. phr."
+      },
+      {
+       "w": "a career change",
+       "type": "Collocation",
+       "ipa": "/ə kəˈrɪr ˌtʃeɪndʒ/",
+       "stress": "a ca-REER change",
+       "band": "5.5–6.5",
+       "grammar": "make a career change",
+       "ex": "My aunt made a career change at forty.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "move on to",
+       "type": "Phrasal verb",
+       "ipa": "/ˌmuv ˈɑn tu/",
+       "stress": "move_ON to",
+       "band": "5.5–6.5",
+       "grammar": "move on to + N",
+       "ex": "After two years, he moved on to a bigger company.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "switch careers · a career change · move on to = chuyển sang việc mới"
+    },
+    {
+     "mean": "môi trường làm việc độc hại",
+     "cat": "Jobs & the modern workplace · Việc làm thời nay",
+     "items": [
+      {
+       "w": "a toxic workplace",
+       "type": "Collocation",
+       "ipa": "/ə ˌtɑksɪk ˈwɝkˌpleɪs/",
+       "stress": "a tox-ic WORK-place",
+       "band": "7–8",
+       "grammar": "đếm được",
+       "ex": "Nobody wants to stay in a toxic workplace.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "office politics",
+       "type": "Collocation",
+       "ipa": "/ˈɔfɪs ˌpɑləˌtɪks/",
+       "stress": "OF-fice pol-i-tics",
+       "band": "7–8",
+       "grammar": "không đếm được",
+       "ex": "I hate office politics.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "staff turnover",
+       "type": "Collocation",
+       "ipa": "/ˈstæf ˌtɝnˌoʊvɚ/",
+       "stress": "STAFF turn-o-ver",
+       "band": "7–8",
+       "grammar": "high / low staff turnover",
+       "ex": "High staff turnover is a big problem for restaurants.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "a toxic workplace · office politics = chuyện \"chính trị\" công sở · staff turnover = tỷ lệ nghỉ việc"
+    },
+    {
+     "mean": "rất bận (việc)",
+     "cat": "Jobs & the modern workplace · Việc làm thời nay",
+     "items": [
+      {
+       "w": "swamped",
+       "type": "Vocab",
+       "ipa": "/swɑmpt/",
+       "stress": "SWAMPED",
+       "band": "7–8",
+       "grammar": "-ed đọc /t/; be swamped with",
+       "ex": "Before Tet, the clinic is swamped with patients.",
+       "pos": "verb"
+      },
+      {
+       "w": "snowed under with",
+       "type": "Idiom",
+       "ipa": "/ˌsnoʊd ˈʌndɚ wɪð/",
+       "stress": "snowed UN-der with",
+       "band": "7–8",
+       "grammar": "be snowed under with + N",
+       "ex": "I'm snowed under with homework this week.",
+       "pos": "idm."
+      },
+      {
+       "w": "a heavy responsibility",
+       "type": "Collocation",
+       "ipa": "/ə ˌhɛvi rɪˌspɑnsəˈbɪləɾi/",
+       "stress": "a heav-y re-spon-si-BIL-i-ty",
+       "band": "5.5–6.5",
+       "grammar": "đếm được",
+       "ex": "Treating patients is a heavy responsibility.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "call in sick",
+       "type": "Phrasal verb",
+       "ipa": "/ˌkɔl ɪn ˈsɪk/",
+       "stress": "call_in SICK",
+       "band": "5.5–6.5",
+       "grammar": "không tân ngữ",
+       "ex": "Two staff called in sick, so we were busy.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "swamped = thân mật · snowed under with = idiom · a heavy responsibility = trách nhiệm nặng nề · call in sick = gọi báo nghỉ ốm"
+    },
+    {
+     "mean": "xử lý, giải quyết",
+     "cat": "Jobs & the modern workplace · Việc làm thời nay",
+     "items": [
+      {
+       "w": "deal with",
+       "type": "Phrasal verb",
+       "ipa": "/ˈdil wɪð/",
+       "stress": "DEAL with",
+       "band": "4–5",
+       "grammar": "QK dealt",
+       "ex": "A receptionist deals with angry customers.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "carry out",
+       "type": "Phrasal verb",
+       "ipa": "/ˌkæri ˈaʊt/",
+       "stress": "car-ry_OUT",
+       "band": "5.5–6.5",
+       "grammar": "carry out + a task",
+       "ex": "Interns carry out simple tasks at first.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "deal with = xử lý (người, vấn đề) · carry out = thực hiện (nhiệm vụ, khảo sát)"
+    },
+    {
+     "mean": "kiếm đủ sống",
+     "cat": "Money & running a business · Tiền và vận hành doanh nghiệp",
+     "items": [
+      {
+       "w": "make ends meet",
+       "type": "Idiom",
+       "ipa": "/ˌmeɪk ˌɛndz ˈmit/",
+       "stress": "make ends MEET",
+       "band": "7–8",
+       "grammar": "QK made",
+       "ex": "Some workers need two jobs to make ends meet.",
+       "pos": "idm."
+      },
+      {
+       "w": "bring home the bacon",
+       "type": "Idiom",
+       "ipa": "/ˌbrɪŋ ˌhoʊm ðə ˈbeɪkən/",
+       "stress": "bring home the BA-con",
+       "band": "7–8",
+       "grammar": "QK brought",
+       "ex": "In my family, both parents bring home the bacon.",
+       "pos": "idm."
+      }
+     ],
+     "note": "make ends meet = idiom · bring home the bacon = idiom, kiếm tiền nuôi gia đình"
+    },
+    {
+     "mean": "thu nhập",
+     "cat": "Money & running a business · Tiền và vận hành doanh nghiệp",
+     "items": [
+      {
+       "w": "income",
+       "type": "Vocab",
+       "ipa": "/ˈɪnˌkʌm/",
+       "stress": "IN-come",
+       "band": "5.5–6.5",
+       "grammar": "không đếm được",
+       "ex": "Her income doubled after she opened the clinic.",
+       "pos": "noun"
+      },
+      {
+       "w": "earnings",
+       "type": "Vocab",
+       "ipa": "/ˈɝnɪŋz/",
+       "stress": "EARN-ings",
+       "band": "7–8",
+       "grammar": "số nhiều",
+       "ex": "Doctors' earnings grow with experience.",
+       "pos": "noun"
+      },
+      {
+       "w": "a stable income",
+       "type": "Collocation",
+       "ipa": "/ə ˌsteɪbəl ˈɪnkʌm/",
+       "stress": "a sta-ble IN-come",
+       "band": "5.5–6.5",
+       "grammar": "đếm được",
+       "ex": "A government job gives you a stable income.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "bring in",
+       "type": "Phrasal verb",
+       "ipa": "/ˌbrɪŋ ˈɪn/",
+       "stress": "bring_IN",
+       "band": "5.5–6.5",
+       "grammar": "bring in + money / customers",
+       "ex": "The new website brought in many customers.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "income = thông dụng · earnings = trang trọng, số nhiều · a stable income = thu nhập ổn định · bring in = mang về (tiền, khách)"
+    },
+    {
+     "mean": "độc lập tài chính",
+     "cat": "Money & running a business · Tiền và vận hành doanh nghiệp",
+     "items": [
+      {
+       "w": "financially independent",
+       "type": "Collocation",
+       "ipa": "/faɪˌnænʃəli ˌɪndɪˈpɛndənt/",
+       "stress": "fi-NAN-cial-ly in-de-PEN-dent",
+       "band": "7–8",
+       "grammar": "be / become + financially independent",
+       "ex": "I want to be financially independent by twenty-five.",
+       "pos": "adj. phr."
+      },
+      {
+       "w": "well-off",
+       "type": "Vocab",
+       "ipa": "/ˌwɛl ˈɔf/",
+       "stress": "well-OFF",
+       "band": "5.5–6.5",
+       "grammar": "= khá giả",
+       "ex": "Her family is quite well-off.",
+       "pos": "adv."
+      },
+      {
+       "w": "make a fortune",
+       "type": "Collocation",
+       "ipa": "/ˌmeɪk ə ˈfɔrtʃən/",
+       "stress": "make a FOR-tune",
+       "band": "5.5–6.5",
+       "grammar": "QK made",
+       "ex": "He made a fortune selling phones online.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "financially independent · well-off / wealthy = khá giả / giàu · make a fortune = kiếm bộn tiền"
+    },
+    {
+     "mean": "lợi nhuận",
+     "cat": "Money & running a business · Tiền và vận hành doanh nghiệp",
+     "items": [
+      {
+       "w": "a profit",
+       "type": "Vocab",
+       "ipa": "/ə ˈprɑfɪt/",
+       "stress": "a PROF-it",
+       "band": "5.5–6.5",
+       "grammar": "make a profit",
+       "ex": "The café made a small profit in its first year.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "cash in on",
+       "type": "Phrasal verb",
+       "ipa": "/ˌkæʃ ˈɪn ɑn/",
+       "stress": "cash_IN_on",
+       "band": "7–8",
+       "grammar": "cash in on + N",
+       "ex": "Many shops cash in on the Tet holiday.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "a profit · make a profit · cash in on = tranh thủ kiếm tiền từ"
+    },
+    {
+     "mean": "chi phí",
+     "cat": "Money & running a business · Tiền và vận hành doanh nghiệp",
+     "items": [
+      {
+       "w": "expenses",
+       "type": "Vocab",
+       "ipa": "/ɪkˈspɛnsɪz/",
+       "stress": "ex-PEN-ses",
+       "band": "5.5–6.5",
+       "grammar": "thường số nhiều",
+       "ex": "Rent and electricity are the biggest expenses.",
+       "pos": "noun"
+      },
+      {
+       "w": "tax",
+       "type": "Vocab",
+       "ipa": "/tæks/",
+       "stress": "TAX",
+       "band": "4–5",
+       "grammar": "không đếm được; pay tax",
+       "ex": "Business owners must pay tax every year.",
+       "pos": "noun"
+      },
+      {
+       "w": "an accountant",
+       "type": "Vocab",
+       "ipa": "/ən əˈkaʊntənt/",
+       "stress": "an ac-COUNT-ant",
+       "band": "5.5–6.5",
+       "grammar": "đếm được",
+       "ex": "An accountant helps the clinic with its taxes.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "expenses thường số nhiều · tax = thuế (không đếm được) · an accountant = kế toán"
+    },
+    {
+     "mean": "nợ",
+     "cat": "Money & running a business · Tiền và vận hành doanh nghiệp",
+     "items": [
+      {
+       "w": "debts",
+       "type": "Vocab",
+       "ipa": "/dɛts/",
+       "stress": "DEBTS",
+       "band": "5.5–6.5",
+       "grammar": "b câm; be in debt",
+       "ex": "If the shop fails, the owner may have to pay all the debts.",
+       "pos": "noun"
+      },
+      {
+       "w": "go bankrupt",
+       "type": "Collocation",
+       "ipa": "/ˌɡoʊ ˈbæŋkrʌpt/",
+       "stress": "go BANK-rupt",
+       "band": "7–8",
+       "grammar": "QK went",
+       "ex": "Many small shops went bankrupt during the pandemic.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "debts (b câm) · be in debt · go bankrupt = phá sản"
+    },
+    {
+     "mean": "người kinh doanh cá thể",
+     "cat": "Money & running a business · Tiền và vận hành doanh nghiệp",
+     "items": [
+      {
+       "w": "a sole trader",
+       "type": "Collocation",
+       "ipa": "/ə ˌsoʊl ˈtreɪdɚ/",
+       "stress": "a SOLE trad-er",
+       "band": "7–8",
+       "grammar": "Mỹ: a sole proprietor",
+       "ex": "A street food seller is usually a sole trader.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "a sole trader (Anh) = a sole proprietor (Mỹ) · a partnership = hợp danh · a limited company = công ty TNHH"
+    },
+    {
+     "mean": "hình thức hợp danh, hợp tác",
+     "cat": "Money & running a business · Tiền và vận hành doanh nghiệp",
+     "items": [
+      {
+       "w": "a partnership",
+       "type": "Vocab",
+       "ipa": "/ə ˈpɑrtnɚˌʃɪp/",
+       "stress": "a PART-ner-ship",
+       "band": "5.5–6.5",
+       "grammar": "in partnership with",
+       "ex": "Two dentists formed a partnership to open a clinic.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "team up with",
+       "type": "Phrasal verb",
+       "ipa": "/ˌtim ˈʌp wɪð/",
+       "stress": "team_UP with",
+       "band": "5.5–6.5",
+       "grammar": "team up with + người",
+       "ex": "She teamed up with a friend to start a business.",
+       "pos": "phr. v."
+      }
+     ],
+     "note": "a partnership · team up with = hợp tác với (thân mật)"
+    },
+    {
+     "mean": "công ty trách nhiệm hữu hạn",
+     "cat": "Money & running a business · Tiền và vận hành doanh nghiệp",
+     "items": [
+      {
+       "w": "a limited company",
+       "type": "Collocation",
+       "ipa": "/ə ˈlɪmɪɾɪd ˈkʌmpəni/",
+       "stress": "a LIM-it-ed COM-pa-ny",
+       "band": "7–8",
+       "grammar": "Mỹ: an LLC",
+       "ex": "They set up a limited company last year.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "register",
+       "type": "Vocab",
+       "ipa": "/ˈrɛdʒɪstɚ/",
+       "stress": "REG-is-ter",
+       "band": "5.5–6.5",
+       "grammar": "register with + nơi",
+       "ex": "You must register your company with the government.",
+       "pos": "verb"
+      }
+     ],
+     "note": "a limited company (Anh) · Mỹ: an LLC · register = đăng ký doanh nghiệp"
+    },
+    {
+     "mean": "thành công, được đền đáp",
+     "cat": "Money & running a business · Tiền và vận hành doanh nghiệp",
+     "items": [
+      {
+       "w": "thrive",
+       "type": "Vocab",
+       "ipa": "/θraɪv/",
+       "stress": "THRIVE",
+       "band": "7–8",
+       "grammar": "không tân ngữ",
+       "ex": "Small clinics thrive when patients trust them.",
+       "pos": "verb"
+      },
+      {
+       "w": "pay off",
+       "type": "Phrasal verb",
+       "ipa": "/ˌpeɪ ˈɔf/",
+       "stress": "pay_OFF",
+       "band": "5.5–6.5",
+       "grammar": "hard work pays off",
+       "ex": "All her late nights finally paid off.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "reap the rewards",
+       "type": "Collocation",
+       "ipa": "/ˌrip ðə rɪˈwɔrdz/",
+       "stress": "reap the re-WARDS",
+       "band": "7–8",
+       "grammar": "reap the rewards of + N",
+       "ex": "If you work hard now, you'll reap the rewards later.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "thrive = phát triển mạnh · pay off = công sức được đền đáp · reap the rewards = gặt hái thành quả"
+    },
+    {
+     "mean": "phòng khám tư",
+     "cat": "Running a clinic · Mở và điều hành phòng khám",
+     "items": [
+      {
+       "w": "a private practice",
+       "type": "Collocation",
+       "ipa": "/ə ˌpraɪvət ˈpræktɪs/",
+       "stress": "a pri-vate PRAC-tice",
+       "band": "7–8",
+       "grammar": "open a private practice",
+       "ex": "After ten years, she opened her own private practice.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "a private practice · the public sector = khu vực nhà nước (↔ the private sector)"
+    },
+    {
+     "mean": "khu vực nhà nước",
+     "cat": "Running a clinic · Mở và điều hành phòng khám",
+     "items": [
+      {
+       "w": "the public sector",
+       "type": "Collocation",
+       "ipa": "/ðə ˌpʌblɪk ˈsɛktɚ/",
+       "stress": "the pub-lic SEC-tor",
+       "band": "7–8",
+       "grammar": "luôn có the",
+       "ex": "Many doctors start in the public sector to gain experience.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "the public sector luôn có the ↔ the private sector"
+    },
+    {
+     "mean": "trực (sẵn sàng khi được gọi)",
+     "cat": "Running a clinic · Mở và điều hành phòng khám",
+     "items": [
+      {
+       "w": "be on call",
+       "type": "Collocation",
+       "ipa": "/bi ɑn ˈkɔl/",
+       "stress": "be on CALL",
+       "band": "7–8",
+       "grammar": "be on call + at night",
+       "ex": "Young doctors are often on call at night.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "be on call = trực đêm / cuối tuần"
+    },
+    {
+     "mean": "truyền miệng",
+     "cat": "Running a clinic · Mở và điều hành phòng khám",
+     "items": [
+      {
+       "w": "word of mouth",
+       "type": "Idiom",
+       "ipa": "/ˌwɝd əv ˈmaʊθ/",
+       "stress": "word_of MOUTH",
+       "band": "7–8",
+       "grammar": "by word of mouth",
+       "ex": "Most small clinics get new patients by word of mouth.",
+       "pos": "idm."
+      },
+      {
+       "w": "build a reputation",
+       "type": "Collocation",
+       "ipa": "/ˌbɪld ə ˌrɛpjəˈteɪʃən/",
+       "stress": "build a rep-u-TA-tion",
+       "band": "7–8",
+       "grammar": "a good reputation",
+       "ex": "It takes years to build a good reputation as a dentist.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "word of mouth = by word of mouth · build a reputation = xây dựng uy tín"
+    },
+    {
+     "mean": "đầu tư vào",
+     "cat": "Running a clinic · Mở và điều hành phòng khám",
+     "items": [
+      {
+       "w": "invest in",
+       "type": "Phrasal verb",
+       "ipa": "/ɪnˈvɛst ɪn/",
+       "stress": "in-VEST_in",
+       "band": "5.5–6.5",
+       "grammar": "invest in + N",
+       "ex": "The clinic invested in a new X-ray machine.",
+       "pos": "phr. v."
+      },
+      {
+       "w": "cutting-edge",
+       "type": "Vocab",
+       "ipa": "/ˌkʌɾɪŋ ˈɛdʒ/",
+       "stress": "cut-ting-EDGE",
+       "band": "7–8",
+       "grammar": "đứng trước danh từ",
+       "ex": "The clinic uses cutting-edge equipment.",
+       "pos": "verb"
+      }
+     ],
+     "note": "invest in + N · cutting-edge = tối tân (đứng trước danh từ)"
+    },
+    {
+     "mean": "giấy phép hành nghề y",
+     "cat": "Running a clinic · Mở và điều hành phòng khám",
+     "items": [
+      {
+       "w": "a medical license",
+       "type": "Collocation",
+       "ipa": "/ə ˈmɛdɪkəl ˈlaɪsəns/",
+       "stress": "a MED-i-cal LI-cense",
+       "band": "5.5–6.5",
+       "grammar": "Anh: licence",
+       "ex": "You need a medical license before you can work alone.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "a medical license (Anh viết licence)"
+    },
+    {
+     "mean": "lo lắng, e ngại",
+     "cat": "Running a clinic · Mở và điều hành phòng khám",
+     "items": [
+      {
+       "w": "apprehensive",
+       "type": "Vocab",
+       "ipa": "/ˌæprɪˈhɛnsɪv/",
+       "stress": "ap-pre-HEN-sive",
+       "band": "7–8",
+       "grammar": "apprehensive about + N / V-ing",
+       "ex": "I'm a bit apprehensive about running my own business.",
+       "pos": "adj."
+      }
+     ],
+     "note": "apprehensive = trang trọng hơn worried · about + N / V-ing"
+    },
+    {
+     "mean": "phân vân giữa 2 lựa chọn",
+     "cat": "Running a clinic · Mở và điều hành phòng khám",
+     "items": [
+      {
+       "w": "torn between",
+       "type": "Collocation",
+       "ipa": "/ˈtɔrn bɪˌtwin/",
+       "stress": "TORN be-tween",
+       "band": "7–8",
+       "grammar": "be torn between A and B",
+       "ex": "I'm torn between a public hospital and a private clinic.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "be torn between A and B"
+    },
+    {
+     "mean": "vòng xuyến",
+     "cat": "Finding your way · Tìm đường",
+     "items": [
+      {
+       "w": "a roundabout",
+       "type": "Vocab",
+       "ipa": "/ə ˈraʊndəˌbaʊt/",
+       "stress": "a ROUND-a-bout",
+       "band": "5.5–6.5",
+       "grammar": "Mỹ: a traffic circle",
+       "ex": "Take the first exit at the roundabout.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "a roundabout (Anh) = a traffic circle (Mỹ) · an intersection = ngã tư (Anh: crossroads)"
+    },
+    {
+     "mean": "ngã tư",
+     "cat": "Finding your way · Tìm đường",
+     "items": [
+      {
+       "w": "an intersection",
+       "type": "Vocab",
+       "ipa": "/ən ˈɪntɚˌsɛkʃən/",
+       "stress": "an IN-ter-sec-tion",
+       "band": "5.5–6.5",
+       "grammar": "Anh: crossroads",
+       "ex": "The bank is at the intersection of two main streets.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "traffic lights",
+       "type": "Collocation",
+       "ipa": "/ˈtræfɪk ˌlaɪts/",
+       "stress": "TRAF-fic lights",
+       "band": "4–5",
+       "grammar": "at the traffic lights",
+       "ex": "Turn left at the traffic lights.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "an intersection (Anh: crossroads) · traffic lights = đèn giao thông"
+    },
+    {
+     "mean": "lối vào chính",
+     "cat": "Finding your way · Tìm đường",
+     "items": [
+      {
+       "w": "the main entrance",
+       "type": "Collocation",
+       "ipa": "/ðə ˌmeɪn ˈɛntrəns/",
+       "stress": "the main EN-trance",
+       "band": "4–5",
+       "grammar": "at the main entrance",
+       "ex": "Wait for me at the main entrance.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "the reception desk",
+       "type": "Collocation",
+       "ipa": "/ðə rɪˈsɛpʃən ˌdɛsk/",
+       "stress": "the re-CEP-tion desk",
+       "band": "4–5",
+       "grammar": "Mỹ: the front desk",
+       "ex": "Patients check in at the reception desk.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "a waiting area",
+       "type": "Collocation",
+       "ipa": "/ə ˈweɪɾɪŋ ˌɛriə/",
+       "stress": "a WAIT-ing ar-e-a",
+       "band": "4–5",
+       "grammar": "đếm được",
+       "ex": "The waiting area has comfortable chairs and some magazines.",
+       "pos": "v. phr."
+      }
+     ],
+     "note": "the main entrance · the reception desk = quầy lễ tân (Mỹ: the front desk) · a waiting area = khu chờ"
+    },
+    {
+     "mean": "hành lang",
+     "cat": "Finding your way · Tìm đường",
+     "items": [
+      {
+       "w": "a hallway",
+       "type": "Vocab",
+       "ipa": "/ə ˈhɔlˌweɪ/",
+       "stress": "a HALL-way",
+       "band": "5.5–6.5",
+       "grammar": "Anh: corridor",
+       "ex": "The X-ray room is at the end of the hallway.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "in the far corner",
+       "type": "Collocation",
+       "ipa": "/ɪn ðə ˌfɑr ˈkɔrnɚ/",
+       "stress": "in the far COR-ner",
+       "band": "5.5–6.5",
+       "grammar": "in the far corner of + N",
+       "ex": "The toilets are in the far corner of the building."
+      }
+     ],
+     "note": "a hallway (Anh: corridor) · in the far corner = ở góc xa"
+    },
+    {
+     "mean": "phòng nghỉ nhân viên",
+     "cat": "Finding your way · Tìm đường",
+     "items": [
+      {
+       "w": "a staff lounge",
+       "type": "Collocation",
+       "ipa": "/ə ˈstæf ˌlaʊndʒ/",
+       "stress": "a STAFF lounge",
+       "band": "5.5–6.5",
+       "grammar": "Anh: staff room",
+       "ex": "Staff have lunch in the staff lounge.",
+       "pos": "n. phr."
+      },
+      {
+       "w": "a storeroom",
+       "type": "Vocab",
+       "ipa": "/ə ˈstɔrˌrum/",
+       "stress": "a STORE-room",
+       "band": "5.5–6.5",
+       "grammar": "Mỹ cũng nói a supply room",
+       "ex": "We keep gloves and masks in the storeroom.",
+       "pos": "n. phr."
+      }
+     ],
+     "note": "a staff lounge (Anh: staff room) · a storeroom = kho chứa đồ"
     }
    ]
   }
